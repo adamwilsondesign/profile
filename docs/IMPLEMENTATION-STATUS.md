@@ -4,19 +4,22 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08._
+_Last updated: 2026-12-08 (Stage 16)._
+
+**Current gate: full-page creative-direction approval** (`docs/qa/creative/REPORT.md`). Section states are unchanged
+by Stage 16: no interaction model was altered, and the regression suites were re-run.
 
 | # | Section | Status | Interaction | Media (temporary) | Blocking items |
 |---|---|---|---|---|---|
 | 01 | Hero | **Interaction QA passed — awaiting approval** | passed (`docs/qa/hero/REPORT.md`) | Temporary: NASA aurora loop, temporary logo | Decisions H-1 (small-viewport pin), H-2 (logo); final film + logo |
-| 02 | Logo strip | **Interaction QA passed — awaiting approval** | passed (`docs/qa/logo-strip/REPORT.md`) | Temporary fictional wordmarks | Company list + approved SVG marks |
-| 03 | Information | **Interaction QA passed — awaiting approval** | passed (`docs/qa/information/REPORT.md`) | Temporary: Blender render of three crafted objects (INFO-VID-01) | Subject matter / copy |
+| 02 | Logo strip | **Interaction QA passed — awaiting approval** | passed (`docs/qa/logo-strip/REPORT.md`; re-run Stage 16) | Temporary fictional wordmarks; top padding 96/64 (D-032) | Company list + approved SVG marks |
+| 03 | Information | **Interaction QA passed — awaiting approval** | passed (`docs/qa/information/REPORT.md`) | Temporary: Blender render of three crafted objects — v2 lamp/vase/mill (INFO-VID-01, D-032) | Subject matter / copy |
 | 04 | History | **Interaction QA passed — awaiting approval** | passed (`docs/qa/history/REPORT.md`) | Temporary: NASA ISS Earth stills + loops (HIST-MEDIA-01); placeholder chapter copy | Seven chapter contents |
-| 05 | Projects (gallery) | **Interaction QA passed — awaiting approval** | passed (`docs/qa/projects/REPORT.md`) | Temporary: four fictional demo projects (PROJ-01…04) | D-026 tile design approval; four real projects |
+| 05 | Projects (gallery) | **Interaction QA passed — awaiting approval** | passed (`docs/qa/projects/REPORT.md`) | Temporary: four fictional demo projects (PROJ-01…04; PROJ-04 v2 map, D-032) | D-026 tile design approval; four real projects |
 | 05b | Case-study modal | **Interaction QA passed — awaiting approval** | passed (`docs/qa/case-study/REPORT.md`, 171/171 checks) | Temporary: four fictional case studies, 28 rendered stills (CASE-01…04) + demo copy | D-027 approval; real case-study content |
-| 06 | Side Quests | **Interaction QA passed — awaiting approval** | passed (`docs/qa/side-quests/REPORT.md`, 71/71 checks) | Temporary: five fictional rendered compositions, 3 videos + 2 stills (SQ-01…05) | D-028 approval; five real side projects |
+| 06 | Side Quests | **Interaction QA passed — awaiting approval** | passed (`docs/qa/side-quests/REPORT.md`, 71/71 checks) | Temporary: five fictional rendered compositions, 3 videos + 2 stills (SQ-01…05; SQ-01 small + SQ-02 v2, D-032) | D-028 approval; five real side projects |
 | 07 | My Book | **Interaction QA passed — awaiting approval** | passed (`docs/qa/book/REPORT.md`, 60/60 checks) | Temporary: rendered hardback page-turn sequence, 112 frames (BOOK-01), "Working Title" artwork | D-029 approval; title, cover, description, CTA destination; no recording supplied (D-002) |
-| 08 | Leadership | **Interaction QA passed — awaiting approval** | passed (`docs/qa/leadership/REPORT.md`, 75/75 checks) | Temporary: 4 NASA public-domain documentary photographs (LEAD-01…04), placeholder partner names | D-030 approval; partner list, descriptions, photography |
+| 08 | Leadership | **Interaction QA passed — awaiting approval** | passed (`docs/qa/leadership/REPORT.md`, 75/75 checks) | Temporary: 4 NASA public-domain documentary photographs (LEAD-01…04; LEAD-02 replaced, D-032), placeholder partner names | D-030 approval; partner list, descriptions, photography |
 | 09 | Final CTA | **Provisional — implemented, awaiting approval** | passed (`docs/qa/homepage/REPORT.md`, 90/90 homepage checks) | None (typographic); placeholder statement, no action configured | Creative direction: message, action + destination |
 | 10 | Footer | **Provisional — implemented, awaiting approval** | passed (same report) | None; name + copyright + "Private working draft." | Content, links, legal wording |
 | — | Menu | Deferred | — | — | Separate design (no header/nav rendered; anchors in place) |
@@ -39,3 +42,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 13 — My Book (scroll-progress interface, rendered page-turn sequence, pending CTA) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 14 — Leadership (finite native snap gallery, 4 partner showcases, paddles) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 15 — Provisional Final CTA + Footer; run-out removed; full homepage verified | Interaction QA passed; **complete-homepage approval gate** |
+| 2026-12-08 | Stage 16 — Full-page creative-direction pass (issue register, 10 fixes: Information film v2, Northline map v2, SQ-01/SQ-02, LEAD-02, media edge feathering, text-wrap, logo-strip spacing) | Regression passed; **full-page creative-direction approval gate** |

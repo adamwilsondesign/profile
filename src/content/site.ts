@@ -56,7 +56,7 @@ export const information = {
   paragraph: '**I like things that are made well.** Products, teams and companies alike — the quiet details people feel before they can name them. **These three objects are stand-ins** for the work, while the real story is written.',
   video: {
     label: 'three objects animation',
-    alt: 'A knit-fabric speaker, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
+    alt: 'A green linen table lamp, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
     sources: [
       { query: '(max-width: 734px)', src: '/media/information/objects-small.mp4', poster: '/media/information/objects-small.jpg' },
       { query: '(max-width: 1068px)', src: '/media/information/objects-medium.mp4', poster: '/media/information/objects-medium.jpg' },
@@ -152,7 +152,7 @@ export const leadership = {
     { id: 'p1', width: 'wide', leadIn: 'Partner organisation one.', body: 'A placeholder for one of the organisations Adam works alongside. Its name, his role and a short description will replace this text.',
       legal: tempPhoto('NASA/JPL-Caltech'), image: { base: '/media/leadership/p1', alt: 'Engineers in clean-room suits gather around a rover chassis on a test floor.' } },
     { id: 'p2', width: 'narrow', leadIn: 'Partner two.', body: 'Placeholder text. A sentence or two on the work and why it matters goes here.',
-      legal: tempPhoto('NASA'), image: { base: '/media/leadership/p2', alt: 'An empty control room with rows of consoles and monitors.' } },
+      legal: tempPhoto('NASA/Chris Gunn'), image: { base: '/media/leadership/p2', alt: 'Two engineers in clean-room suits blast carbon-dioxide snow across a gold-coated test mirror.' } },
     { id: 'p3', width: 'wide', leadIn: 'Partner three.', body: 'Placeholder text for a third organisation, to be replaced with real details once the partner list is confirmed.',
       legal: tempPhoto('NASA/MSFC'), image: { base: '/media/leadership/p3', alt: 'Two technicians in clean-room suits assemble hardware at a laboratory bench.' } },
     { id: 'p4', width: 'wide', leadIn: 'Partner four.', body: 'Placeholder text. Names, roles and photographs here are temporary and describe no real relationship.',

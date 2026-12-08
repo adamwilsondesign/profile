@@ -21,10 +21,13 @@ html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans
 .var .ticks{position:absolute;left:12%;right:12%;bottom:calc(27% + 18px);display:flex;justify-content:space-between;font-size:max(11px,1.1vw);font-weight:600;color:#1d1d1f88;letter-spacing:.04em}
 .var .tag{position:absolute;left:12%;bottom:calc(27% - 34px);font-size:max(11px,1vw);font-weight:600;letter-spacing:.2em;color:#1d1d1f66}
 /* 2 · Weatherbox — e-ink device still */
-.wb{background:linear-gradient(180deg,#efe9df 0 80%,#d9cbb5 80%)}
+.wb{background:linear-gradient(180deg,#e9e1d3 0 80%,#d6c7af 80%)}
 .wb .shadow{position:absolute;left:22%;right:22%;top:80%;height:9%;background:radial-gradient(closest-side,#6b55331f,transparent);filter:blur(6px)}
-.wb .leaf{position:absolute;right:-4%;top:6%;width:38%;aspect-ratio:1;background:radial-gradient(60% 40% at 40% 50%,#4d6b3a,transparent 70%);filter:blur(28px);opacity:.35}
-.wb .dev{position:absolute;left:50%;top:80.5%;translate:-50% -100%;width:min(42vw,78vh);aspect-ratio:1.6;border-radius:2.2%/3.5%;background:linear-gradient(135deg,#c79a62,#a8763f 55%,#8d5f30);padding:3.2%;box-sizing:border-box;box-shadow:0 30px 60px #5a3d1a40,inset 0 2px 0 #ffffff40}
+/* Stage 16: the blurred green 'leaf' read as a smudge → replaced by a soft window-light patch falling across the wall */
+.wb .leaf{position:absolute;left:8%;top:-10%;width:46%;height:96%;filter:blur(26px);opacity:.95}
+.wb .leaf::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#fffaf2,#fffaf2cc 55%,transparent);clip-path:polygon(18% 0,38% 0,70% 100%,46% 100%,40% 100%)}
+.wb .leaf::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#fffaf2,#fffaf2cc 55%,transparent);clip-path:polygon(42% 0,62% 0,100% 100%,74% 100%)}
+.wb .dev{position:absolute;left:50%;top:80.5%;translate:-50% -100%;width:min(46vw,86vh);aspect-ratio:1.6;border-radius:2.2%/3.5%;background:linear-gradient(135deg,#c79a62,#a8763f 55%,#8d5f30);padding:3.2%;box-sizing:border-box;box-shadow:0 30px 60px #5a3d1a40,inset 0 2px 0 #ffffff40}
 .port .wb .dev{width:64vw;aspect-ratio:.8;top:80.5%}
 .wb .scr{width:100%;height:100%;background:#e4e2db;border-radius:1.2%;box-shadow:inset 0 0 0 1px #00000014,inset 0 6px 14px #00000012;container-type:inline-size;padding:6cqw 7cqw;box-sizing:border-box;color:#2a2a28;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;gap:2cqw}
 .port .wb .scr{grid-template-columns:1fr}
@@ -94,7 +97,7 @@ document.querySelectorAll('.wb .bars').forEach(b => [38, 44, 52, 61, 70, 76, 80,
 // Signal equaliser bars: deterministic heights/durations
 document.querySelectorAll('.sg .bars').forEach(b => { const n = innerHeight > innerWidth ? 28 : 56; for (let i = 0; i < n; i++) { const c = Math.sin(i / n * Math.PI); b.insertAdjacentHTML('beforeend', `<i style="--h:${(.2 + .8 * c * (.5 + .5 * rnd())).toFixed(3)};--d:${(.5 + rnd() * .7).toFixed(2)}s;--dl:-${(rnd() * 1.2).toFixed(2)}s"></i>`); } });
 document.querySelectorAll('.var .word span').forEach((s, i) => s.style.animationDelay = `${-i * .32}s`);
-if (document.body.classList.contains('port')) { const sp = document.querySelectorAll('.var .word span'); [2, 5].forEach(i => sp[i].insertAdjacentHTML('afterend', '<i class="br"></i>')); }
+if (document.body.classList.contains('port')) { const sp = document.querySelectorAll('.var .word span'); [3].forEach(i => sp[i].insertAdjacentHTML('afterend', '<i class="br"></i>')); /* Stage 16: “Vari / able” (was “Var / iab / le”) */ }
 // Night Garden: stems draw, buds bloom, fireflies drift (WAAPI → stepped by the renderer)
 if (q === 'garden') {
   // Stems draw with WAAPI (stroke-dashoffset). Leaves, blooms and fireflies are driven by __seek(t) through SVG

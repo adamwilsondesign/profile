@@ -7,14 +7,14 @@ svg.map{position:absolute;inset:0;width:100%;height:100%}
 .sign .top{display:flex;align-items:center;gap:1vw;font-weight:700;font-size:1.25vw;letter-spacing:.02em;opacity:.8}
 .badge{display:inline-grid;place-items:center;width:3.2vw;height:3.2vw;border-radius:50%;font-weight:800;font-size:1.5vw;color:#111418}
 .station{font-size:4.6vw;font-weight:800;letter-spacing:-.04em;line-height:1;margin:1.4vw 0 .6vw}
-.next{font-size:1.35vw;opacity:.7;font-weight:500}
+.next{font-size:1.35vw;opacity:.7;font-weight:500;text-wrap:balance}
 .rows{margin-top:2vw;border-top:1px solid #ffffff22}
 .r{display:flex;align-items:center;gap:1vw;padding:1.05vw 0;border-bottom:1px solid #ffffff22;font-size:1.45vw;font-weight:600}
 .r em{font-style:normal;margin-left:auto;font-variant-numeric:tabular-nums;color:#ffd23f}
 .arrow{font-size:1.8vw}
-.wm{position:absolute;right:5%;bottom:6%;font-weight:800;letter-spacing:-.03em;font-size:2.2vw;color:#111418}
+.wm{position:absolute;left:7%;bottom:7%;font-weight:800;letter-spacing:-.03em;font-size:2.2vw;color:#111418}
 .wm small{display:block;font-weight:500;font-size:.42em;letter-spacing:.04em;opacity:.6;margin-top:.3em}
-@media (orientation:portrait){.sign{left:6%;right:6%;width:auto;top:auto;bottom:23%;translate:none;border-radius:5vw;padding:7vw}.sign .top{font-size:3.6vw;gap:2.4vw}.badge{width:8vw;height:8vw;font-size:4vw}.station{font-size:13vw;margin:4vw 0 2vw}.next{font-size:3.8vw}.rows{margin-top:5vw}.r{font-size:4.2vw;padding:3vw 0;gap:2.6vw}.arrow{font-size:5vw}.wm{font-size:6.4vw;left:6%;right:auto;bottom:13%}}
+@media (orientation:portrait){svg.map text{display:none}.wm{text-shadow:0 0 3px #f4f1ea,0 0 8px #f4f1ea,0 0 14px #f4f1ea}.sign{left:6%;right:6%;width:auto;top:auto;bottom:23%;translate:none;border-radius:5vw;padding:7vw}.sign .top{font-size:3.6vw;gap:2.4vw}.badge{width:8vw;height:8vw;font-size:4vw}.station{font-size:13vw;margin:4vw 0 2vw}.next{font-size:3.8vw}.rows{margin-top:5vw}.r{font-size:4.2vw;padding:3vw 0;gap:2.6vw}.arrow{font-size:5vw}.wm{font-size:6.4vw;left:6%;right:auto;bottom:13%}}
 </style></head><body>
 <svg class="map" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" style="--x:0" fill="none" stroke-linecap="round" stroke-linejoin="round">
  <g stroke-width="26">
@@ -27,8 +27,9 @@ svg.map{position:absolute;inset:0;width:100%;height:100%}
  <g fill="#fff" stroke="#111418" stroke-width="7">
   <circle cx="600" cy="330" r="17"/><circle cx="880" cy="330" r="24"/><circle cx="1160" cy="430" r="17"/><circle cx="760" cy="560" r="17"/><circle cx="1010" cy="380" r="24"/><circle cx="1240" cy="240" r="17"/><circle cx="1060" cy="520" r="17"/><circle cx="1260" cy="700" r="17"/><circle cx="960" cy="660" r="17"/><circle cx="1400" cy="445" r="17"/><circle cx="700" cy="120" r="17"/><circle cx="520" cy="180" r="17"/>
  </g>
- <g font-family="Inter Variable, sans-serif" font-weight="700" font-size="22" fill="#111418" stroke="none">
-  <text x="1035" y="300">Harbour</text><text x="1180" y="452">Mill Street</text><text x="1290" y="226">Northgate</text><text x="1080" y="540">Old Quay</text><text x="1285" y="690">Riverside</text><text x="985" y="690">Foundry</text><text x="1425" y="440">Fairfield</text>
+ <!-- Stage 16: labels re-placed into clear space beside their stations, with a paper-coloured halo (no line crossings) -->
+ <g font-family="Inter Variable, sans-serif" font-weight="700" font-size="22" fill="#111418" stroke="#f4f1ea" stroke-width="8" stroke-linejoin="round" paint-order="stroke">
+  <text x="846" y="310" text-anchor="end">Harbour</text><text x="1190" y="438">Mill Street</text><text x="1290" y="212">Northgate</text><text x="1032" y="530" text-anchor="end">Old Quay</text><text x="1290" y="676">Riverside</text><text x="928" y="648" text-anchor="end">Foundry</text><text x="1414" y="488">Fairfield</text>
  </g>
 </svg>
 <div class="sign"><div class="top"><span class="badge" style="background:#e4572e">N</span><span class="badge" style="background:#17bebb">2</span> Platform 2 · Northbound</div>

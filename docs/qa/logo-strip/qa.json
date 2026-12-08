@@ -2,7 +2,7 @@
  "1920x1080": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 176,
+  "sectionH": 208,
   "setW": 2086.71875,
   "sets": 3,
   "trackW": 6260.15625,
@@ -56,7 +56,7 @@
    34,
    34,
    34,
-   35.1
+   36.3
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,
@@ -65,7 +65,7 @@
  "1440x900": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 176,
+  "sectionH": 208,
   "setW": 2086.71875,
   "sets": 3,
   "trackW": 6260.15625,
@@ -118,7 +118,7 @@
   "speedPxPerS": [
    34,
    34,
-   35.1,
+   34,
    34
   ],
   "wrapIdentical": true,
@@ -128,7 +128,7 @@
  "1024x768": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 176,
+  "sectionH": 208,
   "setW": 2086.71875,
   "sets": 2,
   "trackW": 4173.4375,
@@ -191,7 +191,7 @@
  "768x1024": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 176,
+  "sectionH": 208,
   "setW": 2086.71875,
   "sets": 2,
   "trackW": 4173.4375,
@@ -243,7 +243,7 @@
   "coverage": true,
   "speedPxPerS": [
    34,
-   35.1,
+   34,
    34,
    34
   ],
@@ -254,7 +254,7 @@
  "390x844": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 136,
+  "sectionH": 156,
   "setW": 1502.90625,
   "sets": 2,
   "trackW": 3005.8125,
@@ -305,8 +305,8 @@
   ],
   "coverage": true,
   "speedPxPerS": [
-   26.9,
    26,
+   26.9,
    26,
    26
   ],
@@ -317,7 +317,7 @@
  "375x667": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
-  "sectionH": 136,
+  "sectionH": 156,
   "setW": 1502.90625,
   "sets": 2,
   "trackW": 3005.8125,
@@ -370,8 +370,8 @@
   "speedPxPerS": [
    26,
    26,
-   26,
-   26.9
+   26.9,
+   26
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,

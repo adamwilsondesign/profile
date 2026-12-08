@@ -36,6 +36,8 @@ Touch tablets may take small-style layouts in specific sections (Hero, measured 
 | Body | 17/25 | 17/25 | 17/25 | 400 / −0.374 px |
 | Gallery caption | 17/21 | 17/21 | 14/18 | lead-in emphasis + secondary body |
 | Control label | 17/21 | 17/21 | 14/18 | 600 |
+Line breaking (Stage 16, D-032): headings `text-wrap: balance`; paragraphs, list items and captions
+`text-wrap: pretty` (base.css). Progressive enhancement; no metric changes.
 Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by metric overlay at the sizes above
 (provisional shortlist: Inter Display/Inter variable as a free baseline; licensed grotesques if the user prefers).
 
@@ -48,7 +50,7 @@ Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by
 | surface | `#ffffff`; light band `#f5f5f7` (visual estimate, Hero small) | `#000000`; header band dark grey (History; value to measure) |
 | control-fill-light | `rgba(210,210,215,.64)` | — |
 | control-fill-dark | — | `rgba(42,42,45,.72)`; touch close `rgba(73,73,76,.725)` |
-| accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted**; site accent is a design decision |
+| accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted** as a decision; site accent is a design decision. **In use (provisional):** `#0071e3` for every action (Projects ⊕, Book CTA, focus ring) — open question for the user (D-032) |
 
 ## 5. Shape (measured)
 Radius 28 px for media tiles, pills and floating control groups; circular controls at 36 (paddles, media buttons),
@@ -77,4 +79,6 @@ Future menu sits above sticky elements, below the modal.
 | History | Dark surface; 423 px open-card width; pill 56 px |
 | Side Quests | Card 1260×680 / 321×480; caption 28/32 |
 | Leadership | Mixed 66 % / 50 % card widths; 612 px image height |
+| Logo strip | Padding 96/64 px (≥ 735), 64/44 px (small) — provisional, changed in Stage 16 (D-032) |
+| Information, My Book | Rendered media feathered at its outer 4–8 % by CSS mask so near-white render grounds never show a box edge (D-032) |
 | Case-study modal | Panel max 1400 px, 20/10/8 px gutters, top 62/58 px |

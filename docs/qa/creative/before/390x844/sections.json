@@ -1,0 +1,216 @@
+{
+ "generated": "2026-12-08T17:18:48.112Z",
+ "docH": 8270,
+ "viewport": {
+  "width": 390,
+  "height": 844
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "top": 0,
+   "height": 689,
+   "bg": "rgba(0, 0, 0, 0)",
+   "padTop": "110px",
+   "padBottom": "0px",
+   "heading": {
+    "text": "Designing what / comes next.",
+    "size": "40px",
+    "lh": "44px",
+    "weight": "700",
+    "align": "center",
+    "left": 24,
+    "topInSection": 147
+   }
+  },
+  {
+   "id": "logos",
+   "top": 689,
+   "height": 136,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "44px",
+   "padBottom": "44px",
+   "heading": null
+  },
+  {
+   "id": "information",
+   "top": 825,
+   "height": 911,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "72px",
+   "padBottom": "112px",
+   "heading": {
+    "text": "Made with care. Built to last.",
+    "size": "48px",
+    "lh": "52px",
+    "weight": "600",
+    "align": "center",
+    "left": 55,
+    "topInSection": 96
+   }
+  },
+  {
+   "id": "history",
+   "top": 1736,
+   "height": 900,
+   "bg": "rgb(22, 22, 23)",
+   "padTop": "0px",
+   "padBottom": "96px",
+   "heading": {
+    "text": "The story so far.",
+    "size": "32px",
+    "lh": "36px",
+    "weight": "600",
+    "align": "start",
+    "left": 24,
+    "topInSection": 96
+   }
+  },
+  {
+   "id": "projects",
+   "top": 2636,
+   "height": 2655,
+   "bg": "rgb(0, 0, 0)",
+   "padTop": "8px",
+   "padBottom": "8px",
+   "heading": {
+    "text": "Projects",
+    "size": "25.5px",
+    "lh": "25px",
+    "weight": "700",
+    "align": "start",
+    "left": 0,
+    "topInSection": 8
+   }
+  },
+  {
+   "id": "side-quests",
+   "top": 5291,
+   "height": 884,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "112px",
+   "padBottom": "98px",
+   "heading": {
+    "text": "Side quests.",
+    "size": "32px",
+    "lh": "36px",
+    "weight": "600",
+    "align": "start",
+    "left": 24,
+    "topInSection": 112
+   }
+  },
+  {
+   "id": "my-book",
+   "top": 6175,
+   "height": 727,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "80px",
+   "padBottom": "0px",
+   "heading": {
+    "text": "A book, / in the works.",
+    "size": "40px",
+    "lh": "44px",
+    "weight": "600",
+    "align": "center",
+    "left": 24,
+    "topInSection": 113
+   }
+  },
+  {
+   "id": "leadership",
+   "top": 6902,
+   "height": 950,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "112px",
+   "padBottom": "160px",
+   "heading": {
+    "text": "Leadership and partners.",
+    "size": "32px",
+    "lh": "36px",
+    "weight": "600",
+    "align": "start",
+    "left": 0,
+    "topInSection": 112
+   }
+  },
+  {
+   "id": "closing",
+   "top": 7852,
+   "height": 316,
+   "bg": "rgb(255, 255, 255)",
+   "padTop": "24px",
+   "padBottom": "120px",
+   "heading": {
+    "text": "More to come.",
+    "size": "40px",
+    "lh": "44px",
+    "weight": "600",
+    "align": "center",
+    "left": 24,
+    "topInSection": 24
+   }
+  },
+  {
+   "id": "footer",
+   "top": 8168,
+   "height": 102,
+   "bg": "rgb(245, 245, 247)",
+   "padTop": "0px",
+   "padBottom": "0px",
+   "heading": null
+  }
+ ],
+ "frames": [
+  {
+   "file": "f00.jpg",
+   "y": 0,
+   "actual": 0
+  },
+  {
+   "file": "f01.jpg",
+   "y": 844,
+   "actual": 844
+  },
+  {
+   "file": "f02.jpg",
+   "y": 1688,
+   "actual": 1688
+  },
+  {
+   "file": "f03.jpg",
+   "y": 2532,
+   "actual": 2532
+  },
+  {
+   "file": "f04.jpg",
+   "y": 3376,
+   "actual": 3376
+  },
+  {
+   "file": "f05.jpg",
+   "y": 4220,
+   "actual": 4220
+  },
+  {
+   "file": "f06.jpg",
+   "y": 5064,
+   "actual": 5064
+  },
+  {
+   "file": "f07.jpg",
+   "y": 5908,
+   "actual": 5908
+  },
+  {
+   "file": "f08.jpg",
+   "y": 6752,
+   "actual": 6752
+  },
+  {
+   "file": "f09.jpg",
+   "y": 7596,
+   "actual": 7426
+  }
+ ]
+}

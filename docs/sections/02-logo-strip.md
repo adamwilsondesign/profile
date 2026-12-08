@@ -19,7 +19,7 @@ No reference measurements. Design-system defaults (provisional, to be validated 
 - Full-bleed track; logos optically normalised to a common cap height (≈ 24–28 px desktop, 20 px small) rather than a
   common box.
 - Edge fades over 8–10 % of the width on each side (mask, not overlay gradient colour).
-- Vertical padding comparable to section spacing "small" in DESIGN-SYSTEM.
+- Vertical padding comparable to section spacing "small" in DESIGN-SYSTEM. Implemented: 96 px top / 64 px bottom (≥ 735), 64 / 44 px (small) — Stage 16, D-032 (was 64 / 64 and 44 / 44).
 
 ## 5. Content architecture
 `logos: [{ name, svg, url?, widthOverride? }]`, ordered list, 8–16 entries recommended. Names are used as accessible

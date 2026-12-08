@@ -221,3 +221,34 @@ from evidence, and resolved as shown.
 | C12 | Menu designed | MASTER-SPEC | Deferred; pin offset via variable (D-006) |
 | C13 | Estimated dimensions in briefs | Measured values | All geometry replaced by measurements; estimates labelled provisional |
 | C14 | Duplicated global requirements in each brief | MASTER-SPEC §6 | Specs reference MASTER-SPEC / DESIGN-SYSTEM / QA-STANDARDS instead |
+
+## D-032 · Stage 16 full-page creative-direction refinements (decided, awaiting approval)
+Context: first whole-page review of the complete homepage in a real browser at 1440×900 and 390×844 (plus 1920 /
+768 spot checks). Evidence and the prioritised issue register: `docs/qa/creative/REPORT.md`.
+Decisions — **no approved interaction model, section order or reference-derived geometry was changed**:
+- **Shared typography (design-system level, global):** `h1, h2, h3 { text-wrap: balance }` and
+  `p, li, figcaption { text-wrap: pretty }` in `base.css`. Removes orphan last words ("last.", "written.", "text.")
+  without changing any measured size, measure or line height. Progressive enhancement: engines without support keep
+  the previous greedy wrap.
+- **Logo strip (provisional geometry, no reference):** top padding 64 → 96 px (≥ 735) and 44 → 64 px (small);
+  bottom unchanged. The strip previously sat 64 px under the hero paragraph but 160 px above the Information
+  headline, so it read as part of the paragraph rather than as its own band.
+- **Media edge treatment (no geometry change):** the Information film and the My Book frame sequence are rendered on
+  near-white grounds whose shadows/edges stopped in a hard line (Information bottom row mean 231/255; Book right
+  column min 241/255). Both now carry a CSS mask that feathers the outer 4–5 % into the page. At ≥ 1441 px the
+  1440 px Information film no longer shows vertical box edges.
+- **Temporary assets replaced or improved** (ASSET-MANIFEST): INFO-VID-01 v2 (the knit speaker read as a copy of a
+  commercial smart speaker — inappropriate on a site benchmarked against Apple — replaced by a green linen table lamp;
+  walnut grain changed from concentric "target" rings to straight grain; vase glaze deepened from salmon to
+  terracotta); PROJ-04 + CASE-04 hero/showcase v2 (station labels no longer collide with route lines; halos; wordmark
+  moved clear of the lines); SQ-01 small ("Vari / able" instead of "Var / iab / le"); SQ-02 (larger device, window
+  light replaces an unexplained blurred green blob); LEAD-02 (dated empty control room → NASA/Chris Gunn mirror
+  snow-cleaning photograph).
+- **Reviewed and intentionally kept:** History's 144 px dark-grey band below the stage and the grey → black step into
+  Projects (measured reference geometry, section height 1148); Projects has no visible section title (D-026, user
+  brief); the Side Quests floating pill passing over the first caption while the gallery enters (reference
+  mechanics); the long run of white surfaces from Side Quests to the footer (the reference sequence is white; varying
+  it would be invented direction).
+- **Open (needs the user):** the site uses `#0071e3` blue for every action (Projects ⊕, Book CTA, focus ring) while
+  DESIGN-SYSTEM §4 says Apple's blue is "not adopted". It is consistent, so it was not changed; choosing a site accent
+  is a brand decision.
