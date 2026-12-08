@@ -117,9 +117,9 @@
   "coverage": true,
   "speedPxPerS": [
    34,
-   36.3,
    34,
-   34
+   34,
+   36.3
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,
@@ -179,7 +179,7 @@
   ],
   "coverage": true,
   "speedPxPerS": [
-   34,
+   35.1,
    34,
    34,
    34
@@ -244,126 +244,126 @@
   "speedPxPerS": [
    34,
    34,
-   34,
+   36.3,
    34
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,
-  "offscreenPlayState": "running"
+  "offscreenPlayState": "paused"
  },
  "390x844": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
   "sectionH": 156,
-  "setW": 1502.90625,
+  "setW": 1677.53125,
   "sets": 2,
-  "trackW": 3005.8125,
-  "loop": "-1502.90625px",
-  "dur": "57.804s",
+  "trackW": 3355.0625,
+  "loop": "-1677.53125px",
+  "dur": "64.520s",
   "playState": "running",
   "logos": [
    {
-    "w": 113,
-    "h": 21
+    "w": 128,
+    "h": 24
    },
    {
-    "w": 94,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "w": 149,
+    "h": 24
+   },
+   {
+    "w": 65,
+    "h": 17
+   },
+   {
+    "w": 123,
+    "h": 24
+   },
+   {
+    "w": 97,
+    "h": 25
+   },
+   {
+    "w": 105,
+    "h": 18
+   },
+   {
+    "w": 104,
+    "h": 24
+   },
+   {
+    "w": 116,
+    "h": 24
+   },
+   {
+    "w": 124,
     "h": 16
-   },
-   {
-    "w": 132,
-    "h": 21
-   },
-   {
-    "w": 57,
-    "h": 15
-   },
-   {
-    "w": 108,
-    "h": 21
-   },
-   {
-    "w": 86,
-    "h": 22
-   },
-   {
-    "w": 93,
-    "h": 16
-   },
-   {
-    "w": 92,
-    "h": 21
-   },
-   {
-    "w": 102,
-    "h": 21
-   },
-   {
-    "w": 108,
-    "h": 14
    }
   ],
   "coverage": true,
   "speedPxPerS": [
-   26,
+   26.9,
    26,
    26,
    26
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,
-  "offscreenPlayState": "running"
+  "offscreenPlayState": "paused"
  },
  "375x667": {
   "docOverflowX": 0,
   "bodyOverflowX": 0,
   "sectionH": 156,
-  "setW": 1502.90625,
+  "setW": 1677.53125,
   "sets": 2,
-  "trackW": 3005.8125,
-  "loop": "-1502.90625px",
-  "dur": "57.804s",
+  "trackW": 3355.0625,
+  "loop": "-1677.53125px",
+  "dur": "64.520s",
   "playState": "running",
   "logos": [
    {
-    "w": 113,
-    "h": 21
+    "w": 128,
+    "h": 24
    },
    {
-    "w": 94,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "w": 149,
+    "h": 24
+   },
+   {
+    "w": 65,
+    "h": 17
+   },
+   {
+    "w": 123,
+    "h": 24
+   },
+   {
+    "w": 97,
+    "h": 25
+   },
+   {
+    "w": 105,
+    "h": 18
+   },
+   {
+    "w": 104,
+    "h": 24
+   },
+   {
+    "w": 116,
+    "h": 24
+   },
+   {
+    "w": 124,
     "h": 16
-   },
-   {
-    "w": 132,
-    "h": 21
-   },
-   {
-    "w": 57,
-    "h": 15
-   },
-   {
-    "w": 108,
-    "h": 21
-   },
-   {
-    "w": 86,
-    "h": 22
-   },
-   {
-    "w": 93,
-    "h": 16
-   },
-   {
-    "w": 92,
-    "h": 21
-   },
-   {
-    "w": 102,
-    "h": 21
-   },
-   {
-    "w": 108,
-    "h": 14
    }
   ],
   "coverage": true,
