@@ -15,7 +15,8 @@ export const BP = {
 export const hero = {
   logo: { src: '/brand/logo-temporary.svg', label: 'Adam Wilson', temporary: true },
   headline: ['Designing what', 'comes next.'],
-  body: 'I design products, brands and the teams that make them. This is a working draft of my site — the words and pictures here are placeholders while the real story is written.',
+  // Rich paragraph, same treatment as Information's copy: **emphasis** runs render in the primary text colour.
+  body: '**I design products, brands and the teams that make them.** From the first sketch to the thing people use every day — and the habits that keep the work good as it grows.',
   video: {
     label: 'aurora video',
     sources: [
@@ -24,7 +25,8 @@ export const hero = {
       { query: 'all', src: '/media/hero/aurora-large.mp4', poster: '/media/hero/aurora-large.jpg' },
     ],
   },
-  attribution: { text: 'Aurora australis seen from the ISS — NASA', href: 'https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition' },
+  // Media credit lives in docs/ASSET-MANIFEST.md (NASA, public domain); no on-page credit link (user decision, D-035).
+  attribution: null as null | { text: string; href: string },
 };
 
 /**
@@ -33,7 +35,7 @@ export const hero = {
  */
 export type LogoMark = { name: string; style: 'sans-bold' | 'sans-light-caps' | 'sans-tight' | 'mono-caps' | 'italic'; glyph?: 'dot' | 'ring' | 'bars' | 'leaf' | 'tri'; scale?: number; svg?: string };
 export const logoStrip = {
-  label: 'Companies I have worked with (temporary placeholders)',
+  label: 'Companies I have worked with',
   speed: { desktop: 34, small: 26 },  // px per second
   logos: [
     { name: 'Northfold', style: 'sans-bold', glyph: 'tri' },
@@ -53,7 +55,7 @@ export const logoStrip = {
 export const information = {
   headline: 'Made with care. Built to last.',
   // Rich paragraph: **emphasis** runs render in the primary text colour.
-  paragraph: '**I like things that are made well.** Products, teams and companies alike — the quiet details people feel before they can name them. **These three objects are stand-ins** for the work, while the real story is written.',
+  paragraph: '**I like things that are made well.** Products, teams and companies alike — the quiet details people feel before they can name them. **Care shows in the details** long after the launch.',
   video: {
     label: 'three objects animation',
     alt: 'A green linen table lamp, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
@@ -72,13 +74,13 @@ export const history = {
   header: 'The story so far.',
   landing: hm('image', 'landing', 'The station’s robotic arm reaching over city lights at night.'),
   chapters: [
-    { id: 'origins', label: 'Where it started', title: 'Where it started.', body: 'Placeholder. The first chapter goes here — the place, the people and the moment the work began.', media: hm('image', 'ch1', 'Islands in a bright blue ocean seen from orbit.') },
-    { id: 'craft', label: 'Learning the craft', title: 'Learning the craft.', body: 'Placeholder. What the early years taught — the habits and standards that still shape every project.', media: hm('video', 'ch2', 'Sunrise breaking over the curve of the Earth.') },
-    { id: 'first-team', label: 'The first team', title: 'The first team.', body: 'Placeholder. The first time the work became a team effort, and what changed because of it.', media: hm('image', 'ch3', 'A coastline traced in city lights at night.') },
-    { id: 'independent', label: 'Going independent', title: 'Going independent.', body: 'Placeholder. The decision to build something of my own, and the risks that came with it.', media: hm('image', 'ch4', 'A robotic arm above a sea of white cloud.') },
-    { id: 'scale', label: 'Building at scale', title: 'Building at scale.', body: 'Placeholder. Larger teams, bigger clients and the systems needed to keep the quality high.', media: hm('video', 'ch5', 'Ocean and scattered clouds drifting below the station.') },
-    { id: 'leading', label: 'Leading through change', title: 'Leading through change.', body: 'Placeholder. The chapter about steering people and products through uncertainty.', media: hm('image', 'ch6', 'The station’s arm framing the curve of the planet.') },
-    { id: 'next', label: 'What comes next', title: 'What comes next.', body: 'Placeholder. Where the work is heading now, and what I want to build next.', media: hm('video', 'ch7', 'City lights fading into dawn along the horizon.') },
+    { id: 'origins', label: 'Where it started', title: 'Where it started.', body: 'The place, the people and the moment the work began.', media: hm('image', 'ch1', 'Islands in a bright blue ocean seen from orbit.') },
+    { id: 'craft', label: 'Learning the craft', title: 'Learning the craft.', body: 'What the early years taught — the habits and standards that still shape every project.', media: hm('video', 'ch2', 'Sunrise breaking over the curve of the Earth.') },
+    { id: 'first-team', label: 'The first team', title: 'The first team.', body: 'The first time the work became a team effort, and what changed because of it.', media: hm('image', 'ch3', 'A coastline traced in city lights at night.') },
+    { id: 'independent', label: 'Going independent', title: 'Going independent.', body: 'The decision to build something of my own, and the risks that came with it.', media: hm('image', 'ch4', 'A robotic arm above a sea of white cloud.') },
+    { id: 'scale', label: 'Building at scale', title: 'Building at scale.', body: 'Larger teams, bigger clients and the systems needed to keep the quality high.', media: hm('video', 'ch5', 'Ocean and scattered clouds drifting below the station.') },
+    { id: 'leading', label: 'Leading through change', title: 'Leading through change.', body: 'Steering people and products through uncertainty.', media: hm('image', 'ch6', 'The station’s arm framing the curve of the planet.') },
+    { id: 'next', label: 'What comes next', title: 'What comes next.', body: 'Where the work is heading now, and what I want to build next.', media: hm('video', 'ch7', 'City lights fading into dawn along the horizon.') },
   ],
 };
 if (history.chapters.length !== 7) throw new Error('History requires exactly seven chapters');
@@ -95,7 +97,7 @@ export type SideQuest = {
 };
 export const sideQuests = {
   header: 'Side quests.',
-  note: 'Temporary demo projects for layout review.',
+  note: '',
   label: 'side quests gallery',
   dwellMs: 6600,             // reference cadence ≈ 6.6 s per card (measured); a longer video extends its card
   items: [
@@ -122,9 +124,9 @@ export const book = {
   eyebrow: 'My Book',
   headline: 'A book,\nin the works.',
   // **emphasis** runs render in the primary text colour.
-  paragraph: '**The title, cover and description are still to come.** The hardback shown here is a temporary rendered mock-up with stand-in pages, made for layout review. **Publishers** will be able to request the proposal below.',
-  cta: { label: 'Request the book proposal', href: '' as string, pendingNote: 'Proposal link to come.' },
-  alt: 'A temporary hardback mock-up: its pages turn as you scroll, then the book closes on its cover.',
+  paragraph: '**Something longer is being written.** A book about the work, the people and the decisions behind it. **Publishers** can request the proposal below.',
+  cta: { label: 'Request the book proposal', href: '' as string, pendingNote: '' },
+  alt: 'A hardback book: its pages turn as you scroll, then the book closes on its cover.',
   sequence: {
     frames: 112, ext: 'webp',
     sets: [
@@ -140,23 +142,18 @@ export const book = {
 /**
  * 08 Leadership. TEMPORARY: partner names, descriptions and photographs are placeholders — no participation,
  * partnership or affiliation is stated. Photographs are NASA public-domain documentary images (LEAD-01…04) used
- * only as stand-ins; each caption says so. Count is content-driven (reference 4).
+ * only as stand-ins; credits are in docs/ASSET-MANIFEST.md (no on-page captions, D-035). Count is content-driven (reference 4).
  */
 export type Partner = { id: string; width: 'wide' | 'narrow'; leadIn: string; body: string; legal?: string;
   image: { base: string; alt: string; focus?: string } };
-const tempPhoto = (credit: string) => `Temporary photograph: ${credit} (public domain), shown for layout only. No connection to this placeholder is implied.`;
 export const leadership = {
   header: 'Leadership and partners.',
   label: 'Partner organisations',
   partners: [
-    { id: 'p1', width: 'wide', leadIn: 'Partner organisation one.', body: 'A placeholder for one of the organisations Adam works alongside. Its name, his role and a short description will replace this text.',
-      legal: tempPhoto('NASA/JPL-Caltech'), image: { base: '/media/leadership/p1', alt: 'Engineers in clean-room suits gather around a rover chassis on a test floor.' } },
-    { id: 'p2', width: 'narrow', leadIn: 'Partner two.', body: 'Placeholder text. A sentence or two on the work and why it matters goes here.',
-      legal: tempPhoto('NASA/Chris Gunn'), image: { base: '/media/leadership/p2', alt: 'Two engineers in clean-room suits blast carbon-dioxide snow across a gold-coated test mirror.' } },
-    { id: 'p3', width: 'wide', leadIn: 'Partner three.', body: 'Placeholder text for a third organisation, to be replaced with real details once the partner list is confirmed.',
-      legal: tempPhoto('NASA/MSFC'), image: { base: '/media/leadership/p3', alt: 'Two technicians in clean-room suits assemble hardware at a laboratory bench.' } },
-    { id: 'p4', width: 'wide', leadIn: 'Partner four.', body: 'Placeholder text. Names, roles and photographs here are temporary and describe no real relationship.',
-      legal: tempPhoto('NASA'), image: { base: '/media/leadership/p4', alt: 'Technicians work inside the open fuselage of a large aircraft in a hangar.' } },
+    { id: 'p1', width: 'wide', leadIn: 'Partner organisation one.', body: 'One of the organisations Adam works alongside, and the part he plays in its work.', image: { base: '/media/leadership/p1', alt: 'Engineers in clean-room suits gather around a rover chassis on a test floor.' } },
+    { id: 'p2', width: 'narrow', leadIn: 'Partner two.', body: 'The work, and why it matters.', image: { base: '/media/leadership/p2', alt: 'Two engineers in clean-room suits blast carbon-dioxide snow across a gold-coated test mirror.' } },
+    { id: 'p3', width: 'wide', leadIn: 'Partner three.', body: 'A third organisation, and what the partnership makes possible.', image: { base: '/media/leadership/p3', alt: 'Two technicians in clean-room suits assemble hardware at a laboratory bench.' } },
+    { id: 'p4', width: 'wide', leadIn: 'Partner four.', body: 'A fourth partner, and the problem the work set out to solve.', image: { base: '/media/leadership/p4', alt: 'Technicians work inside the open fuselage of a large aircraft in a hangar.' } },
   ] as Partner[],
 };
 
@@ -164,13 +161,13 @@ export const leadership = {
 export type Link = { label: string; href: string };
 export const closing = {
   statement: 'More to come.',
-  body: 'This site is a working draft. The words, pictures and projects here are placeholders while the real ones are written.',
+  body: 'New work, writing and projects are on the way.',
   action: { label: '', href: '' } as Link,          // optional; empty → no action rendered (destination not yet decided)
 };
 
 /** 10 Footer — PROVISIONAL (spec 10). Links render only when configured; no social profiles or contacts are invented. */
 export const footer = {
   name: 'Adam Wilson',
-  note: 'Private working draft.',
+  note: '',
   links: [] as Link[],
 };

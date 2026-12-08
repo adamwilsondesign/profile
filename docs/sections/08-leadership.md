@@ -64,3 +64,7 @@ Partner list, photography and captions (user); caption lead-in emphasis mechanis
 renders darker); real-device swipe/momentum.
 
 **Motion (D-034):** the header uses the shared entrance. Cards reveal on first view with the same entrance (25 px, 0.5 s), staggered 80 ms (*stagger provisional*; the dossier records the reveal). Paddles transition `background, color, opacity .1s linear`.
+
+
+## Stage 19 amendment (D-035, user-directed)
+The visible "temporary photograph" legal lines are removed; the credits are in ASSET-MANIFEST LEAD-01…04.

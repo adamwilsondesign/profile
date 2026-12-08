@@ -1,9 +1,21 @@
 /* 05 Projects gallery. Full tiles ≈ viewport height; half row shares one height; 12 px seams; no card framing (D-026). */
 .projects { background: #000; padding: 12px 0; }
 .projects__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.ptile { position: relative; overflow: clip; background: #0b0b0d; min-height: 560px; }
-.ptile--full { grid-column: 1 / -1; height: max(640px, min(100vh, 1100px)); }
-.ptile--half { height: max(600px, min(100vh, 1000px)); }
+.projects__header { padding: 144px var(--content-inset) 48px; }
+.projects__title { color: #f5f5f7; font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }   /* same header as History */
+/* Tile = media + copy (apple.com/ipad-pro section-themes: big media, then centred H3 80/84 and a 21/29 lead, D-035).
+   The pass rail spans the whole tile so the pill stays sticky through the copy, as on the reference. */
+.ptile { position: relative; overflow: clip; background: #000; }
+.ptile__media { position: relative; overflow: clip; background: #0b0b0d; min-height: 560px; }
+.ptile--full { grid-column: 1 / -1; }
+.ptile--full .ptile__media { height: max(640px, min(100vh, 1100px)); }
+.ptile--half .ptile__media { height: max(600px, min(100vh, 1000px)); }
+.ptile__copy { padding: 80px 16px 152px; text-align: center; }
+.ptile__headline { margin: 0 auto; max-width: 980px; font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -0.015em; color: #f5f5f7; }
+.ptile__lead { margin: 32px auto 0; max-width: 735px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: #86868b; }   /* (m) reference lead colour */
+.ptile__lead strong { color: #f5f5f7; font-weight: 600; }
+.ptile--half .ptile__headline { font-size: 48px; line-height: 52px; letter-spacing: -0.003em; }
+.ptile--half .ptile__lead { max-width: 520px; font-size: 19px; line-height: 27px; }
 .ptile__visual { position: absolute; inset: 0; }
 .ptile__visual img, .ptile__visual video, .ptile__visual canvas { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ptile__toggle { top: 21px; right: 21px; }
@@ -19,10 +31,8 @@
 .ptile__rail { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 0 16px 30px; pointer-events: none; }
 .pcta { --pw: 375px; position: sticky; bottom: 30px; width: var(--pw); height: 56px; pointer-events: auto; display: flex; align-items: center; justify-content: space-between;
   padding: 0 10px 0 20px; border-radius: 28px; color: #f5f5f7; font-size: 17px; line-height: 21px; font-weight: 600; letter-spacing: -0.022em; text-align: left; }
-.pcta__bg { position: absolute; inset: 0 -12px; border-radius: 28px; background: rgba(42, 42, 45, .72); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6);
+.pcta__bg { position: absolute; inset: 0 -12px; border-radius: 28px; background: rgba(66, 66, 69, .7); -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px);   /* (m) apple.com/ipad-pro #aap-chip material, every tile (D-035) */
   clip-path: inset(0 12px 0 12px round 28px); }   /* 12 px hidden bleed each side so the width spring's overshoot (≈ +9 px) can paint */
-.ptile--light .pcta__bg { background: rgba(232, 232, 237, .72); }
-.ptile--light .pcta { color: #1d1d1f; }
 .pcta__label { position: relative; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pcta__icon { position: relative; flex: none; width: 36px; height: 36px; }
 .pcta__icon svg { width: 100%; height: 100%; fill: #0071e3; }
@@ -39,16 +49,20 @@
   transition: clip-path .15s var(--ease-pass-collapse), scale .45s var(--ease-pass-out) .15s, background-color var(--dur-pass-bg) linear; }
 .pcta[data-collapsed='true'] .pcta__icon { scale: 0; transform: translateX(calc(-1 * var(--half))); transition: transform .15s var(--ease-pass-collapse), scale .45s var(--ease-pass-out) .15s; }
 .pcta[data-collapsed='true'] .pcta__label { opacity: 0; transition: opacity .1s linear; }
-.pcta:hover .pcta__bg { background: rgba(58, 58, 62, .78); }
-.ptile--light .pcta:hover .pcta__bg { background: rgba(222, 222, 228, .82); }
+.pcta:hover .pcta__bg { background: rgba(82, 82, 86, .74); }
 
 /* medium: half tiles take the 4:5 media shape (spec 05 §6) instead of a tall, narrow viewport-height slab */
-@media (max-width: 1068px) { .ptile--half { height: auto; aspect-ratio: 4 / 5; min-height: 0; } }
+@media (max-width: 1068px) { .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; } .ptile__headline { font-size: 64px; line-height: 68px; } }
 @media (max-width: 734px) {
   .projects { padding: 8px 0; }
   .projects__grid { grid-template-columns: 1fr; gap: 8px; }
-  .ptile--full { height: min(100svh, 820px); min-height: 560px; }
-  .ptile--half { height: auto; aspect-ratio: 4 / 5; min-height: 0; }
+  .ptile--full .ptile__media { height: min(100svh, 820px); min-height: 560px; }
+  .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; }
+  .projects__header { padding: 96px var(--content-inset) 32px; }
+  .projects__title { font-size: 40px; line-height: 44px; }
+  .ptile__copy { padding: 48px 24px 112px; }
+  .ptile__headline, .ptile--half .ptile__headline { font-size: 40px; line-height: 44px; }
+  .ptile__lead, .ptile--half .ptile__lead { margin-top: 20px; font-size: 17px; line-height: 25px; }
   .pcta { height: 56px; font-size: 17px; }
 }
 @media (prefers-reduced-motion: reduce) { .pcta, .pcta__bg, .pcta__label, .pcta__icon { transition: none !important; } .pcta[data-collapsed='true'] { translate: none; pointer-events: auto; } .pcta[data-collapsed='true'] .pcta__bg, .pcta[data-collapsed='true'] .pcta__icon { scale: 1; } }

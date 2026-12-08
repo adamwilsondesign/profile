@@ -16,12 +16,12 @@
     "t": 0,
     "h": 1080,
     "w": 1920,
-    "ct": 1.74,
+    "ct": 1.13,
     "paused": false,
     "src": "aurora-large.mp4"
    },
    "scrim": 0.5,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 21,
     "h": 38,
@@ -46,12 +46,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.88,
+     "ct": 1.3,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -75,12 +75,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.95,
+     "ct": 1.37,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -104,12 +104,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.01,
+     "ct": 1.44,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -133,12 +133,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.07,
+     "ct": 1.5,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -162,12 +162,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.14,
+     "ct": 1.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4999,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -191,12 +191,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.2,
+     "ct": 1.63,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4968,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -220,12 +220,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.27,
+     "ct": 1.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.489,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -249,12 +249,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.33,
+     "ct": 1.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4768,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -278,12 +278,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.39,
+     "ct": 1.83,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4601,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -307,12 +307,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.45,
+     "ct": 1.91,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4392,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -336,12 +336,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.52,
+     "ct": 1.98,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4143,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -365,12 +365,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.58,
+     "ct": 2.04,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3855,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -394,12 +394,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.64,
+     "ct": 2.11,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3531,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -423,12 +423,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.71,
+     "ct": 2.18,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3175,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -452,12 +452,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.77,
+     "ct": 2.24,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.279,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -481,12 +481,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.83,
+     "ct": 2.31,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2379,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -510,12 +510,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.89,
+     "ct": 2.37,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1946,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -539,12 +539,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.96,
+     "ct": 2.44,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1495,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -568,12 +568,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.03,
+     "ct": 2.51,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1031,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -597,12 +597,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.09,
+     "ct": 2.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0556,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -626,12 +626,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.15,
+     "ct": 2.64,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0077,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -655,12 +655,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.22,
+     "ct": 2.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -684,12 +684,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.28,
+     "ct": 2.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -713,12 +713,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.34,
+     "ct": 2.83,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -742,12 +742,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.4,
+     "ct": 2.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.883,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -771,12 +771,12 @@
      "t": -22,
      "h": 1080,
      "w": 1920,
-     "ct": 3.47,
+     "ct": 2.97,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.383,
+    "attr": null,
     "toggle": {
      "t": -1,
      "h": 38,
@@ -800,12 +800,12 @@
      "t": -52,
      "h": 1080,
      "w": 1920,
-     "ct": 3.53,
+     "ct": 3.03,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -31,
      "h": 38,
@@ -829,12 +829,12 @@
      "t": -82,
      "h": 1080,
      "w": 1920,
-     "ct": 3.6,
+     "ct": 3.1,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -61,
      "h": 38,
@@ -858,12 +858,12 @@
      "t": -112,
      "h": 1080,
      "w": 1920,
-     "ct": 3.66,
+     "ct": 3.17,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -91,
      "h": 38,
@@ -887,12 +887,12 @@
      "t": -142,
      "h": 1080,
      "w": 1920,
-     "ct": 3.72,
+     "ct": 3.24,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -121,
      "h": 38,
@@ -916,12 +916,12 @@
      "t": -172,
      "h": 1080,
      "w": 1920,
-     "ct": 3.79,
+     "ct": 3.31,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -151,
      "h": 38,
@@ -945,12 +945,12 @@
      "t": -202,
      "h": 1080,
      "w": 1920,
-     "ct": 3.85,
+     "ct": 3.37,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -181,
      "h": 38,
@@ -974,12 +974,12 @@
      "t": -232,
      "h": 1080,
      "w": 1920,
-     "ct": 3.91,
+     "ct": 3.43,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -211,
      "h": 38,
@@ -1003,12 +1003,12 @@
      "t": -262,
      "h": 1080,
      "w": 1920,
-     "ct": 3.97,
+     "ct": 3.5,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -241,
      "h": 38,
@@ -1032,12 +1032,12 @@
      "t": -292,
      "h": 1080,
      "w": 1920,
-     "ct": 4.04,
+     "ct": 3.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -271,
      "h": 38,
@@ -1061,12 +1061,12 @@
      "t": -322,
      "h": 1080,
      "w": 1920,
-     "ct": 4.1,
+     "ct": 3.63,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -301,
      "h": 38,
@@ -1090,12 +1090,12 @@
      "t": -352,
      "h": 1080,
      "w": 1920,
-     "ct": 4.16,
+     "ct": 3.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -331,
      "h": 38,
@@ -1119,12 +1119,12 @@
      "t": -382,
      "h": 1080,
      "w": 1920,
-     "ct": 4.23,
+     "ct": 3.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -361,
      "h": 38,
@@ -1148,12 +1148,12 @@
      "t": -412,
      "h": 1080,
      "w": 1920,
-     "ct": 4.3,
+     "ct": 3.84,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -391,
      "h": 38,
@@ -1177,12 +1177,12 @@
      "t": -442,
      "h": 1080,
      "w": 1920,
-     "ct": 4.36,
+     "ct": 3.91,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -421,
      "h": 38,
@@ -1206,12 +1206,12 @@
      "t": -472,
      "h": 1080,
      "w": 1920,
-     "ct": 4.42,
+     "ct": 3.97,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -451,
      "h": 38,
@@ -1235,12 +1235,12 @@
      "t": -502,
      "h": 1080,
      "w": 1920,
-     "ct": 4.49,
+     "ct": 4.04,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -481,
      "h": 38,
@@ -1264,12 +1264,12 @@
      "t": -532,
      "h": 1080,
      "w": 1920,
-     "ct": 4.55,
+     "ct": 4.1,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -511,
      "h": 38,
@@ -1293,12 +1293,12 @@
      "t": -562,
      "h": 1080,
      "w": 1920,
-     "ct": 4.61,
+     "ct": 4.17,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -541,
      "h": 38,
@@ -1322,12 +1322,12 @@
      "t": -592,
      "h": 1080,
      "w": 1920,
-     "ct": 4.68,
+     "ct": 4.24,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -571,
      "h": 38,
@@ -1351,12 +1351,12 @@
      "t": -622,
      "h": 1080,
      "w": 1920,
-     "ct": 4.74,
+     "ct": 4.3,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -601,
      "h": 38,
@@ -1380,12 +1380,12 @@
      "t": -652,
      "h": 1080,
      "w": 1920,
-     "ct": 4.8,
+     "ct": 4.37,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -631,
      "h": 38,
@@ -1409,12 +1409,12 @@
      "t": -682,
      "h": 1080,
      "w": 1920,
-     "ct": 4.87,
+     "ct": 4.44,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -661,
      "h": 38,
@@ -1438,12 +1438,12 @@
      "t": -712,
      "h": 1080,
      "w": 1920,
-     "ct": 4.93,
+     "ct": 4.5,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -691,
      "h": 38,
@@ -1467,12 +1467,12 @@
      "t": -742,
      "h": 1080,
      "w": 1920,
-     "ct": 4.99,
+     "ct": 4.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -721,
      "h": 38,
@@ -1496,12 +1496,12 @@
      "t": -772,
      "h": 1080,
      "w": 1920,
-     "ct": 5.05,
+     "ct": 4.63,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -751,
      "h": 38,
@@ -1525,12 +1525,12 @@
      "t": -802,
      "h": 1080,
      "w": 1920,
-     "ct": 5.12,
+     "ct": 4.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -781,
      "h": 38,
@@ -1554,12 +1554,12 @@
      "t": -832,
      "h": 1080,
      "w": 1920,
-     "ct": 5.19,
+     "ct": 4.76,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -811,
      "h": 38,
@@ -1583,12 +1583,12 @@
      "t": -862,
      "h": 1080,
      "w": 1920,
-     "ct": 5.25,
+     "ct": 4.85,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -841,
      "h": 38,
@@ -1612,12 +1612,12 @@
      "t": -892,
      "h": 1080,
      "w": 1920,
-     "ct": 5.31,
+     "ct": 4.92,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -871,
      "h": 38,
@@ -1641,12 +1641,12 @@
      "t": -922,
      "h": 1080,
      "w": 1920,
-     "ct": 5.38,
+     "ct": 4.99,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -901,
      "h": 38,
@@ -1670,12 +1670,12 @@
      "t": -952,
      "h": 1080,
      "w": 1920,
-     "ct": 5.44,
+     "ct": 5.05,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -931,
      "h": 38,
@@ -1699,12 +1699,12 @@
      "t": -982,
      "h": 1080,
      "w": 1920,
-     "ct": 5.5,
+     "ct": 5.12,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -961,
      "h": 38,
@@ -1728,12 +1728,12 @@
      "t": -1012,
      "h": 1080,
      "w": 1920,
-     "ct": 5.56,
+     "ct": 5.19,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -991,
      "h": 38,
@@ -1757,12 +1757,12 @@
      "t": -1042,
      "h": 1080,
      "w": 1920,
-     "ct": 5.63,
+     "ct": 5.25,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1021,
      "h": 38,
@@ -1786,12 +1786,12 @@
      "t": -1072,
      "h": 1080,
      "w": 1920,
-     "ct": 5.69,
+     "ct": 5.33,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1051,
      "h": 38,
@@ -1820,7 +1820,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1081,
      "h": 38,
@@ -1849,7 +1849,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1111,
      "h": 38,
@@ -1878,7 +1878,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1141,
      "h": 38,
@@ -1907,7 +1907,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1171,
      "h": 38,
@@ -1936,7 +1936,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1201,
      "h": 38,
@@ -1965,7 +1965,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1231,
      "h": 38,
@@ -1994,7 +1994,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1261,
      "h": 38,
@@ -2023,7 +2023,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1291,
      "h": 38,
@@ -2052,7 +2052,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1321,
      "h": 38,
@@ -2081,7 +2081,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1351,
      "h": 38,
@@ -2110,7 +2110,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1381,
      "h": 38,
@@ -2139,7 +2139,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1411,
      "h": 38,
@@ -2168,7 +2168,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1441,
      "h": 38,
@@ -2197,7 +2197,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1471,
      "h": 38,
@@ -2226,7 +2226,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1501,
      "h": 38,
@@ -2255,7 +2255,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1531,
      "h": 38,
@@ -2284,7 +2284,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1561,
      "h": 38,
@@ -2313,7 +2313,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1591,
      "h": 38,
@@ -2342,7 +2342,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1621,
      "h": 38,
@@ -2371,7 +2371,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1651,
      "h": 38,
@@ -2400,7 +2400,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1681,
      "h": 38,
@@ -2429,7 +2429,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1711,
      "h": 38,
@@ -2458,7 +2458,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1741,
      "h": 38,
@@ -2487,7 +2487,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1771,
      "h": 38,
@@ -2516,7 +2516,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1801,
      "h": 38,
@@ -2545,7 +2545,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1831,
      "h": 38,
@@ -2574,7 +2574,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1861,
      "h": 38,
@@ -2603,7 +2603,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1891,
      "h": 38,
@@ -2632,7 +2632,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1921,
      "h": 38,
@@ -2661,7 +2661,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1951,
      "h": 38,
@@ -2690,7 +2690,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1981,
      "h": 38,
@@ -2719,7 +2719,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -2011,
      "h": 38,
@@ -2748,7 +2748,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -2041,
      "h": 38,
@@ -2779,7 +2779,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -2041,
      "h": 38,
@@ -2808,7 +2808,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -2011,
      "h": 38,
@@ -2837,7 +2837,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1981,
      "h": 38,
@@ -2866,7 +2866,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1951,
      "h": 38,
@@ -2895,7 +2895,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1921,
      "h": 38,
@@ -2924,7 +2924,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1891,
      "h": 38,
@@ -2953,7 +2953,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1861,
      "h": 38,
@@ -2982,7 +2982,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1831,
      "h": 38,
@@ -3011,7 +3011,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1801,
      "h": 38,
@@ -3040,7 +3040,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1771,
      "h": 38,
@@ -3069,7 +3069,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1741,
      "h": 38,
@@ -3098,7 +3098,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1711,
      "h": 38,
@@ -3127,7 +3127,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1681,
      "h": 38,
@@ -3156,7 +3156,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1651,
      "h": 38,
@@ -3185,7 +3185,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1621,
      "h": 38,
@@ -3214,7 +3214,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1591,
      "h": 38,
@@ -3243,7 +3243,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1561,
      "h": 38,
@@ -3272,7 +3272,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1531,
      "h": 38,
@@ -3301,7 +3301,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1501,
      "h": 38,
@@ -3330,7 +3330,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1471,
      "h": 38,
@@ -3359,7 +3359,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1441,
      "h": 38,
@@ -3388,7 +3388,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1411,
      "h": 38,
@@ -3417,7 +3417,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1381,
      "h": 38,
@@ -3446,7 +3446,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1351,
      "h": 38,
@@ -3475,7 +3475,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1321,
      "h": 38,
@@ -3504,7 +3504,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1291,
      "h": 38,
@@ -3533,7 +3533,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1261,
      "h": 38,
@@ -3562,7 +3562,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1231,
      "h": 38,
@@ -3591,7 +3591,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1201,
      "h": 38,
@@ -3620,7 +3620,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1171,
      "h": 38,
@@ -3649,7 +3649,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1141,
      "h": 38,
@@ -3678,7 +3678,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1111,
      "h": 38,
@@ -3707,7 +3707,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1081,
      "h": 38,
@@ -3736,7 +3736,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1051,
      "h": 38,
@@ -3765,7 +3765,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1021,
      "h": 38,
@@ -3794,7 +3794,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -991,
      "h": 38,
@@ -3823,7 +3823,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -961,
      "h": 38,
@@ -3852,7 +3852,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -931,
      "h": 38,
@@ -3881,7 +3881,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -901,
      "h": 38,
@@ -3910,7 +3910,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -871,
      "h": 38,
@@ -3939,7 +3939,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -841,
      "h": 38,
@@ -3968,7 +3968,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -811,
      "h": 38,
@@ -3997,7 +3997,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -781,
      "h": 38,
@@ -4026,7 +4026,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -751,
      "h": 38,
@@ -4055,7 +4055,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -721,
      "h": 38,
@@ -4079,12 +4079,12 @@
      "t": -712,
      "h": 1080,
      "w": 1920,
-     "ct": 0.06,
+     "ct": 0.05,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -691,
      "h": 38,
@@ -4108,12 +4108,12 @@
      "t": -682,
      "h": 1080,
      "w": 1920,
-     "ct": 0.12,
+     "ct": 0.11,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -661,
      "h": 38,
@@ -4137,12 +4137,12 @@
      "t": -652,
      "h": 1080,
      "w": 1920,
-     "ct": 0.19,
+     "ct": 0.17,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -631,
      "h": 38,
@@ -4166,12 +4166,12 @@
      "t": -622,
      "h": 1080,
      "w": 1920,
-     "ct": 0.25,
+     "ct": 0.24,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -601,
      "h": 38,
@@ -4195,12 +4195,12 @@
      "t": -592,
      "h": 1080,
      "w": 1920,
-     "ct": 0.31,
+     "ct": 0.3,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -571,
      "h": 38,
@@ -4224,12 +4224,12 @@
      "t": -562,
      "h": 1080,
      "w": 1920,
-     "ct": 0.38,
+     "ct": 0.36,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -541,
      "h": 38,
@@ -4253,12 +4253,12 @@
      "t": -532,
      "h": 1080,
      "w": 1920,
-     "ct": 0.44,
+     "ct": 0.43,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -511,
      "h": 38,
@@ -4282,12 +4282,12 @@
      "t": -502,
      "h": 1080,
      "w": 1920,
-     "ct": 0.5,
+     "ct": 0.49,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -481,
      "h": 38,
@@ -4316,7 +4316,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -451,
      "h": 38,
@@ -4340,12 +4340,12 @@
      "t": -442,
      "h": 1080,
      "w": 1920,
-     "ct": 0.63,
+     "ct": 0.62,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -421,
      "h": 38,
@@ -4369,12 +4369,12 @@
      "t": -412,
      "h": 1080,
      "w": 1920,
-     "ct": 0.69,
+     "ct": 0.68,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -391,
      "h": 38,
@@ -4398,12 +4398,12 @@
      "t": -382,
      "h": 1080,
      "w": 1920,
-     "ct": 0.76,
+     "ct": 0.75,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -361,
      "h": 38,
@@ -4427,12 +4427,12 @@
      "t": -352,
      "h": 1080,
      "w": 1920,
-     "ct": 0.82,
+     "ct": 0.81,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -331,
      "h": 38,
@@ -4456,12 +4456,12 @@
      "t": -322,
      "h": 1080,
      "w": 1920,
-     "ct": 0.88,
+     "ct": 0.87,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -301,
      "h": 38,
@@ -4485,12 +4485,12 @@
      "t": -292,
      "h": 1080,
      "w": 1920,
-     "ct": 0.95,
+     "ct": 0.94,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -271,
      "h": 38,
@@ -4514,12 +4514,12 @@
      "t": -262,
      "h": 1080,
      "w": 1920,
-     "ct": 1.01,
+     "ct": 1,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -241,
      "h": 38,
@@ -4548,7 +4548,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -211,
      "h": 38,
@@ -4572,12 +4572,12 @@
      "t": -202,
      "h": 1080,
      "w": 1920,
-     "ct": 1.14,
+     "ct": 1.13,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -181,
      "h": 38,
@@ -4601,12 +4601,12 @@
      "t": -172,
      "h": 1080,
      "w": 1920,
-     "ct": 1.2,
+     "ct": 1.19,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -151,
      "h": 38,
@@ -4635,7 +4635,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -121,
      "h": 38,
@@ -4659,12 +4659,12 @@
      "t": -112,
      "h": 1080,
      "w": 1920,
-     "ct": 1.33,
+     "ct": 1.32,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -91,
      "h": 38,
@@ -4688,12 +4688,12 @@
      "t": -82,
      "h": 1080,
      "w": 1920,
-     "ct": 1.39,
+     "ct": 1.38,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -61,
      "h": 38,
@@ -4722,7 +4722,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -31,
      "h": 38,
@@ -4746,12 +4746,12 @@
      "t": -22,
      "h": 1080,
      "w": 1920,
-     "ct": 1.52,
+     "ct": 1.51,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.383,
+    "attr": null,
     "toggle": {
      "t": -1,
      "h": 38,
@@ -4775,12 +4775,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.58,
+     "ct": 1.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.883,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4809,7 +4809,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4833,12 +4833,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.71,
+     "ct": 1.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4862,12 +4862,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.77,
+     "ct": 1.76,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4896,7 +4896,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0077,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4920,12 +4920,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 1.89,
+     "ct": 1.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0556,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4954,7 +4954,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1031,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -4983,7 +4983,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1495,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5007,12 +5007,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.08,
+     "ct": 2.09,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1946,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5041,7 +5041,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2379,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5070,7 +5070,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.279,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5094,12 +5094,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.27,
+     "ct": 2.28,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3175,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5123,12 +5123,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.33,
+     "ct": 2.34,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3531,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5152,12 +5152,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.39,
+     "ct": 2.4,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3855,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5181,12 +5181,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.46,
+     "ct": 2.47,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4143,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5210,12 +5210,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.52,
+     "ct": 2.53,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4392,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5239,12 +5239,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.58,
+     "ct": 2.6,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4601,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5268,12 +5268,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.65,
+     "ct": 2.66,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4768,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5297,12 +5297,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.71,
+     "ct": 2.73,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.489,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5326,12 +5326,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.77,
+     "ct": 2.79,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4968,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5355,12 +5355,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.83,
+     "ct": 2.85,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4999,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5384,12 +5384,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.9,
+     "ct": 2.92,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5413,12 +5413,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 2.96,
+     "ct": 2.98,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5442,12 +5442,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.02,
+     "ct": 3.05,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5471,12 +5471,12 @@
      "t": 0,
      "h": 1080,
      "w": 1920,
-     "ct": 3.09,
+     "ct": 3.11,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5508,7 +5508,7 @@
     "src": "aurora-large.mp4"
    },
    "scrim": 0.5,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 21,
     "h": 38,
@@ -5533,12 +5533,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.8,
+     "ct": 1.81,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5567,7 +5567,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5596,7 +5596,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5625,7 +5625,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5654,7 +5654,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4978,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5678,12 +5678,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.12,
+     "ct": 2.13,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.489,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5712,7 +5712,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4738,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5741,7 +5741,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4523,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5765,12 +5765,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.31,
+     "ct": 2.32,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4247,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5799,7 +5799,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3915,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5823,12 +5823,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.44,
+     "ct": 2.45,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3531,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5852,12 +5852,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.5,
+     "ct": 2.51,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3101,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5881,12 +5881,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.56,
+     "ct": 2.58,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2629,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5910,12 +5910,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.63,
+     "ct": 2.64,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2122,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5939,12 +5939,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.69,
+     "ct": 2.71,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1587,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5968,12 +5968,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.76,
+     "ct": 2.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1031,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -5997,12 +5997,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.82,
+     "ct": 2.84,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0461,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -6026,12 +6026,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.88,
+     "ct": 2.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -6055,12 +6055,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.95,
+     "ct": 2.96,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -6084,12 +6084,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 3.01,
+     "ct": 3.03,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -6113,12 +6113,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 3.08,
+     "ct": 3.09,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.867,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -6142,12 +6142,12 @@
      "t": -23,
      "h": 900,
      "w": 1440,
-     "ct": 3.14,
+     "ct": 3.15,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.367,
+    "attr": null,
     "toggle": {
      "t": -2,
      "h": 38,
@@ -6171,12 +6171,12 @@
      "t": -53,
      "h": 900,
      "w": 1440,
-     "ct": 3.21,
+     "ct": 3.22,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -32,
      "h": 38,
@@ -6200,12 +6200,12 @@
      "t": -83,
      "h": 900,
      "w": 1440,
-     "ct": 3.27,
+     "ct": 3.28,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -62,
      "h": 38,
@@ -6229,12 +6229,12 @@
      "t": -113,
      "h": 900,
      "w": 1440,
-     "ct": 3.33,
+     "ct": 3.35,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -92,
      "h": 38,
@@ -6258,12 +6258,12 @@
      "t": -143,
      "h": 900,
      "w": 1440,
-     "ct": 3.4,
+     "ct": 3.42,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -122,
      "h": 38,
@@ -6287,12 +6287,12 @@
      "t": -173,
      "h": 900,
      "w": 1440,
-     "ct": 3.46,
+     "ct": 3.48,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -152,
      "h": 38,
@@ -6316,12 +6316,12 @@
      "t": -203,
      "h": 900,
      "w": 1440,
-     "ct": 3.52,
+     "ct": 3.54,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -182,
      "h": 38,
@@ -6345,12 +6345,12 @@
      "t": -233,
      "h": 900,
      "w": 1440,
-     "ct": 3.59,
+     "ct": 3.61,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -212,
      "h": 38,
@@ -6374,12 +6374,12 @@
      "t": -263,
      "h": 900,
      "w": 1440,
-     "ct": 3.65,
+     "ct": 3.67,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -242,
      "h": 38,
@@ -6403,12 +6403,12 @@
      "t": -293,
      "h": 900,
      "w": 1440,
-     "ct": 3.72,
+     "ct": 3.73,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -272,
      "h": 38,
@@ -6432,12 +6432,12 @@
      "t": -323,
      "h": 900,
      "w": 1440,
-     "ct": 3.78,
+     "ct": 3.8,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -302,
      "h": 38,
@@ -6461,12 +6461,12 @@
      "t": -353,
      "h": 900,
      "w": 1440,
-     "ct": 3.85,
+     "ct": 3.86,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -332,
      "h": 38,
@@ -6490,12 +6490,12 @@
      "t": -383,
      "h": 900,
      "w": 1440,
-     "ct": 3.91,
+     "ct": 3.92,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -362,
      "h": 38,
@@ -6519,12 +6519,12 @@
      "t": -413,
      "h": 900,
      "w": 1440,
-     "ct": 3.97,
+     "ct": 3.99,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -392,
      "h": 38,
@@ -6548,12 +6548,12 @@
      "t": -443,
      "h": 900,
      "w": 1440,
-     "ct": 4.04,
+     "ct": 4.05,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -422,
      "h": 38,
@@ -6577,12 +6577,12 @@
      "t": -473,
      "h": 900,
      "w": 1440,
-     "ct": 4.1,
+     "ct": 4.12,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -452,
      "h": 38,
@@ -6606,12 +6606,12 @@
      "t": -503,
      "h": 900,
      "w": 1440,
-     "ct": 4.17,
+     "ct": 4.18,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -482,
      "h": 38,
@@ -6635,12 +6635,12 @@
      "t": -533,
      "h": 900,
      "w": 1440,
-     "ct": 4.23,
+     "ct": 4.25,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -512,
      "h": 38,
@@ -6664,12 +6664,12 @@
      "t": -563,
      "h": 900,
      "w": 1440,
-     "ct": 4.3,
+     "ct": 4.31,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -542,
      "h": 38,
@@ -6693,12 +6693,12 @@
      "t": -593,
      "h": 900,
      "w": 1440,
-     "ct": 4.36,
+     "ct": 4.38,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -572,
      "h": 38,
@@ -6722,12 +6722,12 @@
      "t": -623,
      "h": 900,
      "w": 1440,
-     "ct": 4.42,
+     "ct": 4.44,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -602,
      "h": 38,
@@ -6751,12 +6751,12 @@
      "t": -653,
      "h": 900,
      "w": 1440,
-     "ct": 4.49,
+     "ct": 4.51,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -632,
      "h": 38,
@@ -6780,12 +6780,12 @@
      "t": -683,
      "h": 900,
      "w": 1440,
-     "ct": 4.55,
+     "ct": 4.57,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -662,
      "h": 38,
@@ -6809,12 +6809,12 @@
      "t": -713,
      "h": 900,
      "w": 1440,
-     "ct": 4.62,
+     "ct": 4.64,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -692,
      "h": 38,
@@ -6838,12 +6838,12 @@
      "t": -743,
      "h": 900,
      "w": 1440,
-     "ct": 4.68,
+     "ct": 4.71,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -722,
      "h": 38,
@@ -6867,12 +6867,12 @@
      "t": -773,
      "h": 900,
      "w": 1440,
-     "ct": 4.75,
+     "ct": 4.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -752,
      "h": 38,
@@ -6896,12 +6896,12 @@
      "t": -803,
      "h": 900,
      "w": 1440,
-     "ct": 4.81,
+     "ct": 4.84,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -782,
      "h": 38,
@@ -6925,12 +6925,12 @@
      "t": -833,
      "h": 900,
      "w": 1440,
-     "ct": 4.87,
+     "ct": 4.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -812,
      "h": 38,
@@ -6954,12 +6954,12 @@
      "t": -863,
      "h": 900,
      "w": 1440,
-     "ct": 4.94,
+     "ct": 4.97,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -842,
      "h": 38,
@@ -6983,12 +6983,12 @@
      "t": -893,
      "h": 900,
      "w": 1440,
-     "ct": 5,
+     "ct": 5.03,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -872,
      "h": 38,
@@ -7017,7 +7017,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -902,
      "h": 38,
@@ -7046,7 +7046,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -932,
      "h": 38,
@@ -7075,7 +7075,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -962,
      "h": 38,
@@ -7104,7 +7104,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -992,
      "h": 38,
@@ -7133,7 +7133,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1022,
      "h": 38,
@@ -7162,7 +7162,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1052,
      "h": 38,
@@ -7191,7 +7191,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1082,
      "h": 38,
@@ -7220,7 +7220,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1112,
      "h": 38,
@@ -7249,7 +7249,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1142,
      "h": 38,
@@ -7278,7 +7278,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1172,
      "h": 38,
@@ -7307,7 +7307,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1202,
      "h": 38,
@@ -7336,7 +7336,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1232,
      "h": 38,
@@ -7365,7 +7365,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1262,
      "h": 38,
@@ -7394,7 +7394,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1292,
      "h": 38,
@@ -7423,7 +7423,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1322,
      "h": 38,
@@ -7452,7 +7452,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1352,
      "h": 38,
@@ -7481,7 +7481,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1382,
      "h": 38,
@@ -7510,7 +7510,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1412,
      "h": 38,
@@ -7539,7 +7539,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1442,
      "h": 38,
@@ -7568,7 +7568,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1472,
      "h": 38,
@@ -7597,7 +7597,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1502,
      "h": 38,
@@ -7626,7 +7626,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1532,
      "h": 38,
@@ -7655,7 +7655,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1562,
      "h": 38,
@@ -7684,7 +7684,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1592,
      "h": 38,
@@ -7713,7 +7713,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1622,
      "h": 38,
@@ -7742,7 +7742,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1652,
      "h": 38,
@@ -7771,7 +7771,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1682,
      "h": 38,
@@ -7800,7 +7800,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1712,
      "h": 38,
@@ -7831,7 +7831,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1712,
      "h": 38,
@@ -7860,7 +7860,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1682,
      "h": 38,
@@ -7889,7 +7889,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1652,
      "h": 38,
@@ -7918,7 +7918,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1622,
      "h": 38,
@@ -7947,7 +7947,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1592,
      "h": 38,
@@ -7976,7 +7976,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1562,
      "h": 38,
@@ -8005,7 +8005,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1532,
      "h": 38,
@@ -8034,7 +8034,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1502,
      "h": 38,
@@ -8063,7 +8063,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1472,
      "h": 38,
@@ -8092,7 +8092,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1442,
      "h": 38,
@@ -8121,7 +8121,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1412,
      "h": 38,
@@ -8150,7 +8150,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1382,
      "h": 38,
@@ -8179,7 +8179,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1352,
      "h": 38,
@@ -8208,7 +8208,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1322,
      "h": 38,
@@ -8237,7 +8237,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1292,
      "h": 38,
@@ -8266,7 +8266,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1262,
      "h": 38,
@@ -8295,7 +8295,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1232,
      "h": 38,
@@ -8324,7 +8324,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1202,
      "h": 38,
@@ -8353,7 +8353,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1172,
      "h": 38,
@@ -8382,7 +8382,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1142,
      "h": 38,
@@ -8411,7 +8411,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1112,
      "h": 38,
@@ -8440,7 +8440,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1082,
      "h": 38,
@@ -8469,7 +8469,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1052,
      "h": 38,
@@ -8498,7 +8498,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1022,
      "h": 38,
@@ -8527,7 +8527,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -992,
      "h": 38,
@@ -8556,7 +8556,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -962,
      "h": 38,
@@ -8585,7 +8585,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -932,
      "h": 38,
@@ -8614,7 +8614,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -902,
      "h": 38,
@@ -8643,7 +8643,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -872,
      "h": 38,
@@ -8672,7 +8672,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -842,
      "h": 38,
@@ -8701,7 +8701,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -812,
      "h": 38,
@@ -8730,7 +8730,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -782,
      "h": 38,
@@ -8759,7 +8759,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -752,
      "h": 38,
@@ -8788,7 +8788,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -722,
      "h": 38,
@@ -8817,7 +8817,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -692,
      "h": 38,
@@ -8846,7 +8846,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -662,
      "h": 38,
@@ -8875,7 +8875,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -632,
      "h": 38,
@@ -8904,7 +8904,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -602,
      "h": 38,
@@ -8933,7 +8933,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -572,
      "h": 38,
@@ -8962,7 +8962,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -542,
      "h": 38,
@@ -8986,12 +8986,12 @@
      "t": -533,
      "h": 900,
      "w": 1440,
-     "ct": 0.19,
+     "ct": 0.18,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -512,
      "h": 38,
@@ -9020,7 +9020,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -482,
      "h": 38,
@@ -9049,7 +9049,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -452,
      "h": 38,
@@ -9078,7 +9078,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -422,
      "h": 38,
@@ -9107,7 +9107,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -392,
      "h": 38,
@@ -9136,7 +9136,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -362,
      "h": 38,
@@ -9165,7 +9165,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -332,
      "h": 38,
@@ -9194,7 +9194,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -302,
      "h": 38,
@@ -9223,7 +9223,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -272,
      "h": 38,
@@ -9247,12 +9247,12 @@
      "t": -263,
      "h": 900,
      "w": 1440,
-     "ct": 0.75,
+     "ct": 0.76,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -242,
      "h": 38,
@@ -9281,7 +9281,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -212,
      "h": 38,
@@ -9310,7 +9310,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -182,
      "h": 38,
@@ -9334,12 +9334,12 @@
      "t": -173,
      "h": 900,
      "w": 1440,
-     "ct": 0.94,
+     "ct": 0.95,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -152,
      "h": 38,
@@ -9363,12 +9363,12 @@
      "t": -143,
      "h": 900,
      "w": 1440,
-     "ct": 1,
+     "ct": 1.01,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -122,
      "h": 38,
@@ -9397,7 +9397,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -92,
      "h": 38,
@@ -9421,12 +9421,12 @@
      "t": -83,
      "h": 900,
      "w": 1440,
-     "ct": 1.13,
+     "ct": 1.14,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -62,
      "h": 38,
@@ -9455,7 +9455,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -32,
      "h": 38,
@@ -9484,7 +9484,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.367,
+    "attr": null,
     "toggle": {
      "t": -2,
      "h": 38,
@@ -9508,12 +9508,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.32,
+     "ct": 1.33,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.867,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9537,12 +9537,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.38,
+     "ct": 1.39,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9566,12 +9566,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.45,
+     "ct": 1.46,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9595,12 +9595,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.51,
+     "ct": 1.52,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9624,12 +9624,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.57,
+     "ct": 1.58,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0461,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9658,7 +9658,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1031,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9682,12 +9682,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.7,
+     "ct": 1.71,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1587,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9711,12 +9711,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.76,
+     "ct": 1.77,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2122,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9745,7 +9745,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2629,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9769,12 +9769,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.89,
+     "ct": 1.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3101,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9798,12 +9798,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 1.95,
+     "ct": 1.96,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3531,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9827,12 +9827,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.01,
+     "ct": 2.02,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3915,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9856,12 +9856,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.08,
+     "ct": 2.09,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4247,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9885,12 +9885,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.14,
+     "ct": 2.15,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4523,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9914,12 +9914,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.21,
+     "ct": 2.22,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4738,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9943,12 +9943,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.27,
+     "ct": 2.28,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.489,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -9972,12 +9972,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.33,
+     "ct": 2.35,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4978,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10001,12 +10001,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.39,
+     "ct": 2.41,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10030,12 +10030,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.46,
+     "ct": 2.48,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10059,12 +10059,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.52,
+     "ct": 2.54,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10088,12 +10088,12 @@
      "t": 0,
      "h": 900,
      "w": 1440,
-     "ct": 2.58,
+     "ct": 2.61,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10120,12 +10120,12 @@
     "t": 0,
     "h": 800,
     "w": 1280,
-    "ct": 1.74,
+    "ct": 1.72,
     "paused": false,
     "src": "aurora-large.mp4"
    },
    "scrim": 0.5,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 21,
     "h": 38,
@@ -10150,12 +10150,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.86,
+     "ct": 1.84,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10179,12 +10179,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.92,
+     "ct": 1.9,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10208,12 +10208,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.98,
+     "ct": 1.97,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10237,12 +10237,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.05,
+     "ct": 2.03,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4999,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10266,12 +10266,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.11,
+     "ct": 2.1,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4942,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10295,12 +10295,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.17,
+     "ct": 2.16,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4803,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10324,12 +10324,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.24,
+     "ct": 2.23,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4582,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10353,12 +10353,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.3,
+     "ct": 2.29,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4285,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10382,12 +10382,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.36,
+     "ct": 2.35,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3915,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10416,7 +10416,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.348,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10440,12 +10440,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.49,
+     "ct": 2.48,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2986,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10474,7 +10474,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2442,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10503,7 +10503,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1857,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10532,7 +10532,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1241,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10556,12 +10556,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.74,
+     "ct": 2.75,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0604,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10585,12 +10585,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.8,
+     "ct": 2.81,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10619,7 +10619,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10643,12 +10643,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.93,
+     "ct": 2.94,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -10672,12 +10672,12 @@
      "t": -1,
      "h": 800,
      "w": 1280,
-     "ct": 2.99,
+     "ct": 3,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.733,
+    "attr": null,
     "toggle": {
      "t": 20,
      "h": 38,
@@ -10706,7 +10706,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.233,
+    "attr": null,
     "toggle": {
      "t": -10,
      "h": 38,
@@ -10735,7 +10735,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -40,
      "h": 38,
@@ -10759,12 +10759,12 @@
      "t": -91,
      "h": 800,
      "w": 1280,
-     "ct": 3.18,
+     "ct": 3.19,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -70,
      "h": 38,
@@ -10788,12 +10788,12 @@
      "t": -121,
      "h": 800,
      "w": 1280,
-     "ct": 3.25,
+     "ct": 3.26,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -100,
      "h": 38,
@@ -10817,12 +10817,12 @@
      "t": -151,
      "h": 800,
      "w": 1280,
-     "ct": 3.31,
+     "ct": 3.32,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -130,
      "h": 38,
@@ -10846,12 +10846,12 @@
      "t": -181,
      "h": 800,
      "w": 1280,
-     "ct": 3.37,
+     "ct": 3.38,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -160,
      "h": 38,
@@ -10875,12 +10875,12 @@
      "t": -211,
      "h": 800,
      "w": 1280,
-     "ct": 3.44,
+     "ct": 3.45,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -190,
      "h": 38,
@@ -10904,12 +10904,12 @@
      "t": -241,
      "h": 800,
      "w": 1280,
-     "ct": 3.5,
+     "ct": 3.51,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -220,
      "h": 38,
@@ -10933,12 +10933,12 @@
      "t": -271,
      "h": 800,
      "w": 1280,
-     "ct": 3.57,
+     "ct": 3.58,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -250,
      "h": 38,
@@ -10962,12 +10962,12 @@
      "t": -301,
      "h": 800,
      "w": 1280,
-     "ct": 3.63,
+     "ct": 3.64,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -280,
      "h": 38,
@@ -10991,12 +10991,12 @@
      "t": -331,
      "h": 800,
      "w": 1280,
-     "ct": 3.69,
+     "ct": 3.7,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -310,
      "h": 38,
@@ -11025,7 +11025,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -340,
      "h": 38,
@@ -11049,12 +11049,12 @@
      "t": -391,
      "h": 800,
      "w": 1280,
-     "ct": 3.82,
+     "ct": 3.83,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -370,
      "h": 38,
@@ -11078,12 +11078,12 @@
      "t": -421,
      "h": 800,
      "w": 1280,
-     "ct": 3.88,
+     "ct": 3.89,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -400,
      "h": 38,
@@ -11107,12 +11107,12 @@
      "t": -451,
      "h": 800,
      "w": 1280,
-     "ct": 3.94,
+     "ct": 3.96,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -430,
      "h": 38,
@@ -11136,12 +11136,12 @@
      "t": -481,
      "h": 800,
      "w": 1280,
-     "ct": 4.01,
+     "ct": 4.02,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -460,
      "h": 38,
@@ -11165,12 +11165,12 @@
      "t": -511,
      "h": 800,
      "w": 1280,
-     "ct": 4.07,
+     "ct": 4.08,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -490,
      "h": 38,
@@ -11194,12 +11194,12 @@
      "t": -541,
      "h": 800,
      "w": 1280,
-     "ct": 4.14,
+     "ct": 4.15,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -520,
      "h": 38,
@@ -11223,12 +11223,12 @@
      "t": -571,
      "h": 800,
      "w": 1280,
-     "ct": 4.2,
+     "ct": 4.21,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -550,
      "h": 38,
@@ -11252,12 +11252,12 @@
      "t": -601,
      "h": 800,
      "w": 1280,
-     "ct": 4.26,
+     "ct": 4.27,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -580,
      "h": 38,
@@ -11286,7 +11286,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -610,
      "h": 38,
@@ -11310,12 +11310,12 @@
      "t": -661,
      "h": 800,
      "w": 1280,
-     "ct": 4.39,
+     "ct": 4.4,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -640,
      "h": 38,
@@ -11339,12 +11339,12 @@
      "t": -691,
      "h": 800,
      "w": 1280,
-     "ct": 4.45,
+     "ct": 4.46,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -670,
      "h": 38,
@@ -11368,12 +11368,12 @@
      "t": -721,
      "h": 800,
      "w": 1280,
-     "ct": 4.51,
+     "ct": 4.52,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -700,
      "h": 38,
@@ -11397,12 +11397,12 @@
      "t": -751,
      "h": 800,
      "w": 1280,
-     "ct": 4.58,
+     "ct": 4.59,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -730,
      "h": 38,
@@ -11426,12 +11426,12 @@
      "t": -781,
      "h": 800,
      "w": 1280,
-     "ct": 4.64,
+     "ct": 4.65,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -760,
      "h": 38,
@@ -11460,7 +11460,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -790,
      "h": 38,
@@ -11489,7 +11489,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -820,
      "h": 38,
@@ -11518,7 +11518,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -850,
      "h": 38,
@@ -11547,7 +11547,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -880,
      "h": 38,
@@ -11576,7 +11576,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -910,
      "h": 38,
@@ -11605,7 +11605,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -940,
      "h": 38,
@@ -11634,7 +11634,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -970,
      "h": 38,
@@ -11663,7 +11663,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1000,
      "h": 38,
@@ -11692,7 +11692,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1030,
      "h": 38,
@@ -11721,7 +11721,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1060,
      "h": 38,
@@ -11750,7 +11750,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1090,
      "h": 38,
@@ -11779,7 +11779,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1120,
      "h": 38,
@@ -11808,7 +11808,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1150,
      "h": 38,
@@ -11837,7 +11837,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1180,
      "h": 38,
@@ -11866,7 +11866,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1210,
      "h": 38,
@@ -11895,7 +11895,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1240,
      "h": 38,
@@ -11924,7 +11924,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1270,
      "h": 38,
@@ -11953,7 +11953,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1300,
      "h": 38,
@@ -11982,7 +11982,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1330,
      "h": 38,
@@ -12011,7 +12011,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1360,
      "h": 38,
@@ -12040,7 +12040,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1390,
      "h": 38,
@@ -12069,7 +12069,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1420,
      "h": 38,
@@ -12098,7 +12098,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1450,
      "h": 38,
@@ -12127,7 +12127,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1480,
      "h": 38,
@@ -12156,7 +12156,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1510,
      "h": 38,
@@ -12187,7 +12187,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1510,
      "h": 38,
@@ -12216,7 +12216,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1480,
      "h": 38,
@@ -12245,7 +12245,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1450,
      "h": 38,
@@ -12274,7 +12274,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1420,
      "h": 38,
@@ -12303,7 +12303,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1390,
      "h": 38,
@@ -12332,7 +12332,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1360,
      "h": 38,
@@ -12361,7 +12361,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1330,
      "h": 38,
@@ -12390,7 +12390,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1300,
      "h": 38,
@@ -12419,7 +12419,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1270,
      "h": 38,
@@ -12448,7 +12448,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1240,
      "h": 38,
@@ -12477,7 +12477,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1210,
      "h": 38,
@@ -12506,7 +12506,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1180,
      "h": 38,
@@ -12535,7 +12535,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1150,
      "h": 38,
@@ -12564,7 +12564,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1120,
      "h": 38,
@@ -12593,7 +12593,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1090,
      "h": 38,
@@ -12622,7 +12622,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1060,
      "h": 38,
@@ -12651,7 +12651,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1030,
      "h": 38,
@@ -12680,7 +12680,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1000,
      "h": 38,
@@ -12709,7 +12709,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -970,
      "h": 38,
@@ -12738,7 +12738,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -940,
      "h": 38,
@@ -12767,7 +12767,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -910,
      "h": 38,
@@ -12796,7 +12796,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -880,
      "h": 38,
@@ -12825,7 +12825,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -850,
      "h": 38,
@@ -12854,7 +12854,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -820,
      "h": 38,
@@ -12883,7 +12883,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -790,
      "h": 38,
@@ -12912,7 +12912,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -760,
      "h": 38,
@@ -12941,7 +12941,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -730,
      "h": 38,
@@ -12970,7 +12970,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -700,
      "h": 38,
@@ -12999,7 +12999,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -670,
      "h": 38,
@@ -13028,7 +13028,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -640,
      "h": 38,
@@ -13057,7 +13057,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -610,
      "h": 38,
@@ -13086,7 +13086,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -580,
      "h": 38,
@@ -13115,7 +13115,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -550,
      "h": 38,
@@ -13139,12 +13139,12 @@
      "t": -541,
      "h": 800,
      "w": 1280,
-     "ct": 0.05,
+     "ct": 0.06,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -520,
      "h": 38,
@@ -13173,7 +13173,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -490,
      "h": 38,
@@ -13197,12 +13197,12 @@
      "t": -481,
      "h": 800,
      "w": 1280,
-     "ct": 0.18,
+     "ct": 0.19,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -460,
      "h": 38,
@@ -13231,7 +13231,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -430,
      "h": 38,
@@ -13260,7 +13260,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -400,
      "h": 38,
@@ -13289,7 +13289,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -370,
      "h": 38,
@@ -13318,7 +13318,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -340,
      "h": 38,
@@ -13342,12 +13342,12 @@
      "t": -331,
      "h": 800,
      "w": 1280,
-     "ct": 0.51,
+     "ct": 0.5,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -310,
      "h": 38,
@@ -13376,7 +13376,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -280,
      "h": 38,
@@ -13400,12 +13400,12 @@
      "t": -271,
      "h": 800,
      "w": 1280,
-     "ct": 0.64,
+     "ct": 0.63,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -250,
      "h": 38,
@@ -13434,7 +13434,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -220,
      "h": 38,
@@ -13463,7 +13463,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -190,
      "h": 38,
@@ -13492,7 +13492,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -160,
      "h": 38,
@@ -13521,7 +13521,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -130,
      "h": 38,
@@ -13550,7 +13550,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -100,
      "h": 38,
@@ -13574,12 +13574,12 @@
      "t": -91,
      "h": 800,
      "w": 1280,
-     "ct": 1.02,
+     "ct": 1.01,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -70,
      "h": 38,
@@ -13603,12 +13603,12 @@
      "t": -61,
      "h": 800,
      "w": 1280,
-     "ct": 1.09,
+     "ct": 1.08,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -40,
      "h": 38,
@@ -13632,12 +13632,12 @@
      "t": -31,
      "h": 800,
      "w": 1280,
-     "ct": 1.15,
+     "ct": 1.14,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.233,
+    "attr": null,
     "toggle": {
      "t": -10,
      "h": 38,
@@ -13661,12 +13661,12 @@
      "t": -1,
      "h": 800,
      "w": 1280,
-     "ct": 1.22,
+     "ct": 1.21,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 0.733,
+    "attr": null,
     "toggle": {
      "t": 20,
      "h": 38,
@@ -13690,12 +13690,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.28,
+     "ct": 1.27,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13719,12 +13719,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.34,
+     "ct": 1.33,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13748,12 +13748,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.41,
+     "ct": 1.39,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13777,12 +13777,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.47,
+     "ct": 1.46,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.0604,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13806,12 +13806,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.53,
+     "ct": 1.52,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1241,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13835,12 +13835,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.6,
+     "ct": 1.59,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.1857,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13864,12 +13864,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.66,
+     "ct": 1.65,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2442,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13898,7 +13898,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.2986,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13922,12 +13922,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.79,
+     "ct": 1.78,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.348,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13956,7 +13956,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.3915,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -13985,7 +13985,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4285,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14009,12 +14009,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 1.98,
+     "ct": 1.97,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4582,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14043,7 +14043,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4803,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14067,12 +14067,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.11,
+     "ct": 2.1,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4942,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14101,7 +14101,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.4999,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14130,7 +14130,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14154,12 +14154,12 @@
      "t": 0,
      "h": 800,
      "w": 1280,
-     "ct": 2.3,
+     "ct": 2.29,
      "paused": false,
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14188,7 +14188,7 @@
      "src": "aurora-large.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14220,7 +14220,7 @@
     "src": "aurora-medium.mp4"
    },
    "scrim": 0.5,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 21,
     "h": 38,
@@ -14245,12 +14245,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.83,
+     "ct": 1.81,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14274,12 +14274,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.89,
+     "ct": 1.88,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14308,7 +14308,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14332,12 +14332,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.02,
+     "ct": 2.01,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4996,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14361,12 +14361,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.08,
+     "ct": 2.07,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4925,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14395,7 +14395,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4763,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14419,12 +14419,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.21,
+     "ct": 2.2,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4515,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14453,7 +14453,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4184,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14477,12 +14477,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.34,
+     "ct": 2.33,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.3777,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14511,7 +14511,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.3301,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14540,7 +14540,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.2765,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14569,7 +14569,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.2179,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14598,7 +14598,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.1552,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14622,12 +14622,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.65,
+     "ct": 2.66,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.0898,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14651,12 +14651,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.72,
+     "ct": 2.73,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.0227,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14680,12 +14680,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.78,
+     "ct": 2.79,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14709,12 +14709,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.84,
+     "ct": 2.86,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14738,12 +14738,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.91,
+     "ct": 2.93,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0.883,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -14767,12 +14767,12 @@
      "t": -22,
      "h": 768,
      "w": 1024,
-     "ct": 2.97,
+     "ct": 2.99,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0.383,
+    "attr": null,
     "toggle": {
      "t": -1,
      "h": 38,
@@ -14796,12 +14796,12 @@
      "t": -52,
      "h": 768,
      "w": 1024,
-     "ct": 3.04,
+     "ct": 3.06,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -31,
      "h": 38,
@@ -14825,12 +14825,12 @@
      "t": -82,
      "h": 768,
      "w": 1024,
-     "ct": 3.1,
+     "ct": 3.13,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -61,
      "h": 38,
@@ -14854,12 +14854,12 @@
      "t": -112,
      "h": 768,
      "w": 1024,
-     "ct": 3.16,
+     "ct": 3.19,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -91,
      "h": 38,
@@ -14883,12 +14883,12 @@
      "t": -142,
      "h": 768,
      "w": 1024,
-     "ct": 3.23,
+     "ct": 3.26,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -121,
      "h": 38,
@@ -14912,12 +14912,12 @@
      "t": -172,
      "h": 768,
      "w": 1024,
-     "ct": 3.29,
+     "ct": 3.33,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -151,
      "h": 38,
@@ -14941,12 +14941,12 @@
      "t": -202,
      "h": 768,
      "w": 1024,
-     "ct": 3.35,
+     "ct": 3.39,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -181,
      "h": 38,
@@ -14970,12 +14970,12 @@
      "t": -232,
      "h": 768,
      "w": 1024,
-     "ct": 3.42,
+     "ct": 3.45,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -211,
      "h": 38,
@@ -14999,12 +14999,12 @@
      "t": -262,
      "h": 768,
      "w": 1024,
-     "ct": 3.48,
+     "ct": 3.52,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -241,
      "h": 38,
@@ -15028,12 +15028,12 @@
      "t": -292,
      "h": 768,
      "w": 1024,
-     "ct": 3.54,
+     "ct": 3.58,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -271,
      "h": 38,
@@ -15057,12 +15057,12 @@
      "t": -322,
      "h": 768,
      "w": 1024,
-     "ct": 3.61,
+     "ct": 3.65,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -301,
      "h": 38,
@@ -15086,12 +15086,12 @@
      "t": -352,
      "h": 768,
      "w": 1024,
-     "ct": 3.67,
+     "ct": 3.71,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -331,
      "h": 38,
@@ -15115,12 +15115,12 @@
      "t": -382,
      "h": 768,
      "w": 1024,
-     "ct": 3.73,
+     "ct": 3.78,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -361,
      "h": 38,
@@ -15144,12 +15144,12 @@
      "t": -412,
      "h": 768,
      "w": 1024,
-     "ct": 3.8,
+     "ct": 3.84,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -391,
      "h": 38,
@@ -15173,12 +15173,12 @@
      "t": -442,
      "h": 768,
      "w": 1024,
-     "ct": 3.86,
+     "ct": 3.9,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -421,
      "h": 38,
@@ -15202,12 +15202,12 @@
      "t": -472,
      "h": 768,
      "w": 1024,
-     "ct": 3.93,
+     "ct": 3.97,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -451,
      "h": 38,
@@ -15231,12 +15231,12 @@
      "t": -502,
      "h": 768,
      "w": 1024,
-     "ct": 3.99,
+     "ct": 4.03,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -481,
      "h": 38,
@@ -15260,12 +15260,12 @@
      "t": -532,
      "h": 768,
      "w": 1024,
-     "ct": 4.06,
+     "ct": 4.1,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -511,
      "h": 38,
@@ -15289,12 +15289,12 @@
      "t": -562,
      "h": 768,
      "w": 1024,
-     "ct": 4.12,
+     "ct": 4.16,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -541,
      "h": 38,
@@ -15318,12 +15318,12 @@
      "t": -592,
      "h": 768,
      "w": 1024,
-     "ct": 4.18,
+     "ct": 4.23,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -571,
      "h": 38,
@@ -15347,12 +15347,12 @@
      "t": -622,
      "h": 768,
      "w": 1024,
-     "ct": 4.25,
+     "ct": 4.29,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -601,
      "h": 38,
@@ -15376,12 +15376,12 @@
      "t": -652,
      "h": 768,
      "w": 1024,
-     "ct": 4.31,
+     "ct": 4.35,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -631,
      "h": 38,
@@ -15405,12 +15405,12 @@
      "t": -682,
      "h": 768,
      "w": 1024,
-     "ct": 4.37,
+     "ct": 4.42,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -661,
      "h": 38,
@@ -15434,12 +15434,12 @@
      "t": -712,
      "h": 768,
      "w": 1024,
-     "ct": 4.44,
+     "ct": 4.48,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -691,
      "h": 38,
@@ -15463,12 +15463,12 @@
      "t": -742,
      "h": 768,
      "w": 1024,
-     "ct": 4.5,
+     "ct": 4.55,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -721,
      "h": 38,
@@ -15497,7 +15497,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -751,
      "h": 38,
@@ -15526,7 +15526,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -781,
      "h": 38,
@@ -15555,7 +15555,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -811,
      "h": 38,
@@ -15584,7 +15584,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -841,
      "h": 38,
@@ -15613,7 +15613,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -871,
      "h": 38,
@@ -15642,7 +15642,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -901,
      "h": 38,
@@ -15671,7 +15671,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -931,
      "h": 38,
@@ -15700,7 +15700,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -961,
      "h": 38,
@@ -15729,7 +15729,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -991,
      "h": 38,
@@ -15758,7 +15758,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1021,
      "h": 38,
@@ -15787,7 +15787,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1051,
      "h": 38,
@@ -15816,7 +15816,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1081,
      "h": 38,
@@ -15845,7 +15845,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1111,
      "h": 38,
@@ -15874,7 +15874,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1141,
      "h": 38,
@@ -15903,7 +15903,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1171,
      "h": 38,
@@ -15932,7 +15932,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1201,
      "h": 38,
@@ -15961,7 +15961,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1231,
      "h": 38,
@@ -15990,7 +15990,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1261,
      "h": 38,
@@ -16019,7 +16019,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1291,
      "h": 38,
@@ -16048,7 +16048,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1321,
      "h": 38,
@@ -16077,7 +16077,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1351,
      "h": 38,
@@ -16106,7 +16106,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1381,
      "h": 38,
@@ -16135,7 +16135,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1411,
      "h": 38,
@@ -16164,7 +16164,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1441,
      "h": 38,
@@ -16195,7 +16195,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1441,
      "h": 38,
@@ -16224,7 +16224,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1411,
      "h": 38,
@@ -16253,7 +16253,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1381,
      "h": 38,
@@ -16282,7 +16282,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1351,
      "h": 38,
@@ -16311,7 +16311,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1321,
      "h": 38,
@@ -16340,7 +16340,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1291,
      "h": 38,
@@ -16369,7 +16369,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1261,
      "h": 38,
@@ -16398,7 +16398,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1231,
      "h": 38,
@@ -16427,7 +16427,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1201,
      "h": 38,
@@ -16456,7 +16456,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1171,
      "h": 38,
@@ -16485,7 +16485,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1141,
      "h": 38,
@@ -16514,7 +16514,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1111,
      "h": 38,
@@ -16543,7 +16543,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1081,
      "h": 38,
@@ -16572,7 +16572,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1051,
      "h": 38,
@@ -16601,7 +16601,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -1021,
      "h": 38,
@@ -16630,7 +16630,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -991,
      "h": 38,
@@ -16659,7 +16659,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -961,
      "h": 38,
@@ -16688,7 +16688,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -931,
      "h": 38,
@@ -16717,7 +16717,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -901,
      "h": 38,
@@ -16746,7 +16746,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -871,
      "h": 38,
@@ -16775,7 +16775,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -841,
      "h": 38,
@@ -16804,7 +16804,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -811,
      "h": 38,
@@ -16833,7 +16833,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -781,
      "h": 38,
@@ -16862,7 +16862,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -751,
      "h": 38,
@@ -16891,7 +16891,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -721,
      "h": 38,
@@ -16920,7 +16920,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -691,
      "h": 38,
@@ -16949,7 +16949,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -661,
      "h": 38,
@@ -16978,7 +16978,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -631,
      "h": 38,
@@ -17007,7 +17007,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -601,
      "h": 38,
@@ -17036,7 +17036,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -571,
      "h": 38,
@@ -17065,7 +17065,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -541,
      "h": 38,
@@ -17094,7 +17094,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -511,
      "h": 38,
@@ -17118,12 +17118,12 @@
      "t": -502,
      "h": 768,
      "w": 1024,
-     "ct": 0.06,
+     "ct": 0.05,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -481,
      "h": 38,
@@ -17147,12 +17147,12 @@
      "t": -472,
      "h": 768,
      "w": 1024,
-     "ct": 0.12,
+     "ct": 0.11,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -451,
      "h": 38,
@@ -17176,12 +17176,12 @@
      "t": -442,
      "h": 768,
      "w": 1024,
-     "ct": 0.19,
+     "ct": 0.18,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -421,
      "h": 38,
@@ -17210,7 +17210,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -391,
      "h": 38,
@@ -17239,7 +17239,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -361,
      "h": 38,
@@ -17268,7 +17268,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -331,
      "h": 38,
@@ -17297,7 +17297,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -301,
      "h": 38,
@@ -17326,7 +17326,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -271,
      "h": 38,
@@ -17355,7 +17355,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -241,
      "h": 38,
@@ -17384,7 +17384,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -211,
      "h": 38,
@@ -17413,7 +17413,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -181,
      "h": 38,
@@ -17442,7 +17442,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -151,
      "h": 38,
@@ -17466,12 +17466,12 @@
      "t": -142,
      "h": 768,
      "w": 1024,
-     "ct": 0.82,
+     "ct": 0.83,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -121,
      "h": 38,
@@ -17500,7 +17500,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -91,
      "h": 38,
@@ -17529,7 +17529,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -61,
      "h": 38,
@@ -17553,12 +17553,12 @@
      "t": -52,
      "h": 768,
      "w": 1024,
-     "ct": 1.01,
+     "ct": 1.02,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0,
+    "attr": null,
     "toggle": {
      "t": -31,
      "h": 38,
@@ -17587,7 +17587,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0.383,
+    "attr": null,
     "toggle": {
      "t": -1,
      "h": 38,
@@ -17611,12 +17611,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.14,
+     "ct": 1.15,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 0.883,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17640,12 +17640,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.2,
+     "ct": 1.21,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17674,7 +17674,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17703,7 +17703,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.0227,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17727,12 +17727,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.39,
+     "ct": 1.4,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.0898,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17761,7 +17761,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.1552,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17790,7 +17790,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.2179,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17814,12 +17814,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.58,
+     "ct": 1.59,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.2765,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17848,7 +17848,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.3301,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17872,12 +17872,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.71,
+     "ct": 1.72,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.3777,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17901,12 +17901,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.77,
+     "ct": 1.78,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4184,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17935,7 +17935,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4515,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17959,12 +17959,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.9,
+     "ct": 1.91,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4763,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -17988,12 +17988,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 1.96,
+     "ct": 1.97,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4925,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -18022,7 +18022,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.4996,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -18051,7 +18051,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -18075,12 +18075,12 @@
      "t": 0,
      "h": 768,
      "w": 1024,
-     "ct": 2.15,
+     "ct": 2.16,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -18109,7 +18109,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0.5,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 21,
      "h": 38,
@@ -18136,12 +18136,12 @@
     "t": 343,
     "h": 495,
     "w": 768,
-    "ct": 1.7,
+    "ct": 1.69,
     "paused": false,
     "src": "aurora-medium.mp4"
    },
    "scrim": 0,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 364,
     "h": 38,
@@ -18171,7 +18171,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 364,
      "h": 38,
@@ -18200,7 +18200,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 334,
      "h": 38,
@@ -18224,12 +18224,12 @@
      "t": 283,
      "h": 495,
      "w": 768,
-     "ct": 1.93,
+     "ct": 1.94,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 304,
      "h": 38,
@@ -18258,7 +18258,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 274,
      "h": 38,
@@ -18282,12 +18282,12 @@
      "t": 223,
      "h": 495,
      "w": 768,
-     "ct": 2.06,
+     "ct": 2.07,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 244,
      "h": 38,
@@ -18311,12 +18311,12 @@
      "t": 193,
      "h": 495,
      "w": 768,
-     "ct": 2.12,
+     "ct": 2.13,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 214,
      "h": 38,
@@ -18340,12 +18340,12 @@
      "t": 163,
      "h": 495,
      "w": 768,
-     "ct": 2.19,
+     "ct": 2.2,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 184,
      "h": 38,
@@ -18369,12 +18369,12 @@
      "t": 133,
      "h": 495,
      "w": 768,
-     "ct": 2.25,
+     "ct": 2.26,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 154,
      "h": 38,
@@ -18403,7 +18403,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 124,
      "h": 38,
@@ -18432,7 +18432,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 94,
      "h": 38,
@@ -18461,7 +18461,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 64,
      "h": 38,
@@ -18485,12 +18485,12 @@
      "t": 13,
      "h": 495,
      "w": 768,
-     "ct": 2.51,
+     "ct": 2.52,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 34,
      "h": 38,
@@ -18519,7 +18519,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 4,
      "h": 38,
@@ -18543,12 +18543,12 @@
      "t": -47,
      "h": 495,
      "w": 768,
-     "ct": 2.64,
+     "ct": 2.65,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -26,
      "h": 38,
@@ -18577,7 +18577,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -56,
      "h": 38,
@@ -18606,7 +18606,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -86,
      "h": 38,
@@ -18635,7 +18635,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -116,
      "h": 38,
@@ -18659,12 +18659,12 @@
      "t": -167,
      "h": 495,
      "w": 768,
-     "ct": 2.9,
+     "ct": 2.91,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -146,
      "h": 38,
@@ -18693,7 +18693,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -176,
      "h": 38,
@@ -18722,7 +18722,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -206,
      "h": 38,
@@ -18746,12 +18746,12 @@
      "t": -257,
      "h": 495,
      "w": 768,
-     "ct": 3.09,
+     "ct": 3.1,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -236,
      "h": 38,
@@ -18775,12 +18775,12 @@
      "t": -287,
      "h": 495,
      "w": 768,
-     "ct": 3.15,
+     "ct": 3.16,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -266,
      "h": 38,
@@ -18809,7 +18809,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -296,
      "h": 38,
@@ -18833,12 +18833,12 @@
      "t": -347,
      "h": 495,
      "w": 768,
-     "ct": 3.28,
+     "ct": 3.29,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -326,
      "h": 38,
@@ -18862,12 +18862,12 @@
      "t": -377,
      "h": 495,
      "w": 768,
-     "ct": 3.34,
+     "ct": 3.35,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -356,
      "h": 38,
@@ -18891,12 +18891,12 @@
      "t": -407,
      "h": 495,
      "w": 768,
-     "ct": 3.41,
+     "ct": 3.42,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -386,
      "h": 38,
@@ -18920,12 +18920,12 @@
      "t": -437,
      "h": 495,
      "w": 768,
-     "ct": 3.47,
+     "ct": 3.48,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -416,
      "h": 38,
@@ -18949,12 +18949,12 @@
      "t": -467,
      "h": 495,
      "w": 768,
-     "ct": 3.53,
+     "ct": 3.54,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -446,
      "h": 38,
@@ -18983,7 +18983,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -476,
      "h": 38,
@@ -19012,7 +19012,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -506,
      "h": 38,
@@ -19041,7 +19041,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -536,
      "h": 38,
@@ -19070,7 +19070,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -566,
      "h": 38,
@@ -19099,7 +19099,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -596,
      "h": 38,
@@ -19128,7 +19128,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -626,
      "h": 38,
@@ -19157,7 +19157,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -656,
      "h": 38,
@@ -19186,7 +19186,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -686,
      "h": 38,
@@ -19215,7 +19215,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -716,
      "h": 38,
@@ -19244,7 +19244,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -746,
      "h": 38,
@@ -19273,7 +19273,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -776,
      "h": 38,
@@ -19302,7 +19302,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -806,
      "h": 38,
@@ -19331,7 +19331,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -836,
      "h": 38,
@@ -19360,7 +19360,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -866,
      "h": 38,
@@ -19389,7 +19389,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -896,
      "h": 38,
@@ -19420,7 +19420,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -896,
      "h": 38,
@@ -19449,7 +19449,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -866,
      "h": 38,
@@ -19478,7 +19478,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -836,
      "h": 38,
@@ -19507,7 +19507,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -806,
      "h": 38,
@@ -19536,7 +19536,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -776,
      "h": 38,
@@ -19565,7 +19565,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -746,
      "h": 38,
@@ -19594,7 +19594,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -716,
      "h": 38,
@@ -19623,7 +19623,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -686,
      "h": 38,
@@ -19652,7 +19652,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -656,
      "h": 38,
@@ -19681,7 +19681,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -626,
      "h": 38,
@@ -19710,7 +19710,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -596,
      "h": 38,
@@ -19739,7 +19739,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -566,
      "h": 38,
@@ -19768,7 +19768,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -536,
      "h": 38,
@@ -19797,7 +19797,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -506,
      "h": 38,
@@ -19826,7 +19826,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -476,
      "h": 38,
@@ -19855,7 +19855,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -446,
      "h": 38,
@@ -19884,7 +19884,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -416,
      "h": 38,
@@ -19913,7 +19913,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -386,
      "h": 38,
@@ -19942,7 +19942,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -356,
      "h": 38,
@@ -19971,7 +19971,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -326,
      "h": 38,
@@ -20000,7 +20000,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -296,
      "h": 38,
@@ -20024,12 +20024,12 @@
      "t": -287,
      "h": 495,
      "w": 768,
-     "ct": 0.12,
+     "ct": 0.11,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -266,
      "h": 38,
@@ -20058,7 +20058,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -236,
      "h": 38,
@@ -20082,12 +20082,12 @@
      "t": -227,
      "h": 495,
      "w": 768,
-     "ct": 0.25,
+     "ct": 0.24,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -206,
      "h": 38,
@@ -20116,7 +20116,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -176,
      "h": 38,
@@ -20140,12 +20140,12 @@
      "t": -167,
      "h": 495,
      "w": 768,
-     "ct": 0.38,
+     "ct": 0.37,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -146,
      "h": 38,
@@ -20169,12 +20169,12 @@
      "t": -137,
      "h": 495,
      "w": 768,
-     "ct": 0.44,
+     "ct": 0.43,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -116,
      "h": 38,
@@ -20203,7 +20203,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -86,
      "h": 38,
@@ -20227,12 +20227,12 @@
      "t": -77,
      "h": 495,
      "w": 768,
-     "ct": 0.57,
+     "ct": 0.56,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -56,
      "h": 38,
@@ -20261,7 +20261,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -26,
      "h": 38,
@@ -20290,7 +20290,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 4,
      "h": 38,
@@ -20314,12 +20314,12 @@
      "t": 13,
      "h": 495,
      "w": 768,
-     "ct": 0.76,
+     "ct": 0.75,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 34,
      "h": 38,
@@ -20343,12 +20343,12 @@
      "t": 43,
      "h": 495,
      "w": 768,
-     "ct": 0.82,
+     "ct": 0.81,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 64,
      "h": 38,
@@ -20377,7 +20377,7 @@
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 94,
      "h": 38,
@@ -20401,12 +20401,12 @@
      "t": 103,
      "h": 495,
      "w": 768,
-     "ct": 0.95,
+     "ct": 0.94,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 124,
      "h": 38,
@@ -20430,12 +20430,12 @@
      "t": 133,
      "h": 495,
      "w": 768,
-     "ct": 1.01,
+     "ct": 1,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 154,
      "h": 38,
@@ -20459,12 +20459,12 @@
      "t": 163,
      "h": 495,
      "w": 768,
-     "ct": 1.08,
+     "ct": 1.07,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 184,
      "h": 38,
@@ -20488,12 +20488,12 @@
      "t": 193,
      "h": 495,
      "w": 768,
-     "ct": 1.14,
+     "ct": 1.13,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 214,
      "h": 38,
@@ -20517,12 +20517,12 @@
      "t": 223,
      "h": 495,
      "w": 768,
-     "ct": 1.2,
+     "ct": 1.19,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 244,
      "h": 38,
@@ -20546,12 +20546,12 @@
      "t": 253,
      "h": 495,
      "w": 768,
-     "ct": 1.27,
+     "ct": 1.26,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 274,
      "h": 38,
@@ -20575,12 +20575,12 @@
      "t": 283,
      "h": 495,
      "w": 768,
-     "ct": 1.33,
+     "ct": 1.32,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 304,
      "h": 38,
@@ -20604,12 +20604,12 @@
      "t": 313,
      "h": 495,
      "w": 768,
-     "ct": 1.4,
+     "ct": 1.38,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 334,
      "h": 38,
@@ -20633,12 +20633,12 @@
      "t": 343,
      "h": 495,
      "w": 768,
-     "ct": 1.46,
+     "ct": 1.45,
      "paused": false,
      "src": "aurora-medium.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 364,
      "h": 38,
@@ -20670,7 +20670,7 @@
     "src": "aurora-small.mp4"
    },
    "scrim": 0,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 316,
     "h": 38,
@@ -20695,12 +20695,12 @@
      "t": 295,
      "h": 268,
      "w": 430,
-     "ct": 1.8,
+     "ct": 1.81,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -20724,12 +20724,12 @@
      "t": 265,
      "h": 268,
      "w": 430,
-     "ct": 1.86,
+     "ct": 1.87,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -20753,12 +20753,12 @@
      "t": 235,
      "h": 268,
      "w": 430,
-     "ct": 1.92,
+     "ct": 1.93,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -20782,12 +20782,12 @@
      "t": 205,
      "h": 268,
      "w": 430,
-     "ct": 1.99,
+     "ct": 2,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -20811,12 +20811,12 @@
      "t": 175,
      "h": 268,
      "w": 430,
-     "ct": 2.05,
+     "ct": 2.06,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -20845,7 +20845,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -20874,7 +20874,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -20903,7 +20903,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -20927,12 +20927,12 @@
      "t": 55,
      "h": 268,
      "w": 430,
-     "ct": 2.32,
+     "ct": 2.31,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -20961,7 +20961,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -20990,7 +20990,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -21014,12 +21014,12 @@
      "t": -35,
      "h": 268,
      "w": 430,
-     "ct": 2.51,
+     "ct": 2.5,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -21043,12 +21043,12 @@
      "t": -65,
      "h": 268,
      "w": 430,
-     "ct": 2.57,
+     "ct": 2.56,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -21077,7 +21077,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -21101,12 +21101,12 @@
      "t": -125,
      "h": 268,
      "w": 430,
-     "ct": 2.7,
+     "ct": 2.69,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -21130,12 +21130,12 @@
      "t": -155,
      "h": 268,
      "w": 430,
-     "ct": 2.76,
+     "ct": 2.75,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -21159,12 +21159,12 @@
      "t": -185,
      "h": 268,
      "w": 430,
-     "ct": 2.83,
+     "ct": 2.82,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -21188,12 +21188,12 @@
      "t": -215,
      "h": 268,
      "w": 430,
-     "ct": 2.89,
+     "ct": 2.88,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -21222,7 +21222,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -21251,7 +21251,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -21280,7 +21280,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -21309,7 +21309,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -314,
      "h": 38,
@@ -21338,7 +21338,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -344,
      "h": 38,
@@ -21367,7 +21367,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -374,
      "h": 38,
@@ -21398,7 +21398,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -374,
      "h": 38,
@@ -21427,7 +21427,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -344,
      "h": 38,
@@ -21456,7 +21456,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -314,
      "h": 38,
@@ -21485,7 +21485,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -21514,7 +21514,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -21543,7 +21543,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -21572,7 +21572,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -21601,7 +21601,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -21630,7 +21630,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -21654,12 +21654,12 @@
      "t": -125,
      "h": 268,
      "w": 430,
-     "ct": 0.12,
+     "ct": 0.11,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -21688,7 +21688,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -21717,7 +21717,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -21741,12 +21741,12 @@
      "t": -35,
      "h": 268,
      "w": 430,
-     "ct": 0.32,
+     "ct": 0.31,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -21770,12 +21770,12 @@
      "t": -5,
      "h": 268,
      "w": 430,
-     "ct": 0.38,
+     "ct": 0.37,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -21799,12 +21799,12 @@
      "t": 25,
      "h": 268,
      "w": 430,
-     "ct": 0.45,
+     "ct": 0.44,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -21828,12 +21828,12 @@
      "t": 55,
      "h": 268,
      "w": 430,
-     "ct": 0.51,
+     "ct": 0.5,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -21857,12 +21857,12 @@
      "t": 85,
      "h": 268,
      "w": 430,
-     "ct": 0.58,
+     "ct": 0.56,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -21886,12 +21886,12 @@
      "t": 115,
      "h": 268,
      "w": 430,
-     "ct": 0.64,
+     "ct": 0.63,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -21915,12 +21915,12 @@
      "t": 145,
      "h": 268,
      "w": 430,
-     "ct": 0.71,
+     "ct": 0.7,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -21944,12 +21944,12 @@
      "t": 175,
      "h": 268,
      "w": 430,
-     "ct": 0.77,
+     "ct": 0.76,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -21973,12 +21973,12 @@
      "t": 205,
      "h": 268,
      "w": 430,
-     "ct": 0.83,
+     "ct": 0.82,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -22002,12 +22002,12 @@
      "t": 235,
      "h": 268,
      "w": 430,
-     "ct": 0.9,
+     "ct": 0.89,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -22031,12 +22031,12 @@
      "t": 265,
      "h": 268,
      "w": 430,
-     "ct": 0.96,
+     "ct": 0.95,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -22060,12 +22060,12 @@
      "t": 295,
      "h": 268,
      "w": 430,
-     "ct": 1.03,
+     "ct": 1.01,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -22097,7 +22097,7 @@
     "src": "aurora-small.mp4"
    },
    "scrim": 0,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 316,
     "h": 38,
@@ -22127,7 +22127,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -22156,7 +22156,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -22185,7 +22185,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -22209,12 +22209,12 @@
      "t": 205,
      "h": 243,
      "w": 390,
-     "ct": 2.01,
+     "ct": 2,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -22243,7 +22243,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -22272,7 +22272,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -22301,7 +22301,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -22330,7 +22330,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -22359,7 +22359,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -22383,12 +22383,12 @@
      "t": 25,
      "h": 243,
      "w": 390,
-     "ct": 2.39,
+     "ct": 2.38,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -22417,7 +22417,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -22441,12 +22441,12 @@
      "t": -35,
      "h": 243,
      "w": 390,
-     "ct": 2.52,
+     "ct": 2.51,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -22470,12 +22470,12 @@
      "t": -65,
      "h": 243,
      "w": 390,
-     "ct": 2.58,
+     "ct": 2.57,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -22499,12 +22499,12 @@
      "t": -95,
      "h": 243,
      "w": 390,
-     "ct": 2.65,
+     "ct": 2.64,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -22528,12 +22528,12 @@
      "t": -125,
      "h": 243,
      "w": 390,
-     "ct": 2.71,
+     "ct": 2.7,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -22562,7 +22562,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -22586,12 +22586,12 @@
      "t": -185,
      "h": 243,
      "w": 390,
-     "ct": 2.84,
+     "ct": 2.83,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -22615,12 +22615,12 @@
      "t": -215,
      "h": 243,
      "w": 390,
-     "ct": 2.9,
+     "ct": 2.89,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -22649,7 +22649,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -22678,7 +22678,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -22707,7 +22707,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -22736,7 +22736,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -314,
      "h": 38,
@@ -22767,7 +22767,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -314,
      "h": 38,
@@ -22796,7 +22796,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -22825,7 +22825,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -22854,7 +22854,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -22883,7 +22883,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -22912,7 +22912,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -22936,12 +22936,12 @@
      "t": -155,
      "h": 243,
      "w": 390,
-     "ct": 0.06,
+     "ct": 0.05,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -22970,7 +22970,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -22994,12 +22994,12 @@
      "t": -95,
      "h": 243,
      "w": 390,
-     "ct": 0.19,
+     "ct": 0.18,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -23023,12 +23023,12 @@
      "t": -65,
      "h": 243,
      "w": 390,
-     "ct": 0.26,
+     "ct": 0.25,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -23052,12 +23052,12 @@
      "t": -35,
      "h": 243,
      "w": 390,
-     "ct": 0.32,
+     "ct": 0.31,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -23086,7 +23086,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -23110,12 +23110,12 @@
      "t": 25,
      "h": 243,
      "w": 390,
-     "ct": 0.45,
+     "ct": 0.44,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -23144,7 +23144,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -23168,12 +23168,12 @@
      "t": 85,
      "h": 243,
      "w": 390,
-     "ct": 0.58,
+     "ct": 0.57,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -23197,12 +23197,12 @@
      "t": 115,
      "h": 243,
      "w": 390,
-     "ct": 0.64,
+     "ct": 0.63,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -23231,7 +23231,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -23255,12 +23255,12 @@
      "t": 175,
      "h": 243,
      "w": 390,
-     "ct": 0.77,
+     "ct": 0.76,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -23289,7 +23289,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -23313,12 +23313,12 @@
      "t": 235,
      "h": 243,
      "w": 390,
-     "ct": 0.9,
+     "ct": 0.89,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -23342,12 +23342,12 @@
      "t": 265,
      "h": 243,
      "w": 390,
-     "ct": 0.96,
+     "ct": 0.95,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -23371,12 +23371,12 @@
      "t": 295,
      "h": 243,
      "w": 390,
-     "ct": 1.02,
+     "ct": 1.01,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -23408,7 +23408,7 @@
     "src": "aurora-small.mp4"
    },
    "scrim": 0,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 316,
     "h": 38,
@@ -23433,12 +23433,12 @@
      "t": 295,
      "h": 234,
      "w": 375,
-     "ct": 1.8,
+     "ct": 1.81,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -23467,7 +23467,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -23491,12 +23491,12 @@
      "t": 235,
      "h": 234,
      "w": 375,
-     "ct": 1.93,
+     "ct": 1.94,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -23525,7 +23525,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -23549,12 +23549,12 @@
      "t": 175,
      "h": 234,
      "w": 375,
-     "ct": 2.06,
+     "ct": 2.07,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -23583,7 +23583,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -23607,12 +23607,12 @@
      "t": 115,
      "h": 234,
      "w": 375,
-     "ct": 2.19,
+     "ct": 2.2,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -23636,12 +23636,12 @@
      "t": 85,
      "h": 234,
      "w": 375,
-     "ct": 2.25,
+     "ct": 2.27,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -23665,12 +23665,12 @@
      "t": 55,
      "h": 234,
      "w": 375,
-     "ct": 2.32,
+     "ct": 2.33,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -23694,12 +23694,12 @@
      "t": 25,
      "h": 234,
      "w": 375,
-     "ct": 2.38,
+     "ct": 2.4,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -23723,12 +23723,12 @@
      "t": -5,
      "h": 234,
      "w": 375,
-     "ct": 2.45,
+     "ct": 2.46,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -23752,12 +23752,12 @@
      "t": -35,
      "h": 234,
      "w": 375,
-     "ct": 2.51,
+     "ct": 2.53,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -23781,12 +23781,12 @@
      "t": -65,
      "h": 234,
      "w": 375,
-     "ct": 2.58,
+     "ct": 2.59,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -23815,7 +23815,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -23839,12 +23839,12 @@
      "t": -125,
      "h": 234,
      "w": 375,
-     "ct": 2.71,
+     "ct": 2.72,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -23868,12 +23868,12 @@
      "t": -155,
      "h": 234,
      "w": 375,
-     "ct": 2.77,
+     "ct": 2.78,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -23897,12 +23897,12 @@
      "t": -185,
      "h": 234,
      "w": 375,
-     "ct": 2.84,
+     "ct": 2.85,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -23926,12 +23926,12 @@
      "t": -215,
      "h": 234,
      "w": 375,
-     "ct": 2.9,
+     "ct": 2.91,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -23960,7 +23960,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -23989,7 +23989,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -24018,7 +24018,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -24049,7 +24049,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -284,
      "h": 38,
@@ -24078,7 +24078,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -254,
      "h": 38,
@@ -24107,7 +24107,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -224,
      "h": 38,
@@ -24136,7 +24136,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -194,
      "h": 38,
@@ -24165,7 +24165,7 @@
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -164,
      "h": 38,
@@ -24189,12 +24189,12 @@
      "t": -155,
      "h": 234,
      "w": 375,
-     "ct": 0.05,
+     "ct": 0.06,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -134,
      "h": 38,
@@ -24218,12 +24218,12 @@
      "t": -125,
      "h": 234,
      "w": 375,
-     "ct": 0.11,
+     "ct": 0.12,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -104,
      "h": 38,
@@ -24247,12 +24247,12 @@
      "t": -95,
      "h": 234,
      "w": 375,
-     "ct": 0.17,
+     "ct": 0.19,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -74,
      "h": 38,
@@ -24276,12 +24276,12 @@
      "t": -65,
      "h": 234,
      "w": 375,
-     "ct": 0.24,
+     "ct": 0.25,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -44,
      "h": 38,
@@ -24305,12 +24305,12 @@
      "t": -35,
      "h": 234,
      "w": 375,
-     "ct": 0.3,
+     "ct": 0.31,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": -14,
      "h": 38,
@@ -24334,12 +24334,12 @@
      "t": -5,
      "h": 234,
      "w": 375,
-     "ct": 0.36,
+     "ct": 0.38,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 16,
      "h": 38,
@@ -24363,12 +24363,12 @@
      "t": 25,
      "h": 234,
      "w": 375,
-     "ct": 0.43,
+     "ct": 0.44,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 46,
      "h": 38,
@@ -24392,12 +24392,12 @@
      "t": 55,
      "h": 234,
      "w": 375,
-     "ct": 0.49,
+     "ct": 0.5,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 76,
      "h": 38,
@@ -24421,12 +24421,12 @@
      "t": 85,
      "h": 234,
      "w": 375,
-     "ct": 0.55,
+     "ct": 0.57,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 106,
      "h": 38,
@@ -24450,12 +24450,12 @@
      "t": 115,
      "h": 234,
      "w": 375,
-     "ct": 0.62,
+     "ct": 0.63,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 136,
      "h": 38,
@@ -24479,12 +24479,12 @@
      "t": 145,
      "h": 234,
      "w": 375,
-     "ct": 0.68,
+     "ct": 0.7,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 166,
      "h": 38,
@@ -24508,12 +24508,12 @@
      "t": 175,
      "h": 234,
      "w": 375,
-     "ct": 0.74,
+     "ct": 0.76,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 196,
      "h": 38,
@@ -24537,12 +24537,12 @@
      "t": 205,
      "h": 234,
      "w": 375,
-     "ct": 0.81,
+     "ct": 0.82,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 226,
      "h": 38,
@@ -24566,12 +24566,12 @@
      "t": 235,
      "h": 234,
      "w": 375,
-     "ct": 0.87,
+     "ct": 0.89,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 256,
      "h": 38,
@@ -24595,12 +24595,12 @@
      "t": 265,
      "h": 234,
      "w": 375,
-     "ct": 0.93,
+     "ct": 0.95,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 286,
      "h": 38,
@@ -24624,12 +24624,12 @@
      "t": 295,
      "h": 234,
      "w": 375,
-     "ct": 1,
+     "ct": 1.01,
      "paused": false,
      "src": "aurora-small.mp4"
     },
     "scrim": 0,
-    "attr": 1,
+    "attr": null,
     "toggle": {
      "t": 316,
      "h": 38,
@@ -24668,7 +24668,7 @@
     "src": "aurora-large.mp4"
    },
    "scrim": 0,
-   "attr": 0,
+   "attr": null,
    "toggle": {
     "t": -572,
     "h": 38,
@@ -24697,7 +24697,7 @@
     "src": "aurora-large.mp4"
    },
    "scrim": 0.5,
-   "attr": 1,
+   "attr": null,
    "toggle": {
     "t": 21,
     "h": 38,

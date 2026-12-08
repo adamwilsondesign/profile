@@ -4,9 +4,19 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 18)._
+_Last updated: 2026-12-08 (Stage 19)._
 
-**Current gate: motion-polish approval** (`docs/references/ipad-pro/MOTION.md`, D-034). Stage 18 measured
+**Current gate: Stage 19 cleanup approval** (D-035). History is framed like Apple Watch Ultra "Take a closer look".
+Projects gained a section title and Apple-style tile headlines and leads, blurred-glass CTAs, a steadier pass
+entrance, and a cheaper modal backdrop with an in-place pill-to-close morph. The hero paragraph now matches
+Information. Visible placeholder, temporary and NASA-credit copy was removed, and so was the Side Quests pause
+button. Open items:
+- Text baked into rendered images still says "temporary demo" etc. (`tools/media/projects/{fieldnotes,northline}.html`,
+  `tools/media/sidequests/quests.html`, `tools/media/case/{tidewater,northline,fieldnotes}.html`,
+  `tools/media/book/art.html`). Re-rendering is waiting on the user.
+- WCAG 2.2.2 risk from removing the Side Quests pause (D-035).
+
+Previous gate, still awaiting approval: **motion-polish approval** (`docs/references/ipad-pro/MOTION.md`, D-034). Stage 18 measured
 Apple's iPad Pro page motion and adopted its language: header entrances, the floating-pass choreography (project CTA
 and Side Quests controls), the hero intro and control hover timings. The pass matches Apple's frame trace within
 0.4 px and 0.005 scale; `motion-polish.js` 22/22; regression suites re-run and passing. Section states are unchanged.
@@ -53,3 +63,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 16 — Full-page creative-direction pass (issue register, 10 fixes: Information film v2, Northline map v2, SQ-01/SQ-02, LEAD-02, media edge feathering, text-wrap, logo-strip spacing) | Regression passed; **full-page creative-direction approval gate** |
 | 2026-12-08 | Stage 17 — Motion & interaction precision audit (`tools/qa/motion.js`; 17 measured checks; 5 corrections: History cross-fade timer + chevron fade, cancel-on-touch for Leadership/Side Quests, film-driven Side Quests progress, My Book spread holds) | Regression passed; **motion-design approval gate** |
 | 2026-12-08 | Stage 18 — Motion polish against the iPad Pro page (motion inventory + frame traces of Apple; header entrances in 5 sections + Leadership cards, Apple pass choreography for project CTA and Side Quests controls, hero intro, control hover timings; `tools/qa/motion-polish.js` 22/22) | Regression passed; **motion-polish approval gate** |
+| 2026-12-08 | Stage 19 — Cleanup (History 1440 stage + masks, Projects titles/glass pass/hysteresis/modal veils + morph, hero paragraph, copy cleanup, SQ pause removed; D-035) | Regression re-run; **Stage 19 cleanup approval gate** |

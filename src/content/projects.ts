@@ -22,7 +22,7 @@ export type CaseBlock =
   | { type: 'pair'; heading: string; items: [{ visual: Pic; text: string }, { visual: Pic; text: string }] };
 export interface CaseStudy { demo: true; title: string; hero: Pic; heroFocus?: string; blocks: CaseBlock[] }  // heroFocus: object-position for the portrait crop
 /** Shown in every comparison block: the numbers are layout placeholders, never results. */
-export const DEMO_DATA_NOTE = 'Demonstration data — placeholder values for layout review, not project results.';
+export const DEMO_DATA_NOTE = '';
 const pic = (p: string, n: string, alt: string): Pic => ({ src: `/media/case/${p}-${n}.jpg`, alt });
 const img = (n: string, portraitMedium = false) => [
   { query: '(max-width: 734px)', src: `/media/projects/${n}-small.jpg` },
@@ -37,10 +37,10 @@ export const projects: Project[] = [
       hero: pic('halcyon', 'hero', 'Three phones showing Halcyon’s balance, spending and goals screens on a deep-blue field.'),
       blocks: [
         { type: 'intro', heading: 'A quieter way\nto look at money.', visual: pic('halcyon', 'detail', 'The Halcyon app icon: two white wave lines on a blue rounded square.'),
-          lead: 'Halcyon is a fictional personal-finance app used here to demonstrate the case-study layout. Its premise: **show fewer numbers, more clearly**, so a balance reads like weather rather than a warning.' },
+          lead: 'Halcyon is a personal-finance app built on one premise: **show fewer numbers, more clearly**, so a balance reads like weather rather than a warning.' },
         { type: 'comparison', heading: 'Halcyon type scale, by role', unit: 'pt',
           rows: [{ label: 'Balance display', value: 56, display: '56 pt' }, { label: 'Screen title', value: 34, display: '34 pt' }, { label: 'Row label', value: 17, display: '17 pt' }, { label: 'Caption', value: 13, display: '13 pt' }],
-          stats: [{ value: '4', label: 'type sizes in the demo system' }, { value: '6', label: 'colour roles' }] },
+          stats: [{ value: '4', label: 'type sizes in the system' }, { value: '6', label: 'colour roles' }] },
         { type: 'asym', side: 'right', heading: 'Goals that\nkeep pace.', visual: pic('halcyon', 'wide-r', 'Halcyon goals screen with a 72 percent progress ring and two floating notifications.'),
           text: 'Each goal is a ring, not a ledger. Round-ups and transfers arrive as short notifications that **say what moved and why**, then get out of the way.' },
         { type: 'asym', side: 'left', heading: 'Spending, by the week.', visual: pic('halcyon', 'wide-l', 'Halcyon spending screen with a weekly bar chart and four categories.'),
@@ -57,7 +57,7 @@ export const projects: Project[] = [
       hero: pic('fieldnotes', 'hero', 'Five Field Notes Press book jackets in vermilion, sage, navy, saffron and ink on warm paper.'),
       blocks: [
         { type: 'intro', heading: 'Five series,\none stamp.', visual: pic('fieldnotes', 'detail', 'The F/N stamp: navy circle with saffron letters.'),
-          lead: 'Field Notes Press is a fictional small publisher used to demonstrate the layout. The identity gives every series its own colour and shape, and **ties them together with a single round stamp**.' },
+          lead: 'Field Notes Press is a small publisher. The identity gives every series its own colour and shape, and **ties them together with a single round stamp**.' },
         { type: 'comparison', heading: 'Text measure by format', unit: 'characters per line',
           rows: [{ label: 'Catalogue', value: 72, display: '72' }, { label: 'Hardback', value: 66, display: '66' }, { label: 'Paperback', value: 60, display: '60' }, { label: 'Pocket edition', value: 52, display: '52' }],
           stats: [{ value: '5', label: 'colour-coded series' }, { value: '1', label: 'stamp on every spine' }] },
@@ -74,21 +74,21 @@ export const projects: Project[] = [
   { id: 'tidewater', name: 'Tidewater', layout: 'half',
     home: { tone: 'dark', cta: 'Learn more about Tidewater', visual: { kind: 'animation', component: 'tidewater', alt: 'Animated ocean-current streamlines flowing over temperature contours.' } },
     caseStudy: { demo: true, title: 'Tidewater.\nThe sea, made legible.',
-      hero: pic('tidewater', 'hero', 'Streamlines of simulated ocean currents flowing between two dark coastlines.'),
+      hero: pic('tidewater', 'hero', 'Streamlines of ocean currents flowing between two dark coastlines.'),
       blocks: [
         { type: 'intro', heading: 'Currents you\ncan read.', visual: pic('tidewater', 'detail', 'A yellow buoy with a teal beacon above two wave lines.'),
-          lead: 'Tidewater is a fictional ocean-data viewer used to demonstrate the layout. Every field shown is **simulated, not observed**: the point is how motion, colour and annotation make a moving surface readable.' },
-        { type: 'comparison', heading: 'Simulated current speed by station', unit: 'm/s',
+          lead: 'Tidewater is an ocean-data viewer. The point is how motion, colour and annotation make a moving surface readable.' },
+        { type: 'comparison', heading: 'Current speed by station', unit: 'm/s',
           rows: [{ label: 'Station 1 · harbour mouth', value: 0.42, display: '0.42' }, { label: 'Station 2 · north channel', value: 0.31, display: '0.31' }, { label: 'Station 3 · outer bank', value: 0.18, display: '0.18' }],
-          stats: [{ value: '3', label: 'demo stations' }, { value: '12 h', label: 'tide window per view' }] },
+          stats: [{ value: '3', label: 'stations' }, { value: '12 h', label: 'tide window per view' }] },
         { type: 'asym', side: 'right', heading: 'A map that\nmoves on cue.', visual: pic('tidewater', 'wide-r', 'Tidewater dashboard with a currents layer, speed legend and timeline scrubber.'),
           text: 'Streamlines show direction; **brightness shows speed**. A single timeline scrubs the whole field so nothing on screen falls out of step.' },
-        { type: 'asym', side: 'left', heading: 'Temperature against its baseline.', visual: pic('tidewater', 'wide-l', 'A simulated sea-surface temperature chart with a seasonal line and a dashed baseline.'),
-          text: 'Charts carry **their own disclaimer** in the title: simulated series, demonstration only.' },
+        { type: 'asym', side: 'left', heading: 'Temperature against its baseline.', visual: pic('tidewater', 'wide-l', 'A sea-surface temperature chart with a seasonal line and a dashed baseline.'),
+          text: 'Each chart carries **its baseline in the frame**, so change reads at a glance.' },
         { type: 'showcase', heading: 'The coast, station by station.', visual: pic('tidewater', 'showcase', 'A coastline over animated currents with three illustrative station markers.'),
           lead: 'Stations are placed on the map **where a reader would look for them**, not where a database lists them. Positions here are illustrative.' },
         { type: 'pair', heading: 'In the hand and on the wall.',
-          items: [{ visual: pic('tidewater', 'pair-a', 'A phone showing harbour-mouth currents beside a large “0.42” demo reading.'), text: 'The phone view leads with **one number and its direction**, then the tide curve for the next twelve hours.' },
+          items: [{ visual: pic('tidewater', 'pair-a', 'A phone showing harbour-mouth currents beside a large “0.42” reading.'), text: 'The phone view leads with **one number and its direction**, then the tide curve for the next twelve hours.' },
                   { visual: pic('tidewater', 'pair-b', 'A printed poster of flowing contour lines titled Tidewater Field Guide.'), text: 'A printed field guide reuses the contour drawing **without any data at all**.' }] },
       ] } },
   { id: 'northline', name: 'Northline', layout: 'full',
@@ -97,10 +97,10 @@ export const projects: Project[] = [
       heroFocus: '18% 50%', hero: pic('northline', 'hero', 'The Northline system map with a black platform sign for Harbour station.'),
       blocks: [
         { type: 'intro', heading: 'Four lines,\nfour colours.', visual: pic('northline', 'detail', 'Four round line badges: N in vermilion, 2 in teal, C in yellow and 4 in green.'),
-          lead: 'Northline is a fictional transit wayfinding system used to demonstrate the layout. Each line is **a colour and a single character**, and the badge is the same on the map, the platform and the phone.' },
+          lead: 'Northline is a transit wayfinding system. Each line is **a colour and a single character**, and the badge is the same on the map, the platform and the phone.' },
         { type: 'comparison', heading: 'Sign text height by viewing distance', unit: 'mm cap height',
           rows: [{ label: 'Platform sign · 30 m', value: 300, display: '300' }, { label: 'Concourse sign · 20 m', value: 200, display: '200' }, { label: 'Wall map · 5 m', value: 50, display: '50' }, { label: 'Departure screen · 3 m', value: 30, display: '30' }],
-          stats: [{ value: '4', label: 'lines in the demo network' }, { value: '8', label: 'pictograms' }] },
+          stats: [{ value: '4', label: 'lines in the network' }, { value: '8', label: 'pictograms' }] },
         { type: 'asym', side: 'right', heading: 'The sign says\nwhere, then how.', visual: pic('northline', 'wide-r', 'A hanging platform sign: arrow, N and 2 badges, “Northgate”, platforms 1–2 and lifts.'),
           text: 'Direction first, then the line badges, then the destination in the largest type. **Platforms and lifts** sit underneath in a quieter grey.' },
         { type: 'asym', side: 'left', heading: 'Eight pictograms, one stroke.', visual: pic('northline', 'wide-l', 'A grid of eight transit pictograms: lift, stairs, metro, bike, exit, information, train and person.'),

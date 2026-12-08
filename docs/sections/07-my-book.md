@@ -78,3 +78,8 @@ side-by-side composition vs `_captures/book/*-01-top.jpg`; payload report; reduc
 - Frames vs video encoding choice (decide by measured weight/quality).
 
 **Motion (D-034):** the eyebrow and headline use the shared header entrance (`reveal()`). The book's scroll-driven sequence is unchanged.
+
+
+## Stage 19 amendment (D-035, user-directed)
+The "proposal link to come" note is removed. Without a proposal URL, the CTA renders as a disabled button
+(`aria-disabled`).

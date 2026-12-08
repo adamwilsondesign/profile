@@ -4,6 +4,7 @@ import { openCaseStudy } from '../../lib/case-study-bus';
 import { createInlineVideo, ICON } from '../../lib/inline-video';
 import { isSuspended, onSuspendChange } from '../../lib/page-suspend';
 import { createTidewater } from './tidewater';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 05 Projects gallery — four tiles: full / half + half / full (user adaptation; reference: iPad Pro theme tiles).
@@ -27,14 +28,19 @@ function visual(p: Project) {
 export function mountProjects(root: HTMLElement) {
   const el = document.createElement('section');
   el.id = 'projects'; el.className = 'projects'; el.setAttribute('aria-label', 'Projects');
-  el.innerHTML = `<h2 class="visually-hidden">Projects</h2>
+  const em = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  const lead = (p: Project) => { const b = p.caseStudy.blocks.find(x => x.type === 'intro'); return b && 'lead' in b ? em(b.lead) : ''; };
+  el.innerHTML = `<div class="projects__header"><h2 class="projects__title">Projects.</h2></div>
     <div class="projects__grid">${projects.map(p => `
       <article class="ptile ptile--${p.layout} ptile--${p.home.tone}" id="project-${p.id}" aria-label="${p.name}">
-        <div class="ptile__visual">${visual(p)}</div>
+        <div class="ptile__media"><div class="ptile__visual">${visual(p)}</div></div>
+        <div class="ptile__copy"><h3 class="ptile__headline">${p.caseStudy.title.split('\n').join('<br>')}</h3><p class="ptile__lead">${lead(p)}</p></div>
         <div class="ptile__rail"><button class="pcta" type="button" aria-haspopup="dialog" data-project="${p.id}" data-collapsed="true">
           <span class="pcta__bg" aria-hidden="true"></span><span class="pcta__label">${p.home.cta}</span>${PLUS}</button></div>
       </article>`).join('')}</div>`;
   root.append(el);
+  reveal([el.querySelector<HTMLElement>('.projects__title')]);
+  el.querySelectorAll<HTMLElement>('.ptile__copy').forEach(c => reveal([c.querySelector('h3'), c.querySelector('p')], { stagger: 80 }));
 
   el.querySelectorAll<HTMLElement>('.ptile').forEach((tile, i) => {
     const p = projects[i];
@@ -51,10 +57,10 @@ export function mountProjects(root: HTMLElement) {
     // expand while the tile meaningfully occupies the viewport (reference: 56 → 375 morph as the tile enters)
     // Outside that range the pass is hidden entirely (D-034, Apple choreography); keyboard focus always brings it in.
     let inView = false, focused = false;
-    const sync = () => { cta.dataset.collapsed = String(!(inView || focused)); };
+    const sync = () => { const v = String(!(inView || focused)); if (cta.dataset.collapsed !== v) cta.dataset.collapsed = v; };
     new IntersectionObserver(([e]) => {
       const vis = e.intersectionRect.height / Math.min(innerHeight, e.boundingClientRect.height || 1);
-      inView = e.isIntersecting && vis > .35; sync();
+      inView = e.isIntersecting && (inView ? vis > .15 : vis > .35); sync();   // hysteresis: no flip-flop near the edge
     }, { threshold: Array.from({ length: 21 }, (_, k) => k / 20) }).observe(tile);
     cta.addEventListener('focus', () => { focused = true; sync(); }); cta.addEventListener('blur', () => { focused = false; sync(); });
 

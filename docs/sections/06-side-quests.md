@@ -71,3 +71,10 @@ Project list/media/copy (user); CTA visual treatment (no reference); dot-pill wi
 behaviour.
 
 **Motion (D-034):** the dot pill and play button enter and leave with gallery visibility on the floating-pass choreography (rise and scale spring; exit scale 0.45 s). Focus keeps them in. Dot width animates `.4s cubic-bezier(.33,0,.67,1)` and backgrounds `.25s linear`. The header uses the shared entrance. Static under reduced motion.
+
+
+## Stage 19 amendment (D-035, user-directed)
+- The play/pause/replay button is removed (user direction). Dots select a card and resume autoplay, including from
+  the ended state. A swipe pauses until a dot is chosen or the section is left. Reduced motion never autoplays.
+- Open accessibility risk: WCAG 2.2.2.
+- The "temporary demo" note is no longer rendered.

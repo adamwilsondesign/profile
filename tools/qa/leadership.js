@@ -117,7 +117,7 @@ async function content(b) {
     lazy: [...document.querySelectorAll('.lead__tile img')].map(i => i.loading), alts: [...document.querySelectorAll('.lead__tile img')].every(i => i.alt.length > 10),
     region: document.querySelector('.lead__gallery').getAttribute('role'), labels: [...document.querySelectorAll('.lead__paddle')].map(b => b.getAttribute('aria-label')),
     figures: document.querySelectorAll('.lead__card figure figcaption').length }));
-  check('four partner showcases, each marked as a temporary photograph', r.n === 4 && r.legal.length === 4 && r.legal.every(Boolean), r);
+  check('four partner showcases, no on-page temporary-photograph line (D-035)', r.n === 4 && r.legal.length === 0, r);
   check('accessibility: labelled region, figures with captions, alt text, named paddles', r.region === 'region' && r.figures === 4 && r.alts && r.labels.join() === 'Previous partner,Next partner', r);
   check('images beyond the first two cards are lazy', r.lazy.join() === 'auto,auto,lazy,lazy', r.lazy);
   await ctx.close();

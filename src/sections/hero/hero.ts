@@ -30,7 +30,7 @@ export function mountHero(root: HTMLElement) {
         <h1 class="hero__headline" id="hero-title">${content.headline.map(l => `<span>${l}</span>`).join(' ')}</h1>
       </div>
     </div>
-    ${content.body ? `<div class="hero__copy content"><p class="hero__body">${content.body}</p></div>` : ''}`;
+    ${content.body ? `<div class="hero__copy content"><p class="hero__body">${content.body.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')}</p></div>` : ''}`;
   root.append(el);
 
   const video = el.querySelector<HTMLVideoElement>('.hero__video')!;

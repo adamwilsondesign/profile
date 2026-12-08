@@ -64,3 +64,12 @@ trace; network log proving on-demand media loading.
 ## 12. Unresolved assumptions
 Panel corner radius and open/close easing (unmeasured); whether the panel's rise is translate or scale (to verify on
 a recording/real device); case-study content (user).
+
+
+## Stage 19 amendment (D-035, user-directed)
+- The full-screen `backdrop-filter` scrim is replaced by four fixed blur veils framing the panel. The top veil
+  tracks the rising panel; the gutter and bottom veils fade in during the final 20 %.
+- The trigger pill morphs in place into the 56 px close button: label fade, width collapse, + rotating to ×. The
+  close button uses the reference glass material.
+- Close mirrors open.
+- The eyebrow and demo-data note are removed.

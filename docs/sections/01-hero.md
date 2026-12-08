@@ -90,3 +90,8 @@ failure screenshots.
 - Real iPad behaviour, parallax easing curve (sampled only).
 
 **Motion (D-034, `references/ipad-pro/MOTION.md`):** on first load at the top of the page, the lockup appears when the film is ready (≤ 1.2 s, or on first scroll) and the headline fades in `opacity 1.8s ease-in .25s`. Opacity only; the pin engine owns position. Off under reduced motion.
+
+
+## Stage 19 amendment (D-035, user-directed)
+The body paragraph uses the Information intro style: an 840 px left-aligned block, 21/29 w600 `#6e6e73`, with
+white `**emphasis**`. The NASA attribution link is no longer rendered; the credit is in ASSET-MANIFEST HERO-VID-01.

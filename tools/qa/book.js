@@ -131,7 +131,7 @@ async function cta(b) {
   const { ctx, page } = await open(b, '1440x900'); await toSection(page); await sleep(300);
   const r = await page.evaluate(() => { const s = document.querySelector('#my-book'); const c = s.querySelector('.book__cta');
     return { tag: c.tagName, label: c.textContent.trim(), disabled: c.getAttribute('aria-disabled'), note: s.querySelector('#book-cta-note')?.textContent, links: [...s.querySelectorAll('a[href]')].map(a => a.getAttribute('href')), mail: /mailto:|@/.test(s.innerHTML) }; });
-  check('CTA "Request the book proposal" present; destination pending → inactive button + note', r.label === 'Request the book proposal' && r.tag === 'BUTTON' && r.disabled === 'true' && !!r.note, r);
+  check('CTA "Request the book proposal" present; destination pending → inactive button, no note (D-035)', r.label === 'Request the book proposal' && r.tag === 'BUTTON' && r.disabled === 'true' && !r.note, r);
   check('no invented destination: no links, no email address in the section', r.links.length === 0 && !r.mail, r);
   const before = await page.evaluate(() => [location.href, scrollY]); await page.evaluate(() => document.querySelector('.book__cta').click()); await sleep(200);
   const after = await page.evaluate(() => [location.href, scrollY]); check('inactive CTA does nothing when activated', before.join() === after.join(), [before, after]);

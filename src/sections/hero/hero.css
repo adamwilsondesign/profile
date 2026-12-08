@@ -18,13 +18,17 @@
 .hero__headline { margin: 13px auto 0; font-size: 80px; line-height: 84px; font-weight: 700; letter-spacing: -0.015em; }
 .hero__headline span { display: block; }
 .hero__copy { padding-top: 80px; }
-.hero__body { max-width: 820px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: var(--text-secondary-dark); }
+.hero__copy.content { width: auto; }
+/* D-035: same block, type and alignment as the Information paragraph ("I like things that are made well."). */
+.hero__body { width: min(840px, var(--content-width)); margin: 0 auto; text-align: left;
+  font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: var(--text-secondary); }
+.hero__body strong { color: var(--text-primary); font-weight: 600; }
 
 @media (min-width: 735px) and (max-width: 1068px) {
   .hero__logo { font-size: 19px; line-height: 23px; height: 23px; }
   .hero__logo img { width: 28px; height: 23px; }
   .hero__headline { font-size: 64px; line-height: 68px; letter-spacing: -0.009em; }
-  .hero__body { max-width: 692px; }
+  .hero__body { width: 597px; }
 }
 
 /* Stacked (≤734, touch tablets): reference does not pin (D-014 default). */
@@ -41,11 +45,11 @@
   .hero__attribution { left: 0; right: 0; bottom: 15px; margin-inline: auto; max-width: 160px; text-align: center; line-height: 16px; }
   .hero__attribution a { font-size: 12px; line-height: 16px; letter-spacing: 0; }
   .hero__copy { padding-top: 46px; }
-  .hero__body { font-size: 17px; line-height: 21px; }
 }
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
   .hero__headline { font-size: 64px; line-height: 68px; }
 }
+@media (min-width: 735px) and (max-width: 900px) { .hero__body { width: 448px; } }
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
   .hero__sticky { aspect-ratio: 768 / 495; } /* measured 768×495 at 768×1024 touch */
 }

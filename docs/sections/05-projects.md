@@ -71,3 +71,13 @@ Half-tile design (no reference) needs user approval; project list, media and cop
 should play once (reference) or loop.
 
 **Motion (D-034, supersedes the collapsed-circle resting state above):** the pass follows Apple's measured floating-pass choreography. On entry: rise 86 → 0 px with circle scale 0.01 → 1 (0.8 s spring), icon pop at 0.66 s, circle → pill at 0.87 s (0.58 s, overshoot), label at 1.17 s. On exit: label, then width (0.15 s), then scale to 0.01 (0.45 s). Out of view the pass is hidden and takes no pointer events. Keyboard focus always brings it in. Reduced motion: a static circle that expands without animation. Verified against Apple's trace in `tools/qa/motion-polish.js`.
+
+
+## Stage 19 amendment (D-035, user-directed)
+- A visible header "Projects." (History header style).
+- Each tile is media followed by copy: a centred H3 (80/84, 48/52 on half tiles, 40/44 small) from the case-study
+  title, and a lead (21/29 `#86868b`, white emphasis) from the intro block. The reference is the ipad-pro
+  section-themes structure.
+- The pass rail spans the whole tile.
+- The pass material is blurred glass on every tile, `rgba(66,66,69,.7)` + `blur(7px)` (light variant removed).
+- The in-view trigger has hysteresis: enter above 35 %, leave below 15 %.

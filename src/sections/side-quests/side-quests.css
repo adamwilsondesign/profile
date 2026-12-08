@@ -24,19 +24,17 @@
 /* Floating controls: dot pill (24 px padding, 8 px dots, 16 px gaps, active 48 / 32) + 56 px play button, 16 px apart (m). */
 .sq__controls { position: sticky; bottom: var(--ctl-bottom); z-index: 2; display: flex; justify-content: center; gap: 16px;
   height: 56px; margin-top: 42px; pointer-events: none; }  /* (m) natural top = gallery bottom + 42 (vt 992 @1920, 730→728 @390); pinned 32 px above the viewport bottom while the card is in view, released at rel +180 @1440 (dossier §4) */
-.sq__dots, .sq__play { pointer-events: auto; height: 56px; border-radius: 28px; background: rgba(232, 232, 237, .7);
+.sq__dots { pointer-events: auto; height: 56px; border-radius: 28px; background: rgba(232, 232, 237, .7);
   -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8); }
 .sq__dots { display: flex; align-items: center; gap: 16px; padding: 0 24px; }
 /* Floating pass choreography (D-034, apple.com/ipad-pro highlights pass): the controls rise 86 px while both surfaces pop
    from 0.01 with the measured spring; the dots fade in once the pill has landed. Exit: dots out, surfaces shrink away. */
 .sq__controls { translate: 0 0; transition: translate .8s var(--ease-pass-rise); }
-.sq__dots, .sq__play { scale: 1; transition: scale .8s var(--ease-pass-rise), background-color var(--dur-pass-bg) linear; }
-.sq__play svg { opacity: 1; transition: opacity .3s linear .66s; }
+.sq__dots { scale: 1; transition: scale .8s var(--ease-pass-rise), background-color var(--dur-pass-bg) linear; }
 .sq[data-pass='out'] .sq__controls { pointer-events: none; translate: 0 86px; transition: translate 0s .6s; }
-.sq[data-pass='out'] .sq__dots, .sq[data-pass='out'] .sq__play { scale: .01; transition: scale .45s var(--ease-pass-out) .1s, background-color var(--dur-pass-bg) linear; }
+.sq[data-pass='out'] .sq__dots { scale: .01; transition: scale .45s var(--ease-pass-out) .1s, background-color var(--dur-pass-bg) linear; }
 .sq[data-pass='out'] .sq__dot { opacity: 0; transition: width .4s var(--ease-dotnav), background-color .25s linear, opacity .1s linear; }
-.sq[data-pass='out'] .sq__play svg { opacity: 0; transition: opacity .1s linear; }
-@media (prefers-reduced-motion: reduce) { .sq__controls, .sq__dots, .sq__play, .sq__dot, .sq__play svg { transition: none !important; translate: none !important; scale: 1 !important; opacity: 1 !important; } }
+@media (prefers-reduced-motion: reduce) { .sq__controls, .sq__dots, .sq__dot { transition: none !important; translate: none !important; scale: 1 !important; opacity: 1 !important; } }
 .sq__dot { position: relative; width: 8px; height: 8px; border-radius: 4px; background: rgba(0, 0, 0, .42); overflow: hidden;
   transition: width .4s var(--ease-dotnav), background-color .25s linear, opacity .3s linear .66s; }   /* D-034: Apple dot nav */
 .sq__dot::before { content: ''; position: absolute; inset: -12px -8px; }                                              /* larger hit area */
@@ -44,11 +42,7 @@
 .sq__dot[aria-selected='true'] { width: var(--dot-active); background: rgba(0, 0, 0, .24); }
 .sq__dot i { position: absolute; inset: 0; border-radius: inherit; background: #1d1d1f; transform-origin: left; transform: scaleX(var(--p, 0)); }
 .sq__dot[aria-selected='false'] i { transform: scaleX(0); }
-.sq__play { width: 56px; display: grid; place-items: center; color: #1d1d1f; }
-.sq__play:hover, .sq__dots:hover { background: rgba(222, 222, 228, .8); }
-.sq__play svg { width: 22px; height: 22px; }
-.sq__play [data-g] { display: none; }
-.sq[data-state='playing'] .sq__play [data-g='pause'], .sq[data-state='paused'] .sq__play [data-g='play'], .sq[data-state='ended'] .sq__play [data-g='replay'] { display: inline; }
+.sq__dots:hover { background: rgba(222, 222, 228, .8); }
 
 @media (max-width: 1068px) {
   .sq { --card-h: 628px; --cap-top: 44px; padding: 120px 0 100px; }

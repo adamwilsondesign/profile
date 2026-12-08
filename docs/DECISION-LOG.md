@@ -303,3 +303,32 @@ verification `tools/qa/motion-polish.js` → `docs/qa/motion-polish/after.json` 
   (scroll-linked fan-in, colour pop, gradient sweep).
 - **QA harness:** `tools/qa/motion.js` modal test now waits for the pass entrance before clicking, and counts only
   the dialog's own animations. Its old page-wide count included the pass and reported a 1.12 s close.
+
+## D-035 · Stage 19 cleanup pass (user-directed, awaiting approval)
+Source: the user's Stage 19 cleanup list (2026-12-08). Authority: explicit user instruction (MASTER-SPEC §4, item 1).
+- **History stage** now matches apple.com/apple-watch-ultra-4 "Take a closer look": the stage is capped at 1440 px and
+  centred; chapter media sit right of the list (`left: 26%`) and fade to black on the left and at the top/bottom
+  (CSS mask). The list inset follows the capped stage.
+- **Projects titles:** a visible "Projects." section header (same style as History) and, per tile, the reference
+  structure from apple.com/ipad-pro section-themes. Media first, then a centred headline at 80/84 w600 `#f5f5f7`
+  (48/52 on half tiles) and a lead at 21/29 w600 `#86868b` with white emphasis (735 px max). Copy comes from the
+  case-study title and intro lead. Both use the D-034 reveal. The pass rail spans media + copy, so the pill stays
+  sticky through the copy, as on the reference.
+- **Pass material:** a blurred dark glass on every tile (`rgba(66,66,69,.7)` + `blur(7px)`, measured from the
+  reference `#aap-chip`). It replaces the solid fills, and the light-tile variant is gone.
+- **Pass entrance:** hysteresis on the in-view trigger (enter at 35 % visible, leave below 15 %). The attribute is
+  written only when it changes; before, it was rewritten on every IntersectionObserver tick.
+- **Case-study modal open and close:** the full-viewport `backdrop-filter` scrim, the measured cause of the dropped
+  frames, is replaced by four frame "veils" (top, sides, bottom). The page between them is not blurred during motion.
+  The top veil tracks the rising panel; the gutter veils fade in only in the last 20 % of the open. The pill morphs
+  in place into the close button: the label fades, the width collapses to 56 px and the + rotates into ×. Close is
+  the exact mirror (WAAPI timeline). Headless frame test, frames > 25 ms: open 25 → 4, close 11 → 4. These are relative
+  numbers from software GL.
+- **Copy:** every visible "temporary photograph", "proposal link to come", "temporary demo", "placeholder" and
+  "simulated" note was removed from the DOM, and so was the NASA attribution link in the hero. Credits and temporary
+  status stay recorded in `ASSET-MANIFEST.md`; this is the only record now, so the assets must be replaced before any
+  public use. **Not done:** text baked into rendered images (see IMPLEMENTATION-STATUS, Stage 19 open items).
+- **Hero paragraph** matches the Information intro: 840 px left-aligned block, 21/29 w600, grey with white emphasis.
+- **Side Quests:** the pause/play button was removed. Dots choose a card and resume autoplay, swiping pauses until a
+  dot is chosen, and reduced motion never autoplays. This conflicts with WCAG 2.2.2 (Pause, Stop, Hide) for
+  auto-advancing content over 5 s; it is recorded as an open accessibility risk for the user to confirm.

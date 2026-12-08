@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-08T19:14:59.649Z",
+ "generated": "2026-12-08T21:03:33.038Z",
  "geometry": {
   "1920x1080": {
    "panel": {
     "x": 260,
     "y": 62,
     "w": 1400,
-    "h": 5703
+    "h": 5674
    },
    "radius": "28px",
-   "scrim": "blur(20px)",
+   "scrim": "none",
    "close": {
     "x": 932,
     "y": 994,
     "w": 56,
     "h": 56,
-    "bg": "rgba(73, 73, 76, 0.725)"
+    "bg": "rgba(82, 82, 86, 0.74)"
    },
    "title": {
     "x": 471,
@@ -49,50 +49,50 @@
    },
    "asymMedia": {
     "x": 996,
-    "y": 2568,
+    "y": 2539,
     "w": 665,
     "h": 490
    },
    "mirrorMedia": {
     "x": 260,
-    "y": 3218,
+    "y": 3189,
     "w": 701,
     "h": 516
    },
    "mirrorText": {
     "x": 1042,
-    "y": 3364,
+    "y": 3335,
     "w": 327,
     "h": 224
    },
    "showcase": {
     "x": 495,
-    "y": 4006,
+    "y": 3977,
     "w": 930,
     "h": 581
    },
    "pair": [
     {
      "x": 260,
-     "y": 4957,
+     "y": 4928,
      "w": 664,
      "h": 488
     },
     {
      "x": 990,
-     "y": 4957,
+     "y": 4928,
      "w": 670,
      "h": 493
     }
    ],
-   "scrollHeight": 5775,
+   "scrollHeight": 5746,
    "innerWidth": 1920,
    "innerHeight": 1080,
    "trigger": {
     "x": 960,
-    "y": 901.90625,
+    "y": 1022,
     "w": 287,
-    "top": 873.90625
+    "top": 994
    }
   },
   "1440x900": {
@@ -100,16 +100,16 @@
     "x": 20,
     "y": 62,
     "w": 1400,
-    "h": 5703
+    "h": 5674
    },
    "radius": "28px",
-   "scrim": "blur(20px)",
+   "scrim": "none",
    "close": {
     "x": 692,
     "y": 814,
     "w": 56,
     "h": 56,
-    "bg": "rgba(73, 73, 76, 0.725)"
+    "bg": "rgba(82, 82, 86, 0.74)"
    },
    "title": {
     "x": 231,
@@ -143,50 +143,50 @@
    },
    "asymMedia": {
     "x": 756,
-    "y": 2568,
+    "y": 2539,
     "w": 665,
     "h": 490
    },
    "mirrorMedia": {
     "x": 20,
-    "y": 3218,
+    "y": 3189,
     "w": 701,
     "h": 516
    },
    "mirrorText": {
     "x": 802,
-    "y": 3364,
+    "y": 3335,
     "w": 327,
     "h": 224
    },
    "showcase": {
     "x": 255,
-    "y": 4006,
+    "y": 3977,
     "w": 930,
     "h": 581
    },
    "pair": [
     {
      "x": 20,
-     "y": 4957,
+     "y": 4928,
      "w": 664,
      "h": 488
     },
     {
      "x": 750,
-     "y": 4957,
+     "y": 4928,
      "w": 670,
      "h": 493
     }
    ],
-   "scrollHeight": 5775,
+   "scrollHeight": 5746,
    "innerWidth": 1440,
    "innerHeight": 900,
    "trigger": {
     "x": 720,
-    "y": 721.59375,
+    "y": 842,
     "w": 287,
-    "top": 693.59375
+    "top": 814
    }
   },
   "1024x768": {
@@ -194,16 +194,16 @@
     "x": 10,
     "y": 62,
     "w": 1004,
-    "h": 4845
+    "h": 4816
    },
    "radius": "28px",
-   "scrim": "blur(20px)",
+   "scrim": "none",
    "close": {
     "x": 484,
     "y": 682,
     "w": 56,
     "h": 56,
-    "bg": "rgba(73, 73, 76, 0.725)"
+    "bg": "rgba(82, 82, 86, 0.74)"
    },
    "title": {
     "x": 161,
@@ -237,50 +237,50 @@
    },
    "asymMedia": {
     "x": 514,
-    "y": 2218,
+    "y": 2189,
     "w": 500,
     "h": 368
    },
    "mirrorMedia": {
     "x": 10,
-    "y": 2706,
+    "y": 2677,
     "w": 510,
     "h": 376
    },
    "mirrorText": {
     "x": 570,
-    "y": 2782,
+    "y": 2753,
     "w": 288,
     "h": 224
    },
    "showcase": {
     "x": 47,
-    "y": 3306,
+    "y": 3277,
     "w": 930,
     "h": 581
    },
    "pair": [
     {
      "x": 10,
-     "y": 4238,
+     "y": 4209,
      "w": 476,
      "h": 350
     },
     {
      "x": 534,
-     "y": 4238,
+     "y": 4209,
      "w": 481,
      "h": 353
     }
    ],
-   "scrollHeight": 4917,
+   "scrollHeight": 4888,
    "innerWidth": 1024,
    "innerHeight": 768,
    "trigger": {
     "x": 512,
-    "y": 589.859375,
+    "y": 710,
     "w": 287,
-    "top": 561.859375
+    "top": 682
    }
   },
   "768x1024": {
@@ -288,16 +288,16 @@
     "x": 10,
     "y": 58,
     "w": 748,
-    "h": 4307
+    "h": 4278
    },
    "radius": "28px",
-   "scrim": "blur(20px)",
+   "scrim": "none",
    "close": {
     "x": 356,
     "y": 938,
     "w": 56,
     "h": 56,
-    "bg": "rgba(73, 73, 76, 0.725)"
+    "bg": "rgba(66, 66, 69, 0.7)"
    },
    "title": {
     "x": 33,
@@ -331,50 +331,50 @@
    },
    "asymMedia": {
     "x": 386,
-    "y": 2090,
+    "y": 2061,
     "w": 372,
     "h": 274
    },
    "mirrorMedia": {
     "x": 10,
-    "y": 2488,
+    "y": 2459,
     "w": 382,
     "h": 281
    },
    "mirrorText": {
     "x": 442,
-    "y": 2517,
+    "y": 2488,
     "w": 288,
     "h": 224
    },
    "showcase": {
     "x": 30,
-    "y": 2993,
+    "y": 2964,
     "w": 708,
     "h": 443
    },
    "pair": [
     {
      "x": 10,
-     "y": 3787,
+     "y": 3758,
      "w": 355,
      "h": 261
     },
     {
      "x": 400,
-     "y": 3787,
+     "y": 3758,
      "w": 358,
      "h": 263
     }
    ],
-   "scrollHeight": 4375,
+   "scrollHeight": 4346,
    "innerWidth": 768,
    "innerHeight": 1024,
    "trigger": {
     "x": 384,
-    "y": 845.921875,
+    "y": 966,
     "w": 287,
-    "top": 817.921875
+    "top": 938
    }
   },
   "390x844": {
@@ -382,20 +382,20 @@
     "x": 8,
     "y": 58,
     "w": 374,
-    "h": 4863
+    "h": 4773
    },
    "radius": "28px",
-   "scrim": "blur(20px)",
+   "scrim": "none",
    "close": {
     "x": 167,
     "y": 758,
     "w": 56,
     "h": 56,
-    "bg": "rgba(73, 73, 76, 0.725)"
+    "bg": "rgba(66, 66, 69, 0.7)"
    },
    "title": {
     "x": 59,
-    "y": 152,
+    "y": 132,
     "w": 272,
     "h": 108,
     "fs": "32px",
@@ -425,63 +425,63 @@
    },
    "asymMedia": {
     "x": 59,
-    "y": 2287,
+    "y": 2197,
     "w": 323,
     "h": 238
    },
    "mirrorMedia": {
     "x": 8,
-    "y": 2855,
+    "y": 2765,
     "w": 323,
     "h": 238
    },
    "mirrorText": {
     "x": 59,
-    "y": 2615,
+    "y": 2525,
     "w": 272,
     "h": 200
    },
    "showcase": {
     "x": 16,
-    "y": 3295,
+    "y": 3205,
     "w": 358,
     "h": 224
    },
    "pair": [
     {
      "x": 8,
-     "y": 3922,
+     "y": 3832,
      "w": 323,
      "h": 238
     },
     {
      "x": 59,
-     "y": 4352,
+     "y": 4262,
      "w": 323,
      "h": 238
     }
    ],
-   "scrollHeight": 4931,
+   "scrollHeight": 4841,
    "innerWidth": 390,
    "innerHeight": 844,
    "trigger": {
     "x": 195,
-    "y": 642.28125,
+    "y": 786,
     "w": 287,
-    "top": 614.28125
+    "top": 758
    }
   }
  },
  "acceptance": {
   "1440x900": {
    "halcyon": {
-    "openMs": 1083,
+    "openMs": 1018,
     "open": {
      "open": true,
      "state": "open",
      "project": "halcyon",
      "scrollTop": 0,
-     "scrollY": 4301,
+     "scrollY": 4545,
      "htmlOverflow": "hidden",
      "suspended": true,
      "focusInDialog": true,
@@ -498,7 +498,7 @@
     ],
     "afterScrollGesture": {
      "dialogScrollTop": 960,
-     "pageY": 4301
+     "pageY": 4545
     },
     "imagesLoaded": [
      true,
@@ -509,13 +509,13 @@
      true,
      true
     ],
-    "closeMs": 821,
+    "closeMs": 851,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
      "project": null,
      "scrollTop": 0,
-     "scrollY": 4301,
+     "scrollY": 4545,
      "htmlOverflow": "",
      "suspended": false,
      "focusInDialog": false,
@@ -523,277 +523,27 @@
      "title": "Halcyon.\nMoney, made calm."
     },
     "rapid": [
-     192,
-     159,
-     186,
-     134,
-     186
-    ],
-    "trigger": {
-     "x": 720,
-     "y": 721.59375,
-     "w": 287,
-     "top": 693.59375
-    }
-   },
-   "field-notes": {
-    "openMs": 1034,
-    "open": {
-     "open": true,
-     "state": "open",
-     "project": "field-notes",
-     "scrollTop": 0,
-     "scrollY": 5213,
-     "htmlOverflow": "hidden",
-     "suspended": true,
-     "focusInDialog": true,
-     "focus": "dialog",
-     "title": "Field Notes Press.\nA shelf with one voice."
-    },
-    "blocks": [
-     "csb--intro",
-     "csb--cmp",
-     "csb--asym csb--right",
-     "csb--asym csb--left",
-     "csb--show",
-     "csb--pair"
-    ],
-    "afterScrollGesture": {
-     "dialogScrollTop": 960,
-     "pageY": 5213
-    },
-    "imagesLoaded": [
-     true,
-     true,
-     true,
-     true,
-     true,
-     true,
-     true
-    ],
-    "closeMs": 828,
-    "closedFromEnd": {
-     "open": false,
-     "state": "closed",
-     "project": null,
-     "scrollTop": 0,
-     "scrollY": 5213,
-     "htmlOverflow": "",
-     "suspended": false,
-     "focusInDialog": false,
-     "focus": "pcta",
-     "title": "Field Notes Press.\nA shelf with one voice."
-    },
-    "rapid": [
-     160,
-     171,
-     186,
-     186,
-     187
-    ],
-    "trigger": {
-     "x": 357,
-     "y": 721.59375,
-     "w": 358,
-     "top": 693.59375
-    }
-   },
-   "tidewater": {
-    "openMs": 1075,
-    "open": {
-     "open": true,
-     "state": "open",
-     "project": "tidewater",
-     "scrollTop": 0,
-     "scrollY": 5213,
-     "htmlOverflow": "hidden",
-     "suspended": true,
-     "focusInDialog": true,
-     "focus": "dialog",
-     "title": "Tidewater.\nThe sea, made legible."
-    },
-    "blocks": [
-     "csb--intro",
-     "csb--cmp",
-     "csb--asym csb--right",
-     "csb--asym csb--left",
-     "csb--show",
-     "csb--pair"
-    ],
-    "afterScrollGesture": {
-     "dialogScrollTop": 960,
-     "pageY": 5213
-    },
-    "imagesLoaded": [
-     true,
-     true,
-     true,
-     true,
-     true,
-     true,
-     true
-    ],
-    "closeMs": 820,
-    "closedFromEnd": {
-     "open": false,
-     "state": "closed",
-     "project": null,
-     "scrollTop": 0,
-     "scrollY": 5213,
-     "htmlOverflow": "",
-     "suspended": false,
-     "focusInDialog": false,
-     "focus": "pcta",
-     "title": "Tidewater.\nThe sea, made legible."
-    },
-    "rapid": [
-     185,
-     185,
      190,
-     188,
-     135
-    ],
-    "trigger": {
-     "x": 1083,
-     "y": 721.59375,
-     "w": 302,
-     "top": 693.59375
-    }
-   },
-   "northline": {
-    "openMs": 1032,
-    "open": {
-     "open": true,
-     "state": "open",
-     "project": "northline",
-     "scrollTop": 0,
-     "scrollY": 6125,
-     "htmlOverflow": "hidden",
-     "suspended": true,
-     "focusInDialog": true,
-     "focus": "dialog",
-     "title": "Northline.\nFind your way, first time."
-    },
-    "blocks": [
-     "csb--intro",
-     "csb--cmp",
-     "csb--asym csb--right",
-     "csb--asym csb--left",
-     "csb--show",
-     "csb--pair"
-    ],
-    "afterScrollGesture": {
-     "dialogScrollTop": 960,
-     "pageY": 6125
-    },
-    "imagesLoaded": [
-     true,
-     true,
-     true,
-     true,
-     true,
-     true,
-     true
-    ],
-    "closeMs": 817,
-    "closedFromEnd": {
-     "open": false,
-     "state": "closed",
-     "project": null,
-     "scrollTop": 0,
-     "scrollY": 6125,
-     "htmlOverflow": "",
-     "suspended": false,
-     "focusInDialog": false,
-     "focus": "pcta",
-     "title": "Northline.\nFind your way, first time."
-    },
-    "rapid": [
-     162,
-     187,
-     162,
-     187,
-     184
+     186,
+     135,
+     137,
+     107
     ],
     "trigger": {
      "x": 720,
-     "y": 721.59375,
-     "w": 295,
-     "top": 693.59375
-    }
-   }
-  },
-  "390x844": {
-   "halcyon": {
-    "openMs": 1049,
-    "open": {
-     "open": true,
-     "state": "open",
-     "project": "halcyon",
-     "scrollTop": 0,
-     "scrollY": 2784,
-     "htmlOverflow": "hidden",
-     "suspended": true,
-     "focusInDialog": true,
-     "focus": "dialog",
-     "title": "Halcyon.\nMoney, made calm."
-    },
-    "blocks": [
-     "csb--intro",
-     "csb--cmp",
-     "csb--asym csb--right",
-     "csb--asym csb--left",
-     "csb--show",
-     "csb--pair"
-    ],
-    "afterScrollGesture": {
-     "dialogScrollTop": 502,
-     "pageY": 2784
-    },
-    "imagesLoaded": [
-     true,
-     true,
-     true,
-     true,
-     true,
-     true,
-     true
-    ],
-    "closeMs": 821,
-    "closedFromEnd": {
-     "open": false,
-     "state": "closed",
-     "project": null,
-     "scrollTop": 0,
-     "scrollY": 2784,
-     "htmlOverflow": "",
-     "suspended": false,
-     "focusInDialog": false,
-     "focus": "pcta",
-     "title": "Halcyon.\nMoney, made calm."
-    },
-    "rapid": [
-     133,
-     160,
-     160,
-     158,
-     160
-    ],
-    "trigger": {
-     "x": 195,
-     "y": 642.28125,
+     "y": 842,
      "w": 287,
-     "top": 614.28125
+     "top": 814
     }
    },
    "field-notes": {
-    "openMs": 1009,
+    "openMs": 1039,
     "open": {
      "open": true,
      "state": "open",
      "project": "field-notes",
      "scrollTop": 0,
-     "scrollY": 3612,
+     "scrollY": 5976,
      "htmlOverflow": "hidden",
      "suspended": true,
      "focusInDialog": true,
@@ -809,8 +559,8 @@
      "csb--pair"
     ],
     "afterScrollGesture": {
-     "dialogScrollTop": 501,
-     "pageY": 3612
+     "dialogScrollTop": 960,
+     "pageY": 5976
     },
     "imagesLoaded": [
      true,
@@ -827,7 +577,7 @@
      "state": "closed",
      "project": null,
      "scrollTop": 0,
-     "scrollY": 3612,
+     "scrollY": 5976,
      "htmlOverflow": "",
      "suspended": false,
      "focusInDialog": false,
@@ -835,27 +585,27 @@
      "title": "Field Notes Press.\nA shelf with one voice."
     },
     "rapid": [
-     133,
-     159,
+     163,
      160,
-     142,
-     159
+     163,
+     165,
+     162
     ],
     "trigger": {
-     "x": 195,
-     "y": 309.78125,
+     "x": 357,
+     "y": 842,
      "w": 358,
-     "top": 281.78125
+     "top": 814
     }
    },
    "tidewater": {
-    "openMs": 1013,
+    "openMs": 1028,
     "open": {
      "open": true,
      "state": "open",
      "project": "tidewater",
      "scrollTop": 0,
-     "scrollY": 4108,
+     "scrollY": 5976,
      "htmlOverflow": "hidden",
      "suspended": true,
      "focusInDialog": true,
@@ -871,8 +621,8 @@
      "csb--pair"
     ],
     "afterScrollGesture": {
-     "dialogScrollTop": 502,
-     "pageY": 4108
+     "dialogScrollTop": 960,
+     "pageY": 5976
     },
     "imagesLoaded": [
      true,
@@ -883,13 +633,13 @@
      true,
      true
     ],
-    "closeMs": 821,
+    "closeMs": 825,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
      "project": null,
      "scrollTop": 0,
-     "scrollY": 4108,
+     "scrollY": 5976,
      "htmlOverflow": "",
      "suspended": false,
      "focusInDialog": false,
@@ -898,26 +648,26 @@
     },
     "rapid": [
      138,
-     160,
-     144,
-     160,
-     142
+     158,
+     162,
+     167,
+     160
     ],
     "trigger": {
-     "x": 195,
-     "y": 309.28125,
+     "x": 1083,
+     "y": 842,
      "w": 302,
-     "top": 281.28125
+     "top": 814
     }
    },
    "northline": {
-    "openMs": 1012,
+    "openMs": 1023,
     "open": {
      "open": true,
      "state": "open",
      "project": "northline",
      "scrollTop": 0,
-     "scrollY": 4603,
+     "scrollY": 7337,
      "htmlOverflow": "hidden",
      "suspended": true,
      "focusInDialog": true,
@@ -933,8 +683,8 @@
      "csb--pair"
     ],
     "afterScrollGesture": {
-     "dialogScrollTop": 502,
-     "pageY": 4603
+     "dialogScrollTop": 960,
+     "pageY": 7337
     },
     "imagesLoaded": [
      true,
@@ -945,13 +695,13 @@
      true,
      true
     ],
-    "closeMs": 828,
+    "closeMs": 827,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
      "project": null,
      "scrollTop": 0,
-     "scrollY": 4603,
+     "scrollY": 7337,
      "htmlOverflow": "",
      "suspended": false,
      "focusInDialog": false,
@@ -959,17 +709,267 @@
      "title": "Northline.\nFind your way, first time."
     },
     "rapid": [
-     174,
-     162,
-     161,
-     141,
-     161
+     163,
+     165,
+     134,
+     159,
+     135
+    ],
+    "trigger": {
+     "x": 720,
+     "y": 842,
+     "w": 295,
+     "top": 814
+    }
+   }
+  },
+  "390x844": {
+   "halcyon": {
+    "openMs": 1023,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "halcyon",
+     "scrollTop": 0,
+     "scrollY": 2996,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 504,
+     "pageY": 2996
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 822,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 2996,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "rapid": [
+     158,
+     157,
+     159,
+     157,
+     158
     ],
     "trigger": {
      "x": 195,
-     "y": 642.28125,
+     "y": 786,
+     "w": 287,
+     "top": 758
+    }
+   },
+   "field-notes": {
+    "openMs": 1003,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "field-notes",
+     "scrollTop": 0,
+     "scrollY": 4192,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 501,
+     "pageY": 4192
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 818,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 4192,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "rapid": [
+     162,
+     158,
+     158,
+     158,
+     159
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 721.78125,
+     "w": 358,
+     "top": 693.78125
+    }
+   },
+   "tidewater": {
+    "openMs": 1008,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "tidewater",
+     "scrollTop": 0,
+     "scrollY": 5100,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 502,
+     "pageY": 5100
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 831,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 5100,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "rapid": [
+     157,
+     158,
+     158,
+     157,
+     131
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 721.28125,
+     "w": 302,
+     "top": 693.28125
+    }
+   },
+   "northline": {
+    "openMs": 1024,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "northline",
+     "scrollTop": 0,
+     "scrollY": 6007,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 494,
+     "pageY": 6007
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 819,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 6007,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "rapid": [
+     157,
+     159,
+     156,
+     157,
+     158
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 786,
      "w": 295,
-     "top": 614.28125
+     "top": 758
     }
    }
   }
@@ -980,207 +980,207 @@
     "t": 0,
     "panelY": 422,
     "op": 0,
-    "scrim": 0,
+    "scrim": 1,
     "closeW": 287
    },
    {
-    "t": 44,
-    "panelY": 373,
-    "op": 0.39,
-    "scrim": 0.06,
-    "closeW": 243
+    "t": 41,
+    "panelY": 397,
+    "op": 0.19,
+    "scrim": 1,
+    "closeW": 287
    },
    {
-    "t": 86,
-    "panelY": 303,
-    "op": 0.94,
-    "scrim": 0.14,
-    "closeW": 182
+    "t": 82,
+    "panelY": 349,
+    "op": 0.58,
+    "scrim": 1,
+    "closeW": 287
    },
    {
-    "t": 128,
-    "panelY": 261,
+    "t": 124,
+    "panelY": 282,
     "op": 1,
-    "scrim": 0.19,
-    "closeW": 149
+    "scrim": 1,
+    "closeW": 286
    },
    {
-    "t": 170,
-    "panelY": 207,
+    "t": 166,
+    "panelY": 242,
     "op": 1,
-    "scrim": 0.28,
-    "closeW": 114
+    "scrim": 1,
+    "closeW": 272
    },
    {
-    "t": 213,
-    "panelY": 179,
+    "t": 208,
+    "panelY": 192,
     "op": 1,
-    "scrim": 0.33,
-    "closeW": 99
+    "scrim": 1,
+    "closeW": 200
    },
    {
-    "t": 256,
-    "panelY": 146,
+    "t": 249,
+    "panelY": 167,
     "op": 1,
-    "scrim": 0.42,
-    "closeW": 83
+    "scrim": 1,
+    "closeW": 152
    },
    {
-    "t": 299,
+    "t": 292,
+    "panelY": 137,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 106
+   },
+   {
+    "t": 334,
     "panelY": 122,
     "op": 1,
-    "scrim": 0.5,
-    "closeW": 73
+    "scrim": 1,
+    "closeW": 87
    },
    {
-    "t": 341,
-    "panelY": 111,
+    "t": 375,
+    "panelY": 106,
     "op": 1,
-    "scrim": 0.56,
-    "closeW": 68
+    "scrim": 1,
+    "closeW": 70
    },
    {
-    "t": 384,
+    "t": 417,
     "panelY": 97,
     "op": 1,
-    "scrim": 0.64,
-    "closeW": 64
+    "scrim": 1,
+    "closeW": 63
    },
    {
-    "t": 427,
-    "panelY": 90,
+    "t": 458,
+    "panelY": 88,
     "op": 1,
-    "scrim": 0.69,
-    "closeW": 61
-   },
-   {
-    "t": 469,
-    "panelY": 83,
-    "op": 1,
-    "scrim": 0.78,
-    "closeW": 59
-   },
-   {
-    "t": 512,
-    "panelY": 78,
-    "op": 1,
-    "scrim": 0.83,
-    "closeW": 58
-   },
-   {
-    "t": 555,
-    "panelY": 74,
-    "op": 1,
-    "scrim": 0.92,
+    "scrim": 1,
     "closeW": 57
    },
    {
-    "t": 599,
+    "t": 501,
+    "panelY": 83,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 543,
+    "panelY": 77,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 584,
+    "panelY": 74,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 626,
     "panelY": 70,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 641,
+    "t": 667,
     "panelY": 68,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 683,
+    "t": 709,
     "panelY": 66,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 726,
+    "t": 750,
     "panelY": 65,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 768,
+    "t": 792,
     "panelY": 64,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 811,
+    "t": 833,
     "panelY": 63,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 852,
+    "t": 874,
     "panelY": 63,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 894,
+    "t": 916,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 937,
+    "t": 957,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 979,
+    "t": 998,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1021,
+    "t": 1040,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1064,
+    "t": 1082,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1107,
+    "t": 1123,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1149,
+    "t": 1165,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1191,
-    "panelY": 62,
-    "op": 1,
-    "scrim": 1,
-    "closeW": 56
-   },
-   {
-    "t": 1233,
+    "t": 1207,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
@@ -1192,142 +1192,142 @@
     "t": 0,
     "panelY": 62,
     "op": 1,
-    "scrim": 0.97,
+    "scrim": 1,
     "closeW": 56
    },
    {
     "t": 43,
-    "panelY": 63,
+    "panelY": 62,
     "op": 1,
-    "scrim": 0.9,
-    "closeW": 57
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 88,
+    "t": 90,
     "panelY": 64,
     "op": 1,
-    "scrim": 0.79,
-    "closeW": 59
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 133,
-    "panelY": 68,
+    "t": 132,
+    "panelY": 67,
     "op": 1,
-    "scrim": 0.69,
-    "closeW": 64
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 176,
-    "panelY": 71,
+    "t": 174,
+    "panelY": 69,
     "op": 1,
-    "scrim": 0.62,
-    "closeW": 69
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 220,
-    "panelY": 77,
+    "t": 217,
+    "panelY": 75,
     "op": 1,
-    "scrim": 0.51,
-    "closeW": 79
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 264,
-    "panelY": 86,
+    "t": 258,
+    "panelY": 80,
     "op": 1,
-    "scrim": 0.41,
-    "closeW": 93
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 308,
-    "panelY": 93,
+    "t": 300,
+    "panelY": 90,
     "op": 1,
-    "scrim": 0.34,
-    "closeW": 104
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 351,
-    "panelY": 107,
+    "t": 342,
+    "panelY": 97,
     "op": 1,
-    "scrim": 0.24,
-    "closeW": 127
+    "scrim": 1,
+    "closeW": 56
    },
    {
-    "t": 394,
-    "panelY": 117,
+    "t": 387,
+    "panelY": 112,
     "op": 1,
-    "scrim": 0.17,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 429,
+    "panelY": 123,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 471,
+    "panelY": 144,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 81
+   },
+   {
+    "t": 512,
+    "panelY": 160,
+    "op": 1,
+    "scrim": 1,
     "closeW": 146
    },
    {
-    "t": 438,
-    "panelY": 136,
+    "t": 554,
+    "panelY": 188,
     "op": 1,
-    "scrim": 0.06,
-    "closeW": 180
+    "scrim": 1,
+    "closeW": 223
    },
    {
-    "t": 481,
-    "panelY": 160,
-    "op": 1,
-    "scrim": 0,
-    "closeW": 224
-   },
-   {
-    "t": 524,
-    "panelY": 178,
-    "op": 1,
-    "scrim": 0,
-    "closeW": 257
-   },
-   {
-    "t": 567,
+    "t": 596,
     "panelY": 210,
     "op": 1,
-    "scrim": 0,
-    "closeW": 287
+    "scrim": 1,
+    "closeW": 250
    },
    {
-    "t": 610,
-    "panelY": 235,
+    "t": 639,
+    "panelY": 248,
     "op": 1,
-    "scrim": 0,
-    "closeW": 287
+    "scrim": 1,
+    "closeW": 274
    },
    {
-    "t": 653,
-    "panelY": 277,
+    "t": 681,
+    "panelY": 292,
     "op": 1,
-    "scrim": 0,
-    "closeW": 287
+    "scrim": 1,
+    "closeW": 284
    },
    {
-    "t": 696,
+    "t": 724,
     "panelY": 326,
     "op": 0.76,
-    "scrim": 0,
+    "scrim": 1,
     "closeW": 287
    },
    {
-    "t": 739,
-    "panelY": 362,
-    "op": 0.48,
-    "scrim": 0,
-    "closeW": 287
-   },
-   {
-    "t": 782,
-    "panelY": 422,
-    "op": 0,
-    "scrim": 0,
+    "t": 766,
+    "panelY": 381,
+    "op": 0.32,
+    "scrim": 1,
     "closeW": 287
    },
    {
     "closed": true,
-    "t": 825
+    "t": 815
    }
   ],
-  "openSettleMs": 894,
-  "closeMs": 825
+  "openSettleMs": 916,
+  "closeMs": 815
  },
  "lazy": {
   "1440x900": {
@@ -1341,34 +1341,34 @@
  },
  "reducedMotion": {
   "transformDuringOpen": "none",
-  "openMs": 186,
+  "openMs": 134,
   "barsStatic": true
  },
  "checks": [
   {
    "name": "1920x1080 geometry close→scroll restored",
    "pass": true,
-   "value": 4602
+   "value": 4846
   },
   {
    "name": "1440x900 geometry close→scroll restored",
    "pass": true,
-   "value": 4301
+   "value": 4545
   },
   {
    "name": "1024x768 geometry close→scroll restored",
    "pass": true,
-   "value": 3872
+   "value": 4116
   },
   {
    "name": "768x1024 geometry close→scroll restored",
    "pass": true,
-   "value": 3357
+   "value": 3654
   },
   {
    "name": "390x844 geometry close→scroll restored",
    "pass": true,
-   "value": 2784
+   "value": 2996
   },
   {
    "name": "1440x900 no case media at load",
@@ -1415,7 +1415,7 @@
    "value": null
   },
   {
-   "name": "1440x900 halcyon demo-data note shown",
+   "name": "1440x900 halcyon no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -1424,15 +1424,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 960,
-    "pageY": 4301
+    "pageY": 4545
    }
   },
   {
    "name": "1440x900 halcyon overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 4301,
-    "yBefore": 4301
+    "pageY": 4545,
+    "yBefore": 4545
    }
   },
   {
@@ -1472,8 +1472,8 @@
    "name": "1440x900 halcyon close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 4301,
-    "after": 4301
+    "before": 4545,
+    "after": 4545
    }
   },
   {
@@ -1489,7 +1489,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4301,
+    "scrollY": 4545,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1511,8 +1511,8 @@
    "name": "1440x900 halcyon Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 4301,
-    "after": 4301
+    "before": 4545,
+    "after": 4545
    }
   },
   {
@@ -1528,7 +1528,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4301,
+    "scrollY": 4545,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1541,13 +1541,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     192,
-     159,
+     190,
      186,
-     134,
-     186
+     135,
+     137,
+     107
     ],
-    "y": 4301
+    "y": 4545
    }
   },
   {
@@ -1590,7 +1590,7 @@
    "value": null
   },
   {
-   "name": "1440x900 field-notes demo-data note shown",
+   "name": "1440x900 field-notes no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -1599,15 +1599,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 960,
-    "pageY": 5213
+    "pageY": 5976
    }
   },
   {
    "name": "1440x900 field-notes overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 5213,
-    "yBefore": 5213
+    "pageY": 5976,
+    "yBefore": 5976
    }
   },
   {
@@ -1647,8 +1647,8 @@
    "name": "1440x900 field-notes close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 5213,
-    "after": 5213
+    "before": 5976,
+    "after": 5976
    }
   },
   {
@@ -1664,7 +1664,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 5213,
+    "scrollY": 5976,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1686,8 +1686,8 @@
    "name": "1440x900 field-notes Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 5213,
-    "after": 5213
+    "before": 5976,
+    "after": 5976
    }
   },
   {
@@ -1703,7 +1703,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 5213,
+    "scrollY": 5976,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1716,13 +1716,13 @@
    "pass": true,
    "value": {
     "rapid": [
+     163,
      160,
-     171,
-     186,
-     186,
-     187
+     163,
+     165,
+     162
     ],
-    "y": 5213
+    "y": 5976
    }
   },
   {
@@ -1765,7 +1765,7 @@
    "value": null
   },
   {
-   "name": "1440x900 tidewater demo-data note shown",
+   "name": "1440x900 tidewater no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -1774,15 +1774,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 960,
-    "pageY": 5213
+    "pageY": 5976
    }
   },
   {
    "name": "1440x900 tidewater overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 5213,
-    "yBefore": 5213
+    "pageY": 5976,
+    "yBefore": 5976
    }
   },
   {
@@ -1822,8 +1822,8 @@
    "name": "1440x900 tidewater close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 5213,
-    "after": 5213
+    "before": 5976,
+    "after": 5976
    }
   },
   {
@@ -1839,7 +1839,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 5213,
+    "scrollY": 5976,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1861,8 +1861,8 @@
    "name": "1440x900 tidewater Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 5213,
-    "after": 5213
+    "before": 5976,
+    "after": 5976
    }
   },
   {
@@ -1878,7 +1878,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 5213,
+    "scrollY": 5976,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -1891,13 +1891,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     185,
-     185,
-     190,
-     188,
-     135
+     138,
+     158,
+     162,
+     167,
+     160
     ],
-    "y": 5213
+    "y": 5976
    }
   },
   {
@@ -1940,7 +1940,7 @@
    "value": null
   },
   {
-   "name": "1440x900 northline demo-data note shown",
+   "name": "1440x900 northline no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -1949,15 +1949,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 960,
-    "pageY": 6125
+    "pageY": 7337
    }
   },
   {
    "name": "1440x900 northline overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 6125,
-    "yBefore": 6125
+    "pageY": 7337,
+    "yBefore": 7337
    }
   },
   {
@@ -1997,8 +1997,8 @@
    "name": "1440x900 northline close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 6125,
-    "after": 6125
+    "before": 7337,
+    "after": 7337
    }
   },
   {
@@ -2014,7 +2014,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 6125,
+    "scrollY": 7337,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2036,8 +2036,8 @@
    "name": "1440x900 northline Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 6125,
-    "after": 6125
+    "before": 7337,
+    "after": 7337
    }
   },
   {
@@ -2053,7 +2053,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 6125,
+    "scrollY": 7337,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2066,13 +2066,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     162,
-     187,
-     162,
-     187,
-     184
+     163,
+     165,
+     134,
+     159,
+     135
     ],
-    "y": 6125
+    "y": 7337
    }
   },
   {
@@ -2120,7 +2120,7 @@
    "value": null
   },
   {
-   "name": "390x844 halcyon demo-data note shown",
+   "name": "390x844 halcyon no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -2128,16 +2128,16 @@
    "name": "390x844 halcyon touch scrolls the dialog only",
    "pass": true,
    "value": {
-    "dialogScrollTop": 502,
-    "pageY": 2784
+    "dialogScrollTop": 504,
+    "pageY": 2996
    }
   },
   {
    "name": "390x844 halcyon overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 2784,
-    "yBefore": 2784
+    "pageY": 2996,
+    "yBefore": 2996
    }
   },
   {
@@ -2177,8 +2177,8 @@
    "name": "390x844 halcyon close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 2784,
-    "after": 2784
+    "before": 2996,
+    "after": 2996
    }
   },
   {
@@ -2194,7 +2194,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 2784,
+    "scrollY": 2996,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2216,8 +2216,8 @@
    "name": "390x844 halcyon Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 2784,
-    "after": 2784
+    "before": 2996,
+    "after": 2996
    }
   },
   {
@@ -2233,7 +2233,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 2784,
+    "scrollY": 2996,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2246,13 +2246,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     133,
-     160,
-     160,
      158,
-     160
+     157,
+     159,
+     157,
+     158
     ],
-    "y": 2784
+    "y": 2996
    }
   },
   {
@@ -2295,7 +2295,7 @@
    "value": null
   },
   {
-   "name": "390x844 field-notes demo-data note shown",
+   "name": "390x844 field-notes no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -2304,15 +2304,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 501,
-    "pageY": 3612
+    "pageY": 4192
    }
   },
   {
    "name": "390x844 field-notes overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 3612,
-    "yBefore": 3612
+    "pageY": 4192,
+    "yBefore": 4192
    }
   },
   {
@@ -2352,8 +2352,8 @@
    "name": "390x844 field-notes close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 3612,
-    "after": 3612
+    "before": 4192,
+    "after": 4192
    }
   },
   {
@@ -2369,7 +2369,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 3612,
+    "scrollY": 4192,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2391,8 +2391,8 @@
    "name": "390x844 field-notes Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 3612,
-    "after": 3612
+    "before": 4192,
+    "after": 4192
    }
   },
   {
@@ -2408,7 +2408,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 3612,
+    "scrollY": 4192,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2421,13 +2421,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     133,
-     159,
-     160,
-     142,
+     162,
+     158,
+     158,
+     158,
      159
     ],
-    "y": 3612
+    "y": 4192
    }
   },
   {
@@ -2470,7 +2470,7 @@
    "value": null
   },
   {
-   "name": "390x844 tidewater demo-data note shown",
+   "name": "390x844 tidewater no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -2479,15 +2479,15 @@
    "pass": true,
    "value": {
     "dialogScrollTop": 502,
-    "pageY": 4108
+    "pageY": 5100
    }
   },
   {
    "name": "390x844 tidewater overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 4108,
-    "yBefore": 4108
+    "pageY": 5100,
+    "yBefore": 5100
    }
   },
   {
@@ -2527,8 +2527,8 @@
    "name": "390x844 tidewater close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 4108,
-    "after": 4108
+    "before": 5100,
+    "after": 5100
    }
   },
   {
@@ -2544,7 +2544,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4108,
+    "scrollY": 5100,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2566,8 +2566,8 @@
    "name": "390x844 tidewater Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 4108,
-    "after": 4108
+    "before": 5100,
+    "after": 5100
    }
   },
   {
@@ -2583,7 +2583,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4108,
+    "scrollY": 5100,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2596,13 +2596,13 @@
    "pass": true,
    "value": {
     "rapid": [
-     138,
-     160,
-     144,
-     160,
-     142
+     157,
+     158,
+     158,
+     157,
+     131
     ],
-    "y": 4108
+    "y": 5100
    }
   },
   {
@@ -2645,7 +2645,7 @@
    "value": null
   },
   {
-   "name": "390x844 northline demo-data note shown",
+   "name": "390x844 northline no demo-data disclaimer (D-035)",
    "pass": true,
    "value": null
   },
@@ -2653,16 +2653,16 @@
    "name": "390x844 northline touch scrolls the dialog only",
    "pass": true,
    "value": {
-    "dialogScrollTop": 502,
-    "pageY": 4603
+    "dialogScrollTop": 494,
+    "pageY": 6007
    }
   },
   {
    "name": "390x844 northline overscroll at end does not move the page",
    "pass": true,
    "value": {
-    "pageY": 4603,
-    "yBefore": 4603
+    "pageY": 6007,
+    "yBefore": 6007
    }
   },
   {
@@ -2702,8 +2702,8 @@
    "name": "390x844 northline close button from end: scroll restored exactly",
    "pass": true,
    "value": {
-    "before": 4603,
-    "after": 4603
+    "before": 6007,
+    "after": 6007
    }
   },
   {
@@ -2719,7 +2719,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4603,
+    "scrollY": 6007,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2741,8 +2741,8 @@
    "name": "390x844 northline Escape from middle: scroll restored",
    "pass": true,
    "value": {
-    "before": 4603,
-    "after": 4603
+    "before": 6007,
+    "after": 6007
    }
   },
   {
@@ -2758,7 +2758,7 @@
     "state": "closed",
     "project": null,
     "scrollTop": 0,
-    "scrollY": 4603,
+    "scrollY": 6007,
     "htmlOverflow": "",
     "suspended": false,
     "focusInDialog": false,
@@ -2771,31 +2771,31 @@
    "pass": true,
    "value": {
     "rapid": [
-     174,
-     162,
-     161,
-     141,
-     161
+     157,
+     159,
+     156,
+     157,
+     158
     ],
-    "y": 4603
+    "y": 6007
    }
   },
   {
    "name": "open settles ≈1 s (reference 0.9–1.1 s)",
    "pass": true,
-   "value": 894
+   "value": 916
   },
   {
    "name": "close ≈0.8 s",
    "pass": true,
-   "value": 825
+   "value": 815
   },
   {
    "name": "reduced motion: fade only (no rise), fast",
    "pass": true,
    "value": {
     "transformDuringOpen": "none",
-    "openMs": 186,
+    "openMs": 134,
     "barsStatic": true
    }
   },

@@ -75,7 +75,7 @@ const at = (tr, t, k) => { let best = tr[0]; for (const r of tr) if (Math.abs(r[
   // ── Side Quests controls
   const g = await page.evaluate(() => document.querySelector('.sq__gallery').getBoundingClientRect().top + scrollY);
   await page.evaluate(y => scrollTo(0, y), g - 1200); await page.waitForTimeout(900);
-  const sqPass = page.evaluate(() => new Promise(res => { const c = document.querySelector('.sq__controls'), p = document.querySelector('.sq__play'); const out = [], t0 = performance.now();
+  const sqPass = page.evaluate(() => new Promise(res => { const c = document.querySelector('.sq__controls'), p = document.querySelector('.sq__dot[aria-selected="true"]'); const out = [], t0 = performance.now();
     const f = t => { const tr = getComputedStyle(c).translate; out.push([Math.round(t - t0), tr === 'none' ? 0 : +parseFloat(tr.split(' ')[1] || 0).toFixed(1), +(+getComputedStyle(p).scale || 1).toFixed(3)]); if (t - t0 < 1500) requestAnimationFrame(f); else res(out); }; requestAnimationFrame(f); }));
   await page.evaluate(y => scrollTo(0, y), g - 150); const sq = await sqPass;
   const sqSettled = (sq.find((r, i) => i > 3 && Math.abs(r[1]) < 0.05 && Math.abs(r[2] - 1) < 0.003 && sq.slice(i).every(x => Math.abs(x[1]) < 0.05)) || [])[0];

@@ -33,8 +33,7 @@ export function mountBook(root: HTMLElement) {
   const cta = content.cta;
   const ctaHtml = cta.href
     ? `<a class="book__cta" href="${esc(cta.href)}">${esc(cta.label)}</a>`
-    : `<button class="book__cta" type="button" aria-disabled="true" aria-describedby="book-cta-note">${esc(cta.label)}</button>
-       <p class="book__cta-note" id="book-cta-note">${esc(cta.pendingNote)}</p>`;
+    : `<button class="book__cta" type="button" aria-disabled="true">${esc(cta.label)}</button>`;
   el.innerHTML = `
     <p class="book__eyebrow">${esc(content.eyebrow)}</p>
     <h2 class="book__headline" id="book-title">${content.headline.split('\n').map(esc).join('<br>')}</h2>

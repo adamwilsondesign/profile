@@ -191,11 +191,10 @@ const scrollToEl = (page, sel, offset = 0) => page.evaluate(([s, o]) => { const 
     for (const i of [3, 1, 4, 2]) { await page.click(`.sq__dot:nth-child(${i + 1})`); await page.waitForTimeout(90); }
     await page.waitForTimeout(1200);
     const afterSpam = await page.evaluate(() => { const g = document.querySelector('.sq__gallery'); const c = [...document.querySelectorAll('.sq__card')]; return { index: __sq.index, state: __sq.state, x: g.scrollLeft, expect: c[__sq.index].offsetLeft - c[0].offsetLeft }; });
-    // pause, leave, return → must stay paused
-    await page.click('.sq__play'); const p1 = await page.evaluate(() => __sq.state);
-    await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(500); await scrollToEl(page, '.sq__gallery', -150); await page.waitForTimeout(600);
+    // leave, return → auto-pauses then resumes (pause control removed, D-035)
+    await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(500); const p1 = await page.evaluate(() => __sq.state);
+    await scrollToEl(page, '.sq__gallery', -150); await page.waitForTimeout(600);
     const p2 = await page.evaluate(() => __sq.state);
-    await page.click('.sq__play'); await page.waitForTimeout(200);
     // wheel horizontally in the middle of a dot jump → does the engine fight the user?
     await page.click('.sq__dot:nth-child(1)'); await page.waitForTimeout(900);
     const box = await page.locator('.sq__gallery').boundingBox();

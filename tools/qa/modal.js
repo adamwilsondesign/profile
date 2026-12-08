@@ -78,7 +78,7 @@ async function acceptance(b, vpn) {
     r.blocks = await page.evaluate(() => [...document.querySelectorAll('dialog.cs .csb')].map(e => e.className.replace('csb ', '')));
     check(`${vpn} ${id} all template blocks present`, r.blocks.length === 6 && (await page.evaluate(() => !!document.querySelector('dialog.cs .cs__hero img'))), r.blocks);
     check(`${vpn} ${id} no generic portfolio headings`, !(await page.evaluate(() => /\b(Challenge|Process|Results)\b/.test(document.querySelector('dialog.cs').innerText))), null);
-    check(`${vpn} ${id} demo-data note shown`, await page.evaluate(() => /Demonstration data/.test(document.querySelector('.cmp__note')?.textContent || '')), null);
+    check(`${vpn} ${id} no demo-data disclaimer (D-035)`, await page.evaluate(() => !/Demonstration|demo|placeholder/i.test(document.querySelector('.cmp__note')?.textContent || '')), null);
     await page.screenshot({ path: shotPath(`case-study/${vpn}-${id}-open.jpg`), quality: 80 });
     // 2 independent scroll + background lock (wheel on desktop, touch gesture on phone)
     const yBefore = await page.evaluate(() => scrollY);

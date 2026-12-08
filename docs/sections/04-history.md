@@ -74,3 +74,9 @@ recording; keyboard walkthrough; reduced motion.
 Reference mobile chapters 3–7 inferred from 1–2; transition easing unmeasured; chapter content and media (user).
 
 **Motion (D-034):** the section header uses the shared entrance (`reveal()`: 25 px, 0.5 s `cubic-bezier(0,0,.5,1)`, trigger 0.85 vh). Chevron, close and paddle hovers use `background-color .1s linear`.
+
+
+## Stage 19 amendment (D-035, user-directed)
+The stage follows apple.com/apple-watch-ultra-4 "Take a closer look": max-width 1440 px, centred. From 735 px up,
+chapter media are offset right (`left: 26%`) and masked to black on the left (0→42 %) and at the top and bottom
+(16 %). The list and chevrons are inset from the capped stage. Chapter copy no longer has a "Placeholder." prefix.
