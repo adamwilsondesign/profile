@@ -15,7 +15,7 @@ _Last updated: 2026-12-08._
 | 05 | Projects (gallery) | **Interaction QA passed — awaiting approval** | passed (`docs/qa/projects/REPORT.md`) | Temporary: four fictional demo projects (PROJ-01…04) | D-026 tile design approval; four real projects |
 | 05b | Case-study modal | **Interaction QA passed — awaiting approval** | passed (`docs/qa/case-study/REPORT.md`, 171/171 checks) | Temporary: four fictional case studies, 28 rendered stills (CASE-01…04) + demo copy | D-027 approval; real case-study content |
 | 06 | Side Quests | **Interaction QA passed — awaiting approval** | passed (`docs/qa/side-quests/REPORT.md`, 71/71 checks) | Temporary: five fictional rendered compositions, 3 videos + 2 stills (SQ-01…05) | D-028 approval; five real side projects |
-| 07 | My Book | Specification ready | — | Not started | Title / cover; scroll-mapping verification |
+| 07 | My Book | **Interaction QA passed — awaiting approval** | passed (`docs/qa/book/REPORT.md`, 60/60 checks) | Temporary: rendered hardback page-turn sequence, 112 frames (BOOK-01), "Working Title" artwork | D-029 approval; title, cover, description, CTA destination; no recording supplied (D-002) |
 | 08 | Leadership | Specification ready | — | Not started | Partner list + photography |
 | 09 | Final CTA | Provisional | — | — | Creative direction |
 | 10 | Footer | Provisional | — | — | Creative direction |
@@ -36,3 +36,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 10 — Projects gallery (full/half/half/full, sticky CTA pills, play-once video, canvas animation) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 11 — Shared case-study modal (one dialog, 4 projects, editorial template, page suspension) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 12 — Side Quests (5 equal cards, floating progress pill + play/pause, synced media, finite with Replay) | Interaction QA passed; awaiting approval |
+| 2026-12-08 | Stage 13 — My Book (scroll-progress interface, rendered page-turn sequence, pending CTA) | Interaction QA passed; awaiting approval |

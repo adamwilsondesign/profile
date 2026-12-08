@@ -208,7 +208,7 @@ cam = bpy.data.objects.new('cam', cam_d); sc.collection.objects.link(cam); sc.ca
 target = bpy.data.objects.new('target', None); sc.collection.objects.link(target)
 tr = cam.constraints.new('TRACK_TO'); tr.target = target; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
 C0, T0 = (0.0, -46.0, 88.0), (0.0, 3.4, 0.6)       # open spread
-C1, T1 = (0.0, -41.0, 55.0), (0.0, -1.8, 2.0)       # cover
+C1, T1 = (0.0, -47.0, 63.0), (0.0, -2.6, 2.0)       # cover
 def lerp(a, b, t): return tuple(x + (y - x) * t for x, y in zip(a, b))
 
 def rot_left(p, psi):

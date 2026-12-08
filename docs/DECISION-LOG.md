@@ -155,6 +155,21 @@ floating 5-dot progress pill and a separate play/pause button sit 16 px apart. D
 - **Labelled estimates:** advance easing (ease-out cubic), dot-jump duration (0.75 s) and the pill's glass fill.
 Evidence: `docs/qa/side-quests/REPORT.md` (71/71).
 
+## D-029 · My Book implementation (decided, awaiting approval)
+Stage 13 builds the "Versatility" composition with the user-approved adaptation: page turns tied to local scroll,
+reversible and deterministic. There is no pin and no added scroll distance. Choices:
+- **Normalised progress interface** (`src/lib/local-progress.ts`): `bindLocalProgress` and `ProgressRenderer`, so
+  the frame-sequence renderer can be replaced without touching the scroll mapping.
+- **Rendered frame sequence** instead of video: 112 WebP frames, with large and small sets totalling 2.0 / 0.8 MiB.
+  Frames give exact, seekable, reversible frames with no codec seeking. A rendered Blender/Cycles hardback mock-up
+  is used, with real page-curl geometry. **It is not presented as photoreal.**
+- **Mapping:** p = 0 at frame top 72 % vh, p = 1 at frame centre 40 % vh. This replaces spec 07's provisional 85 %
+  start after visual verification. Measured distance: 615 px at 1440×900 and 395 px at 390×844.
+- **The CTA destination is pending.** An empty `book.cta.href` renders an inactive button with a visible "Proposal
+  link to come." note. No agent, email or publisher is implied.
+- **The screen recording named in the brief does not exist** (D-002); composition follows the measured reference.
+Evidence: `docs/qa/book/REPORT.md` (60/60).
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)

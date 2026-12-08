@@ -17,10 +17,10 @@ const REF = {
 };
 const toSection = page => page.evaluate(() => scrollTo(0, document.querySelector('#my-book').offsetTop));
 const waitLoaded = async (page, ms = 20000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await page.evaluate(() => window.__book.loaded) >= 112) return true; await sleep(100); } return false; };
-// scrollY at which the mapping yields p (frame top at 0.85vh − p·D, D = 0.45vh + h/2)
+// scrollY at which the mapping yields p (frame top at 0.72vh − p·D, D = 0.32vh + h/2) — keep in sync with site.ts book.progress
 const yFor = (page, p) => page.evaluate(p => { const m = document.querySelector('.book__media'); const r = m.getBoundingClientRect(); const vh = innerHeight;
-  const top = r.top + scrollY; const D = 0.45 * vh + r.height / 2; return Math.round(top - (0.85 * vh - p * D)); }, p);
-const st = page => page.evaluate(() => ({ y: Math.round(scrollY), p: +window.__book.p.toFixed(4), f: window.__book.frame }));
+  const top = r.top + scrollY; const D = 0.32 * vh + r.height / 2; return Math.round(top - (0.72 * vh - p * D)); }, p);
+const st = page => page.evaluate(() => ({ y: Math.round(scrollY), p: window.__book.p, f: window.__book.frame }));
 
 async function geometry(b, vpn) {
   const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(500);
@@ -59,11 +59,10 @@ async function trace(b, vpn) {
   check(`${vpn} same scrollY → same frame in both directions`, mism.length === 0, mism.slice(0, 5));
   check(`${vpn} frame 0 before start, frame 111 after end`, fwd[0].f === 0 && fwd[fwd.length - 1].f === 111, [fwd[0], fwd[fwd.length - 1]]);
   check(`${vpn} exact frame = round(p·111) once loaded`, fwd.every(s => s.f === Math.round(s.p * 111)), fwd.filter(s => s.f !== Math.round(s.p * 111)).slice(0, 3));
-  // screenshots at p = 0, .25, .5, .75, 1 (media centred in view)
+  // viewport screenshots at p = 0, .25, .5, .75, 1
   for (const p of [0, .25, .5, .75, 1]) {
     await page.evaluate(y => scrollTo(0, y), await yFor(page, p)); await sleep(150);
-    const m = await page.evaluate(() => { const r = document.querySelector('.book__media').getBoundingClientRect(); return { x: r.x, y: r.y, w: r.width, h: r.height }; });
-    await page.screenshot({ path: shotPath(`book/${vpn}-p${String(p * 100).padStart(3, '0')}.jpg`), quality: 82, clip: { x: 0, y: Math.max(0, m.y - 40), width: (await page.evaluate(() => innerWidth)), height: Math.min(m.h + 80, (await page.evaluate(() => innerHeight)) - Math.max(0, m.y - 40)) } });
+    await page.screenshot({ path: shotPath(`book/${vpn}-p${String(p * 100).padStart(3, '0')}.jpg`), quality: 82 });
   }
   await ctx.close();
 }
@@ -105,7 +104,7 @@ async function resize(b) {
   await page.evaluate(y => scrollTo(0, y), await yFor(page, .5)); await sleep(200);
   const res = [];
   for (const [w, h] of [[1024, 768], [1280, 800], [700, 900], [1440, 900]]) {
-    await page.setViewportSize({ width: w, height: h }); await sleep(500);
+    await page.setViewportSize({ width: w, height: h }); await sleep(300); await page.evaluate(y => scrollTo(0, y), await yFor(page, .5)); await sleep(400);
     res.push(await page.evaluate(() => { const c = document.querySelector('.seq__canvas'), r = c.getBoundingClientRect(); return { w: innerWidth, canvas: [c.width, c.height], css: [Math.round(r.width), Math.round(r.height)], frame: window.__book.frame, p: +window.__book.p.toFixed(3), want: Math.round(window.__book.p * 111) }; }));
   }
   out.perf.resize = res;
@@ -133,6 +132,7 @@ async function cta(b) {
   check('no invented destination: no links, no email address in the section', r.links.length === 0 && !r.mail, r);
   const before = await page.evaluate(() => [location.href, scrollY]); await page.evaluate(() => document.querySelector('.book__cta').click()); await sleep(200);
   const after = await page.evaluate(() => [location.href, scrollY]); check('inactive CTA does nothing when activated', before.join() === after.join(), [before, after]);
+  await page.evaluate(() => document.querySelector('.book__actions').scrollIntoView({ block: 'end' })); await page.evaluate(() => scrollBy(0, 80)); await sleep(300);
   await page.screenshot({ path: shotPath('book/1440x900-copy-cta.jpg'), quality: 82 });
   await ctx.close();
 }

@@ -1,0 +1,2354 @@
+{
+ "generated": "2026-12-08T08:16:40.363Z",
+ "geometry": {
+  "1920x1080": {
+   "eyebrow": [
+    0,
+    127.9,
+    1920,
+    21
+   ],
+   "headline": [
+    330,
+    168.9,
+    1260,
+    168
+   ],
+   "headlineText": [
+    739.2,
+    441.6
+   ],
+   "headlineLines": 2,
+   "media": [
+    435,
+    336.9,
+    1050,
+    655
+   ],
+   "copy": [
+    540,
+    991.9,
+    840,
+    87
+   ],
+   "cta": [
+    835.2,
+    1114.9,
+    249.5,
+    44
+   ],
+   "copyAlign": "center",
+   "sizes": [
+    21,
+    80,
+    21
+   ],
+   "section": 1319,
+   "overflow": 0
+  },
+  "1440x900": {
+   "eyebrow": [
+    0,
+    127.6,
+    1440,
+    21
+   ],
+   "headline": [
+    90,
+    168.6,
+    1260,
+    168
+   ],
+   "headlineText": [
+    499.2,
+    441.6
+   ],
+   "headlineLines": 2,
+   "media": [
+    195,
+    336.6,
+    1050,
+    655
+   ],
+   "copy": [
+    300,
+    991.6,
+    840,
+    87
+   ],
+   "cta": [
+    595.2,
+    1114.6,
+    249.5,
+    44
+   ],
+   "copyAlign": "center",
+   "sizes": [
+    21,
+    80,
+    21
+   ],
+   "section": 1319,
+   "overflow": 0
+  },
+  "1024x768": {
+   "eyebrow": [
+    0,
+    96.4,
+    1024,
+    21
+   ],
+   "headline": [
+    64,
+    135.4,
+    896,
+    136
+   ],
+   "headlineText": [
+    332.9,
+    358.3
+   ],
+   "headlineLines": 2,
+   "media": [
+    64,
+    271.4,
+    896,
+    617
+   ],
+   "copy": [
+    138.7,
+    888.4,
+    746.7,
+    87
+   ],
+   "cta": [
+    387.2,
+    1011.4,
+    249.5,
+    44
+   ],
+   "copyAlign": "center",
+   "sizes": [
+    21,
+    64,
+    21
+   ],
+   "section": 1183,
+   "overflow": 0
+  },
+  "768x1024": {
+   "eyebrow": [
+    0,
+    96.4,
+    768,
+    21
+   ],
+   "headline": [
+    48,
+    135.4,
+    672,
+    136
+   ],
+   "headlineText": [
+    204.9,
+    358.3
+   ],
+   "headlineLines": 2,
+   "media": [
+    48,
+    271.4,
+    672,
+    462.8
+   ],
+   "copy": [
+    104,
+    734.2,
+    560,
+    116
+   ],
+   "cta": [
+    259.2,
+    886.2,
+    249.5,
+    44
+   ],
+   "copyAlign": "center",
+   "sizes": [
+    21,
+    64,
+    21
+   ],
+   "section": 1057.75,
+   "overflow": 0
+  },
+  "390x844": {
+   "eyebrow": [
+    0,
+    80.3,
+    390,
+    23
+   ],
+   "headline": [
+    24.4,
+    113.3,
+    341.3,
+    88
+   ],
+   "headlineText": [
+    80.7,
+    228.6
+   ],
+   "headlineLines": 2,
+   "media": [
+    24.4,
+    201.3,
+    341.3,
+    251.5
+   ],
+   "copy": [
+    24.4,
+    452.8,
+    341.3,
+    162
+   ],
+   "cta": [
+    24.4,
+    650.8,
+    249.5,
+    44
+   ],
+   "copyAlign": "start",
+   "sizes": [
+    19,
+    40,
+    19
+   ],
+   "section": 806.53125,
+   "overflow": 0
+  },
+  "375x667": {
+   "eyebrow": [
+    0,
+    80.4,
+    375,
+    23
+   ],
+   "headline": [
+    23.4,
+    113.4,
+    328.1,
+    88
+   ],
+   "headlineText": [
+    73.2,
+    228.6
+   ],
+   "headlineLines": 2,
+   "media": [
+    23.4,
+    201.4,
+    328.1,
+    241.9
+   ],
+   "copy": [
+    23.4,
+    443.3,
+    328.1,
+    162
+   ],
+   "cta": [
+    23.4,
+    641.3,
+    249.5,
+    44
+   ],
+   "copyAlign": "start",
+   "sizes": [
+    19,
+    40,
+    19
+   ],
+   "section": 796.859375,
+   "overflow": 0
+  }
+ },
+ "distance": {
+  "1440x900": {
+   "startY": 7740,
+   "endY": 8355,
+   "px": 615,
+   "viewportHeights": 0.683
+  },
+  "390x844": {
+   "startY": 5769,
+   "endY": 6164,
+   "px": 395,
+   "viewportHeights": 0.468
+  }
+ },
+ "traces": {
+  "1440x900": {
+   "forward": [
+    [
+     7640,
+     0
+    ],
+    [
+     7650,
+     0
+    ],
+    [
+     7660,
+     0
+    ],
+    [
+     7670,
+     0
+    ],
+    [
+     7680,
+     0
+    ],
+    [
+     7690,
+     0
+    ],
+    [
+     7700,
+     0
+    ],
+    [
+     7710,
+     0
+    ],
+    [
+     7720,
+     0
+    ],
+    [
+     7730,
+     0
+    ],
+    [
+     7740,
+     0
+    ],
+    [
+     7750,
+     2
+    ],
+    [
+     7760,
+     4
+    ],
+    [
+     7770,
+     5
+    ],
+    [
+     7780,
+     7
+    ],
+    [
+     7790,
+     9
+    ],
+    [
+     7800,
+     11
+    ],
+    [
+     7810,
+     13
+    ],
+    [
+     7820,
+     15
+    ],
+    [
+     7830,
+     16
+    ],
+    [
+     7840,
+     18
+    ],
+    [
+     7850,
+     20
+    ],
+    [
+     7860,
+     22
+    ],
+    [
+     7870,
+     24
+    ],
+    [
+     7880,
+     25
+    ],
+    [
+     7890,
+     27
+    ],
+    [
+     7900,
+     29
+    ],
+    [
+     7910,
+     31
+    ],
+    [
+     7920,
+     33
+    ],
+    [
+     7930,
+     34
+    ],
+    [
+     7940,
+     36
+    ],
+    [
+     7950,
+     38
+    ],
+    [
+     7960,
+     40
+    ],
+    [
+     7970,
+     42
+    ],
+    [
+     7980,
+     43
+    ],
+    [
+     7990,
+     45
+    ],
+    [
+     8000,
+     47
+    ],
+    [
+     8010,
+     49
+    ],
+    [
+     8020,
+     51
+    ],
+    [
+     8030,
+     52
+    ],
+    [
+     8040,
+     54
+    ],
+    [
+     8050,
+     56
+    ],
+    [
+     8060,
+     58
+    ],
+    [
+     8070,
+     60
+    ],
+    [
+     8080,
+     61
+    ],
+    [
+     8090,
+     63
+    ],
+    [
+     8100,
+     65
+    ],
+    [
+     8110,
+     67
+    ],
+    [
+     8120,
+     69
+    ],
+    [
+     8130,
+     70
+    ],
+    [
+     8140,
+     72
+    ],
+    [
+     8150,
+     74
+    ],
+    [
+     8160,
+     76
+    ],
+    [
+     8170,
+     78
+    ],
+    [
+     8180,
+     79
+    ],
+    [
+     8190,
+     81
+    ],
+    [
+     8200,
+     83
+    ],
+    [
+     8210,
+     85
+    ],
+    [
+     8220,
+     87
+    ],
+    [
+     8230,
+     88
+    ],
+    [
+     8240,
+     90
+    ],
+    [
+     8250,
+     92
+    ],
+    [
+     8260,
+     94
+    ],
+    [
+     8270,
+     96
+    ],
+    [
+     8280,
+     97
+    ],
+    [
+     8290,
+     99
+    ],
+    [
+     8300,
+     101
+    ],
+    [
+     8310,
+     103
+    ],
+    [
+     8320,
+     105
+    ],
+    [
+     8330,
+     106
+    ],
+    [
+     8340,
+     108
+    ],
+    [
+     8350,
+     110
+    ],
+    [
+     8360,
+     111
+    ],
+    [
+     8370,
+     111
+    ],
+    [
+     8380,
+     111
+    ],
+    [
+     8390,
+     111
+    ],
+    [
+     8400,
+     111
+    ],
+    [
+     8410,
+     111
+    ],
+    [
+     8420,
+     111
+    ],
+    [
+     8430,
+     111
+    ],
+    [
+     8440,
+     111
+    ],
+    [
+     8450,
+     111
+    ]
+   ],
+   "backward": [
+    [
+     8455,
+     111
+    ],
+    [
+     8445,
+     111
+    ],
+    [
+     8435,
+     111
+    ],
+    [
+     8425,
+     111
+    ],
+    [
+     8415,
+     111
+    ],
+    [
+     8405,
+     111
+    ],
+    [
+     8395,
+     111
+    ],
+    [
+     8385,
+     111
+    ],
+    [
+     8375,
+     111
+    ],
+    [
+     8365,
+     111
+    ],
+    [
+     8355,
+     111
+    ],
+    [
+     8345,
+     109
+    ],
+    [
+     8335,
+     107
+    ],
+    [
+     8325,
+     106
+    ],
+    [
+     8315,
+     104
+    ],
+    [
+     8305,
+     102
+    ],
+    [
+     8295,
+     100
+    ],
+    [
+     8285,
+     98
+    ],
+    [
+     8275,
+     97
+    ],
+    [
+     8265,
+     95
+    ],
+    [
+     8255,
+     93
+    ],
+    [
+     8245,
+     91
+    ],
+    [
+     8235,
+     89
+    ],
+    [
+     8225,
+     88
+    ],
+    [
+     8215,
+     86
+    ],
+    [
+     8205,
+     84
+    ],
+    [
+     8195,
+     82
+    ],
+    [
+     8185,
+     80
+    ],
+    [
+     8175,
+     79
+    ],
+    [
+     8165,
+     77
+    ],
+    [
+     8155,
+     75
+    ],
+    [
+     8145,
+     73
+    ],
+    [
+     8135,
+     71
+    ],
+    [
+     8125,
+     70
+    ],
+    [
+     8115,
+     68
+    ],
+    [
+     8105,
+     66
+    ],
+    [
+     8095,
+     64
+    ],
+    [
+     8085,
+     62
+    ],
+    [
+     8075,
+     60
+    ],
+    [
+     8065,
+     59
+    ],
+    [
+     8055,
+     57
+    ],
+    [
+     8045,
+     55
+    ],
+    [
+     8035,
+     53
+    ],
+    [
+     8025,
+     51
+    ],
+    [
+     8015,
+     50
+    ],
+    [
+     8005,
+     48
+    ],
+    [
+     7995,
+     46
+    ],
+    [
+     7985,
+     44
+    ],
+    [
+     7975,
+     42
+    ],
+    [
+     7965,
+     41
+    ],
+    [
+     7955,
+     39
+    ],
+    [
+     7945,
+     37
+    ],
+    [
+     7935,
+     35
+    ],
+    [
+     7925,
+     33
+    ],
+    [
+     7915,
+     32
+    ],
+    [
+     7905,
+     30
+    ],
+    [
+     7895,
+     28
+    ],
+    [
+     7885,
+     26
+    ],
+    [
+     7875,
+     24
+    ],
+    [
+     7865,
+     23
+    ],
+    [
+     7855,
+     21
+    ],
+    [
+     7845,
+     19
+    ],
+    [
+     7835,
+     17
+    ],
+    [
+     7825,
+     15
+    ],
+    [
+     7815,
+     14
+    ],
+    [
+     7805,
+     12
+    ],
+    [
+     7795,
+     10
+    ],
+    [
+     7785,
+     8
+    ],
+    [
+     7775,
+     6
+    ],
+    [
+     7765,
+     5
+    ],
+    [
+     7755,
+     3
+    ],
+    [
+     7745,
+     1
+    ],
+    [
+     7735,
+     0
+    ],
+    [
+     7725,
+     0
+    ],
+    [
+     7715,
+     0
+    ],
+    [
+     7705,
+     0
+    ],
+    [
+     7695,
+     0
+    ],
+    [
+     7685,
+     0
+    ],
+    [
+     7675,
+     0
+    ],
+    [
+     7665,
+     0
+    ],
+    [
+     7655,
+     0
+    ],
+    [
+     7645,
+     0
+    ]
+   ]
+  },
+  "390x844": {
+   "forward": [
+    [
+     5669,
+     0
+    ],
+    [
+     5679,
+     0
+    ],
+    [
+     5689,
+     0
+    ],
+    [
+     5699,
+     0
+    ],
+    [
+     5709,
+     0
+    ],
+    [
+     5719,
+     0
+    ],
+    [
+     5729,
+     0
+    ],
+    [
+     5739,
+     0
+    ],
+    [
+     5749,
+     0
+    ],
+    [
+     5759,
+     0
+    ],
+    [
+     5769,
+     0
+    ],
+    [
+     5779,
+     3
+    ],
+    [
+     5789,
+     6
+    ],
+    [
+     5799,
+     9
+    ],
+    [
+     5809,
+     11
+    ],
+    [
+     5819,
+     14
+    ],
+    [
+     5829,
+     17
+    ],
+    [
+     5839,
+     20
+    ],
+    [
+     5849,
+     23
+    ],
+    [
+     5859,
+     25
+    ],
+    [
+     5869,
+     28
+    ],
+    [
+     5879,
+     31
+    ],
+    [
+     5889,
+     34
+    ],
+    [
+     5899,
+     37
+    ],
+    [
+     5909,
+     39
+    ],
+    [
+     5919,
+     42
+    ],
+    [
+     5929,
+     45
+    ],
+    [
+     5939,
+     48
+    ],
+    [
+     5949,
+     51
+    ],
+    [
+     5959,
+     53
+    ],
+    [
+     5969,
+     56
+    ],
+    [
+     5979,
+     59
+    ],
+    [
+     5989,
+     62
+    ],
+    [
+     5999,
+     65
+    ],
+    [
+     6009,
+     67
+    ],
+    [
+     6019,
+     70
+    ],
+    [
+     6029,
+     73
+    ],
+    [
+     6039,
+     76
+    ],
+    [
+     6049,
+     79
+    ],
+    [
+     6059,
+     81
+    ],
+    [
+     6069,
+     84
+    ],
+    [
+     6079,
+     87
+    ],
+    [
+     6089,
+     90
+    ],
+    [
+     6099,
+     93
+    ],
+    [
+     6109,
+     95
+    ],
+    [
+     6119,
+     98
+    ],
+    [
+     6129,
+     101
+    ],
+    [
+     6139,
+     104
+    ],
+    [
+     6149,
+     107
+    ],
+    [
+     6159,
+     109
+    ],
+    [
+     6169,
+     111
+    ],
+    [
+     6179,
+     111
+    ],
+    [
+     6189,
+     111
+    ],
+    [
+     6199,
+     111
+    ],
+    [
+     6209,
+     111
+    ],
+    [
+     6219,
+     111
+    ],
+    [
+     6229,
+     111
+    ],
+    [
+     6239,
+     111
+    ],
+    [
+     6249,
+     111
+    ],
+    [
+     6259,
+     111
+    ]
+   ],
+   "backward": [
+    [
+     6264,
+     111
+    ],
+    [
+     6254,
+     111
+    ],
+    [
+     6244,
+     111
+    ],
+    [
+     6234,
+     111
+    ],
+    [
+     6224,
+     111
+    ],
+    [
+     6214,
+     111
+    ],
+    [
+     6204,
+     111
+    ],
+    [
+     6194,
+     111
+    ],
+    [
+     6184,
+     111
+    ],
+    [
+     6174,
+     111
+    ],
+    [
+     6164,
+     111
+    ],
+    [
+     6154,
+     108
+    ],
+    [
+     6144,
+     105
+    ],
+    [
+     6134,
+     102
+    ],
+    [
+     6124,
+     100
+    ],
+    [
+     6114,
+     97
+    ],
+    [
+     6104,
+     94
+    ],
+    [
+     6094,
+     91
+    ],
+    [
+     6084,
+     88
+    ],
+    [
+     6074,
+     86
+    ],
+    [
+     6064,
+     83
+    ],
+    [
+     6054,
+     80
+    ],
+    [
+     6044,
+     77
+    ],
+    [
+     6034,
+     74
+    ],
+    [
+     6024,
+     72
+    ],
+    [
+     6014,
+     69
+    ],
+    [
+     6004,
+     66
+    ],
+    [
+     5994,
+     63
+    ],
+    [
+     5984,
+     60
+    ],
+    [
+     5974,
+     58
+    ],
+    [
+     5964,
+     55
+    ],
+    [
+     5954,
+     52
+    ],
+    [
+     5944,
+     49
+    ],
+    [
+     5934,
+     46
+    ],
+    [
+     5924,
+     44
+    ],
+    [
+     5914,
+     41
+    ],
+    [
+     5904,
+     38
+    ],
+    [
+     5894,
+     35
+    ],
+    [
+     5884,
+     32
+    ],
+    [
+     5874,
+     30
+    ],
+    [
+     5864,
+     27
+    ],
+    [
+     5854,
+     24
+    ],
+    [
+     5844,
+     21
+    ],
+    [
+     5834,
+     18
+    ],
+    [
+     5824,
+     16
+    ],
+    [
+     5814,
+     13
+    ],
+    [
+     5804,
+     10
+    ],
+    [
+     5794,
+     7
+    ],
+    [
+     5784,
+     4
+    ],
+    [
+     5774,
+     2
+    ],
+    [
+     5764,
+     0
+    ],
+    [
+     5754,
+     0
+    ],
+    [
+     5744,
+     0
+    ],
+    [
+     5734,
+     0
+    ],
+    [
+     5724,
+     0
+    ],
+    [
+     5714,
+     0
+    ],
+    [
+     5704,
+     0
+    ],
+    [
+     5694,
+     0
+    ],
+    [
+     5684,
+     0
+    ],
+    [
+     5674,
+     0
+    ]
+   ]
+  }
+ },
+ "payload": {
+  "large": {
+   "frames": 112,
+   "totalKiB": 2032,
+   "maxKiB": 29,
+   "meanKiB": 18
+  },
+  "small": {
+   "frames": 112,
+   "totalKiB": 837,
+   "maxKiB": 12,
+   "meanKiB": 7
+  }
+ },
+ "perf": {
+  "1440x900-fling": [
+   {
+    "canvas": false,
+    "ink": false,
+    "poster": false,
+    "lqip": true,
+    "frame": -1,
+    "loaded": 0
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 16,
+    "loaded": 5
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 111,
+    "loaded": 13
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 40,
+    "loaded": 14
+   },
+   {
+    "frame": 44,
+    "loaded": 45,
+    "p": 0.40033509341998375
+   }
+  ],
+  "390x844-fling": [
+   {
+    "canvas": false,
+    "ink": false,
+    "poster": true,
+    "lqip": true,
+    "frame": -1,
+    "loaded": 0
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 8,
+    "loaded": 10
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 104,
+    "loaded": 16
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 44,
+    "loaded": 22
+   },
+   {
+    "frame": 44,
+    "loaded": 112,
+    "p": 0.4001528373592609
+   }
+  ],
+  "longTasks": [],
+  "resize": [
+   {
+    "w": 1024,
+    "canvas": [
+     896,
+     617
+    ],
+    "css": [
+     896,
+     617
+    ],
+    "frame": 56,
+    "p": 0.501,
+    "want": 56
+   },
+   {
+    "w": 1280,
+    "canvas": [
+     933,
+     582
+    ],
+    "css": [
+     933,
+     582
+    ],
+    "frame": 55,
+    "p": 0.499,
+    "want": 55
+   },
+   {
+    "w": 700,
+    "canvas": [
+     613,
+     451
+    ],
+    "css": [
+     613,
+     451
+    ],
+    "frame": 56,
+    "p": 0.501,
+    "want": 56
+   },
+   {
+    "w": 1440,
+    "canvas": [
+     1050,
+     655
+    ],
+    "css": [
+     1050,
+     655
+    ],
+    "frame": 54,
+    "p": 0.499,
+    "want": 55
+   }
+  ]
+ },
+ "checks": [
+  {
+   "name": "frame sets complete (112 large, 112 small)",
+   "pass": true,
+   "value": {
+    "large": {
+     "frames": 112,
+     "totalKiB": 2032,
+     "maxKiB": 29,
+     "meanKiB": 18
+    },
+    "small": {
+     "frames": 112,
+     "totalKiB": 837,
+     "maxKiB": 12,
+     "meanKiB": 7
+    }
+   }
+  },
+  {
+   "name": "1920x1080 eyebrow top",
+   "pass": true,
+   "value": [
+    127.9,
+    128.4
+   ]
+  },
+  {
+   "name": "1920x1080 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    21,
+    80,
+    21
+   ]
+  },
+  {
+   "name": "1920x1080 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     435,
+     336.9,
+     1050,
+     655
+    ],
+    [
+     435,
+     1050,
+     655
+    ]
+   ]
+  },
+  {
+   "name": "1920x1080 media directly below the headline",
+   "pass": true,
+   "value": [
+    336.9,
+    336.9
+   ]
+  },
+  {
+   "name": "1920x1080 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     540,
+     991.9,
+     840,
+     87
+    ],
+    [
+     540,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "1920x1080 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 eyebrow top",
+   "pass": true,
+   "value": [
+    127.6,
+    128.4
+   ]
+  },
+  {
+   "name": "1440x900 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    21,
+    80,
+    21
+   ]
+  },
+  {
+   "name": "1440x900 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     195,
+     336.6,
+     1050,
+     655
+    ],
+    [
+     195,
+     1050,
+     655
+    ]
+   ]
+  },
+  {
+   "name": "1440x900 media directly below the headline",
+   "pass": true,
+   "value": [
+    336.6,
+    336.6
+   ]
+  },
+  {
+   "name": "1440x900 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     300,
+     991.6,
+     840,
+     87
+    ],
+    [
+     300,
+     840
+    ]
+   ]
+  },
+  {
+   "name": "1440x900 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1024x768 eyebrow top",
+   "pass": true,
+   "value": [
+    96.4,
+    95.8
+   ]
+  },
+  {
+   "name": "1024x768 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    21,
+    64,
+    21
+   ]
+  },
+  {
+   "name": "1024x768 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     64,
+     271.4,
+     896,
+     617
+    ],
+    [
+     64,
+     896,
+     617.1
+    ]
+   ]
+  },
+  {
+   "name": "1024x768 media directly below the headline",
+   "pass": true,
+   "value": [
+    271.4,
+    271.4
+   ]
+  },
+  {
+   "name": "1024x768 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     138.7,
+     888.4,
+     746.7,
+     87
+    ],
+    [
+     138.7,
+     746.7
+    ]
+   ]
+  },
+  {
+   "name": "1024x768 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "768x1024 eyebrow top",
+   "pass": true,
+   "value": [
+    96.4,
+    96
+   ]
+  },
+  {
+   "name": "768x1024 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    21,
+    64,
+    21
+   ]
+  },
+  {
+   "name": "768x1024 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     48,
+     271.4,
+     672,
+     462.8
+    ],
+    [
+     48,
+     672,
+     464.6
+    ]
+   ]
+  },
+  {
+   "name": "768x1024 media directly below the headline",
+   "pass": true,
+   "value": [
+    271.4,
+    271.4
+   ]
+  },
+  {
+   "name": "768x1024 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     104,
+     734.2,
+     560,
+     116
+    ],
+    [
+     104,
+     560
+    ]
+   ]
+  },
+  {
+   "name": "768x1024 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 eyebrow top",
+   "pass": true,
+   "value": [
+    80.3,
+    80.4
+   ]
+  },
+  {
+   "name": "390x844 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    19,
+    40,
+    19
+   ]
+  },
+  {
+   "name": "390x844 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     24.4,
+     201.3,
+     341.3,
+     251.5
+    ],
+    [
+     24.4,
+     341.2,
+     251.5
+    ]
+   ]
+  },
+  {
+   "name": "390x844 media directly below the headline",
+   "pass": true,
+   "value": [
+    201.3,
+    201.3
+   ]
+  },
+  {
+   "name": "390x844 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     24.4,
+     452.8,
+     341.3,
+     162
+    ],
+    [
+     24.4,
+     341.2
+    ]
+   ]
+  },
+  {
+   "name": "390x844 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "375x667 eyebrow top",
+   "pass": true,
+   "value": [
+    80.4,
+    80
+   ]
+  },
+  {
+   "name": "375x667 type sizes (eyebrow/headline/copy)",
+   "pass": true,
+   "value": [
+    19,
+    40,
+    19
+   ]
+  },
+  {
+   "name": "375x667 media frame x/w/h",
+   "pass": true,
+   "value": [
+    [
+     23.4,
+     201.4,
+     328.1,
+     241.9
+    ],
+    [
+     23.4,
+     328.1,
+     242.1
+    ]
+   ]
+  },
+  {
+   "name": "375x667 media directly below the headline",
+   "pass": true,
+   "value": [
+    201.4,
+    201.4
+   ]
+  },
+  {
+   "name": "375x667 copy x/w, directly below the media",
+   "pass": true,
+   "value": [
+    [
+     23.4,
+     443.3,
+     328.1,
+     162
+    ],
+    [
+     23.4,
+     328.1
+    ]
+   ]
+  },
+  {
+   "name": "375x667 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 all 112 frames load once in reach",
+   "pass": true,
+   "value": 112
+  },
+  {
+   "name": "1440x900 frames advance monotonically scrolling down",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 frames reverse monotonically scrolling up",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 same scrollY → same frame in both directions",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "1440x900 frame 0 before start, frame 111 after end",
+   "pass": true,
+   "value": [
+    {
+     "y": 7640,
+     "p": 0,
+     "f": 0
+    },
+    {
+     "y": 8450,
+     "p": 1,
+     "f": 111
+    }
+   ]
+  },
+  {
+   "name": "1440x900 exact frame = round(p·111) once loaded",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "390x844 all 112 frames load once in reach",
+   "pass": true,
+   "value": 112
+  },
+  {
+   "name": "390x844 frames advance monotonically scrolling down",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 frames reverse monotonically scrolling up",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 same scrollY → same frame in both directions",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "390x844 frame 0 before start, frame 111 after end",
+   "pass": true,
+   "value": [
+    {
+     "y": 5669,
+     "p": 0,
+     "f": 0
+    },
+    {
+     "y": 6259,
+     "p": 1,
+     "f": 111
+    }
+   ]
+  },
+  {
+   "name": "390x844 exact frame = round(p·111) once loaded",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "1440x900 fling before load: frame drawn, poster or inline placeholder visible at every jump",
+   "pass": true,
+   "value": [
+    {
+     "canvas": false,
+     "ink": false,
+     "poster": false,
+     "lqip": true,
+     "frame": -1,
+     "loaded": 0
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 16,
+     "loaded": 5
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 111,
+     "loaded": 13
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 40,
+     "loaded": 14
+    },
+    {
+     "frame": 44,
+     "loaded": 45,
+     "p": 0.40033509341998375
+    }
+   ]
+  },
+  {
+   "name": "390x844 fling before load: frame drawn, poster or inline placeholder visible at every jump",
+   "pass": true,
+   "value": [
+    {
+     "canvas": false,
+     "ink": false,
+     "poster": true,
+     "lqip": true,
+     "frame": -1,
+     "loaded": 0
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 8,
+     "loaded": 10
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 104,
+     "loaded": 16
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 44,
+     "loaded": 22
+    },
+    {
+     "frame": 44,
+     "loaded": 112,
+     "p": 0.4001528373592609
+    }
+   ]
+  },
+  {
+   "name": "no main-thread long task > 50 ms while scrubbing (wheel down + up)",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "resize: canvas re-sized to its frame, a frame drawn at every size",
+   "pass": true,
+   "value": [
+    {
+     "w": 1024,
+     "canvas": [
+      896,
+      617
+     ],
+     "css": [
+      896,
+      617
+     ],
+     "frame": 56,
+     "p": 0.501,
+     "want": 56
+    },
+    {
+     "w": 1280,
+     "canvas": [
+      933,
+      582
+     ],
+     "css": [
+      933,
+      582
+     ],
+     "frame": 55,
+     "p": 0.499,
+     "want": 55
+    },
+    {
+     "w": 700,
+     "canvas": [
+      613,
+      451
+     ],
+     "css": [
+      613,
+      451
+     ],
+     "frame": 56,
+     "p": 0.501,
+     "want": 56
+    },
+    {
+     "w": 1440,
+     "canvas": [
+      1050,
+      655
+     ],
+     "css": [
+      1050,
+      655
+     ],
+     "frame": 54,
+     "p": 0.499,
+     "want": 55
+    }
+   ]
+  },
+  {
+   "name": "resize: frame follows the mapping after resize (exact or nearest while the new set loads)",
+   "pass": true,
+   "value": [
+    {
+     "w": 1024,
+     "canvas": [
+      896,
+      617
+     ],
+     "css": [
+      896,
+      617
+     ],
+     "frame": 56,
+     "p": 0.501,
+     "want": 56
+    },
+    {
+     "w": 1280,
+     "canvas": [
+      933,
+      582
+     ],
+     "css": [
+      933,
+      582
+     ],
+     "frame": 55,
+     "p": 0.499,
+     "want": 55
+    },
+    {
+     "w": 700,
+     "canvas": [
+      613,
+      451
+     ],
+     "css": [
+      613,
+      451
+     ],
+     "frame": 56,
+     "p": 0.501,
+     "want": 56
+    },
+    {
+     "w": 1440,
+     "canvas": [
+      1050,
+      655
+     ],
+     "css": [
+      1050,
+      655
+     ],
+     "frame": 54,
+     "p": 0.499,
+     "want": 55
+    }
+   ]
+  },
+  {
+   "name": "1440x900 reduced motion: static cover still, no scrubbing canvas",
+   "pass": true,
+   "value": {
+    "mode": "static",
+    "canvas": false,
+    "img": "http://127.0.0.1:4173/media/book/large/f111.webp",
+    "ok": true
+   }
+  },
+  {
+   "name": "390x844 reduced motion: static cover still, no scrubbing canvas",
+   "pass": true,
+   "value": {
+    "mode": "static",
+    "canvas": false,
+    "img": "http://127.0.0.1:4173/media/book/small/f111.webp",
+    "ok": true
+   }
+  },
+  {
+   "name": "CTA \"Request the book proposal\" present; destination pending → inactive button + note",
+   "pass": true,
+   "value": {
+    "tag": "BUTTON",
+    "label": "Request the book proposal",
+    "disabled": "true",
+    "note": "Proposal link to come.",
+    "links": [],
+    "mail": false
+   }
+  },
+  {
+   "name": "no invented destination: no links, no email address in the section",
+   "pass": true,
+   "value": {
+    "tag": "BUTTON",
+    "label": "Request the book proposal",
+    "disabled": "true",
+    "note": "Proposal link to come.",
+    "links": [],
+    "mail": false
+   }
+  },
+  {
+   "name": "inactive CTA does nothing when activated",
+   "pass": true,
+   "value": [
+    [
+     "http://127.0.0.1:4173/",
+     8051
+    ],
+    [
+     "http://127.0.0.1:4173/",
+     8051
+    ]
+   ]
+  },
+  {
+   "name": "no book frames requested at page load (top of page)",
+   "pass": true,
+   "value": 0
+  }
+ ],
+ "summary": {
+  "passed": 60,
+  "failed": 0
+ }
+}

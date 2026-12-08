@@ -132,6 +132,7 @@ export const book = {
       { query: 'all', base: '/media/book/large/f', w: 1400, h: 875, lqip: bookLqip.large },
     ],
   },
-  /** p = 0 when the frame top reaches 85 % of the viewport; p = 1 when its centre reaches 40 % (spec 07 §7). */
-  progress: { startAt: 0.85, endAt: 0.4 },
+  /** p = 0 when the frame top reaches 72 % of the viewport; p = 1 when its centre reaches 40 %. Spec 07 §7 proposed
+   *  85 %; visual verification showed the first turns happening with the book half below the fold (D-029). */
+  progress: { startAt: 0.72, endAt: 0.4 },
 };

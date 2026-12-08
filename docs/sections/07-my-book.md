@@ -1,6 +1,6 @@
 # 07 — My Book · canonical specification
 
-Status: **Specification ready** (scroll mapping to be verified visually) · Reference: iPhone Duo "Versatility —
+Status: **Interaction QA passed — awaiting approval** (`docs/qa/book/REPORT.md`, D-029; mapping verified visually and adjusted to 72 % / 40 %) · Reference: iPhone Duo "Versatility —
 Reimagined iOS. Anything's posable." (`references/book/DOSSIER.md`)
 
 ## 1. Objective
