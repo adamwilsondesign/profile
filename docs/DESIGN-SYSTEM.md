@@ -57,6 +57,14 @@ Radius 28 px for media tiles, pills and floating control groups; circular contro
 38 (Hero media button), 44 (tablet chevrons/close), 56 px (floating play, modal close). Panel radius (modal):
 unmeasured.
 
+**Tile rule (D-036, user direction + style references in `docs/references/style-references/`).** Every framed
+surface is a 28 px rounded tile on the content column (`--tile-width` = `--content-width`, 1260 @1440, 87.5vw small),
+with no shadow: the hero film (inset `--tile-gap` 20 px top and bottom), the History stage, Projects media (20 px
+column gap), Side Quests cards and Leadership showcases. Inside the case-study panel, images are inset 20 px with 18 px
+corners (14 px small). No media bleeds edge to edge any more. **Exception:** product renders on the white canvas
+(Information, My Book) stay edge-free and feathered, with no tile: the light reference places renders "directly
+beneath the text without a containing card".
+
 ## 6. Spacing (partly measured)
 Headline → media 50 px (large) / 40 (small) (Information); media → copy 30 / 50; header → gallery ≈ 48 (unverified);
 section top padding and inter-section rhythm: **to define** in the foundation stage from full-page captures.

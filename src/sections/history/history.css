@@ -1,8 +1,8 @@
 /* 04 History — measured geometry (docs/references/history/DOSSIER.md). */
-.history { --stage-inset: calc(var(--content-inset) - (100vw - min(100vw, 1440px)) / 2); --band: #161617; --pill: rgba(42, 42, 45, .72); --ease: cubic-bezier(.32, .08, .24, 1); background: var(--band); color: var(--text-primary-dark); padding-bottom: 144px; }
+.history { --stage-inset: min(90px, 6.25vw);   /* list inset inside the stage: 90 @1440 (reference) */ --band: #161617; --pill: rgba(42, 42, 45, .72); --ease: cubic-bezier(.32, .08, .24, 1); background: var(--band); color: var(--text-primary-dark); padding-bottom: 144px; }
 .history__header { padding: 144px var(--content-inset) 48px; }
 .history__title { font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }
-.history__stage { position: relative; height: 760px; max-width: 1440px; margin-inline: auto; background: #000; overflow: hidden; } /* reference max-width 1440 */
+.history__stage { position: relative; height: 760px; width: var(--tile-width); margin-inline: auto; background: #000; overflow: hidden; border-radius: var(--radius-tile); isolation: isolate; } /* D-036 rounded tile */
 
 .history__media, .history__figure { position: absolute; inset: 0; margin: 0; }
 .history__figure { opacity: 0; transition: opacity .6s var(--ease); z-index: 0; }
@@ -66,13 +66,13 @@
   .history__header { padding: 96px var(--content-inset) 32px; }
   .history__title { font-size: 32px; line-height: 36px; }
   .history__stage { height: 640px; overflow: visible; display: flex; flex-direction: column; }
-  .history__media { overflow: hidden; }
+  .history__media { overflow: hidden; border-radius: var(--radius-tile); }
   .history__list, .history__chevrons { display: none; }
   /* The zone bounds the sticky travel: reference pins the row at viewport y540 for 320 px of scroll (390×844). */
   .history__row-zone { display: flex; flex-direction: column; margin-top: auto; height: calc(330px + 76px); position: relative; z-index: 5; pointer-events: none; }
   /* bottom fitted to the reference trace (390×844, innerHeight 844): pill top pins at y540; the reference's unit is unverified */
   .history__row-wrap { display: block; position: sticky; bottom: 27vh; margin-top: auto; padding-bottom: 20px; pointer-events: auto; }
-  .history__row { display: flex; gap: 12px; overflow-x: auto; padding-inline: var(--content-inset); scrollbar-width: none; }
+  .history__row { display: flex; gap: 12px; overflow-x: auto; padding-inline: 20px; scrollbar-width: none; }
   .history__row::-webkit-scrollbar { display: none; }
   .history__row-pill { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 56px; padding: 0 20px 0 14px; border-radius: 28px; white-space: nowrap;
     background: var(--pill); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); color: var(--text-primary-dark); font-size: 14px; line-height: 18px; font-weight: 600; }

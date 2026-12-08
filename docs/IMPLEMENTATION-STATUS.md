@@ -4,9 +4,14 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 19)._
+_Last updated: 2026-12-08 (Stage 20)._
 
-**Current gate: Stage 19 cleanup approval** (D-035). History is framed like Apple Watch Ultra "Take a closer look".
+**Current gate: Stage 20 rounded-tile approval** (D-036). The hero film, History stage and Projects media are now
+28 px rounded tiles on the content column, like the Side Quests and Leadership cards. Case-study images are inset and
+rounded, and display headlines are weight 600. The user's three DESIGN.md style references are filed under
+`docs/references/style-references/`.
+
+Previous gate, still awaiting approval: **Stage 19 cleanup approval** (D-035). History is framed like Apple Watch Ultra "Take a closer look".
 Projects gained a section title and Apple-style tile headlines and leads, blurred-glass CTAs, a steadier pass
 entrance, and a cheaper modal backdrop with an in-place pill-to-close morph. The hero paragraph now matches
 Information. Visible placeholder, temporary and NASA-credit copy was removed, and so was the Side Quests pause
@@ -64,3 +69,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 17 — Motion & interaction precision audit (`tools/qa/motion.js`; 17 measured checks; 5 corrections: History cross-fade timer + chevron fade, cancel-on-touch for Leadership/Side Quests, film-driven Side Quests progress, My Book spread holds) | Regression passed; **motion-design approval gate** |
 | 2026-12-08 | Stage 18 — Motion polish against the iPad Pro page (motion inventory + frame traces of Apple; header entrances in 5 sections + Leadership cards, Apple pass choreography for project CTA and Side Quests controls, hero intro, control hover timings; `tools/qa/motion-polish.js` 22/22) | Regression passed; **motion-polish approval gate** |
 | 2026-12-08 | Stage 19 — Cleanup (History 1440 stage + masks, Projects titles/glass pass/hysteresis/modal veils + morph, hero paragraph, copy cleanup, SQ pause removed; D-035) | Regression re-run; **Stage 19 cleanup approval gate** |
+| 2026-12-08 | Stage 20 — Rounded-tile system from the user's DESIGN.md style references (hero film, History stage, Projects media as 28 px tiles on the content column; inset rounded case-study images; 600-weight display type; D-036) | Regression re-run; **Stage 20 rounded-tile approval gate** |

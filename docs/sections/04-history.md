@@ -80,3 +80,7 @@ Reference mobile chapters 3–7 inferred from 1–2; transition easing unmeasure
 The stage follows apple.com/apple-watch-ultra-4 "Take a closer look": max-width 1440 px, centred. From 735 px up,
 chapter media are offset right (`left: 26%`) and masked to black on the left (0→42 %) and at the top and bottom
 (16 %). The list and chevrons are inset from the capped stage. Chapter copy no longer has a "Placeholder." prefix.
+
+
+## Stage 20 amendment (D-036, user-directed)
+The stage is a 28 px rounded tile at the content-column width (no longer 1440 px edge to edge). The list inset is min(90px, 6.25vw); small-screen row pills start 20 px into the stage.

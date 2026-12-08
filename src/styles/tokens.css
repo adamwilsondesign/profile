@@ -16,6 +16,10 @@
   --control-fill-dark: rgba(42, 42, 45, .72);
 
   --radius-tile: 28px;
+  /* D-036: every framed surface is a rounded tile on the content column (style references: Apple Duo / iPad Pro /
+     Watch Ultra DESIGN.md — 28 px media tiles, no shadows). Width = the measured Side Quests card (1260 @ 1440). */
+  --tile-width: var(--content-width);
+  --tile-gap: 20px;
   --ease-standard: cubic-bezier(.25, .1, .25, 1); /* provisional */
 
   /* Motion language — measured on apple.com/ipad-pro (D-034, docs/references/ipad-pro/MOTION.md). */

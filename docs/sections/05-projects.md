@@ -81,3 +81,7 @@ should play once (reference) or loop.
 - The pass rail spans the whole tile.
 - The pass material is blurred glass on every tile, `rgba(66,66,69,.7)` + `blur(7px)` (light variant removed).
 - The in-view trigger has hysteresis: enter above 35 %, leave below 15 %.
+
+
+## Stage 20 amendment (D-036, user-directed)
+Media are 28 px rounded tiles on the content column with a 20 px gap (no longer full-bleed). Copy sits below each tile, on black.

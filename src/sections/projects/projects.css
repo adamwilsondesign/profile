@@ -1,15 +1,16 @@
 /* 05 Projects gallery. Full tiles ≈ viewport height; half row shares one height; 12 px seams; no card framing (D-026). */
-.projects { background: #000; padding: 12px 0; }
-.projects__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.projects { background: #000; padding: 0 0 12px; }
+/* D-036: tiles sit on the content column with 28 px corners (style references), not full-bleed. */
+.projects__grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--tile-gap); width: var(--tile-width); margin-inline: auto; }
 .projects__header { padding: 144px var(--content-inset) 48px; }
 .projects__title { color: #f5f5f7; font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }   /* same header as History */
 /* Tile = media + copy (apple.com/ipad-pro section-themes: big media, then centred H3 80/84 and a 21/29 lead, D-035).
    The pass rail spans the whole tile so the pill stays sticky through the copy, as on the reference. */
 .ptile { position: relative; overflow: clip; background: #000; }
-.ptile__media { position: relative; overflow: clip; background: #0b0b0d; min-height: 560px; }
+.ptile__media { position: relative; overflow: clip; background: #0b0b0d; min-height: 560px; border-radius: var(--radius-tile); isolation: isolate; }
 .ptile--full { grid-column: 1 / -1; }
-.ptile--full .ptile__media { height: max(640px, min(100vh, 1100px)); }
-.ptile--half .ptile__media { height: max(600px, min(100vh, 1000px)); }
+.ptile--full .ptile__media { height: max(640px, min(100vh - 2 * var(--tile-gap), 1000px)); }
+.ptile--half .ptile__media { height: max(600px, min(100vh - 2 * var(--tile-gap), 900px)); }
 .ptile__copy { padding: 80px 16px 152px; text-align: center; }
 .ptile__headline { margin: 0 auto; max-width: 980px; font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -0.015em; color: #f5f5f7; }
 .ptile__lead { margin: 32px auto 0; max-width: 735px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: #86868b; }   /* (m) reference lead colour */
@@ -52,11 +53,11 @@
 .pcta:hover .pcta__bg { background: rgba(82, 82, 86, .74); }
 
 /* medium: half tiles take the 4:5 media shape (spec 05 §6) instead of a tall, narrow viewport-height slab */
-@media (max-width: 1068px) { .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; } .ptile__headline { font-size: 64px; line-height: 68px; } }
+@media (max-width: 1068px) { .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; } .ptile__headline { font-size: 64px; line-height: 68px; } .ptile--half .ptile__headline { font-size: 40px; line-height: 44px; } .ptile--half .ptile__lead { font-size: 17px; line-height: 25px; } }
 @media (max-width: 734px) {
-  .projects { padding: 8px 0; }
-  .projects__grid { grid-template-columns: 1fr; gap: 8px; }
-  .ptile--full .ptile__media { height: min(100svh, 820px); min-height: 560px; }
+  .projects { padding: 0 0 8px; }
+  .projects__grid { grid-template-columns: 1fr; gap: 0; }
+  .ptile--full .ptile__media { height: min(100svh - 2 * var(--tile-gap), 640px); min-height: 480px; }
   .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; }
   .projects__header { padding: 96px var(--content-inset) 32px; }
   .projects__title { font-size: 40px; line-height: 44px; }

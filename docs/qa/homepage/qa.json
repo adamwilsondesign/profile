@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:49:40.372Z",
+ "generated": "2026-12-08T21:54:38.376Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -26,8 +26,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 13272,
-   "footBottom": 13272,
+   "docH": 12976,
+   "footBottom": 12976,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -57,8 +57,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12511,
-   "footBottom": 12511,
+   "docH": 12355,
+   "footBottom": 12355,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -88,8 +88,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11836,
-   "footBottom": 11836,
+   "docH": 11680,
+   "footBottom": 11680,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -119,8 +119,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11132,
-   "footBottom": 11132,
+   "docH": 10882,
+   "footBottom": 10882,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -150,8 +150,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10855,
-   "footBottom": 10855,
+   "docH": 10665,
+   "footBottom": 10665,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -181,8 +181,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 9976,
-   "footBottom": 9976,
+   "docH": 9510,
+   "footBottom": 9510,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -212,8 +212,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 9875,
-   "footBottom": 9875,
+   "docH": 9494,
+   "footBottom": 9494,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -243,8 +243,8 @@
    "links": [],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 9593,
-   "footBottom": 9593,
+   "docH": 9429,
+   "footBottom": 9429,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -303,7 +303,7 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "13272 / 13272"
+   "detail": "12976 / 12976"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
@@ -342,7 +342,7 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "12511 / 12511"
+   "detail": "12355 / 12355"
   },
   {
    "name": "1440x900: footer identity + copyright year",
@@ -381,7 +381,7 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "11836 / 11836"
+   "detail": "11680 / 11680"
   },
   {
    "name": "1280x800: footer identity + copyright year",
@@ -420,7 +420,7 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "11132 / 11132"
+   "detail": "10882 / 10882"
   },
   {
    "name": "1024x768: footer identity + copyright year",
@@ -459,7 +459,7 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "10855 / 10855"
+   "detail": "10665 / 10665"
   },
   {
    "name": "768x1024: footer identity + copyright year",
@@ -498,7 +498,7 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "9976 / 9976"
+   "detail": "9510 / 9510"
   },
   {
    "name": "430x932: footer identity + copyright year",
@@ -537,7 +537,7 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "9875 / 9875"
+   "detail": "9494 / 9494"
   },
   {
    "name": "390x844: footer identity + copyright year",
@@ -576,7 +576,7 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "9593 / 9593"
+   "detail": "9429 / 9429"
   },
   {
    "name": "375x667: footer identity + copyright year",

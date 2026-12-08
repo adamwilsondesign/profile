@@ -95,3 +95,7 @@ failure screenshots.
 ## Stage 19 amendment (D-035, user-directed)
 The body paragraph uses the Information intro style: an 840 px left-aligned block, 21/29 w600 `#6e6e73`, with
 white `**emphasis**`. The NASA attribution link is no longer rendered; the credit is in ASSET-MANIFEST HERO-VID-01.
+
+
+## Stage 20 amendment (D-036, user-directed)
+The pinned film is a 28 px rounded tile on the content column, inset 20 px from the top and bottom of the viewport, on the white canvas. On small screens it is a rounded tile with the same 1.603 aspect. The headline and lockup are weight 600.

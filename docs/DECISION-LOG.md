@@ -332,3 +332,22 @@ Source: the user's Stage 19 cleanup list (2026-12-08). Authority: explicit user 
 - **Side Quests:** the pause/play button was removed. Dots choose a card and resume autoplay, swiping pauses until a
   dot is chosen, and reduced motion never autoplays. This conflicts with WCAG 2.2.2 (Pause, Stop, Hide) for
   auto-advancing content over 5 s; it is recorded as an open accessibility risk for the user to confirm.
+
+## D-036 · Stage 20 rounded-tile system from user-supplied style references (awaiting approval)
+Source: the user, 2026-12-08: "the projects should also not be full width, also everything needs to have rounded
+corners", with three `DESIGN.md` style references (Apple Duo light, Watch Ultra dark, iPhone dark). The references
+are saved in `docs/references/style-references/`. Authority: explicit user instruction (§4 item 1) plus
+user-supplied references (item 2).
+- **Tile system:** `--tile-width` (content column) with 28 px corners for the hero film, History stage and Projects
+  media; Side Quests and Leadership already followed it. This supersedes the full-bleed geometry in the hero dossier
+  (D-014 pinned film, still pinned, now framed) and the D-035 1440 px History stage.
+- **History** list inset inside the stage is `min(90px, 6.25vw)`. On small screens the row pills start 20 px into
+  the stage.
+- **Projects:** a 20 px column gap. The full tile is `max(640, min(100vh − 40, 1000))` tall and the half tile
+  `max(600, min(100vh − 40, 900))`. Small full tiles are `min(100svh − 40, 640)`. Half-tile headlines at medium are 40/44.
+- **Case-study modal:** the hero, asymmetric and pair images are fully rounded and inset 20 px from the panel edge.
+  Before, they bled to one edge with half-rounded corners.
+- **Type:** the hero headline and lockup go from weight 700 to 600, per the references ("do not set hero headlines in
+  bold 700"). The other display sizes already matched: 80/84 at -0.015em, 48/52 at -0.003em, all weight 600.
+- **Kept, with reason:** the Information and My Book renders stay edge-free on white, as the light reference shows
+  renders without a containing card.

@@ -38,6 +38,10 @@ plus targeted follow-ups.
 
 Book and Leadership share one Apple section (`#versatility`) but are separate homepage sections with separate dossiers.
 
+- **Style references (user-supplied, Stage 20):** `docs/references/style-references/*.DESIGN.md`. These are three
+  normalized and interpreted style summaries of Apple pages (Duo light, Watch Ultra dark, iPhone dark), text only.
+  Authority is item 2; measured dossiers still win for what they measure. Applied in D-036.
+
 ## Cross-reference findings (apply to the design system, not to any single section)
 
 All values measured; see each section's `MEASUREMENTS.md`.

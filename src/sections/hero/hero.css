@@ -1,8 +1,9 @@
 /* 01 Hero. Geometry ratios from docs/references/hero/DOSSIER.md + data/deep.json. */
 .hero { --media-h: calc(100vh - var(--nav-height)); position: relative; background: var(--surface); }
 .hero__track { position: relative; height: calc(var(--media-h) + 67.4vh); } /* media + pinned travel (607 @900, 521 @768, 697 @1080 vh) */
-.hero__sticky { position: sticky; top: var(--nav-height); height: var(--media-h); overflow: hidden; background: #000; }
-.hero__media { position: relative; width: 100%; height: 100%; }
+.hero__sticky { position: sticky; top: var(--nav-height); height: var(--media-h); overflow: hidden; background: var(--surface); }
+/* D-036: the film is a rounded tile on the content column, inset from the viewport edges, not full-bleed. */
+.hero__media { position: relative; width: var(--tile-width); height: calc(100% - 2 * var(--tile-gap)); margin: var(--tile-gap) auto 0; border-radius: var(--radius-tile); overflow: hidden; background: #000; isolation: isolate; }
 .hero__video { width: 100%; height: 100%; object-fit: cover; }
 .hero__scrim { position: absolute; inset: 0; background: #000; opacity: .5; pointer-events: none; }
 .hero__toggle { top: 21px; right: 21px; }
@@ -13,9 +14,9 @@
 
 .hero__lockup { position: absolute; z-index: 2; left: 0; right: 0; top: calc(var(--media-h) * .408); text-align: center;
   color: #fff; pointer-events: none; }
-.hero__logo { display: flex; justify-content: center; align-items: center; gap: 9px; height: 28px; font-size: 24px; line-height: 28px; font-weight: 700; letter-spacing: .009em; }
+.hero__logo { display: flex; justify-content: center; align-items: center; gap: 9px; height: 28px; font-size: 24px; line-height: 28px; font-weight: 600; letter-spacing: .009em; }
 .hero__logo img { width: 34px; height: 28px; filter: invert(1); }
-.hero__headline { margin: 13px auto 0; font-size: 80px; line-height: 84px; font-weight: 700; letter-spacing: -0.015em; }
+.hero__headline { margin: 13px auto 0; font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -0.015em; }   /* 600, never 700 (style reference) */
 .hero__headline span { display: block; }
 .hero__copy { padding-top: 80px; }
 .hero__copy.content { width: auto; }
@@ -35,8 +36,9 @@
 @media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
   .hero { background: linear-gradient(var(--surface-band) 430px, var(--surface) 530px); padding-top: 110px; }
   .hero__track { height: auto; display: flex; flex-direction: column-reverse; }
-  .hero__sticky { position: relative; top: 0; height: auto; aspect-ratio: 1.603; background: transparent; }
-  .hero__video { object-fit: contain; }
+  .hero__sticky { position: relative; top: 0; height: auto; background: transparent; overflow: visible; }
+  .hero__media { height: auto; margin-top: 0; aspect-ratio: 1.603; }
+  .hero__video { object-fit: cover; }
   .hero__scrim { display: none; }
   .hero__lockup { position: relative; top: 0; color: var(--text-primary); padding: 0 var(--content-inset) 60px; }
   .hero__logo { font-size: 19px; line-height: 23px; height: 23px; }
@@ -51,7 +53,7 @@
 }
 @media (min-width: 735px) and (max-width: 900px) { .hero__body { width: 448px; } }
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
-  .hero__sticky { aspect-ratio: 768 / 495; } /* measured 768×495 at 768×1024 touch */
+  .hero__media { aspect-ratio: 768 / 495; } /* measured 768×495 at 768×1024 touch */
 }
 
 /* Load intro (D-034, measured on apple.com/ipad-pro: eyebrow appears with the film; headline opacity 1.8 s ease-in, 0.25 s delay). */
