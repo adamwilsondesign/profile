@@ -1,6 +1,6 @@
 # 09 — Final CTA · canonical specification
 
-Status: **Provisional** — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
+Status: **Provisional — implemented, awaiting approval** (`docs/qa/homepage/REPORT.md`, D-031) — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
 
 1. **Objective** — close the homepage with a single, confident invitation to get in touch.
 2. **User-approved adaptations** — none yet. Section exists in the permanent order.

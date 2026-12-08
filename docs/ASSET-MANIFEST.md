@@ -38,6 +38,8 @@ Every asset used by the site, plus every reference asset held locally for resear
 | LEAD-03 | 08 Leadership (partner 3) | `public/media/leadership/p3-{large,small}.jpg` | Wide 1666×1224 / small 622×780 | NASA/MSFC CEB_6856 (lab integration), cropped | NASA public domain; as above | temporary | Partner photography (user) |
 | LEAD-04 | 08 Leadership (partner 4) | `public/media/leadership/p4-{large,small}.jpg` | Wide 1666×1224 / small 622×780 | NASA ED08-0041-021 (aircraft fuselage work), cropped to exclude the fuselage logo; small shoulder patch softened | NASA public domain; insignia avoided | temporary | Partner photography (user) |
 | LEAD-TXT | 08 Leadership copy | `src/content/site.ts` (`leadership`) | Header + 4 captions + legal lines | Placeholder names ("Partner organisation one" …) and text; claims no relationship | Own work | temporary | Real partner list + descriptions (user) |
+| CLOSE-TXT | 09 Final CTA copy | `src/content/site.ts` (`closing`) | Statement + one line; action empty | Placeholder stating the site is a working draft | Own work | temporary (provisional section) | Final message + optional action (user) |
+| FOOT-TXT | 10 Footer copy | `src/content/site.ts` (`footer`) | Name, copyright, "Private working draft."; links empty | Written for layout review | Own work | temporary (provisional section) | Footer content + links (user) |
 
 ## Reference-only assets (local, gitignored)
 

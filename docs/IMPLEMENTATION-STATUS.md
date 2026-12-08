@@ -17,9 +17,9 @@ _Last updated: 2026-12-08._
 | 06 | Side Quests | **Interaction QA passed — awaiting approval** | passed (`docs/qa/side-quests/REPORT.md`, 71/71 checks) | Temporary: five fictional rendered compositions, 3 videos + 2 stills (SQ-01…05) | D-028 approval; five real side projects |
 | 07 | My Book | **Interaction QA passed — awaiting approval** | passed (`docs/qa/book/REPORT.md`, 60/60 checks) | Temporary: rendered hardback page-turn sequence, 112 frames (BOOK-01), "Working Title" artwork | D-029 approval; title, cover, description, CTA destination; no recording supplied (D-002) |
 | 08 | Leadership | **Interaction QA passed — awaiting approval** | passed (`docs/qa/leadership/REPORT.md`, 75/75 checks) | Temporary: 4 NASA public-domain documentary photographs (LEAD-01…04), placeholder partner names | D-030 approval; partner list, descriptions, photography |
-| 09 | Final CTA | Provisional | — | — | Creative direction |
-| 10 | Footer | Provisional | — | — | Creative direction |
-| — | Menu | Deferred | — | — | Separate design |
+| 09 | Final CTA | **Provisional — implemented, awaiting approval** | passed (`docs/qa/homepage/REPORT.md`, 90/90 homepage checks) | None (typographic); placeholder statement, no action configured | Creative direction: message, action + destination |
+| 10 | Footer | **Provisional — implemented, awaiting approval** | passed (same report) | None; name + copyright + "Private working draft." | Content, links, legal wording |
+| — | Menu | Deferred | — | — | Separate design (no header/nav rendered; anchors in place) |
 
 Reference verification: complete for all seven referenced sections (see REFERENCE-REGISTRY, incl. known gaps).
 
@@ -38,3 +38,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 12 — Side Quests (5 equal cards, floating progress pill + play/pause, synced media, finite with Replay) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 13 — My Book (scroll-progress interface, rendered page-turn sequence, pending CTA) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 14 — Leadership (finite native snap gallery, 4 partner showcases, paddles) | Interaction QA passed; awaiting approval |
+| 2026-12-08 | Stage 15 — Provisional Final CTA + Footer; run-out removed; full homepage verified | Interaction QA passed; **complete-homepage approval gate** |

@@ -1,0 +1,713 @@
+{
+ "generated": "2026-12-08T08:34:45.885Z",
+ "pages": {
+  "1920x1080": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved. Private working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 11660,
+   "footBottom": 11660,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "1440x900": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved. Private working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 10899,
+   "footBottom": 10899,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "1280x800": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved. Private working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 10224,
+   "footBottom": 10224,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "1024x768": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved. Private working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 9511,
+   "footBottom": 9511,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "768x1024": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved. Private working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 9189,
+   "footBottom": 9189,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "430x932": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.\nPrivate working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 8375,
+   "footBottom": 8375,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "390x844": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.\nPrivate working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 8270,
+   "footBottom": 8270,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  },
+  "375x667": {
+   "ids": [
+    "hero",
+    "logos",
+    "information",
+    "history",
+    "projects",
+    "side-quests",
+    "my-book",
+    "leadership",
+    "closing"
+   ],
+   "mainLast": "closing",
+   "footerAfterMain": true,
+   "footerRole": "contentinfo",
+   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.\nPrivate working draft.",
+   "footerLinks": 0,
+   "closingHeading": "More to come.",
+   "closingInteractive": 0,
+   "closingAlign": "center",
+   "banners": 0,
+   "fixedTop": 0,
+   "links": [
+    "https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition"
+   ],
+   "mailOrTel": 0,
+   "ariaHiddenRunout": 0,
+   "docH": 7892,
+   "footBottom": 7892,
+   "h1": 1,
+   "h2": 7,
+   "year": 2026
+  }
+ },
+ "anchors": {
+  "1440x900 #hero": 0,
+  "1440x900 #logos": 0,
+  "1440x900 #information": 0,
+  "1440x900 #history": 0,
+  "1440x900 #projects": 0,
+  "1440x900 #side-quests": 0,
+  "1440x900 #my-book": 0,
+  "1440x900 #leadership": 0,
+  "1440x900 #closing": 424,
+  "390x844 #hero": 0,
+  "390x844 #logos": 0,
+  "390x844 #information": 0,
+  "390x844 #history": 0,
+  "390x844 #projects": 0,
+  "390x844 #side-quests": 0,
+  "390x844 #my-book": 0,
+  "390x844 #leadership": 0,
+  "390x844 #closing": 426
+ },
+ "transition": {
+  "1440x900": {
+   "paddlesToStatement": 172,
+   "bodyToFooter": 200,
+   "statementFont": 80,
+   "statementW": 840,
+   "footerH": 66
+  },
+  "390x844": {
+   "paddlesToStatement": 156,
+   "bodyToFooter": 120,
+   "statementFont": 40,
+   "statementW": 341,
+   "footerH": 102
+  }
+ },
+ "checks": [
+  {
+   "name": "1920x1080: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "1920x1080: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "1920x1080: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "1920x1080: footer bottom is the page end",
+   "ok": true,
+   "detail": "11660 / 11660"
+  },
+  {
+   "name": "1920x1080: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "1920x1080: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "1920x1080: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "1920x1080: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "1920x1080: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "1440x900: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "1440x900: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "1440x900: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "1440x900: footer bottom is the page end",
+   "ok": true,
+   "detail": "10899 / 10899"
+  },
+  {
+   "name": "1440x900: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "1440x900: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "1440x900: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "1440x900: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "1440x900: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "1280x800: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "1280x800: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "1280x800: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "1280x800: footer bottom is the page end",
+   "ok": true,
+   "detail": "10224 / 10224"
+  },
+  {
+   "name": "1280x800: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "1280x800: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "1280x800: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "1280x800: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "1280x800: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "1024x768: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "1024x768: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "1024x768: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "1024x768: footer bottom is the page end",
+   "ok": true,
+   "detail": "9511 / 9511"
+  },
+  {
+   "name": "1024x768: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "1024x768: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "1024x768: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "1024x768: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "1024x768: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "768x1024: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "768x1024: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "768x1024: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "768x1024: footer bottom is the page end",
+   "ok": true,
+   "detail": "9189 / 9189"
+  },
+  {
+   "name": "768x1024: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "768x1024: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "768x1024: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "768x1024: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "768x1024: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "430x932: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "430x932: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "430x932: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "430x932: footer bottom is the page end",
+   "ok": true,
+   "detail": "8375 / 8375"
+  },
+  {
+   "name": "430x932: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "430x932: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "430x932: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "430x932: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "430x932: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "390x844: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "390x844: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "390x844: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "390x844: footer bottom is the page end",
+   "ok": true,
+   "detail": "8270 / 8270"
+  },
+  {
+   "name": "390x844: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "390x844: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "390x844: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "390x844: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "390x844: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "375x667: homepage order",
+   "ok": true,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+  },
+  {
+   "name": "375x667: no dev run-out (main ends with #closing)",
+   "ok": true
+  },
+  {
+   "name": "375x667: footer follows <main> as contentinfo",
+   "ok": true
+  },
+  {
+   "name": "375x667: footer bottom is the page end",
+   "ok": true,
+   "detail": "7892 / 7892"
+  },
+  {
+   "name": "375x667: footer identity + copyright year",
+   "ok": true
+  },
+  {
+   "name": "375x667: footer has no invented links",
+   "ok": true
+  },
+  {
+   "name": "375x667: closing statement present, centred, no action while unconfigured",
+   "ok": true
+  },
+  {
+   "name": "375x667: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "ok": true,
+   "detail": "0 / 0"
+  },
+  {
+   "name": "375x667: no mailto/tel links anywhere",
+   "ok": true
+  },
+  {
+   "name": "1440x900: anchor #hero lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #logos lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #information lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #history lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #projects lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #side-quests lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #my-book lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #leadership lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #closing lands on its section",
+   "ok": true,
+   "detail": "top 424"
+  },
+  {
+   "name": "390x844: anchor #hero lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #logos lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #information lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #history lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #projects lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #side-quests lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #my-book lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #leadership lands on its section",
+   "ok": true,
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #closing lands on its section",
+   "ok": true,
+   "detail": "top 426"
+  }
+ ],
+ "summary": {
+  "passed": 90,
+  "failed": 0
+ }
+}

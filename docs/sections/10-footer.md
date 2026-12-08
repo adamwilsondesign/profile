@@ -1,6 +1,6 @@
 # 10 — Footer · canonical specification
 
-Status: **Provisional** — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
+Status: **Provisional — implemented, awaiting approval** (`docs/qa/homepage/REPORT.md`, D-031) — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
 The navigation **menu is deferred** and is not part of this footer.
 
 1. **Objective** — quiet end of page: identity, essential links, legal line.

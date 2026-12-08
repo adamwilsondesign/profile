@@ -159,3 +159,18 @@ export const leadership = {
       legal: tempPhoto('NASA'), image: { base: '/media/leadership/p4', alt: 'Technicians work inside the open fuselage of a large aircraft in a hangar.' } },
   ] as Partner[],
 };
+
+/** 09 Final CTA — PROVISIONAL (spec 09). Typography-led closing; the action renders only when `href` is set. */
+export type Link = { label: string; href: string };
+export const closing = {
+  statement: 'More to come.',
+  body: 'This site is a working draft. The words, pictures and projects here are placeholders while the real ones are written.',
+  action: { label: '', href: '' } as Link,          // optional; empty → no action rendered (destination not yet decided)
+};
+
+/** 10 Footer — PROVISIONAL (spec 10). Links render only when configured; no social profiles or contacts are invented. */
+export const footer = {
+  name: 'Adam Wilson',
+  note: 'Private working draft.',
+  links: [] as Link[],
+};

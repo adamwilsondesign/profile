@@ -97,8 +97,9 @@ change: 60 / 60.
 ## Deviations / open items
 1. **Lead-in weight is 600.** The reference's computed weight is 400, but its system font renders the lead-in
    visibly heavier (spec 08 §12, unverified). It is recorded in D-030 and easy to revert.
-2. **The bottom padding of 160 px is designed**, because the reference has no following block. It will be
-   re-checked against the provisional closing section in Stage 15.
+2. **The bottom padding of 160 px is designed**, because the reference has no following block. It was checked
+   against the provisional closing in Stage 15: 172 / 156 px from the paddles to the closing statement
+   (`docs/qa/homepage/REPORT.md`).
 3. **Step duration is 750 ms**, inside the reference's measured 600–900 ms range. The easing curve is cubic-out
    (estimated, not measured).
 4. **Photographs, names and descriptions are temporary.** Replacement requires:

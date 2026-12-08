@@ -186,6 +186,19 @@ Stage 14 builds the reference's finite manual gallery with four configurable par
 Evidence: `docs/qa/leadership/REPORT.md` (75/75).
 
 ---
+## D-031 · Provisional Final CTA + Footer (decided, awaiting approval)
+Stage 15 closes the homepage without inventing a conversion objective:
+- **Final CTA** is a centred statement ("More to come.") plus one line saying the site is a working draft. The
+  optional `closing.action {label, href}` renders a pill only when both are set; today both are empty, so no action
+  renders. This narrows spec 09 §1 ("invitation to get in touch") because the stage brief forbids invented contact
+  destinations; the objective remains the user's decision.
+- **Footer** is a `<footer>` after `<main>` (contentinfo) with name, current-year copyright and "Private working
+  draft.". `footer.links` is configurable and empty. No social profiles or contacts.
+- **Menu stays deferred:** no header, nav, hamburger or overlay; section anchors kept (`#closing` added).
+- The development run-out was removed. Spacing around the closing is designed (provisional).
+Evidence: `docs/qa/homepage/REPORT.md` (90/90).
+
+---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)
 
