@@ -55,7 +55,7 @@ export function mountHistory(root: HTMLElement) {
   const track = $<HTMLElement>('.history__track'), row = $<HTMLElement>('.history__row');
   const small = matchMedia(SMALL);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-  let open = -1, lastOpen = 0;
+  let open = -1, lastOpen = 0, fadeTimer = 0;
 
   // Media: chapter videos attach their sources only when first opened (MASTER-SPEC §11).
   const players = new Map<number, ReturnType<typeof createInlineVideo>>();
@@ -79,8 +79,10 @@ export function mountHistory(root: HTMLElement) {
   const render = (focusTarget?: HTMLElement | null) => {
     el.dataset.state = open < 0 ? 'landing' : 'open';
     figures.forEach(f => { const on = +f.dataset.index! === open; f.classList.toggle('is-active', on); if (on) f.classList.add('was-active'); });
-    // Keep the previously active figure underneath until the new one has faded in (no dip to black).
-    requestAnimationFrame(() => setTimeout(() => figures.forEach(f => { if (!f.classList.contains('is-active')) f.classList.remove('was-active'); }), reduce.matches ? 0 : 650));
+    // Keep every previously shown figure underneath until the newest one has fully faded in (no dip to black).
+    // One timer, restarted by each selection: rapid switching never strips a figure that is still covering the stage.
+    clearTimeout(fadeTimer);
+    fadeTimer = window.setTimeout(() => figures.forEach(f => { if (!f.classList.contains('is-active')) f.classList.remove('was-active'); }), reduce.matches ? 0 : 650);
     players.forEach((p, i) => { if (i !== open) p.pause(); });
     if (open >= 0) { ensurePlayer(open); if (C[open].media.type === 'video') players.get(open)?.play(); }
     items.forEach((li, i) => { li.classList.toggle('is-open', i === open); li.querySelector('.history__pill')!.setAttribute('aria-expanded', String(i === open)); });

@@ -252,3 +252,25 @@ Decisions — **no approved interaction model, section order or reference-derive
 - **Open (needs the user):** the site uses `#0071e3` blue for every action (Projects ⊕, Book CTA, focus ring) while
   DESIGN-SYSTEM §4 says Apple's blue is "not adopted". It is consistent, so it was not changed; choosing a site accent
   is a brand decision.
+
+## D-033 · Stage 17 motion & interaction precision corrections (decided, awaiting approval)
+Evidence: `docs/qa/motion/REPORT.md`; raw traces `docs/qa/motion/{before,after}*.json`; recordings
+`docs/qa/recordings/motion-{before,after}-*.mp4`. No section order, geometry or approved interaction model changed.
+- **History:** one cross-fade clean-up timer, restarted per selection. Before, rapid switching dipped stage coverage
+  to 0.90 because stale per-selection timers stripped figures still underneath; after, 1.00. The chevron group now
+  fades (0.3 s) instead of popping.
+- **Leadership + Side Quests:** direct manipulation (horizontal or shift wheel, pointerdown, touchstart) cancels a
+  programmatic step and restores native snap. Before, the rAF animation overwrote the user's gesture (10 direction
+  reversals in Leadership; Side Quests swallowed the swipe). In Side Quests this counts as a user takeover (pause).
+- **Side Quests timing source:** film cards take progress from the film (`currentTime / duration`) and advance about
+  0.1 s after `ended`; stills keep the 6.6 s dwell. Before, the dwell clock ran while a slow film was still loading
+  and cut it at 5.83 / 6.50 s. Fallbacks: a failed film uses the clock, and a film that never starts gives up after
+  dwell + 12 s. Normal-network timings are unchanged.
+- **My Book pacing:** scroll progress maps to frames through a monotonic piecewise-linear `pace()` with a hold on
+  every open spread. The render's turns are back to back (`scene.py`), so with the linear map spreads 2–4 rested for
+  5 px of scroll; they now rest 40–45 px at 1440 and 25–30 px at 390. Distance is unchanged (616 / 396 px, D-029).
+  The map is deterministic: 0 mismatches across down, up and shuffled scroll paths. It is tied to the BOOK-01
+  timeline and must be revised if the sequence is re-rendered.
+- **Verified and kept (measured):** Hero pin, travel, scrim and release; logo-strip speed and loop boundary;
+  Information is neither pinned nor scrubbed; modal open/close duration, zero layout shift and exact scroll restore;
+  Leadership step duration and rapid-input stepping; reduced-motion behaviour.

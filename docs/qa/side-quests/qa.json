@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:36:54.083Z",
+ "generated": "2026-12-08T18:08:04.456Z",
  "geometry": {
   "1920x1080": {
    "header": [
@@ -256,27 +256,27 @@
  },
  "timeline": {
   "changes": [
-   6654,
-   13265,
-   19927,
-   26486
+   6674,
+   13270,
+   19886,
+   26469
   ],
   "dwellBetweenChanges": [
-   6611,
-   6662,
-   6559
+   6596,
+   6616,
+   6583
   ],
   "transitionsMs": [
    1139,
-   1125,
-   1125,
-   1125
+   1133,
+   1133,
+   1131
   ],
-  "endedAt": 33130,
+  "endedAt": 33151,
   "finalLabel": "Replay side quests gallery",
   "samples": [
    {
-    "t": 3,
+    "t": 2,
     "state": "paused",
     "index": 0,
     "elapsed": 0,
@@ -293,10 +293,10 @@
     "sel": 0
    },
    {
-    "t": 523,
+    "t": 522,
     "state": "playing",
     "index": 0,
-    "elapsed": 489,
+    "elapsed": 494,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -310,10 +310,10 @@
     "sel": 0
    },
    {
-    "t": 1065,
+    "t": 1078,
     "state": "playing",
     "index": 0,
-    "elapsed": 1039,
+    "elapsed": 1044,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -327,10 +327,10 @@
     "sel": 0
    },
    {
-    "t": 1583,
+    "t": 1592,
     "state": "playing",
     "index": 0,
-    "elapsed": 1556,
+    "elapsed": 1560,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -344,10 +344,10 @@
     "sel": 0
    },
    {
-    "t": 2100,
+    "t": 2107,
     "state": "playing",
     "index": 0,
-    "elapsed": 2072,
+    "elapsed": 2077,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -361,10 +361,10 @@
     "sel": 0
    },
    {
-    "t": 2621,
+    "t": 2637,
     "state": "playing",
     "index": 0,
-    "elapsed": 2589,
+    "elapsed": 2610,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -378,10 +378,10 @@
     "sel": 0
    },
    {
-    "t": 3137,
+    "t": 3162,
     "state": "playing",
     "index": 0,
-    "elapsed": 3106,
+    "elapsed": 3127,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -395,10 +395,10 @@
     "sel": 0
    },
    {
-    "t": 3655,
+    "t": 3680,
     "state": "playing",
     "index": 0,
-    "elapsed": 3622,
+    "elapsed": 3644,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -412,10 +412,10 @@
     "sel": 0
    },
    {
-    "t": 4170,
+    "t": 4202,
     "state": "playing",
     "index": 0,
-    "elapsed": 4139,
+    "elapsed": 4177,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -429,10 +429,10 @@
     "sel": 0
    },
    {
-    "t": 4686,
+    "t": 4718,
     "state": "playing",
     "index": 0,
-    "elapsed": 4656,
+    "elapsed": 4694,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -446,10 +446,10 @@
     "sel": 0
    },
    {
-    "t": 5203,
+    "t": 5232,
     "state": "playing",
     "index": 0,
-    "elapsed": 5172,
+    "elapsed": 5193,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -463,10 +463,10 @@
     "sel": 0
    },
    {
-    "t": 5720,
+    "t": 5745,
     "state": "playing",
     "index": 0,
-    "elapsed": 5689,
+    "elapsed": 5710,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -480,10 +480,10 @@
     "sel": 0
    },
    {
-    "t": 6240,
+    "t": 6260,
     "state": "playing",
     "index": 0,
-    "elapsed": 6206,
+    "elapsed": 6227,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -497,12 +497,12 @@
     "sel": 0
    },
    {
-    "t": 6757,
+    "t": 6777,
     "state": "playing",
     "index": 1,
-    "elapsed": 117,
+    "elapsed": 133,
     "manual": false,
-    "sl": 391,
+    "sl": 441,
     "label": "Pause side quests gallery",
     "playing": [
      false,
@@ -514,12 +514,12 @@
     "sel": 1
    },
    {
-    "t": 7272,
+    "t": 7293,
     "state": "playing",
     "index": 1,
-    "elapsed": 633,
+    "elapsed": 650,
     "manual": false,
-    "sl": 1216,
+    "sl": 1224,
     "label": "Pause side quests gallery",
     "playing": [
      false,
@@ -531,10 +531,10 @@
     "sel": 1
    },
    {
-    "t": 7792,
+    "t": 7810,
     "state": "playing",
     "index": 1,
-    "elapsed": 1150,
+    "elapsed": 1167,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -548,10 +548,10 @@
     "sel": 1
    },
    {
-    "t": 8311,
+    "t": 8324,
     "state": "playing",
     "index": 1,
-    "elapsed": 1667,
+    "elapsed": 1683,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -565,10 +565,10 @@
     "sel": 1
    },
    {
-    "t": 8828,
+    "t": 8841,
     "state": "playing",
     "index": 1,
-    "elapsed": 2183,
+    "elapsed": 2200,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -582,10 +582,10 @@
     "sel": 1
    },
    {
-    "t": 9344,
+    "t": 9358,
     "state": "playing",
     "index": 1,
-    "elapsed": 2700,
+    "elapsed": 2717,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -599,10 +599,10 @@
     "sel": 1
    },
    {
-    "t": 9860,
+    "t": 9872,
     "state": "playing",
     "index": 1,
-    "elapsed": 3217,
+    "elapsed": 3233,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -616,10 +616,10 @@
     "sel": 1
    },
    {
-    "t": 10378,
+    "t": 10387,
     "state": "playing",
     "index": 1,
-    "elapsed": 3733,
+    "elapsed": 3750,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -633,10 +633,10 @@
     "sel": 1
    },
    {
-    "t": 10894,
+    "t": 10900,
     "state": "playing",
     "index": 1,
-    "elapsed": 4250,
+    "elapsed": 4266,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -650,7 +650,7 @@
     "sel": 1
    },
    {
-    "t": 11414,
+    "t": 11418,
     "state": "playing",
     "index": 1,
     "elapsed": 4783,
@@ -667,7 +667,7 @@
     "sel": 1
    },
    {
-    "t": 11930,
+    "t": 11934,
     "state": "playing",
     "index": 1,
     "elapsed": 5300,
@@ -687,7 +687,7 @@
     "t": 12447,
     "state": "playing",
     "index": 1,
-    "elapsed": 5816,
+    "elapsed": 5800,
     "manual": false,
     "sl": 1280,
     "label": "Pause side quests gallery",
@@ -701,7 +701,7 @@
     "sel": 1
    },
    {
-    "t": 12957,
+    "t": 12962,
     "state": "playing",
     "index": 1,
     "elapsed": 6316,
@@ -718,7 +718,7 @@
     "sel": 1
    },
    {
-    "t": 13469,
+    "t": 13475,
     "state": "playing",
     "index": 2,
     "elapsed": 217,
@@ -735,7 +735,7 @@
     "sel": 2
    },
    {
-    "t": 13981,
+    "t": 13991,
     "state": "playing",
     "index": 2,
     "elapsed": 733,
@@ -752,10 +752,10 @@
     "sel": 2
    },
    {
-    "t": 14491,
+    "t": 14506,
     "state": "playing",
     "index": 2,
-    "elapsed": 1233,
+    "elapsed": 1250,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -769,10 +769,10 @@
     "sel": 2
    },
    {
-    "t": 15003,
+    "t": 15021,
     "state": "playing",
     "index": 2,
-    "elapsed": 1750,
+    "elapsed": 1767,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -786,10 +786,10 @@
     "sel": 2
    },
    {
-    "t": 15514,
+    "t": 15541,
     "state": "playing",
     "index": 2,
-    "elapsed": 2267,
+    "elapsed": 2283,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -803,10 +803,10 @@
     "sel": 2
    },
    {
-    "t": 16027,
+    "t": 16055,
     "state": "playing",
     "index": 2,
-    "elapsed": 2767,
+    "elapsed": 2800,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -820,10 +820,10 @@
     "sel": 2
    },
    {
-    "t": 16538,
+    "t": 16571,
     "state": "playing",
     "index": 2,
-    "elapsed": 3283,
+    "elapsed": 3316,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -837,10 +837,10 @@
     "sel": 2
    },
    {
-    "t": 17049,
+    "t": 17087,
     "state": "playing",
     "index": 2,
-    "elapsed": 3800,
+    "elapsed": 3833,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -854,10 +854,10 @@
     "sel": 2
    },
    {
-    "t": 17560,
+    "t": 17608,
     "state": "playing",
     "index": 2,
-    "elapsed": 4300,
+    "elapsed": 4350,
     "manual": false,
     "sl": 2560,
     "label": "Pause side quests gallery",
@@ -871,283 +871,113 @@
     "sel": 2
    },
    {
-    "t": 18073,
+    "t": 18127,
     "state": "playing",
     "index": 2,
-    "elapsed": 4817,
-    "manual": false,
-    "sl": 2560,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     true,
-     false,
-     false
-    ],
-    "sel": 2
-   },
-   {
-    "t": 18586,
-    "state": "playing",
-    "index": 2,
-    "elapsed": 5333,
-    "manual": false,
-    "sl": 2560,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     true,
-     false,
-     false
-    ],
-    "sel": 2
-   },
-   {
-    "t": 19104,
-    "state": "playing",
-    "index": 2,
-    "elapsed": 5850,
-    "manual": false,
-    "sl": 2560,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     true,
-     false,
-     false
-    ],
-    "sel": 2
-   },
-   {
-    "t": 19620,
-    "state": "playing",
-    "index": 2,
-    "elapsed": 6366,
-    "manual": false,
-    "sl": 2560,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     true,
-     false,
-     false
-    ],
-    "sel": 2
-   },
-   {
-    "t": 20131,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 267,
-    "manual": false,
-    "sl": 3333,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 20641,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 767,
-    "manual": false,
-    "sl": 3824,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 21152,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 1283,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 21668,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 1800,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 22181,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 2317,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 22693,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 2817,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 23204,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 3333,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 23714,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 3850,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 24229,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 4366,
-    "manual": false,
-    "sl": 3840,
-    "label": "Pause side quests gallery",
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 24740,
-    "state": "playing",
-    "index": 3,
     "elapsed": 4866,
     "manual": false,
-    "sl": 3840,
+    "sl": 2560,
     "label": "Pause side quests gallery",
     "playing": [
      false,
      false,
-     false,
+     true,
      false,
      false
     ],
-    "sel": 3
+    "sel": 2
    },
    {
-    "t": 25253,
+    "t": 18643,
     "state": "playing",
-    "index": 3,
+    "index": 2,
     "elapsed": 5383,
     "manual": false,
-    "sl": 3840,
+    "sl": 2560,
     "label": "Pause side quests gallery",
     "playing": [
      false,
      false,
-     false,
+     true,
      false,
      false
     ],
-    "sel": 3
+    "sel": 2
    },
    {
-    "t": 25769,
+    "t": 19163,
     "state": "playing",
-    "index": 3,
+    "index": 2,
     "elapsed": 5900,
     "manual": false,
-    "sl": 3840,
+    "sl": 2560,
     "label": "Pause side quests gallery",
     "playing": [
      false,
      false,
-     false,
+     true,
      false,
      false
     ],
-    "sel": 3
+    "sel": 2
    },
    {
-    "t": 26280,
+    "t": 19678,
     "state": "playing",
-    "index": 3,
+    "index": 2,
     "elapsed": 6416,
     "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 20194,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 333,
+    "manual": false,
+    "sl": 3459,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 20709,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 850,
+    "manual": false,
+    "sl": 3836,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 21222,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1367,
+    "manual": false,
     "sl": 3840,
     "label": "Pause side quests gallery",
     "playing": [
@@ -1160,12 +990,182 @@
     "sel": 3
    },
    {
-    "t": 26792,
+    "t": 21739,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1883,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 22253,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 2400,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 22768,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 2917,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 23281,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 3417,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 23795,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 3933,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 24311,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 4450,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 24825,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 4966,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 25338,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 5483,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 25853,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 6000,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 26367,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 6516,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 26879,
     "state": "playing",
     "index": 4,
-    "elapsed": 300,
+    "elapsed": 400,
     "manual": false,
-    "sl": 4680,
+    "sl": 4843,
     "label": "Pause side quests gallery",
     "playing": [
      false,
@@ -1177,12 +1177,12 @@
     "sel": 4
    },
    {
-    "t": 27306,
+    "t": 27394,
     "state": "playing",
     "index": 4,
-    "elapsed": 817,
+    "elapsed": 917,
     "manual": false,
-    "sl": 5112,
+    "sl": 5119,
     "label": "Pause side quests gallery",
     "playing": [
      false,
@@ -1194,10 +1194,10 @@
     "sel": 4
    },
    {
-    "t": 27816,
+    "t": 27906,
     "state": "playing",
     "index": 4,
-    "elapsed": 1333,
+    "elapsed": 1433,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1211,10 +1211,10 @@
     "sel": 4
    },
    {
-    "t": 28327,
+    "t": 28419,
     "state": "playing",
     "index": 4,
-    "elapsed": 1833,
+    "elapsed": 1950,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1228,10 +1228,10 @@
     "sel": 4
    },
    {
-    "t": 28841,
+    "t": 28932,
     "state": "playing",
     "index": 4,
-    "elapsed": 2350,
+    "elapsed": 2467,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1245,10 +1245,10 @@
     "sel": 4
    },
    {
-    "t": 29351,
+    "t": 29445,
     "state": "playing",
     "index": 4,
-    "elapsed": 2867,
+    "elapsed": 2967,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1262,10 +1262,10 @@
     "sel": 4
    },
    {
-    "t": 29862,
+    "t": 29962,
     "state": "playing",
     "index": 4,
-    "elapsed": 3383,
+    "elapsed": 3483,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1279,10 +1279,10 @@
     "sel": 4
    },
    {
-    "t": 30372,
+    "t": 30475,
     "state": "playing",
     "index": 4,
-    "elapsed": 3883,
+    "elapsed": 4000,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1296,10 +1296,10 @@
     "sel": 4
    },
    {
-    "t": 30883,
+    "t": 30990,
     "state": "playing",
     "index": 4,
-    "elapsed": 4400,
+    "elapsed": 4517,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1313,10 +1313,10 @@
     "sel": 4
    },
    {
-    "t": 31394,
+    "t": 31506,
     "state": "playing",
     "index": 4,
-    "elapsed": 4900,
+    "elapsed": 5033,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1330,10 +1330,10 @@
     "sel": 4
    },
    {
-    "t": 31903,
+    "t": 32021,
     "state": "playing",
     "index": 4,
-    "elapsed": 5416,
+    "elapsed": 5550,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1347,10 +1347,10 @@
     "sel": 4
    },
    {
-    "t": 32415,
+    "t": 32535,
     "state": "playing",
     "index": 4,
-    "elapsed": 5933,
+    "elapsed": 6066,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1364,10 +1364,10 @@
     "sel": 4
    },
    {
-    "t": 32926,
+    "t": 33049,
     "state": "playing",
     "index": 4,
-    "elapsed": 6433,
+    "elapsed": 6583,
     "manual": false,
     "sl": 5120,
     "label": "Pause side quests gallery",
@@ -1376,7 +1376,7 @@
      false,
      false,
      false,
-     true
+     false
     ],
     "sel": 4
    }
@@ -1993,34 +1993,34 @@
    "name": "autoplay starts in view, advances through all five",
    "pass": true,
    "value": [
-    6654,
-    13265,
-    19927,
-    26486
+    6674,
+    13270,
+    19886,
+    26469
    ]
   },
   {
    "name": "dwell 6.6 s ± 10 %",
    "pass": true,
    "value": [
-    6611,
-    6662,
-    6559
+    6596,
+    6616,
+    6583
    ]
   },
   {
    "name": "first card dwell ≈ 6.6 s",
    "pass": true,
-   "value": 6654
+   "value": 6674
   },
   {
    "name": "transition ≈ 1 s",
    "pass": true,
    "value": [
     1139,
-    1125,
-    1125,
-    1125
+    1133,
+    1133,
+    1131
    ]
   },
   {
@@ -2073,7 +2073,7 @@
    "value": {
     "state": "playing",
     "index": 0,
-    "elapsed": 1293,
+    "elapsed": 1308,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -2094,7 +2094,7 @@
     "p1": {
      "state": "paused",
      "index": 0,
-     "elapsed": 2843,
+     "elapsed": 2842,
      "manual": true,
      "sl": 0,
      "label": "Play side quests gallery",
@@ -2110,7 +2110,7 @@
     "p2": {
      "state": "paused",
      "index": 0,
-     "elapsed": 2843,
+     "elapsed": 2842,
      "manual": true,
      "sl": 0,
      "label": "Play side quests gallery",
@@ -2123,8 +2123,8 @@
      ],
      "sel": 0
     },
-    "ct1": 2.8513,
-    "ct2": 2.8513
+    "ct1": 2.8491,
+    "ct2": 2.8491
    }
   },
   {
@@ -2133,7 +2133,7 @@
    "value": {
     "state": "paused",
     "index": 0,
-    "elapsed": 2843,
+    "elapsed": 2842,
     "manual": true,
     "sl": 0,
     "label": "Play side quests gallery",
@@ -2151,8 +2151,8 @@
    "name": "leaving auto-pauses (progress frozen, videos paused)",
    "pass": true,
    "value": {
-    "a1": 4055,
-    "a2": 4055
+    "a1": 4052,
+    "a2": 4052
    }
   },
   {
@@ -2161,7 +2161,7 @@
    "value": {
     "state": "playing",
     "index": 0,
-    "elapsed": 5534,
+    "elapsed": 5530,
     "manual": false,
     "sl": 0,
     "label": "Pause side quests gallery",
@@ -2222,7 +2222,7 @@
     "e1": {
      "state": "ended",
      "index": 4,
-     "elapsed": 6600,
+     "elapsed": 6592,
      "manual": false,
      "sl": 5120,
      "label": "Replay side quests gallery",
@@ -2238,7 +2238,7 @@
     "d3": {
      "state": "playing",
      "index": 2,
-     "elapsed": 1105,
+     "elapsed": 1092,
      "manual": false,
      "sl": 2560,
      "label": "Pause side quests gallery",
@@ -2259,7 +2259,7 @@
    "value": {
     "state": "playing",
     "index": 3,
-    "elapsed": 1017,
+    "elapsed": 1000,
     "manual": false,
     "sl": 3840,
     "label": "Pause side quests gallery",
@@ -2280,7 +2280,7 @@
     "s0": {
      "state": "playing",
      "index": 0,
-     "elapsed": 1178,
+     "elapsed": 1179,
      "manual": false,
      "sl": 0,
      "label": "Pause side quests gallery",

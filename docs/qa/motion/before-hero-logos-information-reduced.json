@@ -1,0 +1,234 @@
+{
+ "generated": "2026-12-08T17:53:42.793Z",
+ "results": {
+  "hero-1440x900": {
+   "geo": {
+    "trackTop": 0,
+    "trackH": 1507,
+    "mediaH": 900,
+    "pinTravel": 607
+   },
+   "mediaDriftWhilePinnedPx": 0,
+   "lockupTravelErrPx": 0,
+   "releaseErrPx": 0.41,
+   "reverseMaxDiff": 0,
+   "scrimMonotonic": true,
+   "scrimMaxStepPer15px": 0.03,
+   "scrimClearAtY": 510,
+   "unobstructedPinnedPx": 97,
+   "trace": [
+    {
+     "y": 0,
+     "media": 0,
+     "lockup": 367.19,
+     "scrim": 0.5
+    },
+    {
+     "y": 60,
+     "media": 0,
+     "lockup": 307.19,
+     "scrim": 0.5
+    },
+    {
+     "y": 120,
+     "media": 0,
+     "lockup": 247.19,
+     "scrim": 0.4978
+    },
+    {
+     "y": 180,
+     "media": 0,
+     "lockup": 187.19,
+     "scrim": 0.4738
+    },
+    {
+     "y": 240,
+     "media": 0,
+     "lockup": 127.19,
+     "scrim": 0.4247
+    },
+    {
+     "y": 300,
+     "media": 0,
+     "lockup": 67.19,
+     "scrim": 0.3531
+    },
+    {
+     "y": 360,
+     "media": 0,
+     "lockup": 7.19,
+     "scrim": 0.2629
+    },
+    {
+     "y": 420,
+     "media": 0,
+     "lockup": -52.81,
+     "scrim": 0.1587
+    },
+    {
+     "y": 480,
+     "media": 0,
+     "lockup": -112.81,
+     "scrim": 0.0461
+    },
+    {
+     "y": 540,
+     "media": 0,
+     "lockup": -172.81,
+     "scrim": 0
+    },
+    {
+     "y": 600,
+     "media": 0,
+     "lockup": -232.81,
+     "scrim": 0
+    },
+    {
+     "y": 660,
+     "media": -53.41,
+     "lockup": -292.81,
+     "scrim": 0
+    },
+    {
+     "y": 720,
+     "media": -113.41,
+     "lockup": -352.81,
+     "scrim": 0
+    },
+    {
+     "y": 780,
+     "media": -173.41,
+     "lockup": -412.81,
+     "scrim": 0
+    },
+    {
+     "y": 840,
+     "media": -233.41,
+     "lockup": -472.81,
+     "scrim": 0
+    },
+    {
+     "y": 900,
+     "media": -293.41,
+     "lockup": -532.81,
+     "scrim": 0
+    }
+   ]
+  },
+  "hero-390x844": {
+   "geo": {
+    "trackTop": 110,
+    "trackH": 428,
+    "mediaH": 243,
+    "pinTravel": 185
+   },
+   "mediaDriftWhilePinnedPx": 180,
+   "lockupTravelErrPx": 0,
+   "releaseErrPx": 185,
+   "reverseMaxDiff": 0,
+   "scrimMonotonic": true,
+   "scrimMaxStepPer15px": 0,
+   "scrimClearAtY": 0,
+   "unobstructedPinnedPx": 185,
+   "trace": [
+    {
+     "y": 0,
+     "media": 295,
+     "lockup": 110,
+     "scrim": 0
+    },
+    {
+     "y": 60,
+     "media": 235,
+     "lockup": 50,
+     "scrim": 0
+    },
+    {
+     "y": 120,
+     "media": 175,
+     "lockup": -10,
+     "scrim": 0
+    },
+    {
+     "y": 180,
+     "media": 115,
+     "lockup": -70,
+     "scrim": 0
+    },
+    {
+     "y": 240,
+     "media": 55,
+     "lockup": -130,
+     "scrim": 0
+    },
+    {
+     "y": 300,
+     "media": -5,
+     "lockup": -190,
+     "scrim": 0
+    },
+    {
+     "y": 360,
+     "media": -65,
+     "lockup": -250,
+     "scrim": 0
+    },
+    {
+     "y": 420,
+     "media": -125,
+     "lockup": -310,
+     "scrim": 0
+    },
+    {
+     "y": 480,
+     "media": -185,
+     "lockup": -370,
+     "scrim": 0
+    }
+   ]
+  },
+  "logos-1440x900": {
+   "loopPx": 2086.72,
+   "meanSpeedPxS": 34.01,
+   "maxFrameSpeedDeviationPxS": 0.72,
+   "wraps": 0,
+   "resizeMaxJumpPx": 0.03,
+   "offscreen": {
+    "playState": "paused",
+    "movedPx": 0
+   }
+  },
+  "logos-390x844": {
+   "loopPx": 1502.91,
+   "meanSpeedPxS": 26,
+   "maxFrameSpeedDeviationPxS": 0.62,
+   "wraps": 0,
+   "resizeMaxJumpPx": 0.02,
+   "offscreen": {
+    "playState": "paused",
+    "movedPx": 0
+   }
+  },
+  "information-1440x900": {
+   "sectionTravelErrPx": 0,
+   "playbackRateWhileStill": 1,
+   "playingInView": true,
+   "pausedWhenOut": true,
+   "firstPlayingAtTop": 539.59375
+  },
+  "information-390x844": {
+   "sectionTravelErrPx": 0,
+   "playbackRateWhileStill": 1,
+   "playingInView": true,
+   "pausedWhenOut": true,
+   "firstPlayingAtTop": 424.28125
+  },
+  "reducedMotion": {
+   "logoStatic": true,
+   "heroVideoPaused": true,
+   "sqState": "paused",
+   "bookMode": "static",
+   "infoVideoPaused": true
+  }
+ }
+}

@@ -11,6 +11,21 @@ import { createFrameSequence } from './frame-sequence';
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const rich = (t: string) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
+/**
+ * Scroll progress → sequence position, with a resting hold on every open spread. The frame timeline is fixed by the
+ * render (tools/media/book/scene.py: spread 1 = frames 0–6; page k turns over frames 6+16k → 22+16k, back to back;
+ * the book closes over 72–108; cover rests 109–111), so with a linear map spreads 2–4 were fully open for only one
+ * frame (≈5 px of scroll). Holds are taken from the turns, not added: the approved distance (D-029) is unchanged.
+ * Pure function of p: the same scroll position always gives the same pose, in either direction.
+ * [p, frame] knots, linear between them. Must be revised if the sequence is re-rendered with a different timeline.
+ */
+const PACE: [number, number][] = [[0, 0], [0.05, 6], [0.15, 22], [0.21, 22], [0.31, 38], [0.37, 38], [0.47, 54], [0.53, 54], [0.63, 70], [0.69, 71], [0.94, 109], [1, 111]];
+const LAST = 111;
+export const pace = (p: number) => {
+  for (let k = 1; k < PACE.length; k++) { const [p1, f1] = PACE[k]; if (p <= p1) { const [p0, f0] = PACE[k - 1]; return (f0 + (f1 - f0) * (p1 > p0 ? (p - p0) / (p1 - p0) : 1)) / LAST; } }
+  return 1;
+};
+
 export function mountBook(root: HTMLElement) {
   const el = document.createElement('section');
   el.id = 'my-book'; el.className = 'book'; el.setAttribute('aria-labelledby', 'book-title');
@@ -44,7 +59,7 @@ export function mountBook(root: HTMLElement) {
     if (reduce.matches) { frame.append(still()); el.dataset.mode = 'static'; return; }
     el.dataset.mode = 'scroll';
     const r = createFrameSequence(seq, content.alt); renderer = r; frame.append(r.element);
-    unbind = bindLocalProgress(frame, travelMap(content.progress.startAt, content.progress.endAt), v => { p = v; r.setProgress(v); },
+    unbind = bindLocalProgress(frame, travelMap(content.progress.startAt, content.progress.endAt), v => { p = v; r.setProgress(seq.frames === LAST + 1 ? pace(v) : v); },
       { onNear: () => r.activate() });
   };
   reduce.addEventListener('change', setup);

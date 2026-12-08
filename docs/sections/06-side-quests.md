@@ -39,6 +39,8 @@ videos stay unloaded/paused (MASTER-SPEC §11).
 ## 7. Observable interaction behaviour
 - Autoplay starts when the section is visible; dwell ≈ 6.6 s per card (or the card's video duration if longer —
   reference video cards ≈ same cadence), ≈ 1 s eased horizontal transition.
+  Implementation (D-033): video cards take progress from the film itself and advance ≈ 0.1 s after it ends (never
+  cut short by slow loading); stills use the dwell clock. A swipe/drag during an advance cancels it (user takeover).
 - Active dot elongates and fills over the dwell; clicking a dot jumps there and continues.
 - Pause holds indefinitely; play resumes. Leaving the section auto-pauses; returning resumes **unless the user paused
   manually** (we preserve manual pause — MASTER-SPEC §11; reference not verified on this point).

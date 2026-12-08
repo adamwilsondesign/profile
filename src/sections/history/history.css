@@ -28,7 +28,7 @@
 .history__item.is-open .history__pill { opacity: 0; pointer-events: none; }
 .history__item.is-open .history__card { opacity: 1; visibility: visible; transition: opacity .45s .22s, visibility 0s; }
 
-.history__chevrons { position: absolute; z-index: 5; left: calc(var(--content-inset) / 2); top: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; gap: 10px; }
+.history__chevrons { position: absolute; z-index: 5; left: calc(var(--content-inset) / 2); top: 50%; transform: translate(-50%, -50%); display: flex; flex-direction: column; gap: 10px; transition: opacity .3s; }
 .history__chev, .history__close, .history__paddle { display: grid; place-items: center; color: var(--text-primary-dark); background: var(--pill);
   -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); transition: opacity .3s, background-color .2s; }
 .history__chev, .history__close { width: 36px; height: 36px; border-radius: 50%; }

@@ -4,7 +4,7 @@ import { isSuspended, onSuspendChange } from '../../lib/page-suspend';
 
 /**
  * 06 Side Quests — reference: MacBook Neo "Get the highlights." (docs/sections/06-side-quests.md).
- * Native snap scroller + one small controller: state (playing | paused | ended), current index, dwell progress.
+ * Native snap scroller + one small controller: state (playing | paused | ended), current index, progress (dwell clock for stills, the film's own time for videos).
  * Auto-advance never moves focus. Leaving the section auto-pauses; returning resumes unless the user paused.
  */
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
@@ -55,8 +55,17 @@ export function mountSideQuests(root: HTMLElement) {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
   type State = 'playing' | 'paused' | 'ended';
-  let state: State = 'paused', index = 0, elapsed = 0, manual = false, visible = false, raf = 0, last = 0, anim = 0, ourScroll = false;
-  const dwell = (i: number) => Math.max(content.dwellMs, (videos[i]?.duration || 0) * 1000 + 100);
+  let state: State = 'paused', index = 0, elapsed = 0, endedFor = 0 /* ms the film has rested on its last frame */, manual = false, visible = false, raf = 0, last = 0, anim = 0, ourScroll = false;
+  // Progress source per card. Stills: a dwell clock (≈6.6 s, reference). Films: the film itself — progress is
+  // currentTime / duration and the card advances only once the film has ended, so a slow or buffering video is never
+  // cut short and the indicator never runs ahead of the picture. If a film fails, its card falls back to the clock;
+  // if it never starts, a generous ceiling keeps the gallery from stalling for good.
+  const STALL_MS = 12000;
+  const film = (i: number) => { const v = videos[i]; return v && cards[i].dataset.mediaFailed !== 'true' ? v : null; };
+  const progress = (i: number) => { const v = film(i); if (!v) return Math.min(1, elapsed / content.dwellMs);
+    return v.ended ? 1 : v.duration ? Math.min(1, v.currentTime / v.duration) : 0; };
+  const done = (i: number) => { const v = film(i); if (!v) return elapsed >= content.dwellMs;
+    return (v.ended && endedFor >= 100) || elapsed >= Math.max(content.dwellMs, (v.duration || 0) * 1000) + STALL_MS; };
 
   // ── media: pick a source per breakpoint, load only the current (and next) video; others stay paused at 0
   const srcFor = (base: string) => `${base}-${SIZES.find(([q]) => matchMedia(q).matches)![1]}`;
@@ -74,7 +83,7 @@ export function mountSideQuests(root: HTMLElement) {
     el.dataset.state = state;
     btn.setAttribute('aria-label', `${state === 'playing' ? 'Pause' : state === 'ended' ? 'Replay' : 'Play'} ${content.label}`);
     dots.forEach((d, i) => { d.setAttribute('aria-selected', String(i === index)); d.tabIndex = i === index ? 0 : -1; });
-    dots[index].style.setProperty('--p', String(Math.min(1, elapsed / dwell(index))));
+    dots[index].style.setProperty('--p', String(progress(index)));
   };
 
   // ── horizontal motion (eased; snap suspended while we drive it)
@@ -84,19 +93,29 @@ export function mountSideQuests(root: HTMLElement) {
     if (reduce.matches || ms === 0 || Math.abs(to - from) < 1) { ourScroll = true; gallery.scrollLeft = to; requestAnimationFrame(() => (ourScroll = false)); return; }
     gallery.classList.add('is-animating'); ourScroll = true; const t0 = performance.now();
     const step = (t: number) => { const k = Math.min(1, (t - t0) / ms); gallery.scrollLeft = from + (to - from) * easeOut(k);
-      if (k < 1) anim = requestAnimationFrame(step); else { gallery.classList.remove('is-animating'); requestAnimationFrame(() => (ourScroll = false)); } };
+      if (k < 1) anim = requestAnimationFrame(step); else { anim = 0; gallery.classList.remove('is-animating'); requestAnimationFrame(() => (ourScroll = false)); } };
     anim = requestAnimationFrame(step);
   };
-  const go = (i: number, ms: number) => { index = i; elapsed = 0; prime(i); if (i + 1 < N) prime(i + 1); scrollToCard(i, ms); syncVideos(); paint(); };
+  // Direct manipulation always wins: a swipe, drag or horizontal wheel during an advance/jump stops our animation and
+  // hands the gallery back to native snap scrolling; the scroll handler below then treats it as a user takeover.
+  const yieldToUser = () => {
+    if (!anim) return;
+    cancelAnimationFrame(anim); anim = 0; gallery.classList.remove('is-animating'); ourScroll = false;
+  };
+  gallery.addEventListener('wheel', e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey) yieldToUser(); }, { passive: true });
+  gallery.addEventListener('pointerdown', yieldToUser);
+  gallery.addEventListener('touchstart', yieldToUser, { passive: true });
+  const go = (i: number, ms: number) => { index = i; elapsed = 0; endedFor = 0; prime(i); if (i + 1 < N) prime(i + 1); scrollToCard(i, ms); syncVideos(); paint(); };
 
   // ── clock: progress advances only while playing, visible, not suspended
   const running = () => state === 'playing' && visible && !isSuspended();
   const tick = (t: number) => {
     raf = 0; if (!running()) return;
-    elapsed += Math.min(100, t - last); last = t;
-    if (elapsed >= dwell(index)) {
+    const dt = Math.min(100, t - last); last = t;
+    elapsed += dt; if (film(index)?.ended) endedFor += dt;
+    if (done(index)) {
       if (index < N - 1) go(index + 1, ADVANCE_MS);
-      else { elapsed = dwell(index); state = 'ended'; paint(); syncVideos(); return; }
+      else { state = 'ended'; endedFor = 0; paint(); syncVideos(); return; }
     }
     paint(); raf = requestAnimationFrame(tick);
   };
@@ -129,7 +148,7 @@ export function mountSideQuests(root: HTMLElement) {
       cards.forEach((c, i) => { if (Math.abs(c.offsetLeft - cards[0].offsetLeft - x) < Math.abs(cards[best].offsetLeft - cards[0].offsetLeft - x)) best = i; });
       if (state === 'playing') manual = true;
       if (state !== 'ended' || best !== index) state = 'paused';
-      if (best !== index) { index = best; elapsed = 0; }
+      if (best !== index) { index = best; elapsed = 0; endedFor = 0; }
       evaluate();
     }, 140);
   }, { passive: true });

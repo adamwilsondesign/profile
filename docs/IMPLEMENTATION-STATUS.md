@@ -4,10 +4,13 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 16)._
+_Last updated: 2026-12-08 (Stage 17)._
 
-**Current gate: full-page creative-direction approval** (`docs/qa/creative/REPORT.md`). Section states are unchanged
-by Stage 16: no interaction model was altered, and the regression suites were re-run.
+**Current gate: motion-design approval** (`docs/qa/motion/REPORT.md`, D-033). Stage 17 measured every interaction
+engine frame by frame and corrected five defects: History cross-fade dip, Leadership and Side Quests fighting direct
+manipulation, Side Quests cutting slow films, and My Book spreads never resting. Section states are unchanged:
+interaction models, geometry and order are the same, and the regression suites were re-run. The Stage 16
+creative-direction gate (`docs/qa/creative/REPORT.md`) is still awaiting approval too.
 
 | # | Section | Status | Interaction | Media (temporary) | Blocking items |
 |---|---|---|---|---|---|
@@ -43,3 +46,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 14 — Leadership (finite native snap gallery, 4 partner showcases, paddles) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 15 — Provisional Final CTA + Footer; run-out removed; full homepage verified | Interaction QA passed; **complete-homepage approval gate** |
 | 2026-12-08 | Stage 16 — Full-page creative-direction pass (issue register, 10 fixes: Information film v2, Northline map v2, SQ-01/SQ-02, LEAD-02, media edge feathering, text-wrap, logo-strip spacing) | Regression passed; **full-page creative-direction approval gate** |
+| 2026-12-08 | Stage 17 — Motion & interaction precision audit (`tools/qa/motion.js`; 17 measured checks; 5 corrections: History cross-fade timer + chevron fade, cancel-on-touch for Leadership/Side Quests, film-driven Side Quests progress, My Book spread holds) | Regression passed; **motion-design approval gate** |

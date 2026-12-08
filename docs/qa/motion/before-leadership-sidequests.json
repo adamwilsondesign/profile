@@ -1,0 +1,705 @@
+{
+ "generated": "2026-12-08T18:04:19.756Z",
+ "results": {
+  "sidequests-normal": {
+   "advances": [
+    {
+     "t": 6636,
+     "from": 0,
+     "to": 1,
+     "prevVideoT": 6.5,
+     "prevVideoD": 6.5,
+     "prevElapsed": 6595,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 13252,
+     "from": 1,
+     "to": 2,
+     "prevVideoT": null,
+     "prevVideoD": null,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 19868,
+     "from": 2,
+     "to": 3,
+     "prevVideoT": 6.5,
+     "prevVideoD": 6.5,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 26485,
+     "from": 3,
+     "to": 4,
+     "prevVideoT": null,
+     "prevVideoD": null,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    }
+   ],
+   "duplicateAdvances": 0,
+   "videosCutBeforeEnd": [],
+   "advanceMotionMs": [
+    933,
+    933,
+    934,
+    933
+   ],
+   "maxProgressVsVideoDesync": 0.02,
+   "endState": {
+    "i": 4,
+    "state": "playing",
+    "manual": false,
+    "el": 3683,
+    "vt": 3.69,
+    "vd": 6.5,
+    "vpaused": false,
+    "x": 5120,
+    "p": 0.5580757575757574
+   }
+  },
+  "sidequests-slow-media": {
+   "advances": [
+    {
+     "t": 6633,
+     "from": 0,
+     "to": 1,
+     "prevVideoT": 5.83,
+     "prevVideoD": 6.5,
+     "prevElapsed": 6591,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 13250,
+     "from": 1,
+     "to": 2,
+     "prevVideoT": null,
+     "prevVideoD": null,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 19866,
+     "from": 2,
+     "to": 3,
+     "prevVideoT": 6.5,
+     "prevVideoD": 6.5,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    },
+    {
+     "t": 26483,
+     "from": 3,
+     "to": 4,
+     "prevVideoT": null,
+     "prevVideoD": null,
+     "prevElapsed": 6600,
+     "stateAfter": "playing"
+    }
+   ],
+   "duplicateAdvances": 0,
+   "videosCutBeforeEnd": [
+    {
+     "from": 0,
+     "at": 5.83,
+     "of": 6.5
+    }
+   ],
+   "advanceMotionMs": [
+    934,
+    933,
+    933,
+    933
+   ],
+   "maxProgressVsVideoDesync": 0.12,
+   "endState": {
+    "i": 4,
+    "state": "playing",
+    "manual": false,
+    "el": 3700,
+    "vt": 3.71,
+    "vd": 6.5,
+    "vpaused": false,
+    "x": 5120,
+    "p": 0.5605757575757575
+   }
+  },
+  "sidequests-interruptions": {
+   "dotSpam": {
+    "index": 2,
+    "state": "playing",
+    "x": 2560,
+    "expect": 2560
+   },
+   "pausedState": "paused",
+   "afterLeaveReturn": "paused",
+   "wheelDuringJump": {
+    "xMid": 2275,
+    "directionReversals": 0,
+    "settled": {
+     "index": 3,
+     "state": "playing",
+     "x": 3840,
+     "snapped": true
+    },
+    "trace": [
+     {
+      "t": 14,
+      "x": 2660,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 64,
+      "x": 2976,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 114,
+      "x": 3230,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 164,
+      "x": 3429,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 214,
+      "x": 3579,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 264,
+      "x": 3687,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 314,
+      "x": 3760,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 364,
+      "x": 3805,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 414,
+      "x": 3829,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 464,
+      "x": 3838,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 514,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 564,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 614,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 664,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 714,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 764,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 814,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 864,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 914,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 964,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1014,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1064,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1114,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1164,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1214,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1264,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1314,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1364,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1414,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1464,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     },
+     {
+      "t": 1514,
+      "x": 3840,
+      "i": 3,
+      "s": "playing"
+     }
+    ]
+   }
+  },
+  "leadership-1440x900": {
+   "stops": [
+    0,
+    853,
+    1493,
+    1920
+   ],
+   "max": 1920,
+   "stepMs": 666,
+   "stepLanded": 853,
+   "rapid": {
+    "final": 1920,
+    "backwardsFrames": 0,
+    "maxX": 1920,
+    "overshootPx": 0,
+    "atStop": true,
+    "endDisabled": {
+     "t": 2608,
+     "x": 1920,
+     "pd": false,
+     "nd": true
+    }
+   },
+   "wheelDuringStep": {
+    "directionReversals": 10,
+    "end": {
+     "x": 853,
+     "pd": false,
+     "nd": false
+    },
+    "atStop": true,
+    "trace": [
+     [
+      13,
+      0
+     ],
+     [
+      63,
+      36
+     ],
+     [
+      113,
+      191
+     ],
+     [
+      163,
+      324
+     ],
+     [
+      213,
+      359
+     ],
+     [
+      263,
+      536
+     ],
+     [
+      313,
+      616
+     ],
+     [
+      363,
+      681
+     ],
+     [
+      413,
+      734
+     ],
+     [
+      463,
+      774
+     ],
+     [
+      513,
+      804
+     ],
+     [
+      563,
+      825
+     ],
+     [
+      613,
+      839
+     ],
+     [
+      663,
+      848
+     ],
+     [
+      713,
+      852
+     ],
+     [
+      763,
+      853
+     ],
+     [
+      813,
+      853
+     ],
+     [
+      863,
+      853
+     ],
+     [
+      913,
+      853
+     ],
+     [
+      963,
+      853
+     ],
+     [
+      1013,
+      853
+     ],
+     [
+      1063,
+      853
+     ],
+     [
+      1113,
+      853
+     ],
+     [
+      1163,
+      853
+     ],
+     [
+      1213,
+      853
+     ],
+     [
+      1263,
+      853
+     ],
+     [
+      1313,
+      853
+     ],
+     [
+      1363,
+      853
+     ],
+     [
+      1413,
+      853
+     ],
+     [
+      1463,
+      853
+     ],
+     [
+      1513,
+      853
+     ],
+     [
+      1563,
+      853
+     ],
+     [
+      1613,
+      853
+     ],
+     [
+      1663,
+      853
+     ],
+     [
+      1713,
+      853
+     ],
+     [
+      1763,
+      853
+     ],
+     [
+      1813,
+      853
+     ]
+    ]
+   }
+  },
+  "leadership-390x844": {
+   "stops": [
+    0,
+    332,
+    663,
+    964
+   ],
+   "max": 964,
+   "stepMs": 733,
+   "stepLanded": 331,
+   "rapid": {
+    "final": 964,
+    "backwardsFrames": 0,
+    "maxX": 964,
+    "overshootPx": 0,
+    "atStop": true,
+    "endDisabled": {
+     "t": 2606,
+     "x": 964,
+     "pd": false,
+     "nd": true
+    }
+   },
+   "wheelDuringStep": {
+    "directionReversals": 10,
+    "end": {
+     "x": 331,
+     "pd": false,
+     "nd": false
+    },
+    "atStop": true,
+    "trace": [
+     [
+      14,
+      0
+     ],
+     [
+      64,
+      15
+     ],
+     [
+      114,
+      75
+     ],
+     [
+      164,
+      127
+     ],
+     [
+      214,
+      172
+     ],
+     [
+      264,
+      209
+     ],
+     [
+      314,
+      240
+     ],
+     [
+      364,
+      266
+     ],
+     [
+      414,
+      286
+     ],
+     [
+      464,
+      301
+     ],
+     [
+      514,
+      313
+     ],
+     [
+      564,
+      321
+     ],
+     [
+      614,
+      327
+     ],
+     [
+      664,
+      330
+     ],
+     [
+      714,
+      331
+     ],
+     [
+      764,
+      332
+     ],
+     [
+      814,
+      331
+     ],
+     [
+      864,
+      331
+     ],
+     [
+      914,
+      331
+     ],
+     [
+      964,
+      331
+     ],
+     [
+      1014,
+      331
+     ],
+     [
+      1064,
+      331
+     ],
+     [
+      1114,
+      331
+     ],
+     [
+      1164,
+      331
+     ],
+     [
+      1214,
+      331
+     ],
+     [
+      1264,
+      331
+     ],
+     [
+      1314,
+      331
+     ],
+     [
+      1364,
+      331
+     ],
+     [
+      1414,
+      331
+     ],
+     [
+      1464,
+      331
+     ],
+     [
+      1514,
+      331
+     ],
+     [
+      1564,
+      331
+     ],
+     [
+      1614,
+      331
+     ],
+     [
+      1664,
+      331
+     ],
+     [
+      1714,
+      331
+     ],
+     [
+      1764,
+      331
+     ],
+     [
+      1814,
+      331
+     ]
+    ]
+   }
+  }
+ }
+}

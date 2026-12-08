@@ -46,6 +46,8 @@ scroll distance**; the reference media is a 3.67 s **time-based, play-once** vid
   40 % of viewport height (≈ 0.75–0.9 vh of travel at 1440×900).
 - Scrolling down turns pages forward; scrolling up turns them back, frame-exact (reversible, no momentum drift).
 - At p = 1 the cover is shown and holds; paragraph and CTA follow in normal flow.
+- p → frame is a monotonic piecewise-linear pacing map with a resting hold on every open spread (D-033), so each
+  spread stays fully open for a short stretch of scroll; total distance unchanged (D-029).
 - If, during visual verification, the natural travel proves too short for legible page turns, the fallback is a
   **short** sticky hold (≤ 0.5 vh) — this requires a logged decision with side-by-side evidence (see §12).
 

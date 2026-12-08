@@ -4520,7 +4520,7 @@
    "vids": [
     {
      "i": 1,
-     "paused": false,
+     "paused": true,
      "src": true
     },
     {
@@ -4616,14 +4616,14 @@
    "paddles": [
     {
      "x": 0,
-     "y": 520,
+     "y": -70,
      "w": 0,
      "h": 0,
      "disabled": false
     },
     {
      "x": 0,
-     "y": 520,
+     "y": -70,
      "w": 0,
      "h": 0,
      "disabled": false
@@ -4741,14 +4741,14 @@
    "paddles": [
     {
      "x": 0,
-     "y": -239,
+     "y": -70,
      "w": 0,
      "h": 0,
      "disabled": false
     },
     {
      "x": 0,
-     "y": -239,
+     "y": -70,
      "w": 0,
      "h": 0,
      "disabled": false
@@ -4763,7 +4763,7 @@
     "open": [
      4
     ],
-    "visCards": 4
+    "visCards": 6
    },
    "final": {
     "state": "open",
@@ -4873,14 +4873,14 @@
     "paddles": [
      {
       "x": 0,
-      "y": -239,
+      "y": -70,
       "w": 0,
       "h": 0,
       "disabled": false
      },
      {
       "x": 0,
-      "y": -239,
+      "y": -70,
       "w": 0,
       "h": 0,
       "disabled": false

@@ -20,6 +20,9 @@ const waitLoaded = async (page, ms = 20000) => { const t = Date.now(); while (Da
 // scrollY at which the mapping yields p (frame top at 0.72vh − p·D, D = 0.32vh + h/2) — keep in sync with site.ts book.progress
 const yFor = (page, p) => page.evaluate(p => { const m = document.querySelector('.book__media'); const r = m.getBoundingClientRect(); const vh = innerHeight;
   const top = r.top + scrollY; const D = 0.32 * vh + r.height / 2; return Math.round(top - (0.72 * vh - p * D)); }, p);
+// Expected frame for progress p: the pacing map from src/sections/book/book.ts (D-033; holds on every open spread).
+const PACE = [[0, 0], [0.05, 6], [0.15, 22], [0.21, 22], [0.31, 38], [0.37, 38], [0.47, 54], [0.53, 54], [0.63, 70], [0.69, 71], [0.94, 109], [1, 111]];
+const want = p => { for (let k = 1; k < PACE.length; k++) { const [p1, f1] = PACE[k]; if (p <= p1) { const [p0, f0] = PACE[k - 1]; return Math.round(f0 + (f1 - f0) * (p - p0) / (p1 - p0)); } } return 111; };
 const st = page => page.evaluate(() => ({ y: Math.round(scrollY), p: window.__book.p, f: window.__book.frame }));
 
 async function geometry(b, vpn) {
@@ -58,7 +61,7 @@ async function trace(b, vpn) {
   const map = new Map(fwd.map(s => [s.y, s.f])); const mism = back.filter(s => map.has(s.y) && map.get(s.y) !== s.f);
   check(`${vpn} same scrollY → same frame in both directions`, mism.length === 0, mism.slice(0, 5));
   check(`${vpn} frame 0 before start, frame 111 after end`, fwd[0].f === 0 && fwd[fwd.length - 1].f === 111, [fwd[0], fwd[fwd.length - 1]]);
-  check(`${vpn} exact frame = round(p·111) once loaded`, fwd.every(s => s.f === Math.round(s.p * 111)), fwd.filter(s => s.f !== Math.round(s.p * 111)).slice(0, 3));
+  check(`${vpn} exact frame = round(pace(p)) once loaded`, fwd.every(s => s.f === want(s.p)), fwd.filter(s => s.f !== want(s.p)).slice(0, 3));
   // viewport screenshots at p = 0, .25, .5, .75, 1
   for (const p of [0, .25, .5, .75, 1]) {
     await page.evaluate(y => scrollTo(0, y), await yFor(page, p)); await sleep(150);
@@ -105,7 +108,7 @@ async function resize(b) {
   const res = [];
   for (const [w, h] of [[1024, 768], [1280, 800], [700, 900], [1440, 900]]) {
     await page.setViewportSize({ width: w, height: h }); await sleep(300); await page.evaluate(y => scrollTo(0, y), await yFor(page, .5)); await sleep(400);
-    res.push(await page.evaluate(() => { const c = document.querySelector('.seq__canvas'), r = c.getBoundingClientRect(); return { w: innerWidth, canvas: [c.width, c.height], css: [Math.round(r.width), Math.round(r.height)], frame: window.__book.frame, p: +window.__book.p.toFixed(3), want: Math.round(window.__book.p * 111) }; }));
+    res.push(await page.evaluate(() => { const c = document.querySelector('.seq__canvas'), r = c.getBoundingClientRect(); return { w: innerWidth, canvas: [c.width, c.height], css: [Math.round(r.width), Math.round(r.height)], frame: window.__book.frame, p: +window.__book.p.toFixed(3) }; }).then(r => ({ ...r, want: want(r.p) })));
   }
   out.perf.resize = res;
   check('resize: canvas re-sized to its frame, a frame drawn at every size', res.every(r => r.canvas[0] >= r.css[0] && r.frame >= 0), res);

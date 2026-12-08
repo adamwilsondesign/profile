@@ -55,9 +55,18 @@ export function mountLeadership(root: HTMLElement) {
     if (reduce.matches) { track.scrollLeft = to; target = null; update(); return; }
     const from = track.scrollLeft, t0 = performance.now(); track.classList.add('is-animating');
     const step = (t: number) => { const k = Math.min(1, (t - t0) / STEP_MS); track.scrollLeft = from + (to - from) * ease(k);
-      if (k < 1) anim = requestAnimationFrame(step); else { track.classList.remove('is-animating'); target = null; update(); } };
+      if (k < 1) anim = requestAnimationFrame(step); else { anim = 0; track.classList.remove('is-animating'); target = null; update(); } };
     anim = requestAnimationFrame(step);
   };
+  // Direct manipulation always wins: a swipe, drag or horizontal wheel during a paddle step hands the track straight
+  // back to native scrolling (snap restored) instead of being overwritten by the next animation frame.
+  const yieldToUser = () => {
+    if (!anim) return;
+    cancelAnimationFrame(anim); anim = 0; track.classList.remove('is-animating'); target = null; update();
+  };
+  track.addEventListener('wheel', e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.shiftKey) yieldToUser(); }, { passive: true });
+  track.addEventListener('pointerdown', yieldToUser);
+  track.addEventListener('touchstart', yieldToUser, { passive: true });
   const go = (dir: number) => {
     // one stop from the pending target (rapid input never skips past the next stop and never overshoots the ends)
     const s = stops(), x = target ?? track.scrollLeft;
