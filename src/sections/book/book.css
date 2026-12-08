@@ -1,0 +1,37 @@
+/* 07 My Book — composition measured from iPhone Duo "Versatility" (docs/references/book/MEASUREMENTS.md). (m) measured,
+   (p) provisional: the reference has no CTA and its block continues into the next one, so the CTA and bottom
+   padding are designed. */
+.book { --media-w: calc(var(--content-width) * 5 / 6); --media-ratio: 1050 / 655; --copy-w: calc(var(--content-width) * 2 / 3);
+  background: var(--surface); color: var(--text-primary); padding: 128px 0 128px; text-align: center; }          /* (m) top 128 · (p) bottom */
+.book__eyebrow { font-size: 21px; line-height: 21px; font-weight: 600; letter-spacing: .011em; margin-bottom: 20px; } /* (m) */
+.book__headline { width: var(--content-width); margin: 0 auto; font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -.015em; } /* (m) */
+.book__media { position: relative; width: var(--media-w); aspect-ratio: var(--media-ratio); margin: 0 auto; }      /* (m) 1050×655 @1440, directly below the headline */
+.book__copy { width: var(--copy-w); margin: 0 auto; font-size: 21px; line-height: 29px; font-weight: 400; letter-spacing: .011em;
+  color: var(--text-secondary); }                                                                                  /* (m) 840, 21/29 w400 */
+.book__copy strong { color: var(--text-primary); font-weight: 600; }
+.book__actions { width: var(--copy-w); margin: 36px auto 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }        /* (p) */
+.book__cta { display: inline-flex; align-items: center; min-height: 44px; padding: 11px 22px; border-radius: 980px;
+  background: #0071e3; color: #fff; font-size: 17px; line-height: 22px; font-weight: 500; letter-spacing: -.022em; text-decoration: none; } /* (p) design-system pill */
+a.book__cta:hover { background: #0077ed; }
+.book__cta[aria-disabled='true'] { cursor: default; }
+.book__cta-note { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+
+/* renderer */
+.seq, .book__still, .book__still img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.seq__poster, .seq__canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.seq__canvas { opacity: 0; }
+.seq__canvas.is-ready { opacity: 1; }
+.book__still img { object-fit: cover; }
+
+@media (max-width: 1068px) {
+  .book { --media-w: var(--content-width); --media-ratio: 896 / 617; --copy-w: calc(var(--content-width) * 5 / 6); padding: 96px 0 96px; } /* (m) 896×617 / 672×465 */
+  .book__eyebrow { margin-bottom: 18px; }
+  .book__headline { font-size: 64px; line-height: 68px; letter-spacing: -.009em; }
+}
+@media (max-width: 734px) {
+  .book { --copy-w: var(--content-width); --media-ratio: 341.2 / 251.5; padding: 80px 0 80px; }                    /* (m) 341×252 */
+  .book__eyebrow { font-size: 19px; line-height: 23px; letter-spacing: .012em; margin-bottom: 10px; }
+  .book__headline { font-size: 40px; line-height: 44px; letter-spacing: 0; }
+  .book__copy { font-size: 19px; line-height: 27px; letter-spacing: .012em; text-align: start; }                     /* (m) 19/27, start-aligned */
+  .book__actions { align-items: flex-start; }
+}

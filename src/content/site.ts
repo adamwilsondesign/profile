@@ -110,3 +110,26 @@ export const sideQuests = {
   ] as SideQuest[],
 };
 if (sideQuests.items.length !== 5) throw new Error('Side Quests must have exactly five projects');
+
+/**
+ * 07 My Book. TEMPORARY: no title, cover or description has been supplied. The hardback is a rendered mock-up with
+ * stand-in artwork ("Working Title", lorem-ipsum pages — BOOK-01). No agent, publisher or email is implied.
+ * cta.href is PENDING: while empty, the CTA renders as an inactive button with a "link to come" note.
+ */
+export const book = {
+  eyebrow: 'My Book',
+  headline: 'A book,\nin the works.',
+  // **emphasis** runs render in the primary text colour.
+  paragraph: '**The title, cover and description are still to come.** The hardback shown here is a temporary rendered mock-up with stand-in pages, made for layout review. **Publishers** will be able to request the proposal below.',
+  cta: { label: 'Request the book proposal', href: '' as string, pendingNote: 'Proposal link to come.' },
+  alt: 'A temporary hardback mock-up: its pages turn as you scroll, then the book closes on its cover.',
+  sequence: {
+    frames: 112, ext: 'webp',
+    sets: [
+      { query: '(max-width: 734px)', base: '/media/book/small/f', w: 682, h: 504 },
+      { query: 'all', base: '/media/book/large/f', w: 1400, h: 875 },
+    ],
+  },
+  /** p = 0 when the frame top reaches 85 % of the viewport; p = 1 when its centre reaches 40 % (spec 07 §7). */
+  progress: { startAt: 0.85, endAt: 0.4 },
+};

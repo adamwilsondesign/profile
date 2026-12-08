@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- My Book temporary artwork (textures for tools/media/book/scene.py). TEMPORARY: the title is literally
+     "Working Title"; body text is lorem-ipsum placeholder; no real book content is represented.
+     ?s=cover|back|spine|p1L|p1R|…|p5R   Render pages at 500×750, cover/back 520×780, spine 90×780, dpr 2:
+     node tools/media/render.js still "<url>" out.png W H 2 -->
+<style>
+@import url('/node_modules/@fontsource-variable/inter/index.css');
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans-serif;color:#22201d}
+.s{display:none;position:absolute;inset:0;overflow:hidden}
+/* paper */
+.pg{background:#f7f3ea;padding:64px 54px 58px 54px;box-sizing:border-box}
+.pg.L{padding-right:62px;padding-left:48px}.pg.R{padding-left:62px;padding-right:48px}
+.run{position:absolute;top:30px;left:54px;right:54px;display:flex;justify-content:space-between;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#8a8478}
+.folio{position:absolute;bottom:26px;font-size:10px;color:#8a8478;font-variant-numeric:tabular-nums}
+.L .folio{left:48px}.R .folio{right:48px}
+.body p{font-size:12.4px;line-height:19px;margin:0 0 0;text-indent:1.4em;text-align:justify;hyphens:auto;font-weight:380}
+.body p:first-child{text-indent:0}
+.ch-n{font-size:180px;line-height:.8;font-weight:200;letter-spacing:-.06em;margin:46px 0 22px;color:#c2502e}
+.ch-t{font-size:30px;line-height:34px;font-weight:650;letter-spacing:-.02em;margin:0 0 26px}
+.drop:first-letter{float:left;font-size:58px;line-height:48px;font-weight:600;margin:4px 8px 0 0;color:#c2502e}
+.quote{font-size:25px;line-height:31px;font-weight:550;letter-spacing:-.015em;margin:34px 0;color:#c2502e;border-left:3px solid #c2502e;padding-left:18px}
+.pg.full{padding:0}.full img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{font-size:10.5px;line-height:15px;color:#8a8478;margin:16px 0 22px;font-weight:420}
+.plate{width:100%;height:330px;object-fit:cover;display:block;margin-top:10px}
+.diagram{margin:20px 0 26px}
+.tag{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#a39d90}
+/* case */
+.cover{background:#1f2b3d;color:#f3ede0}
+.cover .grain,.back .grain,.spine .grain{position:absolute;inset:0;opacity:.18;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cover .arc{position:absolute;left:50%;top:44%;width:120%;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 50% 0,#e2673d 0 22%,#c2502e 22% 40%,#7d3a2c 40% 58%,transparent 58%)}
+.cover .t{position:absolute;left:46px;right:40px;top:58px;font-size:66px;line-height:.92;font-weight:700;letter-spacing:-.045em}
+.cover .a{position:absolute;left:48px;top:226px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;font-weight:550;color:#e7b796}
+.back{background:#1f2b3d;color:#d8d0c0}
+.back .blurb{position:absolute;left:52px;right:52px;top:90px;font-size:15px;line-height:23px;font-weight:420}
+.back .blurb b{color:#f3ede0;font-weight:650}
+.back .mark{position:absolute;left:52px;bottom:60px;width:34px;height:34px;border-radius:50%;background:#c2502e}
+.spine{background:#1c2737;color:#f3ede0}
+.spine .v{position:absolute;left:50%;top:50%;translate:-50% -50%;rotate:90deg;white-space:nowrap;font-size:24px;font-weight:700;letter-spacing:-.02em}
+.spine .v span{font-size:13px;letter-spacing:.18em;font-weight:550;color:#e7b796;margin-left:26px;text-transform:uppercase}
+.spine .dot{position:absolute;left:50%;bottom:34px;translate:-50% 0;width:26px;height:26px;border-radius:50%;background:#c2502e}
+</style></head><body>
+<div class="s cover" id="cover"><div class="arc"></div><div class="t">Working<br>Title</div><div class="a">Adam Wilson</div><div class="grain"></div></div>
+<div class="s back" id="back"><div class="blurb"><b>Placeholder back-cover copy.</b> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.</div><div class="mark"></div><div class="grain"></div></div>
+<div class="s spine" id="spine"><div class="v">Working Title<span>Adam Wilson</span></div><div class="dot"></div><div class="grain"></div></div>
+
+<div class="s pg full L" id="p1L"><img src="/public/media/history/ch3-large.jpg"></div>
+<div class="s pg R" id="p1R"><div class="run"><span></span><span>Chapter one</span></div>
+  <div class="ch-n">1</div><div class="ch-t">Placeholder chapter</div>
+  <div class="body"><p class="drop">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p></div>
+  <div class="folio">1</div></div>
+
+<div class="s pg L" id="p2L"><div class="run"><span>Working Title</span><span></span></div><div class="body">
+  <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+  <p>Sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem.</p>
+  <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur.</p>
+  <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi.</p>
+  <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus.</p></div><div class="folio">2</div></div>
+<div class="s pg R" id="p2R"><div class="run"><span></span><span>Placeholder chapter</span></div><div class="body">
+  <p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus.</p></div>
+  <div class="quote">Lorem ipsum dolor sit amet, a placeholder pull quote set large.</div>
+  <div class="body"><p>Ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+  <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></div><div class="folio">3</div></div>
+
+<div class="s pg full L" id="p3L"><img src="/public/media/history/ch1-large.jpg"></div>
+<div class="s pg R" id="p3R"><div class="run"><span></span><span>Placeholder chapter</span></div>
+  <img class="plate" src="/public/media/history/ch6-large.jpg">
+  <div class="cap">Placeholder plate. Image: NASA (public domain), used as a stand-in.</div>
+  <div class="body"><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+  <p>Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p></div><div class="folio">5</div></div>
+
+<div class="s pg L" id="p4L"><div class="run"><span>Working Title</span><span></span></div><div class="body">
+  <p>Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus.</p>
+  <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet.</p>
+  <p>Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias consequatur aut perferendis doloribus asperiores repellat. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+  <p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+  <p>Eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p></div><div class="folio">6</div></div>
+<div class="s pg R" id="p4R"><div class="run"><span></span><span>Placeholder chapter</span></div>
+  <svg class="diagram" viewBox="0 0 390 300" width="390" height="300" fill="none" stroke-linecap="round">
+    <g stroke="#d9d2c4" stroke-width="1"><path d="M20 270H380M20 210H380M20 150H380M20 90H380M20 30H380"/></g>
+    <path d="M20 250 C90 240 120 200 170 180 S260 120 300 90 360 40 380 34" stroke="#c2502e" stroke-width="3"/>
+    <path d="M20 262 C100 258 150 240 200 228 S300 200 380 170" stroke="#22201d" stroke-width="2" stroke-dasharray="2 7"/>
+    <g fill="#c2502e"><circle cx="170" cy="180" r="6"/><circle cx="300" cy="90" r="6"/></g>
+  </svg>
+  <div class="cap">Placeholder figure, illustrative only. No data is represented.</div>
+  <div class="body"><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+  <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p></div><div class="folio">7</div></div>
+
+<div class="s pg L" id="p5L"><div class="tag">Placeholder spread</div><div class="body" style="margin-top:250px;text-align:center"><p style="text-align:center;text-indent:0;font-size:16px;line-height:24px;color:#8a8478;font-style:italic">“Lorem ipsum dolor sit amet,<br>consectetur adipiscing elit.”</p></div><div class="folio">8</div></div>
+<div class="s pg R" id="p5R"><div class="run"><span></span><span>Chapter two</span></div>
+  <div class="ch-n">2</div><div class="ch-t">Another placeholder</div>
+  <div class="body"><p class="drop">Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae.</p><p>Consequatur, vel illum qui dolorem eum fugiat quo voluptas nulla pariatur. At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.</p></div><div class="folio">9</div></div>
+<script>
+const s = new URLSearchParams(location.search).get('s') || 'cover';
+document.getElementById(s).style.display = 'block';
+window.__seek = () => {};
+</script>
+</body></html>
