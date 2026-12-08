@@ -1,0 +1,29 @@
+/* 02 Logo strip — provisional geometry (no reference; spec 02 §4). */
+.logo-strip { --gap: 88px; --cap: 26px; background: var(--surface); padding: 64px 0; color: #86868b; }
+.logo-strip__viewport { overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+.logo-strip__track { display: flex; width: max-content; will-change: transform;
+  animation: logo-strip-loop var(--dur, 60s) linear infinite; }
+.logo-strip[data-offscreen='true'] .logo-strip__track,
+.logo-strip:hover .logo-strip__track { animation-play-state: paused; }
+@keyframes logo-strip-loop { to { transform: translate3d(var(--loop, 0px), 0, 0); } }
+.logo-strip__set { display: flex; align-items: center; gap: var(--gap); padding-right: var(--gap); flex: none; }
+.logo-strip__set li { flex: none; display: flex; align-items: center; height: 48px; }
+
+.logo-mark { display: inline-flex; align-items: center; gap: .32em; white-space: nowrap; line-height: 1;
+  font-size: calc(var(--cap) * var(--s, 1)); }
+.logo-mark svg { width: .78em; height: .78em; flex: none; }
+.logo-mark--sans-bold { font-weight: 700; letter-spacing: -0.035em; }
+.logo-mark--sans-light-caps { font-weight: 300; letter-spacing: .22em; font-size: calc(var(--cap) * .82 * var(--s, 1)); }
+.logo-mark--sans-tight { font-weight: 600; letter-spacing: -0.06em; }
+.logo-mark--mono-caps { font-family: ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; font-weight: 600; letter-spacing: .04em; font-size: calc(var(--cap) * .78 * var(--s, 1)); }
+.logo-mark--italic { font-style: italic; font-weight: 500; letter-spacing: -0.02em; font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; }
+
+@media (max-width: 734px) { .logo-strip { --gap: 52px; --cap: 21px; padding: 44px 0; } }
+
+/* Reduced motion: stationary, manually scrollable. */
+.logo-strip[data-static] .logo-strip__track { animation: none; }
+.logo-strip[data-static] .logo-strip__viewport { overflow-x: auto; scrollbar-width: none; padding-inline: var(--content-inset);
+  -webkit-mask-image: none; mask-image: none; }
+.logo-strip[data-static] .logo-strip__viewport::-webkit-scrollbar { display: none; }

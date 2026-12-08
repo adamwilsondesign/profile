@@ -3,7 +3,7 @@
 const { chromium, vp, shotPath } = require('./lib'); const R = require('../reference-capture/lib'); const fs = require('fs'); const path = require('path');
 (async () => {
   const [name, vpn, planJson, query = ''] = process.argv.slice(2); const v = vp(vpn); const plan = JSON.parse(planJson);
-  const dir = path.dirname(shotPath(`recordings/${name}.tmp`)); const tmp = path.join(dir, '_tmp'); fs.mkdirSync(tmp, { recursive: true });
+  const dir = path.dirname(shotPath(`recordings/${name}.tmp`)); const tmp = path.join(dir, '_tmp-' + name); fs.mkdirSync(tmp, { recursive: true });
   const b = await chromium.launch(); const scale = v.width > 1000 ? 0.6667 : 1;
   const ctx = await b.newContext({ ...R.contextOptions(v), recordVideo: { dir: tmp, size: { width: Math.round(v.width * scale), height: Math.round(v.height * scale) } } });
   const p = await ctx.newPage(); await p.goto((process.env.QA_BASE || 'http://127.0.0.1:4173/') + query, { waitUntil: 'networkidle' }); await p.waitForTimeout(1500);

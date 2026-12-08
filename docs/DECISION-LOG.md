@@ -93,6 +93,11 @@ in the attribution slot, which the reference already provides.
 Our own screenshots/recordings/traces are committed under `docs/qa/`. Side-by-side composites that contain Apple
 captures go to the gitignored `docs/qa/_compare/` only (D-001).
 
+## D-022 · Logo strip placeholders are fictional wordmarks (decided, temporary)
+No approved marks in the repo. Real company names would imply affiliations (forbidden), so ten fictional names are
+set as varied wordmarks with simple glyphs. Loop distance measured from the rendered set; pause on hover/offscreen;
+reduced motion static + scrollable.
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)

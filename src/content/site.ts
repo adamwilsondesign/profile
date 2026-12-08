@@ -24,3 +24,25 @@ export const hero = {
   },
   attribution: { text: 'Aurora australis seen from the ISS — NASA', href: 'https://images.nasa.gov/details/jsc2022m000172_Earth_in_4K_Expedition_65_Edition' },
 };
+
+/**
+ * 02 Logo strip. TEMPORARY: fictional placeholder wordmarks — NOT real companies, NOT affiliations.
+ * Replace with approved SVG marks: { name, svg: '<svg…>' , scale? }. `scale` normalises optical weight.
+ */
+export type LogoMark = { name: string; style: 'sans-bold' | 'sans-light-caps' | 'sans-tight' | 'mono-caps' | 'italic'; glyph?: 'dot' | 'ring' | 'bars' | 'leaf' | 'tri'; scale?: number; svg?: string };
+export const logoStrip = {
+  label: 'Companies I have worked with (temporary placeholders)',
+  speed: { desktop: 34, small: 26 },  // px per second
+  logos: [
+    { name: 'Northfold', style: 'sans-bold', glyph: 'tri' },
+    { name: 'LUMARIS', style: 'sans-light-caps', scale: 0.92 },
+    { name: 'oxbow&pine', style: 'sans-tight', glyph: 'leaf' },
+    { name: 'HALDEN', style: 'mono-caps', scale: 0.9 },
+    { name: 'Brightwell', style: 'italic', glyph: 'ring' },
+    { name: 'Kelvar', style: 'sans-bold', glyph: 'bars', scale: 1.04 },
+    { name: 'TESSALY', style: 'sans-light-caps', scale: 0.92 },
+    { name: 'merrow', style: 'sans-tight', glyph: 'dot' },
+    { name: 'Quarrystone', style: 'italic' },
+    { name: 'FENWICK LABS', style: 'mono-caps', scale: 0.86 },
+  ] as LogoMark[],
+};
