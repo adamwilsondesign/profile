@@ -98,6 +98,18 @@ No approved marks in the repo. Real company names would imply affiliations (forb
 set as varied wordmarks with simple glyphs. Loop distance measured from the rendered set; pause on hover/offscreen;
 reduced motion static + scrollable.
 
+## D-023 · Information temporary film: original Blender render of three crafted objects (decided, temporary)
+Spec 03 needs one coordinated composition with three prominent subjects; no approved subject matter exists. Real
+products or devices would imply affiliations, so three generic crafted objects (speaker, vase, pepper mill) were
+modelled and rendered in Cycles. They trade places on an elliptical carousel whose width was matched to the
+reference row (≈ 94 % of the frame) after a first, narrower render failed the comparison. The hold/move rhythm
+(3 × 2.67 s) gives a seamless 8.0 s loop, the reference's duration. Replace when you decide the subject matter.
+
+## D-024 · Page-overflow check measures against the configured viewport (decided, QA)
+QA of the History mobile layout found that an element 20 px past the edge made emulated phones zoom out, which hid the overflow from a
+`scrollWidth − innerWidth` comparison. `tools/qa/overflow.js` now compares innerWidth and scrollWidth against the
+configured viewport width and lists any unclipped element past the edge. It is run for every stage from Stage 08 on.
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)

@@ -1,0 +1,372 @@
+{
+ "geometry": {
+  "1920x1080": {
+   "headline": {
+    "x": 0,
+    "y": 96,
+    "w": 1920,
+    "h": 84,
+    "font": "80px/84px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 230,
+    "w": 1920,
+    "h": 598
+   },
+   "video": {
+    "x": 240,
+    "y": 227,
+    "w": 1440,
+    "h": 605
+   },
+   "toggle": {
+    "x": 1624,
+    "y": 848,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 540,
+    "y": 908,
+    "w": 840,
+    "h": 87,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "1440x900": {
+   "headline": {
+    "x": 0,
+    "y": 96,
+    "w": 1440,
+    "h": 84,
+    "font": "80px/84px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 230,
+    "w": 1440,
+    "h": 598
+   },
+   "video": {
+    "x": 0,
+    "y": 227,
+    "w": 1440,
+    "h": 605
+   },
+   "toggle": {
+    "x": 1384,
+    "y": 848,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 300,
+    "y": 908,
+    "w": 840,
+    "h": 87,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "1280x800": {
+   "headline": {
+    "x": 0,
+    "y": 96,
+    "w": 1280,
+    "h": 84,
+    "font": "80px/84px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 230,
+    "w": 1280,
+    "h": 532
+   },
+   "video": {
+    "x": 0,
+    "y": 227,
+    "w": 1280,
+    "h": 538
+   },
+   "toggle": {
+    "x": 1224,
+    "y": 782,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 220,
+    "y": 842,
+    "w": 840,
+    "h": 87,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "1024x768": {
+   "headline": {
+    "x": 0,
+    "y": 96,
+    "w": 1024,
+    "h": 68,
+    "font": "64px/68px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 214,
+    "w": 1024,
+    "h": 425
+   },
+   "video": {
+    "x": 0,
+    "y": 212,
+    "w": 1024,
+    "h": 430
+   },
+   "toggle": {
+    "x": 968,
+    "y": 659,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 214,
+    "y": 719,
+    "w": 597,
+    "h": 116,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "768x1024": {
+   "headline": {
+    "x": 0,
+    "y": 96,
+    "w": 768,
+    "h": 136,
+    "font": "64px/68px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 282,
+    "w": 768,
+    "h": 319
+   },
+   "video": {
+    "x": 0,
+    "y": 280,
+    "w": 768,
+    "h": 323
+   },
+   "toggle": {
+    "x": 712,
+    "y": 621,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 160,
+    "y": 681,
+    "w": 448,
+    "h": 145,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "430x932": {
+   "headline": {
+    "x": 75,
+    "y": 72,
+    "w": 280,
+    "h": 156,
+    "font": "48px/52px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 268,
+    "w": 430,
+    "h": 278
+   },
+   "video": {
+    "x": -101,
+    "y": 265,
+    "w": 632,
+    "h": 285
+   },
+   "toggle": {
+    "x": 374,
+    "y": 546,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 27,
+    "y": 596,
+    "w": 376,
+    "h": 174,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "390x844": {
+   "headline": {
+    "x": 55,
+    "y": 72,
+    "w": 280,
+    "h": 156,
+    "font": "48px/52px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 268,
+    "w": 390,
+    "h": 278
+   },
+   "video": {
+    "x": -121,
+    "y": 265,
+    "w": 632,
+    "h": 285
+   },
+   "toggle": {
+    "x": 334,
+    "y": 546,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 24,
+    "y": 596,
+    "w": 341,
+    "h": 203,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  },
+  "375x667": {
+   "headline": {
+    "x": 48,
+    "y": 72,
+    "w": 280,
+    "h": 156,
+    "font": "48px/52px w600"
+   },
+   "stage": {
+    "x": 0,
+    "y": 268,
+    "w": 375,
+    "h": 278
+   },
+   "video": {
+    "x": -128,
+    "y": 265,
+    "w": 632,
+    "h": 285
+   },
+   "toggle": {
+    "x": 319,
+    "y": 546,
+    "w": 36,
+    "h": 36
+   },
+   "copy": {
+    "x": 23,
+    "y": 596,
+    "w": 328,
+    "h": 203,
+    "font": "21px/29px w600",
+    "color": "rgb(110, 110, 115)"
+   },
+   "docOverflowX": 0
+  }
+ },
+ "tests": {
+  "atTopOfPage": {
+   "paused": true,
+   "ct": 0,
+   "src": "objects-large.mp4",
+   "btn": "paused"
+  },
+  "media60pxInView": {
+   "paused": true,
+   "ct": 0,
+   "src": "objects-large.mp4",
+   "btn": "paused"
+  },
+  "media140pxInView": {
+   "paused": false,
+   "ct": 0.67,
+   "src": "objects-large.mp4",
+   "btn": "playing"
+  },
+  "manualPause": {
+   "playing": true,
+   "pausedAfterClick": true,
+   "ctAtPause": 2.24,
+   "afterLeaveReturn": {
+    "paused": true,
+    "ct": 2.24,
+    "src": "objects-large.mp4",
+    "btn": "paused"
+   },
+   "resumed": true
+  },
+  "offscreen": {
+   "paused": true,
+   "ct": 3.25,
+   "src": "objects-large.mp4",
+   "btn": "paused"
+  },
+  "returned": {
+   "paused": false,
+   "ct": 4.44,
+   "src": "objects-large.mp4",
+   "btn": "playing"
+  },
+  "loopSamples": [
+   4.45,
+   4.85,
+   5.25,
+   5.66,
+   6.06,
+   6.46,
+   6.87,
+   7.28,
+   7.68,
+   0.07,
+   0.48,
+   0.88,
+   1.28,
+   1.69,
+   2.09,
+   2.5,
+   2.9,
+   3.31,
+   3.71,
+   4.11,
+   4.52,
+   4.92,
+   5.32,
+   5.73
+  ],
+  "reducedMotion": {
+   "paused": true,
+   "ct": 0,
+   "src": "objects-large.mp4",
+   "btn": "paused"
+  },
+  "failedMedia": {
+   "flag": "true",
+   "toggleHidden": true
+  }
+ }
+}

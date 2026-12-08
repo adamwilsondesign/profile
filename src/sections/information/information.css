@@ -1,0 +1,37 @@
+/* 03 Information — measured geometry (docs/references/information/DOSSIER.md §2). */
+.information { background: var(--surface); padding: 96px 0 144px; text-align: center; }
+.information__headline { font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -0.015em; color: var(--text-primary); padding-inline: var(--content-inset); }
+.information__media { position: relative; margin-top: 50px; }
+.information__stage { position: relative; overflow: hidden; width: 100%; height: min(598px, calc(100vw * 598 / 1440)); } /* full-bleed block; video centred at native 1440 px max */
+.information__video { position: absolute; left: 50%; top: 50%; translate: -50% -50%; width: min(100%, 1440px); height: auto; aspect-ratio: 1440 / 605; object-fit: cover; }
+.information__controls { position: relative; width: min(100%, 1440px); margin-inline: auto; height: 56px; }
+.information__toggle { position: absolute; right: 20px; top: 20px; width: 36px; height: 36px; }
+.information__toggle::before { content: ''; position: absolute; inset: -10px; } /* 56 px hit area */
+.information__copy { width: min(840px, var(--content-width)); margin: 24px auto 0; text-align: left;
+  font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: var(--text-secondary); }
+.information__copy strong { color: var(--text-primary); font-weight: 600; }
+
+/* light control: filled circle, dark glyph (reference rgba(210,210,215,.64)) */
+.media-toggle--light { background: var(--control-fill-light); color: rgba(0, 0, 0, .56); backdrop-filter: blur(7px); -webkit-backdrop-filter: blur(7px); }
+.media-toggle--light .ring-track, .media-toggle--light .ring-progress { display: none; }
+.media-toggle--light:hover { background: rgba(223, 223, 227, .7); color: rgba(0, 0, 0, .64); }
+
+.information--pre .reveal { opacity: 0; transform: translateY(24px); transition: opacity .9s var(--ease-standard), transform .9s var(--ease-standard); }
+.information--pre .information__copy { transition-delay: .15s; }
+.information--in .reveal { opacity: 1; transform: none; }
+
+@media (min-width: 735px) and (max-width: 1068px) {
+  .information__headline { font-size: 64px; line-height: 68px; letter-spacing: -0.009em; }
+  .information__copy { width: 597px; }
+}
+@media (min-width: 735px) and (max-width: 900px) { .information__copy { width: 448px; } }
+@media (max-width: 734px) {
+  .information { padding: 72px 0 112px; }
+  .information__headline { font-size: 48px; line-height: 52px; letter-spacing: -0.003em; max-width: 280px; margin-inline: auto; padding: 0; }
+  .information__media { margin-top: 40px; }
+  .information__stage { aspect-ratio: auto; height: 278px; }
+  .information__video { width: 632px; max-width: none; aspect-ratio: 632 / 285; }
+  .information__controls { height: 36px; }
+  .information__toggle { top: 0; right: 20px; }
+  .information__copy { margin-top: 14px; }
+}

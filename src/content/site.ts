@@ -46,3 +46,37 @@ export const logoStrip = {
     { name: 'FENWICK LABS', style: 'mono-caps', scale: 0.86 },
   ] as LogoMark[],
 };
+
+/** 03 Information. TEMPORARY copy and composition (three crafted objects; subject matter TBD by Adam). */
+export const information = {
+  headline: 'Made with care. Built to last.',
+  // Rich paragraph: **emphasis** runs render in the primary text colour.
+  paragraph: '**I like things that are made well.** Products, teams and companies alike — the quiet details people feel before they can name them. **These three objects are stand-ins** for the work, while the real story is written.',
+  video: {
+    label: 'three objects animation',
+    alt: 'A knit-fabric speaker, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
+    sources: [
+      { query: '(max-width: 734px)', src: '/media/information/objects-small.mp4', poster: '/media/information/objects-small.jpg' },
+      { query: '(max-width: 1068px)', src: '/media/information/objects-medium.mp4', poster: '/media/information/objects-medium.jpg' },
+      { query: 'all', src: '/media/information/objects-large.mp4', poster: '/media/information/objects-large.jpg' },
+    ],
+  },
+};
+
+/** 04 History. TEMPORARY placeholder chapters — no career facts are stated. Exactly seven entries (validated). */
+type HistoryMedia = { type: 'image' | 'video'; base: string; alt: string };
+const hm = (type: 'image' | 'video', name: string, alt: string): HistoryMedia => ({ type, base: `/media/history/${name}`, alt });
+export const history = {
+  header: 'The story so far.',
+  landing: hm('image', 'landing', 'The station’s robotic arm reaching over city lights at night.'),
+  chapters: [
+    { id: 'origins', label: 'Where it started', title: 'Where it started.', body: 'Placeholder. The first chapter goes here — the place, the people and the moment the work began.', media: hm('image', 'ch1', 'Islands in a bright blue ocean seen from orbit.') },
+    { id: 'craft', label: 'Learning the craft', title: 'Learning the craft.', body: 'Placeholder. What the early years taught — the habits and standards that still shape every project.', media: hm('video', 'ch2', 'Sunrise breaking over the curve of the Earth.') },
+    { id: 'first-team', label: 'The first team', title: 'The first team.', body: 'Placeholder. The first time the work became a team effort, and what changed because of it.', media: hm('image', 'ch3', 'A coastline traced in city lights at night.') },
+    { id: 'independent', label: 'Going independent', title: 'Going independent.', body: 'Placeholder. The decision to build something of my own, and the risks that came with it.', media: hm('image', 'ch4', 'A robotic arm above a sea of white cloud.') },
+    { id: 'scale', label: 'Building at scale', title: 'Building at scale.', body: 'Placeholder. Larger teams, bigger clients and the systems needed to keep the quality high.', media: hm('video', 'ch5', 'Ocean and scattered clouds drifting below the station.') },
+    { id: 'leading', label: 'Leading through change', title: 'Leading through change.', body: 'Placeholder. The chapter about steering people and products through uncertainty.', media: hm('image', 'ch6', 'The station’s arm framing the curve of the planet.') },
+    { id: 'next', label: 'What comes next', title: 'What comes next.', body: 'Placeholder. Where the work is heading now, and what I want to build next.', media: hm('video', 'ch7', 'City lights fading into dawn along the horizon.') },
+  ],
+};
+if (history.chapters.length !== 7) throw new Error('History requires exactly seven chapters');

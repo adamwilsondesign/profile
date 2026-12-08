@@ -15,6 +15,7 @@ export interface InlineVideoOptions {
   observe?: Element;
   sources?: Source[];          // first matching media query wins
   playRatio?: number;          // 0..1 of `observe` visible before autoplay
+  rootMargin?: string;         // e.g. '0px 0px -100px 0px' = start once 100 px are in view
   resetOnExit?: boolean;
   label?: string;              // accessible name stem
   onState?: (s: 'playing' | 'paused' | 'ended') => void;
@@ -80,13 +81,13 @@ export function createInlineVideo(o: InlineVideoOptions) {
 
   const io = new IntersectionObserver(([e]) => {
     const wasVisible = visible;
-    if (e.intersectionRatio >= ratio || (e.isIntersecting && e.intersectionRect.height >= innerHeight * ratio)) visible = true;
+    if (e.isIntersecting && (e.intersectionRatio >= ratio || e.intersectionRect.height >= innerHeight * ratio)) visible = true;
     else if (!e.isIntersecting) {
       visible = false;
       if (wasVisible && o.resetOnExit) { video.pause(); video.currentTime = 0; paint(); }
     }
     evaluate();
-  }, { threshold: [0, ratio / 2, ratio, Math.min(1, ratio + .2), 1] });
+  }, { threshold: [0, ratio / 2, ratio, Math.min(1, ratio + .2), 1], rootMargin: o.rootMargin });
   io.observe(host);
   setState('paused');
 
