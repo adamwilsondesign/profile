@@ -1,0 +1,2397 @@
+{
+ "generated": "2026-12-08T06:02:44.103Z",
+ "geometry": {
+  "1920x1080": {
+   "header": [
+    330,
+    143.9,
+    1260,
+    52
+   ],
+   "card": [
+    330,
+    239.9,
+    1260,
+    680
+   ],
+   "caption": [
+    668,
+    287.9,
+    584,
+    64
+   ],
+   "dots": [
+    828,
+    991.9,
+    192,
+    56
+   ],
+   "play": [
+    1036,
+    991.9,
+    56,
+    56
+   ],
+   "dot": [
+    852,
+    1015.9,
+    48,
+    8
+   ],
+   "section": 1166,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  },
+  "1440x900": {
+   "header": [
+    90,
+    143.6,
+    1260,
+    52
+   ],
+   "card": [
+    90,
+    239.6,
+    1260,
+    680
+   ],
+   "caption": [
+    428,
+    287.6,
+    584,
+    64
+   ],
+   "dots": [
+    588,
+    812,
+    192,
+    56
+   ],
+   "play": [
+    796,
+    812,
+    56,
+    56
+   ],
+   "dot": [
+    612,
+    836,
+    48,
+    8
+   ],
+   "section": 1166,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  },
+  "1024x768": {
+   "header": [
+    64,
+    120.4,
+    896,
+    44
+   ],
+   "card": [
+    64,
+    202.4,
+    896,
+    628
+   ],
+   "caption": [
+    234.5,
+    246.4,
+    555,
+    28
+   ],
+   "dots": [
+    380,
+    680,
+    192,
+    56
+   ],
+   "play": [
+    588,
+    680,
+    56,
+    56
+   ],
+   "dot": [
+    404,
+    704,
+    48,
+    8
+   ],
+   "section": 1066,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  },
+  "768x1024": {
+   "header": [
+    48,
+    120.4,
+    672,
+    44
+   ],
+   "card": [
+    48,
+    202.4,
+    672,
+    628
+   ],
+   "caption": [
+    106.5,
+    246.4,
+    555,
+    28
+   ],
+   "dots": [
+    252,
+    910,
+    192,
+    56
+   ],
+   "play": [
+    460,
+    910,
+    56,
+    56
+   ],
+   "dot": [
+    276,
+    934,
+    48,
+    8
+   ],
+   "section": 1066,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  },
+  "390x844": {
+   "header": [
+    24.4,
+    112.3,
+    341.3,
+    36
+   ],
+   "card": [
+    24.4,
+    178.3,
+    321.3,
+    480
+   ],
+   "caption": [
+    56.4,
+    210.3,
+    257.3,
+    42
+   ],
+   "dots": [
+    71,
+    728,
+    176,
+    56
+   ],
+   "play": [
+    263,
+    728,
+    56,
+    56
+   ],
+   "dot": [
+    95,
+    752,
+    32,
+    8
+   ],
+   "section": 884,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  },
+  "375x667": {
+   "header": [
+    23.4,
+    112.4,
+    328.1,
+    36
+   ],
+   "card": [
+    23.4,
+    178.4,
+    308.1,
+    480
+   ],
+   "caption": [
+    55.4,
+    210.4,
+    244.1,
+    42
+   ],
+   "dots": [
+    63.5,
+    591,
+    176,
+    56
+   ],
+   "play": [
+    255.5,
+    591,
+    56,
+    56
+   ],
+   "dot": [
+    87.5,
+    615,
+    32,
+    8
+   ],
+   "section": 884,
+   "cards": 5,
+   "dotCount": 5,
+   "pageOverflow": 0
+  }
+ },
+ "timeline": {
+  "changes": [
+   6721,
+   13333,
+   19939,
+   26544
+  ],
+  "dwellBetweenChanges": [
+   6612,
+   6606,
+   6605
+  ],
+  "transitionsMs": [
+   1132,
+   1140,
+   1136,
+   1146
+  ],
+  "endedAt": 33157,
+  "finalLabel": "Replay side quests gallery",
+  "samples": [
+   {
+    "t": 2,
+    "state": "paused",
+    "index": 0,
+    "elapsed": 0,
+    "manual": false,
+    "sl": 0,
+    "label": "Play side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 521,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 495,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 1049,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 1028,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 1565,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 1545,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 2081,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 2061,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 2594,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 2578,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 3113,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 3095,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 3628,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 3611,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 4142,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 4128,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 4656,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 4628,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 5170,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 5145,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 5692,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 5678,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 6208,
+    "state": "playing",
+    "index": 0,
+    "elapsed": 6178,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   },
+   {
+    "t": 6721,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 83,
+    "manual": false,
+    "sl": 289,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 7236,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 600,
+    "manual": false,
+    "sl": 1197,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 7750,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 1117,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 8265,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 1633,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 8779,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 2150,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 9295,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 2667,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 9809,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 3183,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 10323,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 3683,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 10843,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 4217,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 11364,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 4733,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 11889,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 5250,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 12408,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 5766,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 12922,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 6283,
+    "manual": false,
+    "sl": 1280,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 13437,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 183,
+    "manual": false,
+    "sl": 1860,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 13959,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 717,
+    "manual": false,
+    "sl": 2531,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 14473,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 1217,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 14988,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 1733,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 15504,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 2250,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 16020,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 2767,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 16534,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 3283,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 17049,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 3800,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 17567,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 4316,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 18085,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 4833,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 18600,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 5350,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 19116,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 5866,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 19630,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 6383,
+    "manual": false,
+    "sl": 2560,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 20145,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 283,
+    "manual": false,
+    "sl": 3367,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 20660,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 800,
+    "manual": false,
+    "sl": 3830,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 21180,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1317,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 21695,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1833,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 22210,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 2350,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 22725,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 2867,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 23242,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 3383,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 23757,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 3883,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 24270,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 4400,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 24792,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 4933,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 25306,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 5433,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 25823,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 5950,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 26336,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 6466,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 26853,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 367,
+    "manual": false,
+    "sl": 4794,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 27380,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 900,
+    "manual": false,
+    "sl": 5119,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 27896,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 1417,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 28412,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 1933,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 28929,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 2450,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 29446,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 2967,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 29962,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 3483,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 30479,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 4000,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 30996,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 4517,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 31509,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 5033,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 32024,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 5550,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 32538,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 6050,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 33050,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 6566,
+    "manual": false,
+    "sl": 5120,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 4
+   }
+  ]
+ },
+ "checks": [
+  {
+   "name": "1920x1080 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "1920x1080 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     330,
+     143.9
+    ],
+    "ref": [
+     330,
+     144
+    ]
+   }
+  },
+  {
+   "name": "1920x1080 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     330,
+     239.9,
+     1260,
+     680
+    ],
+    "ref": [
+     330,
+     240,
+     1260,
+     680
+    ]
+   }
+  },
+  {
+   "name": "1920x1080 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     668,
+     287.9,
+     584
+    ],
+    "ref": [
+     668,
+     288,
+     584
+    ]
+   }
+  },
+  {
+   "name": "1920x1080 section height",
+   "pass": true,
+   "value": {
+    "ours": 1166,
+    "ref": 1166
+   }
+  },
+  {
+   "name": "1920x1080 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 991.9,
+    "ref": 992
+   }
+  },
+  {
+   "name": "1920x1080 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     828,
+     991.9,
+     192,
+     56
+    ],
+    "play": [
+     1036,
+     991.9,
+     56,
+     56
+    ],
+    "dot": [
+     852,
+     1015.9,
+     48,
+     8
+    ]
+   }
+  },
+  {
+   "name": "1920x1080 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "1440x900 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     90,
+     143.6
+    ],
+    "ref": [
+     90,
+     144
+    ]
+   }
+  },
+  {
+   "name": "1440x900 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     90,
+     239.6,
+     1260,
+     680
+    ],
+    "ref": [
+     90,
+     240,
+     1260,
+     680
+    ]
+   }
+  },
+  {
+   "name": "1440x900 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     428,
+     287.6,
+     584
+    ],
+    "ref": [
+     428,
+     288,
+     584
+    ]
+   }
+  },
+  {
+   "name": "1440x900 section height",
+   "pass": true,
+   "value": {
+    "ours": 1166,
+    "ref": 1166
+   }
+  },
+  {
+   "name": "1440x900 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 812,
+    "ref": 812
+   }
+  },
+  {
+   "name": "1440x900 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     588,
+     812,
+     192,
+     56
+    ],
+    "play": [
+     796,
+     812,
+     56,
+     56
+    ],
+    "dot": [
+     612,
+     836,
+     48,
+     8
+    ]
+   }
+  },
+  {
+   "name": "1440x900 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1024x768 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "1024x768 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     64,
+     120.4
+    ],
+    "ref": [
+     64,
+     120
+    ]
+   }
+  },
+  {
+   "name": "1024x768 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     64,
+     202.4,
+     896,
+     628
+    ],
+    "ref": [
+     64,
+     202,
+     896,
+     628
+    ]
+   }
+  },
+  {
+   "name": "1024x768 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     234.5,
+     246.4,
+     555
+    ],
+    "ref": [
+     234.5,
+     246,
+     555
+    ]
+   }
+  },
+  {
+   "name": "1024x768 section height",
+   "pass": true,
+   "value": {
+    "ours": 1066,
+    "ref": 1066
+   }
+  },
+  {
+   "name": "1024x768 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 680,
+    "ref": 680
+   }
+  },
+  {
+   "name": "1024x768 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     380,
+     680,
+     192,
+     56
+    ],
+    "play": [
+     588,
+     680,
+     56,
+     56
+    ],
+    "dot": [
+     404,
+     704,
+     48,
+     8
+    ]
+   }
+  },
+  {
+   "name": "1024x768 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "768x1024 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "768x1024 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     48,
+     120.4
+    ],
+    "ref": [
+     48,
+     120
+    ]
+   }
+  },
+  {
+   "name": "768x1024 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     48,
+     202.4,
+     672,
+     628
+    ],
+    "ref": [
+     48,
+     202,
+     672,
+     628
+    ]
+   }
+  },
+  {
+   "name": "768x1024 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     106.5,
+     246.4,
+     555
+    ],
+    "ref": [
+     106.5,
+     246,
+     555
+    ]
+   }
+  },
+  {
+   "name": "768x1024 section height",
+   "pass": true,
+   "value": {
+    "ours": 1066,
+    "ref": 1066
+   }
+  },
+  {
+   "name": "768x1024 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 910,
+    "ref": 910
+   }
+  },
+  {
+   "name": "768x1024 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     252,
+     910,
+     192,
+     56
+    ],
+    "play": [
+     460,
+     910,
+     56,
+     56
+    ],
+    "dot": [
+     276,
+     934,
+     48,
+     8
+    ]
+   }
+  },
+  {
+   "name": "768x1024 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "390x844 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     24.4,
+     112.3
+    ],
+    "ref": [
+     24.4,
+     112
+    ]
+   }
+  },
+  {
+   "name": "390x844 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     24.4,
+     178.3,
+     321.3,
+     480
+    ],
+    "ref": [
+     24.4,
+     178,
+     321.3,
+     480
+    ]
+   }
+  },
+  {
+   "name": "390x844 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     56.4,
+     210.3,
+     257.3
+    ],
+    "ref": [
+     56.4,
+     210,
+     257.3
+    ]
+   }
+  },
+  {
+   "name": "390x844 section height",
+   "pass": true,
+   "value": {
+    "ours": 884,
+    "ref": 884
+   }
+  },
+  {
+   "name": "390x844 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 728,
+    "ref": 728
+   }
+  },
+  {
+   "name": "390x844 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     71,
+     728,
+     176,
+     56
+    ],
+    "play": [
+     263,
+     728,
+     56,
+     56
+    ],
+    "dot": [
+     95,
+     752,
+     32,
+     8
+    ]
+   }
+  },
+  {
+   "name": "390x844 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "375x667 exactly five cards and dots",
+   "pass": true,
+   "value": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "375x667 header position",
+   "pass": true,
+   "value": {
+    "ours": [
+     23.4,
+     112.4
+    ],
+    "ref": [
+     23.4,
+     112
+    ]
+   }
+  },
+  {
+   "name": "375x667 card rect",
+   "pass": true,
+   "value": {
+    "ours": [
+     23.4,
+     178.4,
+     308.1,
+     480
+    ],
+    "ref": [
+     23.4,
+     178,
+     308.1,
+     480
+    ]
+   }
+  },
+  {
+   "name": "375x667 caption x/y/w",
+   "pass": true,
+   "value": {
+    "ours": [
+     55.4,
+     210.4,
+     244.1
+    ],
+    "ref": [
+     55.4,
+     210,
+     244.1
+    ]
+   }
+  },
+  {
+   "name": "375x667 section height",
+   "pass": true,
+   "value": {
+    "ours": 884,
+    "ref": 884
+   }
+  },
+  {
+   "name": "375x667 control group top (vt)",
+   "pass": true,
+   "value": {
+    "ours": 591,
+    "ref": 591
+   }
+  },
+  {
+   "name": "375x667 control sizes (pill h56, play 56, 16 apart, active dot)",
+   "pass": true,
+   "value": {
+    "dots": [
+     63.5,
+     591,
+     176,
+     56
+    ],
+    "play": [
+     255.5,
+     591,
+     56,
+     56
+    ],
+    "dot": [
+     87.5,
+     615,
+     32,
+     8
+    ]
+   }
+  },
+  {
+   "name": "375x667 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "autoplay starts in view, advances through all five",
+   "pass": true,
+   "value": [
+    6721,
+    13333,
+    19939,
+    26544
+   ]
+  },
+  {
+   "name": "dwell 6.6 s ± 10 %",
+   "pass": true,
+   "value": [
+    6612,
+    6606,
+    6605
+   ]
+  },
+  {
+   "name": "first card dwell ≈ 6.6 s",
+   "pass": true,
+   "value": 6721
+  },
+  {
+   "name": "transition ≈ 1 s",
+   "pass": true,
+   "value": [
+    1132,
+    1140,
+    1136,
+    1146
+   ]
+  },
+  {
+   "name": "ends on card 5 with Replay (no loop)",
+   "pass": true,
+   "value": {
+    "state": "ended",
+    "index": 4,
+    "elapsed": 6600,
+    "manual": false,
+    "sl": 5120,
+    "label": "Replay side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 4
+   }
+  },
+  {
+   "name": "no non-current video ever playing",
+   "pass": true
+  },
+  {
+   "name": "stays ended (no loop) after 3 s",
+   "pass": true,
+   "value": {
+    "state": "ended",
+    "index": 4,
+    "elapsed": 6600,
+    "manual": false,
+    "sl": 5120,
+    "label": "Replay side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 4
+   }
+  },
+  {
+   "name": "Replay restarts at card 1, playing",
+   "pass": true,
+   "value": {
+    "state": "playing",
+    "index": 0,
+    "elapsed": 1306,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   }
+  },
+  {
+   "name": "pause holds 8 s: no advance, no progress, video frozen",
+   "pass": true,
+   "value": {
+    "p1": {
+     "state": "paused",
+     "index": 0,
+     "elapsed": 2856,
+     "manual": true,
+     "sl": 0,
+     "label": "Play side quests gallery",
+     "playing": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 0
+    },
+    "p2": {
+     "state": "paused",
+     "index": 0,
+     "elapsed": 2856,
+     "manual": true,
+     "sl": 0,
+     "label": "Play side quests gallery",
+     "playing": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 0
+    },
+    "ct1": 2.863,
+    "ct2": 2.863
+   }
+  },
+  {
+   "name": "manual pause preserved across leave/return",
+   "pass": true,
+   "value": {
+    "state": "paused",
+    "index": 0,
+    "elapsed": 2856,
+    "manual": true,
+    "sl": 0,
+    "label": "Play side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   }
+  },
+  {
+   "name": "leaving auto-pauses (progress frozen, videos paused)",
+   "pass": true,
+   "value": {
+    "a1": 4066,
+    "a2": 4066
+   }
+  },
+  {
+   "name": "returning auto-resumes",
+   "pass": true,
+   "value": {
+    "state": "playing",
+    "index": 0,
+    "elapsed": 5542,
+    "manual": false,
+    "sl": 0,
+    "label": "Pause side quests gallery",
+    "playing": [
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   }
+  },
+  {
+   "name": "dot jump while playing → card 4, continues",
+   "pass": true,
+   "value": {
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1100,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   }
+  },
+  {
+   "name": "dot jump while paused → card 2, stays paused",
+   "pass": true,
+   "value": {
+    "state": "paused",
+    "index": 1,
+    "elapsed": 0,
+    "manual": true,
+    "sl": 1280,
+    "label": "Play side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   }
+  },
+  {
+   "name": "dot jump from ended → card 3, playing",
+   "pass": true,
+   "value": {
+    "e1": {
+     "state": "ended",
+     "index": 4,
+     "elapsed": 6600,
+     "manual": false,
+     "sl": 5120,
+     "label": "Replay side quests gallery",
+     "playing": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 4
+    },
+    "d3": {
+     "state": "playing",
+     "index": 2,
+     "elapsed": 1091,
+     "manual": false,
+     "sl": 2560,
+     "label": "Pause side quests gallery",
+     "playing": [
+      false,
+      false,
+      true,
+      false,
+      false
+     ],
+     "sel": 2
+    }
+   }
+  },
+  {
+   "name": "ArrowRight in tablist selects next card; focus stays on dots",
+   "pass": true,
+   "value": {
+    "state": "playing",
+    "index": 3,
+    "elapsed": 1000,
+    "manual": false,
+    "sl": 3840,
+    "label": "Pause side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   }
+  },
+  {
+   "name": "390 touch swipe moves to next card and pauses autoplay",
+   "pass": true,
+   "value": {
+    "s0": {
+     "state": "playing",
+     "index": 0,
+     "elapsed": 1179,
+     "manual": false,
+     "sl": 0,
+     "label": "Pause side quests gallery",
+     "playing": [
+      true,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 0
+    },
+    "s1": {
+     "state": "paused",
+     "index": 1,
+     "elapsed": 0,
+     "manual": true,
+     "sl": 341,
+     "label": "Play side quests gallery",
+     "playing": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 1
+    }
+   }
+  },
+  {
+   "name": "390 swipe did not scroll the page vertically",
+   "pass": true,
+   "value": 5291
+  },
+  {
+   "name": "reduced motion: starts paused, no auto-advance in 8 s, no video playing",
+   "pass": true,
+   "value": {
+    "state": "paused",
+    "index": 0,
+    "elapsed": 0,
+    "manual": false,
+    "sl": 0,
+    "label": "Play side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 0
+   }
+  },
+  {
+   "name": "reduced motion: dot jump is instant",
+   "pass": true,
+   "value": {
+    "state": "paused",
+    "index": 1,
+    "elapsed": 0,
+    "manual": false,
+    "sl": 1280,
+    "label": "Play side quests gallery",
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   }
+  },
+  {
+   "name": "blocked video: card flagged, poster shown, gallery still advances",
+   "pass": true,
+   "value": {
+    "f": "true",
+    "s": {
+     "state": "playing",
+     "index": 1,
+     "elapsed": 1183,
+     "manual": false,
+     "sl": 1280,
+     "label": "Pause side quests gallery",
+     "playing": [
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "sel": 1
+    }
+   }
+  },
+  {
+   "name": "optional CTA renders when configured (preview hook)",
+   "pass": true,
+   "value": true
+  },
+  {
+   "name": "no CTA without a configured destination",
+   "pass": true,
+   "value": 0
+  }
+ ],
+ "summary": {
+  "passed": 71,
+  "failed": 0
+ }
+}

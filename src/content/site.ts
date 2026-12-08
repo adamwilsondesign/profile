@@ -80,3 +80,33 @@ export const history = {
   ],
 };
 if (history.chapters.length !== 7) throw new Error('History requires exactly seven chapters');
+
+/**
+ * 06 Side Quests. TEMPORARY: five fictional demo side projects with rendered media (ASSET-MANIFEST SQ-01…05).
+ * Exactly five. Each card: theme sets caption colour; media is a video (plays once per dwell) or a still; `cta` is
+ * optional and only rendered when it has a real destination (none yet).
+ */
+export type SideQuest = {
+  id: string; name: string; theme: 'light' | 'dark'; caption?: string;
+  cta?: { label: string; href: string };
+  media: { kind: 'video' | 'image'; base: string; alt: string };
+};
+export const sideQuests = {
+  header: 'Side quests.',
+  note: 'Temporary demo projects for layout review.',
+  label: 'side quests gallery',
+  dwellMs: 6600,             // reference cadence ≈ 6.6 s per card (measured); a longer video extends its card
+  items: [
+    { id: 'variable', name: 'Variable', theme: 'light', caption: 'Variable. One weight axis, from hairline to black.',
+      media: { kind: 'video', base: '/media/sidequests/variable', alt: 'The word Variable, each letter cycling from thin to heavy weight above a weight-axis slider.' } },
+    { id: 'weatherbox', name: 'Weatherbox', theme: 'light', caption: 'Weatherbox. An e‑ink forecast that shows only the next twelve hours.',
+      media: { kind: 'image', base: '/media/sidequests/weatherbox', alt: 'A wooden-framed e-ink display showing 14 degrees, overcast, and an hourly bar chart.' } },
+    { id: 'garden', name: 'Night Garden', theme: 'dark', caption: 'Night Garden. A generative garden that grows a new bed every evening.',
+      media: { kind: 'video', base: '/media/sidequests/garden', alt: 'Stems grow and bloom into glowing flowers while fireflies drift in the dark.' } },
+    { id: 'smallbatch', name: 'Small Batch', theme: 'dark', caption: 'Small Batch. Coffee labels with one colour per origin.',
+      media: { kind: 'image', base: '/media/sidequests/smallbatch', alt: 'Three coffee bags labelled Hill Top, Night Shift and Slow Sun on a terracotta backdrop.' } },
+    { id: 'signal', name: 'Signal', theme: 'dark', caption: 'Signal. A pocket synth that draws every note it plays.',
+      media: { kind: 'video', base: '/media/sidequests/signal', alt: 'A violet-to-teal equaliser pulses above four turning synth knobs.' } },
+  ] as SideQuest[],
+};
+if (sideQuests.items.length !== 5) throw new Error('Side Quests must have exactly five projects');

@@ -137,6 +137,24 @@ through a shared suspension flag (`src/lib/page-suspend.ts`) and resumes exactly
 carries a "Temporary demo project" eyebrow; comparison figures carry "Demonstration data — placeholder values for
 layout review, not project results".
 
+## D-028 · Side Quests implementation (decided, awaiting approval)
+Stage 12 builds the "Get the highlights." pattern with five equal cards, a native snap scroller, and one controller
+(`playing | paused | ended`). Dwell is 6.6 s, the advance takes about 1 s, it does not loop and ends on Replay. The
+floating 5-dot progress pill and a separate play/pause button sit 16 px apart. Deviations and choices:
+- **Controls' natural position** is the gallery bottom + 42 px (+50 px at ≤ 1068 px). This is what the measured
+  controls position requires at 1920, 768 (touch) and 390. As a result, at 1440 the pinned range starts at rel −530
+  instead of −460; the release at +180 matches.
+- **Five dots instead of the reference's seven**, so the pill is 192 px wide (176 on phones).
+- **A swipe on the gallery pauses autoplay** on the snapped card (our choice; untested in the reference).
+- **The temporary-content note** ("Temporary demo projects for layout review.") is ours. It is positioned outside the
+  measured flow.
+- **The optional CTA** is supported per item; there are no destinations yet. `?sq-cta-preview` shows its treatment
+  for QA only.
+- **Temporary media (SQ-01…05)** is five original browser-rendered compositions of fictional objects: three 6.5 s
+  videos and two stills.
+- **Labelled estimates:** advance easing (ease-out cubic), dot-jump duration (0.75 s) and the pill's glass fill.
+Evidence: `docs/qa/side-quests/REPORT.md` (71/71).
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)

@@ -1,6 +1,6 @@
 # 06 — Side Quests · canonical specification
 
-Status: **Specification ready** · Reference: MacBook Neo "Get the highlights." (`references/sidequests/DOSSIER.md`)
+Status: **Interaction QA passed — awaiting approval** (`docs/qa/side-quests/REPORT.md`, D-028) · Reference: MacBook Neo "Get the highlights." (`references/sidequests/DOSSIER.md`)
 
 ## 1. Objective
 A self-playing reel of five side projects — each card art-directed on its own terms — with the reference's floating

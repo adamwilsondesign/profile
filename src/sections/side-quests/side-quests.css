@@ -1,0 +1,59 @@
+/* 06 Side Quests — reference: MacBook Neo "Get the highlights." (docs/references/sidequests/DOSSIER.md). (m) measured. */
+.sq { --card-w: var(--content-width); --card-h: 680px; --cap-top: 48px; --ctl-bottom: 32px; --dot-active: 48px;
+  position: relative; background: var(--surface); color: var(--text-primary); padding: 144px 0 118px; }             /* (m) header y144; section 1166 */
+.sq__header { padding: 0 var(--content-inset); margin-bottom: 44px; }
+.sq__title { font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }                       /* (m) */
+.sq__note { position: absolute; left: var(--content-inset); bottom: 120px; font-size: 14px; line-height: 20px; color: var(--text-secondary); } /* ours: temporary-content label, out of the measured flow */
+.sq__stage { position: relative; }   /* sticky container: controls can ride only while the gallery is on screen */
+.sq__gallery { display: flex; gap: 20px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory;
+  padding: 0 var(--content-inset) 30px; scroll-padding-inline: var(--content-inset); scrollbar-width: none; }        /* (m) height card + 30 */
+.sq__gallery::-webkit-scrollbar { display: none; }
+.sq__gallery.is-animating { scroll-snap-type: none; }
+.sq__card { position: relative; flex: none; width: var(--card-w); height: var(--card-h); border-radius: 28px; overflow: hidden;
+  scroll-snap-align: start; background: #f5f5f7; isolation: isolate; }
+.sq__card[data-theme='dark'] { background: #0b0b10; color: #f5f5f7; }
+.sq__media, .sq__media img, .sq__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sq__caption { position: absolute; left: 50%; top: var(--cap-top); translate: -50% 0; width: min(584px, calc(100% - 64px)); z-index: 1;
+  text-align: center; font-size: 28px; line-height: 32px; font-weight: 600; letter-spacing: .007em; color: rgba(0, 0, 0, .88); }
+.sq__card[data-theme='dark'] .sq__caption { color: #f5f5f7; }
+.sq__cta { display: inline-flex; align-items: center; gap: 4px; margin-top: 12px; font-size: 17px; line-height: 25px; font-weight: 400;
+  letter-spacing: -.022em; color: #0066cc; text-decoration: none; }
+.sq__card[data-theme='dark'] .sq__cta { color: #2997ff; }
+.sq__cta:hover { text-decoration: underline; }
+
+/* Floating controls: dot pill (24 px padding, 8 px dots, 16 px gaps, active 48 / 32) + 56 px play button, 16 px apart (m). */
+.sq__controls { position: sticky; bottom: var(--ctl-bottom); z-index: 2; display: flex; justify-content: center; gap: 16px;
+  height: 56px; margin-top: 42px; pointer-events: none; }  /* (m) natural top = gallery bottom + 42 (vt 992 @1920, 730→728 @390); pinned 32 px above the viewport bottom while the card is in view, released at rel +180 @1440 (dossier §4) */
+.sq__dots, .sq__play { pointer-events: auto; height: 56px; border-radius: 28px; background: rgba(232, 232, 237, .7);
+  -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8); }
+.sq__dots { display: flex; align-items: center; gap: 16px; padding: 0 24px; }
+.sq__dot { position: relative; width: 8px; height: 8px; border-radius: 4px; background: rgba(0, 0, 0, .42); overflow: hidden;
+  transition: width .4s cubic-bezier(.4, 0, .2, 1), background-color .2s; }
+.sq__dot::before { content: ''; position: absolute; inset: -12px -8px; }                                              /* larger hit area */
+.sq__dot:hover { background: rgba(0, 0, 0, .6); }
+.sq__dot[aria-selected='true'] { width: var(--dot-active); background: rgba(0, 0, 0, .24); }
+.sq__dot i { position: absolute; inset: 0; border-radius: inherit; background: #1d1d1f; transform-origin: left; transform: scaleX(var(--p, 0)); }
+.sq__dot[aria-selected='false'] i { transform: scaleX(0); }
+.sq__play { width: 56px; display: grid; place-items: center; color: #1d1d1f; }
+.sq__play:hover, .sq__dots:hover { background: rgba(222, 222, 228, .8); }
+.sq__play svg { width: 22px; height: 22px; }
+.sq__play [data-g] { display: none; }
+.sq[data-state='playing'] .sq__play [data-g='pause'], .sq[data-state='paused'] .sq__play [data-g='play'], .sq[data-state='ended'] .sq__play [data-g='replay'] { display: inline; }
+
+@media (max-width: 1068px) {
+  .sq { --card-h: 628px; --cap-top: 44px; padding: 120px 0 100px; }
+  .sq__controls { margin-top: 50px; }   /* (m) ≥ 50: vt 910 pinned at 768 touch requires natural ≥ gallery bottom + 50 */                                                  /* (m) y120; section 1066 */
+  .sq__header { margin-bottom: 38px; }
+  .sq__title { font-size: 40px; line-height: 44px; }
+  .sq__caption { width: min(555px, calc(100% - 64px)); font-size: 24px; line-height: 28px; letter-spacing: .009em; }
+}
+@media (max-width: 1068px) and (hover: none) and (pointer: coarse) { .sq { --ctl-bottom: 58px; } }                     /* (m) touch tablet */
+@media (max-width: 734px) {
+  .sq { --card-w: calc(var(--content-width) - 20px); --card-h: 480px; --cap-top: 32px; --ctl-bottom: 60px; --dot-active: 32px; padding: 112px 0 98px; } /* (m) */
+  .sq__header { margin-bottom: 30px; }
+  .sq__title { font-size: 32px; line-height: 36px; letter-spacing: .004em; }
+  .sq__caption { width: calc(100% - 64px); font-size: 17px; line-height: 21px; letter-spacing: -.022em; }
+  .sq__note { bottom: 40px; }
+  .sq__controls { margin-top: 42px; }
+}
+@media (max-width: 734px) and (max-height: 700px) { .sq { --ctl-bottom: 20px; } }                                      /* (m) 375×667 */
