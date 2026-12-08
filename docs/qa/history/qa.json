@@ -1,0 +1,5001 @@
+{
+ "1440x900": {
+  "landing": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 760
+   },
+   "list": {
+    "x": 90,
+    "y": 148,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 90,
+     "y": 148,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 216,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 284,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 352,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 420,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 488,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 556,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 27,
+     "y": 339,
+     "w": 36,
+     "h": 36,
+     "disabled": true
+    },
+    {
+     "x": 27,
+     "y": 385,
+     "w": 36,
+     "h": 36,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 1384,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -70,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -70,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "chapters": [
+   {
+    "state": "open",
+    "openItems": [
+     0
+    ],
+    "visCards": 1,
+    "active": [
+     0
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 249,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 317,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 385,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 453,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": true
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history-pill-0",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     1
+    ],
+    "visCards": 1,
+    "active": [
+     1
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 317,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 385,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 453,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     2
+    ],
+    "visCards": 1,
+    "active": [
+     2
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 252,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 385,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 453,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     3
+    ],
+    "visCards": 1,
+    "active": [
+     3
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 252,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 320,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 453,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     4
+    ],
+    "visCards": 1,
+    "active": [
+     4
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 252,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 320,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 388,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     5
+    ],
+    "visCards": 1,
+    "active": [
+     5
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 252,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 320,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 388,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 456,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     6
+    ],
+    "visCards": 1,
+    "active": [
+     6
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": false,
+      "src": true
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 128,
+     "w": 423,
+     "h": 504
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 128,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 196,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 264,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 332,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 400,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 468,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 536,
+      "w": 423,
+      "h": 96
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": true
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -70,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   }
+  ],
+  "nextDisabledAtEnd": true,
+  "prevDisabledAtStart": true,
+  "afterClose": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 760
+   },
+   "list": {
+    "x": 90,
+    "y": 148,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 90,
+     "y": 148,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 216,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 284,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 352,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 420,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 488,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 556,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 27,
+     "y": 339,
+     "w": 36,
+     "h": 36,
+     "disabled": true
+    },
+    {
+     "x": 27,
+     "y": 385,
+     "w": 36,
+     "h": 36,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 1384,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -70,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -70,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "history-pill-6",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  }
+ },
+ "1024x768": {
+  "landing": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 720
+   },
+   "list": {
+    "x": 64,
+    "y": 128,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 64,
+     "y": 128,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 196,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 264,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 332,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 400,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 468,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 536,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 2,
+     "y": 311,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    },
+    {
+     "x": 2,
+     "y": 365,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 964,
+    "y": 16,
+    "w": 44,
+    "h": 44
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -24,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -24,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "chapters": [
+   {
+    "state": "open",
+    "openItems": [
+     0
+    ],
+    "visCards": 1,
+    "active": [
+     0
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 229,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 297,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": true
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history-pill-0",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     1
+    ],
+    "visCards": 1,
+    "active": [
+     1
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 297,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     2
+    ],
+    "visCards": 1,
+    "active": [
+     2
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 232,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     3
+    ],
+    "visCards": 1,
+    "active": [
+     3
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 300,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     4
+    ],
+    "visCards": 1,
+    "active": [
+     4
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 368,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     5
+    ],
+    "visCards": 1,
+    "active": [
+     5
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 368,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 436,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 64,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     6
+    ],
+    "visCards": 1,
+    "active": [
+     6
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": false,
+      "src": true
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 720
+    },
+    "list": {
+     "x": 64,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 64,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 368,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 436,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 64,
+      "y": 504,
+      "w": 374,
+      "h": 121
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": true
+     }
+    ],
+    "close": {
+     "x": 964,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -24,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   }
+  ],
+  "nextDisabledAtEnd": true,
+  "prevDisabledAtStart": true,
+  "afterClose": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 720
+   },
+   "list": {
+    "x": 64,
+    "y": 128,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 64,
+     "y": 128,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 196,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 264,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 332,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 400,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 468,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 64,
+     "y": 536,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 2,
+     "y": 311,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    },
+    {
+     "x": 2,
+     "y": 365,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 964,
+    "y": 16,
+    "w": 44,
+    "h": 44
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -24,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -24,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "history-pill-6",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  }
+ },
+ "768x1024": {
+  "landing": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 768,
+    "h": 720
+   },
+   "list": {
+    "x": 48,
+    "y": 128,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 48,
+     "y": 128,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 196,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 264,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 332,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 400,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 468,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 536,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 2,
+     "y": 311,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    },
+    {
+     "x": 2,
+     "y": 365,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 708,
+    "y": 16,
+    "w": 44,
+    "h": 44
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -152,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -152,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "chapters": [
+   {
+    "state": "open",
+    "openItems": [
+     0
+    ],
+    "visCards": 1,
+    "active": [
+     0
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 229,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 297,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": true
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history-pill-0",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     1
+    ],
+    "visCards": 1,
+    "active": [
+     1
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 297,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     2
+    ],
+    "visCards": 1,
+    "active": [
+     2
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 232,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 365,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     3
+    ],
+    "visCards": 1,
+    "active": [
+     3
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 300,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 433,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     4
+    ],
+    "visCards": 1,
+    "active": [
+     4
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 368,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 501,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     5
+    ],
+    "visCards": 1,
+    "active": [
+     5
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 368,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 436,
+      "w": 374,
+      "h": 121
+     },
+     {
+      "x": 48,
+      "y": 569,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     6
+    ],
+    "visCards": 1,
+    "active": [
+     6
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": false,
+      "src": true
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 768,
+     "h": 720
+    },
+    "list": {
+     "x": 48,
+     "y": 96,
+     "w": 374,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 48,
+      "y": 96,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 164,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 232,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 300,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 368,
+      "w": 196,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 436,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 48,
+      "y": 504,
+      "w": 374,
+      "h": 121
+     }
+    ],
+    "chev": [
+     {
+      "x": 2,
+      "y": 311,
+      "w": 44,
+      "h": 44,
+      "disabled": false
+     },
+     {
+      "x": 2,
+      "y": 365,
+      "w": 44,
+      "h": 44,
+      "disabled": true
+     }
+    ],
+    "close": {
+     "x": 708,
+     "y": 16,
+     "w": 44,
+     "h": 44
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -152,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     }
+    ],
+    "focus": "history__chev",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   }
+  ],
+  "nextDisabledAtEnd": true,
+  "prevDisabledAtStart": true,
+  "afterClose": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 768,
+    "h": 720
+   },
+   "list": {
+    "x": 48,
+    "y": 128,
+    "w": 259,
+    "h": 464
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 48,
+     "y": 128,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 196,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 264,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 332,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 400,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 468,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 48,
+     "y": 536,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 2,
+     "y": 311,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    },
+    {
+     "x": 2,
+     "y": 365,
+     "w": 44,
+     "h": 44,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 708,
+    "y": 16,
+    "w": 44,
+    "h": 44
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -152,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -152,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "focus": "history-pill-6",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  }
+ },
+ "390x844": {
+  "landing": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 640
+   },
+   "list": {
+    "x": 0,
+    "y": -102,
+    "w": 0,
+    "h": 0
+   },
+   "listCentreOffset": -422,
+   "items": [
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "chev": [
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 334,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": 508,
+     "w": 40,
+     "h": 88,
+     "disabled": true
+    },
+    {
+     "x": 350,
+     "y": 508,
+     "w": 40,
+     "h": 88,
+     "disabled": true
+    }
+   ],
+   "focus": "",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "chapters": [
+   {
+    "state": "open",
+    "openItems": [
+     0
+    ],
+    "visCards": 1,
+    "active": [
+     0
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": true
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__close",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     1
+    ],
+    "visCards": 1,
+    "active": [
+     1
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__paddle",
+    "trackLeft": 320,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     2
+    ],
+    "visCards": 1,
+    "active": [
+     2
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__paddle",
+    "trackLeft": 640,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     3
+    ],
+    "visCards": 1,
+    "active": [
+     3
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": false
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__paddle",
+    "trackLeft": 960,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     4
+    ],
+    "visCards": 1,
+    "active": [
+     4
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__paddle",
+    "trackLeft": 1280,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     5
+    ],
+    "visCards": 1,
+    "active": [
+     5
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": false
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     }
+    ],
+    "focus": "history__paddle",
+    "trackLeft": 1600,
+    "docOverflowX": 0
+   },
+   {
+    "state": "open",
+    "openItems": [
+     6
+    ],
+    "visCards": 1,
+    "active": [
+     6
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": false,
+      "src": true
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 390,
+     "h": 640
+    },
+    "list": {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    "listCentreOffset": -422,
+    "items": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0
+     }
+    ],
+    "chev": [
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -102,
+      "w": 0,
+      "h": 0,
+      "disabled": true
+     }
+    ],
+    "close": {
+     "x": 334,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": false
+     },
+     {
+      "x": 350,
+      "y": 508,
+      "w": 40,
+      "h": 88,
+      "disabled": true
+     }
+    ],
+    "focus": "",
+    "trackLeft": 1920,
+    "docOverflowX": 0
+   }
+  ],
+  "nextDisabledAtEnd": true,
+  "prevDisabledAtStart": true,
+  "afterClose": {
+   "state": "landing",
+   "openItems": [],
+   "visCards": 0,
+   "active": [
+    -1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": true
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": true
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 640
+   },
+   "list": {
+    "x": 0,
+    "y": -102,
+    "w": 0,
+    "h": 0
+   },
+   "listCentreOffset": -422,
+   "items": [
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "chev": [
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    },
+    {
+     "x": 0,
+     "y": -102,
+     "w": 0,
+     "h": 0,
+     "disabled": true
+    }
+   ],
+   "close": {
+    "x": 334,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": 508,
+     "w": 40,
+     "h": 88,
+     "disabled": true
+    },
+    {
+     "x": 350,
+     "y": 508,
+     "w": 40,
+     "h": 88,
+     "disabled": true
+    }
+   ],
+   "focus": "history__row-pill",
+   "trackLeft": 1920,
+   "docOverflowX": 0
+  }
+ },
+ "tests": {
+  "jump2to6": {
+   "state": "open",
+   "openItems": [
+    5
+   ],
+   "visCards": 1,
+   "active": [
+    5
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": false,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 760
+   },
+   "list": {
+    "x": 90,
+    "y": 116,
+    "w": 423,
+    "h": 529
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 90,
+     "y": 116,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 184,
+     "w": 206,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 252,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 320,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 388,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 456,
+     "w": 423,
+     "h": 121
+    },
+    {
+     "x": 90,
+     "y": 589,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 27,
+     "y": 339,
+     "w": 36,
+     "h": 36,
+     "disabled": false
+    },
+    {
+     "x": 27,
+     "y": 385,
+     "w": 36,
+     "h": 36,
+     "disabled": false
+    }
+   ],
+   "close": {
+    "x": 1384,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": 520,
+     "w": 0,
+     "h": 0,
+     "disabled": false
+    },
+    {
+     "x": 0,
+     "y": 520,
+     "w": 0,
+     "h": 0,
+     "disabled": false
+    }
+   ],
+   "focus": "history-pill-5",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "revisit2": {
+   "state": "open",
+   "openItems": [
+    1
+   ],
+   "visCards": 1,
+   "active": [
+    1
+   ],
+   "vids": [
+    {
+     "i": 1,
+     "paused": false,
+     "src": true
+    },
+    {
+     "i": 4,
+     "paused": true,
+     "src": false
+    },
+    {
+     "i": 6,
+     "paused": true,
+     "src": false
+    }
+   ],
+   "stage": {
+    "x": 0,
+    "y": 0,
+    "w": 1440,
+    "h": 760
+   },
+   "list": {
+    "x": 90,
+    "y": 116,
+    "w": 423,
+    "h": 529
+   },
+   "listCentreOffset": 0,
+   "items": [
+    {
+     "x": 90,
+     "y": 116,
+     "w": 194,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 184,
+     "w": 423,
+     "h": 121
+    },
+    {
+     "x": 90,
+     "y": 317,
+     "w": 177,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 385,
+     "w": 218,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 453,
+     "w": 196,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 521,
+     "w": 259,
+     "h": 56
+    },
+    {
+     "x": 90,
+     "y": 589,
+     "w": 205,
+     "h": 56
+    }
+   ],
+   "chev": [
+    {
+     "x": 27,
+     "y": 339,
+     "w": 36,
+     "h": 36,
+     "disabled": false
+    },
+    {
+     "x": 27,
+     "y": 385,
+     "w": 36,
+     "h": 36,
+     "disabled": false
+    }
+   ],
+   "close": {
+    "x": 1384,
+    "y": 20,
+    "w": 36,
+    "h": 36
+   },
+   "paddles": [
+    {
+     "x": 0,
+     "y": -239,
+     "w": 0,
+     "h": 0,
+     "disabled": false
+    },
+    {
+     "x": 0,
+     "y": -239,
+     "w": 0,
+     "h": 0,
+     "disabled": false
+    }
+   ],
+   "focus": "history-pill-1",
+   "trackLeft": 0,
+   "docOverflowX": 0
+  },
+  "rapid": {
+   "mid": {
+    "open": [
+     4
+    ],
+    "visCards": 4
+   },
+   "final": {
+    "state": "open",
+    "openItems": [
+     4
+    ],
+    "visCards": 1,
+    "active": [
+     4
+    ],
+    "vids": [
+     {
+      "i": 1,
+      "paused": true,
+      "src": true
+     },
+     {
+      "i": 4,
+      "paused": false,
+      "src": true
+     },
+     {
+      "i": 6,
+      "paused": true,
+      "src": true
+     }
+    ],
+    "stage": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 760
+    },
+    "list": {
+     "x": 90,
+     "y": 116,
+     "w": 423,
+     "h": 529
+    },
+    "listCentreOffset": 0,
+    "items": [
+     {
+      "x": 90,
+      "y": 116,
+      "w": 194,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 184,
+      "w": 206,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 252,
+      "w": 177,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 320,
+      "w": 218,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 388,
+      "w": 423,
+      "h": 121
+     },
+     {
+      "x": 90,
+      "y": 521,
+      "w": 259,
+      "h": 56
+     },
+     {
+      "x": 90,
+      "y": 589,
+      "w": 205,
+      "h": 56
+     }
+    ],
+    "chev": [
+     {
+      "x": 27,
+      "y": 339,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     },
+     {
+      "x": 27,
+      "y": 385,
+      "w": 36,
+      "h": 36,
+      "disabled": false
+     }
+    ],
+    "close": {
+     "x": 1384,
+     "y": 20,
+     "w": 36,
+     "h": 36
+    },
+    "paddles": [
+     {
+      "x": 0,
+      "y": -239,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     },
+     {
+      "x": 0,
+      "y": -239,
+      "w": 0,
+      "h": 0,
+      "disabled": false
+     }
+    ],
+    "focus": "history-pill-4",
+    "trackLeft": 0,
+    "docOverflowX": 0
+   }
+  },
+  "closeFromEach": [
+   {
+    "i": 0,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-0"
+   },
+   {
+    "i": 1,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-1"
+   },
+   {
+    "i": 2,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-2"
+   },
+   {
+    "i": 3,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-3"
+   },
+   {
+    "i": 4,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-4"
+   },
+   {
+    "i": 5,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-5"
+   },
+   {
+    "i": 6,
+    "state": "landing",
+    "active": [
+     -1
+    ],
+    "focus": "history-pill-6"
+   }
+  ],
+  "keyboard": {
+   "enterOpens": [
+    2
+   ],
+   "focusAfterOpen": "history-pill-2",
+   "escapeCloses": "landing",
+   "focusAfterEscape": "history-pill-2",
+   "arrowMovesTo": "history-pill-3"
+  },
+  "resize": {
+   "at390": {
+    "state": "open",
+    "active": [
+     4
+    ],
+    "trackLeft": 1280
+   },
+   "back1440": {
+    "state": "open",
+    "open": [
+     4
+    ],
+    "visCards": 1
+   }
+  },
+  "mobile": {
+   "openedFromRow": [
+    2
+   ],
+   "afterSwipe": [
+    4
+   ],
+   "closeState": "landing",
+   "rowScrolledToLast": 664,
+   "stickyPinnedPx": 320
+  },
+  "reducedMotion": {
+   "state": [
+    3
+   ]
+  },
+  "failedMedia": {
+   "imageChapter4": "true",
+   "videoChapter5": "true",
+   "uiStillWorks": [
+    4
+   ]
+  }
+ }
+}

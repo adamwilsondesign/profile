@@ -11,7 +11,7 @@ _Last updated: 2026-12-08._
 | 01 | Hero | **Interaction QA passed — awaiting approval** | passed (`docs/qa/hero/REPORT.md`) | Temporary: NASA aurora loop, temporary logo | Decisions H-1 (small-viewport pin), H-2 (logo); final film + logo |
 | 02 | Logo strip | **Interaction QA passed — awaiting approval** | passed (`docs/qa/logo-strip/REPORT.md`) | Temporary fictional wordmarks | Company list + approved SVG marks |
 | 03 | Information | **Interaction QA passed — awaiting approval** | passed (`docs/qa/information/REPORT.md`) | Temporary: Blender render of three crafted objects (INFO-VID-01) | Subject matter / copy |
-| 04 | History | Specification ready | — | Not started | Seven chapter contents |
+| 04 | History | **Interaction QA passed — awaiting approval** | passed (`docs/qa/history/REPORT.md`) | Temporary: NASA ISS Earth stills + loops (HIST-MEDIA-01); placeholder chapter copy | Seven chapter contents |
 | 05 | Projects (gallery) | Specification ready | — | Not started | Half-tile design approval; four projects |
 | 05b | Case-study modal | Specification ready | — | Not started | Case-study content |
 | 06 | Side Quests | Specification ready | — | Not started | Five projects |
@@ -32,3 +32,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 06 — Hero + foundation (Vite/TS, tokens, Inter, inline-video controller) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 07 — Logo strip | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 08 — Information (Blender render, full-bleed media, playback controller) | Interaction QA passed; awaiting approval |
+| 2026-12-08 | Stage 09 — History (7 chapters, desktop expanding pills, mobile row → carousel) | Interaction QA passed; awaiting approval |

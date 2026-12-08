@@ -110,6 +110,12 @@ QA of the History mobile layout found that an element 20 px past the edge made e
 `scrollWidth − innerWidth` comparison. `tools/qa/overflow.js` now compares innerWidth and scrollWidth against the
 configured viewport width and lists any unclipped element past the edge. It is run for every stage from Stage 08 on.
 
+## D-025 · History temporary media and placeholder chapters (decided, temporary)
+Seven chapters need imagery that implies no person, employer or client. Public-domain NASA ISS Earth footage (the
+same source as the Hero film, different shots) provides five stills and three seamless loops (chapters 2, 5 and 7),
+so both the image and the video paths are exercised. Chapter titles and copy are explicitly labelled placeholders.
+The mobile sticky row was fitted to the reference trace (pins at y540 for 320 px); its CSS unit is unverified.
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)
