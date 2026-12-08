@@ -2,6 +2,8 @@
  * Homepage content configuration — every field is replaceable without code changes.
  * TEMPORARY: all copy and media below are placeholders for review (see docs/ASSET-MANIFEST.md).
  */
+import { bookLqip } from "./book-lqip";
+
 export const BP = {
   small: '(max-width: 734px)',
   medium: '(min-width: 735px) and (max-width: 1068px)',
@@ -126,8 +128,8 @@ export const book = {
   sequence: {
     frames: 112, ext: 'webp',
     sets: [
-      { query: '(max-width: 734px)', base: '/media/book/small/f', w: 682, h: 504 },
-      { query: 'all', base: '/media/book/large/f', w: 1400, h: 875 },
+      { query: '(max-width: 734px)', base: '/media/book/small/f', w: 682, h: 504, lqip: bookLqip.small },
+      { query: 'all', base: '/media/book/large/f', w: 1400, h: 875, lqip: bookLqip.large },
     ],
   },
   /** p = 0 when the frame top reaches 85 % of the viewport; p = 1 when its centre reaches 40 % (spec 07 §7). */

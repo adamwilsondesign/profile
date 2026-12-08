@@ -77,12 +77,12 @@ async function fling(b, vpn) {
     await page.evaluate(y => scrollTo(0, y), y); await sleep(16);
     res.push(await page.evaluate(() => { const c = document.querySelector('.seq__canvas'), pst = document.querySelector('.seq__poster');
       let ink = false; if (c.classList.contains('is-ready') && c.width) { const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; for (let i = 0; i < d.length; i += 4 * 97) if (d[i] < 200) { ink = true; break; } }
-      return { canvas: c.classList.contains('is-ready'), ink, poster: pst.complete && pst.naturalWidth > 0, frame: window.__book.frame, loaded: window.__book.loaded }; }));
+      return { canvas: c.classList.contains('is-ready'), ink, poster: pst.complete && pst.naturalWidth > 0, lqip: /^url\("data:image/.test(document.querySelector('.seq').style.backgroundImage), frame: window.__book.frame, loaded: window.__book.loaded }; }));
   }
   await sleep(250);
   res.push(await page.evaluate(() => ({ frame: window.__book.frame, loaded: window.__book.loaded, p: window.__book.p })));
   out.perf[`${vpn}-fling`] = res;
-  check(`${vpn} fling before load: canvas drawn or poster visible at every jump`, res.slice(0, 4).every(r => (r.canvas && r.ink) || r.poster), res);
+  check(`${vpn} fling before load: frame drawn, poster or inline placeholder visible at every jump`, res.slice(0, 4).every(r => (r.canvas && r.ink) || r.poster || r.lqip), res);
   await ctx.close();
 }
 

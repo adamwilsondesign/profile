@@ -18,6 +18,7 @@ a.book__cta:hover { background: #0077ed; }
 
 /* renderer */
 .seq, .book__still, .book__still img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.seq { background: #fff center / cover no-repeat; }
 .seq__poster, .seq__canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .seq__canvas { opacity: 0; }
 .seq__canvas.is-ready { opacity: 1; }

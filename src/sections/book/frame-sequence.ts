@@ -2,12 +2,13 @@ import type { ProgressRenderer } from '../../lib/local-progress';
 
 /**
  * Pre-rendered frame sequence on a <canvas>: frame = round(p · (N − 1)).
- * - A poster <img> (frame 0) sits behind the canvas, so nothing is ever blank.
+ * - An inline blurred placeholder (frame 0, ~1 KB data URI) is the frame's background and a poster <img> (frame 0)
+ *   sits behind the canvas, so nothing is ever blank, even before the first network response.
  * - Frames load progressively, coarse to fine (ends first, then every 16th, 8th … 1st), so a usable approximation
  *   exists early; until the exact frame has decoded, the nearest decoded frame is drawn.
  * - Draws only when the drawn frame changes (or after a resize / a better frame arrives).
  */
-export type FrameSet = { query: string; base: string; w: number; h: number };
+export type FrameSet = { query: string; base: string; w: number; h: number; lqip?: string };
 export type SequenceSpec = { frames: number; ext: string; sets: FrameSet[] };
 
 const pad = (n: number) => String(n).padStart(3, '0');
@@ -24,7 +25,8 @@ export function createFrameSequence(spec: SequenceSpec, alt: string): ProgressRe
   let set = pick(), frames: (HTMLImageElement | null)[] = [], loaded = 0, active = false, p = 0, drawnFrom = -1, dirty = true, gen = 0;
   function pick() { return spec.sets.find(s => matchMedia(s.query).matches) ?? spec.sets[spec.sets.length - 1]; }
   const url = (i: number) => `${set.base}${pad(i)}.${spec.ext}`;
-  poster.src = url(0);
+  const showPoster = () => { poster.src = url(0); el.style.backgroundImage = set.lqip ? `url("${set.lqip}")` : ''; };
+  showPoster();
 
   const order = () => {
     const seen = new Set<number>(), out: number[] = [];
@@ -68,7 +70,7 @@ export function createFrameSequence(spec: SequenceSpec, alt: string): ProgressRe
     canvas.classList.add('is-ready');
   }
   const ro = new ResizeObserver(() => { size(); draw(); }); ro.observe(el);
-  const onMq = () => { const s = pick(); if (s !== set) { set = s; poster.src = url(0); if (active) load(); } };
+  const onMq = () => { const s = pick(); if (s !== set) { set = s; showPoster(); if (active) load(); } };
   const mqs = spec.sets.map(s => matchMedia(s.query)); mqs.forEach(m => m.addEventListener('change', onMq));
 
   return {
