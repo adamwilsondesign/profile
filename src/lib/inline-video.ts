@@ -21,6 +21,7 @@ export interface InlineVideoOptions {
   onState?: (s: 'playing' | 'paused' | 'ended') => void;
 }
 
+import { isSuspended, onSuspendChange } from './page-suspend';
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const ICON = `<svg viewBox="0 0 38 38" aria-hidden="true"><circle class="ring-track" cx="19" cy="19" r="17.5" fill="none" stroke-width="2"/>
 <circle class="ring-progress" cx="19" cy="19" r="17.5" fill="none" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 19 19)"/>
@@ -53,9 +54,17 @@ export function createInlineVideo(o: InlineVideoOptions) {
   };
   const evaluate = () => {
     if (failed) return;
+    if (isSuspended()) return;
     if (visible && !manualPaused && !reduceMotion()) { if (video.paused) tryPlay(); }
     else if (!visible && !video.paused) video.pause();
   };
+  // Overlay suspension: pause only what is playing, and on resume restart only what this suspension paused
+  // (a play-once video that has ended stays on its end frame).
+  let pausedBySuspend = false;
+  onSuspendChange(s => {
+    if (s) { if (!video.paused) { pausedBySuspend = true; video.pause(); } }
+    else if (pausedBySuspend) { pausedBySuspend = false; evaluate(); }
+  });
 
   const pickSource = () => {
     if (!o.sources) return;

@@ -1,6 +1,6 @@
 # 05b — Case-study modal (shared component) · canonical specification
 
-Status: **Specification ready** · Reference: iPad Pro "Learn more" expanded experience (`references/projects/DOSSIER.md` §B)
+Status: **Interaction QA passed — awaiting approval** (Stage 11; evidence `docs/qa/case-study/REPORT.md`, decisions D-027) · Reference: iPad Pro "Learn more" expanded experience (`references/projects/DOSSIER.md` §B)
 Used by: Projects (4 triggers). Kept separate from the gallery so it can be implemented, tested and reused on its own.
 
 ## 1. Objective
@@ -28,6 +28,7 @@ w600 grey with white emphasis in a 653 px column offset to x312 at 1440, media /
 | Close | 56 circle at trigger position | | | 56, fill `rgba(73,73,76,.725)` (touch) | same |
 
 ## 5. Content architecture
+_Implemented (Stage 11) as typed blocks matching the reference's editorial sequence: `{ title, hero, heroFocus?, blocks: intro | comparison | asym(right/left) | showcase | pair }` in `src/content/projects.ts`; the original sketch below is kept for history._
 `caseStudy: { title, heroMedia, chapters[]: { heading, lead (rich), blocks[]: media | text | stat | quote | gallery },
 credits? }`. Content is data; the modal renders any project.
 

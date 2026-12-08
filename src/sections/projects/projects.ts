@@ -2,6 +2,7 @@ import './projects.css';
 import { projects, type Project } from '../../content/projects';
 import { openCaseStudy } from '../../lib/case-study-bus';
 import { createInlineVideo, ICON } from '../../lib/inline-video';
+import { isSuspended, onSuspendChange } from '../../lib/page-suspend';
 import { createTidewater } from './tidewater';
 
 /**
@@ -63,9 +64,10 @@ export function mountProjects(root: HTMLElement) {
       const ring = toggle.querySelector<SVGCircleElement>('.ring-progress')!;
       const sync = () => { toggle.dataset.state = anim.paused ? 'paused' : 'playing'; toggle.setAttribute('aria-label', `${anim.paused ? 'Play' : 'Pause'} ${p.name} animation`); };
       const tick = () => { ring.style.strokeDashoffset = String(100 - anim.progress * 100); if (!anim.paused) requestAnimationFrame(tick); };
-      const evaluate = () => { if (visible && !manual && !reduce()) { if (anim.paused) { anim.play(); requestAnimationFrame(tick); } } else anim.pause(); sync(); };
+      const evaluate = () => { if (visible && !manual && !reduce() && !isSuspended()) { if (anim.paused) { anim.play(); requestAnimationFrame(tick); } } else anim.pause(); sync(); };
       toggle.addEventListener('click', () => { if (anim.paused) { manual = false; anim.play(); requestAnimationFrame(tick); } else { manual = true; anim.pause(); } sync(); });
       new IntersectionObserver(([e]) => { visible = e.isIntersecting && e.intersectionRatio > .25; evaluate(); }, { threshold: [0, .25, .5] }).observe(host);
+      onSuspendChange(evaluate);
       sync();
     }
   });

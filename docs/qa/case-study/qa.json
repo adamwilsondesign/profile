@@ -1,0 +1,2812 @@
+{
+ "generated": "2026-12-08T05:23:09.255Z",
+ "geometry": {
+  "1920x1080": {
+   "panel": {
+    "x": 260,
+    "y": 62,
+    "w": 1400,
+    "h": 5703
+   },
+   "radius": "28px",
+   "scrim": "blur(20px)",
+   "close": {
+    "x": 932,
+    "y": 994,
+    "w": 56,
+    "h": 56,
+    "bg": "rgba(73, 73, 76, 0.725)"
+   },
+   "title": {
+    "x": 471,
+    "y": 150,
+    "w": 979,
+    "h": 120,
+    "fs": "56px",
+    "lh": "60px",
+    "align": "center"
+   },
+   "h3": {
+    "x": 552,
+    "fs": "48px",
+    "lh": "52px"
+   },
+   "lead": {
+    "x": 552,
+    "w": 653,
+    "fs": "21px",
+    "lh": "29px",
+    "color": "rgb(134, 134, 139)"
+   },
+   "h4": {
+    "x": 552,
+    "w": 817,
+    "fs": "28px"
+   },
+   "asymText": {
+    "x": 552,
+    "w": 327
+   },
+   "asymMedia": {
+    "x": 996,
+    "y": 2568,
+    "w": 665,
+    "h": 490
+   },
+   "mirrorMedia": {
+    "x": 260,
+    "y": 3218,
+    "w": 701,
+    "h": 516
+   },
+   "mirrorText": {
+    "x": 1042,
+    "y": 3364,
+    "w": 327,
+    "h": 224
+   },
+   "showcase": {
+    "x": 495,
+    "y": 4006,
+    "w": 930,
+    "h": 581
+   },
+   "pair": [
+    {
+     "x": 260,
+     "y": 4957,
+     "w": 664,
+     "h": 488
+    },
+    {
+     "x": 990,
+     "y": 4957,
+     "w": 670,
+     "h": 493
+    }
+   ],
+   "scrollHeight": 5775,
+   "innerWidth": 1920,
+   "innerHeight": 1080,
+   "trigger": {
+    "x": 960,
+    "y": 901.90625,
+    "w": 287,
+    "top": 873.90625
+   }
+  },
+  "1440x900": {
+   "panel": {
+    "x": 20,
+    "y": 62,
+    "w": 1400,
+    "h": 5703
+   },
+   "radius": "28px",
+   "scrim": "blur(20px)",
+   "close": {
+    "x": 692,
+    "y": 814,
+    "w": 56,
+    "h": 56,
+    "bg": "rgba(73, 73, 76, 0.725)"
+   },
+   "title": {
+    "x": 231,
+    "y": 150,
+    "w": 979,
+    "h": 120,
+    "fs": "56px",
+    "lh": "60px",
+    "align": "center"
+   },
+   "h3": {
+    "x": 312,
+    "fs": "48px",
+    "lh": "52px"
+   },
+   "lead": {
+    "x": 312,
+    "w": 653,
+    "fs": "21px",
+    "lh": "29px",
+    "color": "rgb(134, 134, 139)"
+   },
+   "h4": {
+    "x": 312,
+    "w": 817,
+    "fs": "28px"
+   },
+   "asymText": {
+    "x": 312,
+    "w": 327
+   },
+   "asymMedia": {
+    "x": 756,
+    "y": 2568,
+    "w": 665,
+    "h": 490
+   },
+   "mirrorMedia": {
+    "x": 20,
+    "y": 3218,
+    "w": 701,
+    "h": 516
+   },
+   "mirrorText": {
+    "x": 802,
+    "y": 3364,
+    "w": 327,
+    "h": 224
+   },
+   "showcase": {
+    "x": 255,
+    "y": 4006,
+    "w": 930,
+    "h": 581
+   },
+   "pair": [
+    {
+     "x": 20,
+     "y": 4957,
+     "w": 664,
+     "h": 488
+    },
+    {
+     "x": 750,
+     "y": 4957,
+     "w": 670,
+     "h": 493
+    }
+   ],
+   "scrollHeight": 5775,
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "trigger": {
+    "x": 720,
+    "y": 721.59375,
+    "w": 287,
+    "top": 693.59375
+   }
+  },
+  "1024x768": {
+   "panel": {
+    "x": 10,
+    "y": 62,
+    "w": 1004,
+    "h": 4845
+   },
+   "radius": "28px",
+   "scrim": "blur(20px)",
+   "close": {
+    "x": 484,
+    "y": 682,
+    "w": 56,
+    "h": 56,
+    "bg": "rgba(73, 73, 76, 0.725)"
+   },
+   "title": {
+    "x": 161,
+    "y": 150,
+    "w": 703,
+    "h": 104,
+    "fs": "48px",
+    "lh": "52px",
+    "align": "center"
+   },
+   "h3": {
+    "x": 166,
+    "fs": "40px",
+    "lh": "44px"
+   },
+   "lead": {
+    "x": 166,
+    "w": 634,
+    "fs": "21px",
+    "lh": "29px",
+    "color": "rgb(134, 134, 139)"
+   },
+   "h4": {
+    "x": 166,
+    "w": 692,
+    "fs": "28px"
+   },
+   "asymText": {
+    "x": 166,
+    "w": 288
+   },
+   "asymMedia": {
+    "x": 514,
+    "y": 2218,
+    "w": 500,
+    "h": 368
+   },
+   "mirrorMedia": {
+    "x": 10,
+    "y": 2706,
+    "w": 510,
+    "h": 376
+   },
+   "mirrorText": {
+    "x": 570,
+    "y": 2782,
+    "w": 288,
+    "h": 224
+   },
+   "showcase": {
+    "x": 47,
+    "y": 3306,
+    "w": 930,
+    "h": 581
+   },
+   "pair": [
+    {
+     "x": 10,
+     "y": 4238,
+     "w": 476,
+     "h": 350
+    },
+    {
+     "x": 534,
+     "y": 4238,
+     "w": 481,
+     "h": 353
+    }
+   ],
+   "scrollHeight": 4917,
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "trigger": {
+    "x": 512,
+    "y": 589.859375,
+    "w": 287,
+    "top": 561.859375
+   }
+  },
+  "768x1024": {
+   "panel": {
+    "x": 10,
+    "y": 58,
+    "w": 748,
+    "h": 4307
+   },
+   "radius": "28px",
+   "scrim": "blur(20px)",
+   "close": {
+    "x": 356,
+    "y": 938,
+    "w": 56,
+    "h": 56,
+    "bg": "rgba(73, 73, 76, 0.725)"
+   },
+   "title": {
+    "x": 33,
+    "y": 146,
+    "w": 703,
+    "h": 104,
+    "fs": "48px",
+    "lh": "52px",
+    "align": "center"
+   },
+   "h3": {
+    "x": 38,
+    "fs": "40px",
+    "lh": "44px"
+   },
+   "lead": {
+    "x": 38,
+    "w": 634,
+    "fs": "21px",
+    "lh": "29px",
+    "color": "rgb(134, 134, 139)"
+   },
+   "h4": {
+    "x": 38,
+    "w": 692,
+    "fs": "28px"
+   },
+   "asymText": {
+    "x": 38,
+    "w": 288
+   },
+   "asymMedia": {
+    "x": 386,
+    "y": 2090,
+    "w": 372,
+    "h": 274
+   },
+   "mirrorMedia": {
+    "x": 10,
+    "y": 2488,
+    "w": 382,
+    "h": 281
+   },
+   "mirrorText": {
+    "x": 442,
+    "y": 2517,
+    "w": 288,
+    "h": 224
+   },
+   "showcase": {
+    "x": 30,
+    "y": 2993,
+    "w": 708,
+    "h": 443
+   },
+   "pair": [
+    {
+     "x": 10,
+     "y": 3787,
+     "w": 355,
+     "h": 261
+    },
+    {
+     "x": 400,
+     "y": 3787,
+     "w": 358,
+     "h": 263
+    }
+   ],
+   "scrollHeight": 4375,
+   "innerWidth": 768,
+   "innerHeight": 1024,
+   "trigger": {
+    "x": 384,
+    "y": 845.921875,
+    "w": 287,
+    "top": 817.921875
+   }
+  },
+  "390x844": {
+   "panel": {
+    "x": 8,
+    "y": 58,
+    "w": 374,
+    "h": 4863
+   },
+   "radius": "28px",
+   "scrim": "blur(20px)",
+   "close": {
+    "x": 167,
+    "y": 758,
+    "w": 56,
+    "h": 56,
+    "bg": "rgba(73, 73, 76, 0.725)"
+   },
+   "title": {
+    "x": 59,
+    "y": 152,
+    "w": 272,
+    "h": 108,
+    "fs": "32px",
+    "lh": "36px",
+    "align": "left"
+   },
+   "h3": {
+    "x": 59,
+    "fs": "32px",
+    "lh": "36px"
+   },
+   "lead": {
+    "x": 59,
+    "w": 272,
+    "fs": "19px",
+    "lh": "27px",
+    "color": "rgb(134, 134, 139)"
+   },
+   "h4": {
+    "x": 59,
+    "w": 272,
+    "fs": "28px"
+   },
+   "asymText": {
+    "x": 59,
+    "w": 272
+   },
+   "asymMedia": {
+    "x": 59,
+    "y": 2287,
+    "w": 323,
+    "h": 238
+   },
+   "mirrorMedia": {
+    "x": 8,
+    "y": 2855,
+    "w": 323,
+    "h": 238
+   },
+   "mirrorText": {
+    "x": 59,
+    "y": 2615,
+    "w": 272,
+    "h": 200
+   },
+   "showcase": {
+    "x": 16,
+    "y": 3295,
+    "w": 358,
+    "h": 224
+   },
+   "pair": [
+    {
+     "x": 8,
+     "y": 3922,
+     "w": 323,
+     "h": 238
+    },
+    {
+     "x": 59,
+     "y": 4352,
+     "w": 323,
+     "h": 238
+    }
+   ],
+   "scrollHeight": 4931,
+   "innerWidth": 390,
+   "innerHeight": 844,
+   "trigger": {
+    "x": 195,
+    "y": 642.28125,
+    "w": 287,
+    "top": 614.28125
+   }
+  }
+ },
+ "acceptance": {
+  "1440x900": {
+   "halcyon": {
+    "openMs": 1087,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "halcyon",
+     "scrollTop": 0,
+     "scrollY": 4269,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 960,
+     "pageY": 4269
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 854,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 4269,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "rapid": [
+     170,
+     1015,
+     308,
+     206,
+     192
+    ],
+    "trigger": {
+     "x": 720,
+     "y": 721.59375,
+     "w": 287,
+     "top": 693.59375
+    }
+   },
+   "field-notes": {
+    "openMs": 1133,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "field-notes",
+     "scrollTop": 0,
+     "scrollY": 5181,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 960,
+     "pageY": 5181
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 826,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 5181,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "rapid": [
+     342,
+     157,
+     209,
+     126,
+     198
+    ],
+    "trigger": {
+     "x": 357,
+     "y": 721.59375,
+     "w": 358,
+     "top": 693.59375
+    }
+   },
+   "tidewater": {
+    "openMs": 1041,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "tidewater",
+     "scrollTop": 0,
+     "scrollY": 5181,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 960,
+     "pageY": 5181
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 859,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 5181,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "rapid": [
+     166,
+     206,
+     194,
+     223,
+     193
+    ],
+    "trigger": {
+     "x": 1083,
+     "y": 721.59375,
+     "w": 302,
+     "top": 693.59375
+    }
+   },
+   "northline": {
+    "openMs": 1071,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "northline",
+     "scrollTop": 0,
+     "scrollY": 6093,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 960,
+     "pageY": 6093
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 829,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 6093,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "rapid": [
+     248,
+     136,
+     146,
+     164,
+     110
+    ],
+    "trigger": {
+     "x": 720,
+     "y": 721.59375,
+     "w": 295,
+     "top": 693.59375
+    }
+   }
+  },
+  "390x844": {
+   "halcyon": {
+    "openMs": 1050,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "halcyon",
+     "scrollTop": 0,
+     "scrollY": 2764,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 498,
+     "pageY": 2764
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 821,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 2764,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Halcyon.\nMoney, made calm."
+    },
+    "rapid": [
+     137,
+     138,
+     168,
+     139,
+     138
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 642.28125,
+     "w": 287,
+     "top": 614.28125
+    }
+   },
+   "field-notes": {
+    "openMs": 1044,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "field-notes",
+     "scrollTop": 0,
+     "scrollY": 3592,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 499,
+     "pageY": 3592
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 829,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 3592,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Field Notes Press.\nA shelf with one voice."
+    },
+    "rapid": [
+     137,
+     144,
+     136,
+     192,
+     163
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 309.78125,
+     "w": 358,
+     "top": 281.78125
+    }
+   },
+   "tidewater": {
+    "openMs": 1041,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "tidewater",
+     "scrollTop": 0,
+     "scrollY": 4088,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 496,
+     "pageY": 4088
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 822,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 4088,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Tidewater.\nThe sea, made legible."
+    },
+    "rapid": [
+     142,
+     148,
+     197,
+     137,
+     165
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 309.28125,
+     "w": 302,
+     "top": 281.28125
+    }
+   },
+   "northline": {
+    "openMs": 1020,
+    "open": {
+     "open": true,
+     "state": "open",
+     "project": "northline",
+     "scrollTop": 0,
+     "scrollY": 4583,
+     "htmlOverflow": "hidden",
+     "suspended": true,
+     "focusInDialog": true,
+     "focus": "dialog",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "blocks": [
+     "csb--intro",
+     "csb--cmp",
+     "csb--asym csb--right",
+     "csb--asym csb--left",
+     "csb--show",
+     "csb--pair"
+    ],
+    "afterScrollGesture": {
+     "dialogScrollTop": 498,
+     "pageY": 4583
+    },
+    "imagesLoaded": [
+     true,
+     true,
+     true,
+     true,
+     true,
+     true,
+     true
+    ],
+    "closeMs": 834,
+    "closedFromEnd": {
+     "open": false,
+     "state": "closed",
+     "project": null,
+     "scrollTop": 0,
+     "scrollY": 4583,
+     "htmlOverflow": "",
+     "suspended": false,
+     "focusInDialog": false,
+     "focus": "pcta",
+     "title": "Northline.\nFind your way, first time."
+    },
+    "rapid": [
+     140,
+     139,
+     163,
+     110,
+     165
+    ],
+    "trigger": {
+     "x": 195,
+     "y": 642.28125,
+     "w": 295,
+     "top": 614.28125
+    }
+   }
+  }
+ },
+ "timing": {
+  "open": [
+   {
+    "t": 0,
+    "panelY": 422,
+    "op": 0,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 44,
+    "panelY": 373,
+    "op": 0.39,
+    "scrim": 0.06,
+    "closeW": 243
+   },
+   {
+    "t": 86,
+    "panelY": 303,
+    "op": 0.94,
+    "scrim": 0.14,
+    "closeW": 182
+   },
+   {
+    "t": 129,
+    "panelY": 261,
+    "op": 1,
+    "scrim": 0.19,
+    "closeW": 149
+   },
+   {
+    "t": 173,
+    "panelY": 207,
+    "op": 1,
+    "scrim": 0.28,
+    "closeW": 114
+   },
+   {
+    "t": 216,
+    "panelY": 167,
+    "op": 1,
+    "scrim": 0.36,
+    "closeW": 92
+   },
+   {
+    "t": 259,
+    "panelY": 146,
+    "op": 1,
+    "scrim": 0.42,
+    "closeW": 83
+   },
+   {
+    "t": 302,
+    "panelY": 122,
+    "op": 1,
+    "scrim": 0.5,
+    "closeW": 73
+   },
+   {
+    "t": 345,
+    "panelY": 111,
+    "op": 1,
+    "scrim": 0.56,
+    "closeW": 68
+   },
+   {
+    "t": 387,
+    "panelY": 97,
+    "op": 1,
+    "scrim": 0.64,
+    "closeW": 64
+   },
+   {
+    "t": 431,
+    "panelY": 88,
+    "op": 1,
+    "scrim": 0.72,
+    "closeW": 61
+   },
+   {
+    "t": 473,
+    "panelY": 83,
+    "op": 1,
+    "scrim": 0.78,
+    "closeW": 59
+   },
+   {
+    "t": 516,
+    "panelY": 77,
+    "op": 1,
+    "scrim": 0.86,
+    "closeW": 58
+   },
+   {
+    "t": 558,
+    "panelY": 74,
+    "op": 1,
+    "scrim": 0.92,
+    "closeW": 57
+   },
+   {
+    "t": 602,
+    "panelY": 70,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 646,
+    "panelY": 68,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 688,
+    "panelY": 66,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 732,
+    "panelY": 65,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 775,
+    "panelY": 64,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 818,
+    "panelY": 63,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 861,
+    "panelY": 63,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 903,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 946,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 989,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1032,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1075,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1117,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1160,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1205,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 1247,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   }
+  ],
+  "close": [
+   {
+    "t": 0,
+    "panelY": 62,
+    "op": 1,
+    "scrim": 0.97,
+    "closeW": 56
+   },
+   {
+    "t": 43,
+    "panelY": 63,
+    "op": 1,
+    "scrim": 0.9,
+    "closeW": 57
+   },
+   {
+    "t": 87,
+    "panelY": 64,
+    "op": 1,
+    "scrim": 0.79,
+    "closeW": 59
+   },
+   {
+    "t": 131,
+    "panelY": 68,
+    "op": 1,
+    "scrim": 0.69,
+    "closeW": 64
+   },
+   {
+    "t": 175,
+    "panelY": 71,
+    "op": 1,
+    "scrim": 0.62,
+    "closeW": 69
+   },
+   {
+    "t": 219,
+    "panelY": 78,
+    "op": 1,
+    "scrim": 0.51,
+    "closeW": 79
+   },
+   {
+    "t": 263,
+    "panelY": 83,
+    "op": 1,
+    "scrim": 0.44,
+    "closeW": 87
+   },
+   {
+    "t": 307,
+    "panelY": 93,
+    "op": 1,
+    "scrim": 0.34,
+    "closeW": 104
+   },
+   {
+    "t": 351,
+    "panelY": 107,
+    "op": 1,
+    "scrim": 0.24,
+    "closeW": 127
+   },
+   {
+    "t": 397,
+    "panelY": 117,
+    "op": 1,
+    "scrim": 0.17,
+    "closeW": 146
+   },
+   {
+    "t": 441,
+    "panelY": 136,
+    "op": 1,
+    "scrim": 0.06,
+    "closeW": 181
+   },
+   {
+    "t": 485,
+    "panelY": 160,
+    "op": 1,
+    "scrim": 0,
+    "closeW": 224
+   },
+   {
+    "t": 533,
+    "panelY": 188,
+    "op": 1,
+    "scrim": 0,
+    "closeW": 276
+   },
+   {
+    "t": 577,
+    "panelY": 210,
+    "op": 1,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 622,
+    "panelY": 248,
+    "op": 1,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 665,
+    "panelY": 292,
+    "op": 1,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 708,
+    "panelY": 326,
+    "op": 0.76,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 752,
+    "panelY": 381,
+    "op": 0.32,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "t": 797,
+    "panelY": 422,
+    "op": 0,
+    "scrim": 0,
+    "closeW": 287
+   },
+   {
+    "closed": true,
+    "t": 841
+   }
+  ],
+  "openSettleMs": 903,
+  "closeMs": 841
+ },
+ "lazy": {
+  "1440x900": {
+   "atLoad": [],
+   "afterAll": 29
+  },
+  "390x844": {
+   "atLoad": [],
+   "afterAll": 28
+  }
+ },
+ "reducedMotion": {
+  "transformDuringOpen": "none",
+  "openMs": 191,
+  "barsStatic": true
+ },
+ "checks": [
+  {
+   "name": "1920x1080 geometry close→scroll restored",
+   "pass": true,
+   "value": 4570
+  },
+  {
+   "name": "1440x900 geometry close→scroll restored",
+   "pass": true,
+   "value": 4269
+  },
+  {
+   "name": "1024x768 geometry close→scroll restored",
+   "pass": true,
+   "value": 3840
+  },
+  {
+   "name": "768x1024 geometry close→scroll restored",
+   "pass": true,
+   "value": 3325
+  },
+  {
+   "name": "390x844 geometry close→scroll restored",
+   "pass": true,
+   "value": 2764
+  },
+  {
+   "name": "1440x900 no case media at load",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "1440x900 halcyon opens the correct project",
+   "pass": true,
+   "value": "halcyon"
+  },
+  {
+   "name": "1440x900 halcyon focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "1440x900 halcyon page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "1440x900 halcyon page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 1
+   }
+  },
+  {
+   "name": "1440x900 halcyon all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "1440x900 halcyon no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 halcyon demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 halcyon wheel scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 960,
+    "pageY": 4269
+   }
+  },
+  {
+   "name": "1440x900 halcyon overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 4269,
+    "yBefore": 4269
+   }
+  },
+  {
+   "name": "1440x900 halcyon every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 halcyon Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 halcyon close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 4269,
+    "after": 4269
+   }
+  },
+  {
+   "name": "1440x900 halcyon focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "1440x900 halcyon media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4269,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Halcyon.\nMoney, made calm."
+   }
+  },
+  {
+   "name": "1440x900 halcyon trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 halcyon reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 halcyon Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 4269,
+    "after": 4269
+   }
+  },
+  {
+   "name": "1440x900 halcyon keyboard Enter opens",
+   "pass": true,
+   "value": "halcyon"
+  },
+  {
+   "name": "1440x900 halcyon close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4269,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Halcyon.\nMoney, made calm."
+   }
+  },
+  {
+   "name": "1440x900 halcyon rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     170,
+     1015,
+     308,
+     206,
+     192
+    ],
+    "y": 4269
+   }
+  },
+  {
+   "name": "1440x900 field-notes opens the correct project",
+   "pass": true,
+   "value": "field-notes"
+  },
+  {
+   "name": "1440x900 field-notes focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "1440x900 field-notes page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "1440x900 field-notes page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "1440x900 field-notes all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "1440x900 field-notes no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 field-notes demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 field-notes wheel scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 960,
+    "pageY": 5181
+   }
+  },
+  {
+   "name": "1440x900 field-notes overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 5181,
+    "yBefore": 5181
+   }
+  },
+  {
+   "name": "1440x900 field-notes every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 field-notes Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 field-notes close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 5181,
+    "after": 5181
+   }
+  },
+  {
+   "name": "1440x900 field-notes focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "1440x900 field-notes media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 5181,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Field Notes Press.\nA shelf with one voice."
+   }
+  },
+  {
+   "name": "1440x900 field-notes trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 field-notes reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 field-notes Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 5181,
+    "after": 5181
+   }
+  },
+  {
+   "name": "1440x900 field-notes keyboard Enter opens",
+   "pass": true,
+   "value": "field-notes"
+  },
+  {
+   "name": "1440x900 field-notes close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 5181,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Field Notes Press.\nA shelf with one voice."
+   }
+  },
+  {
+   "name": "1440x900 field-notes rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     342,
+     157,
+     209,
+     126,
+     198
+    ],
+    "y": 5181
+   }
+  },
+  {
+   "name": "1440x900 tidewater opens the correct project",
+   "pass": true,
+   "value": "tidewater"
+  },
+  {
+   "name": "1440x900 tidewater focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "1440x900 tidewater page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "1440x900 tidewater page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "1440x900 tidewater all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "1440x900 tidewater no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 tidewater demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 tidewater wheel scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 960,
+    "pageY": 5181
+   }
+  },
+  {
+   "name": "1440x900 tidewater overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 5181,
+    "yBefore": 5181
+   }
+  },
+  {
+   "name": "1440x900 tidewater every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 tidewater Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 tidewater close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 5181,
+    "after": 5181
+   }
+  },
+  {
+   "name": "1440x900 tidewater focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "1440x900 tidewater media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 5181,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Tidewater.\nThe sea, made legible."
+   }
+  },
+  {
+   "name": "1440x900 tidewater trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 tidewater reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 tidewater Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 5181,
+    "after": 5181
+   }
+  },
+  {
+   "name": "1440x900 tidewater keyboard Enter opens",
+   "pass": true,
+   "value": "tidewater"
+  },
+  {
+   "name": "1440x900 tidewater close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 5181,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Tidewater.\nThe sea, made legible."
+   }
+  },
+  {
+   "name": "1440x900 tidewater rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     166,
+     206,
+     194,
+     223,
+     193
+    ],
+    "y": 5181
+   }
+  },
+  {
+   "name": "1440x900 northline opens the correct project",
+   "pass": true,
+   "value": "northline"
+  },
+  {
+   "name": "1440x900 northline focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "1440x900 northline page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "1440x900 northline page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "1440x900 northline all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "1440x900 northline no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 northline demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 northline wheel scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 960,
+    "pageY": 6093
+   }
+  },
+  {
+   "name": "1440x900 northline overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 6093,
+    "yBefore": 6093
+   }
+  },
+  {
+   "name": "1440x900 northline every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 northline Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "1440x900 northline close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 6093,
+    "after": 6093
+   }
+  },
+  {
+   "name": "1440x900 northline focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "1440x900 northline media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 6093,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Northline.\nFind your way, first time."
+   }
+  },
+  {
+   "name": "1440x900 northline trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "1440x900 northline reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 northline Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 6093,
+    "after": 6093
+   }
+  },
+  {
+   "name": "1440x900 northline keyboard Enter opens",
+   "pass": true,
+   "value": "northline"
+  },
+  {
+   "name": "1440x900 northline close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 6093,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Northline.\nFind your way, first time."
+   }
+  },
+  {
+   "name": "1440x900 northline rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     248,
+     136,
+     146,
+     164,
+     110
+    ],
+    "y": 6093
+   }
+  },
+  {
+   "name": "390x844 no case media at load",
+   "pass": true,
+   "value": []
+  },
+  {
+   "name": "390x844 halcyon opens the correct project",
+   "pass": true,
+   "value": "halcyon"
+  },
+  {
+   "name": "390x844 halcyon focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "390x844 halcyon page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "390x844 halcyon page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 1
+   }
+  },
+  {
+   "name": "390x844 halcyon all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "390x844 halcyon no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 halcyon demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 halcyon touch scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 498,
+    "pageY": 2764
+   }
+  },
+  {
+   "name": "390x844 halcyon overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 2764,
+    "yBefore": 2764
+   }
+  },
+  {
+   "name": "390x844 halcyon every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 halcyon Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 halcyon close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 2764,
+    "after": 2764
+   }
+  },
+  {
+   "name": "390x844 halcyon focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "390x844 halcyon media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 2764,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Halcyon.\nMoney, made calm."
+   }
+  },
+  {
+   "name": "390x844 halcyon trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 halcyon reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 halcyon Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 2764,
+    "after": 2764
+   }
+  },
+  {
+   "name": "390x844 halcyon keyboard Enter opens",
+   "pass": true,
+   "value": "halcyon"
+  },
+  {
+   "name": "390x844 halcyon close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 2764,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Halcyon.\nMoney, made calm."
+   }
+  },
+  {
+   "name": "390x844 halcyon rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     137,
+     138,
+     168,
+     139,
+     138
+    ],
+    "y": 2764
+   }
+  },
+  {
+   "name": "390x844 field-notes opens the correct project",
+   "pass": true,
+   "value": "field-notes"
+  },
+  {
+   "name": "390x844 field-notes focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "390x844 field-notes page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "390x844 field-notes page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "390x844 field-notes all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "390x844 field-notes no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 field-notes demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 field-notes touch scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 499,
+    "pageY": 3592
+   }
+  },
+  {
+   "name": "390x844 field-notes overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 3592,
+    "yBefore": 3592
+   }
+  },
+  {
+   "name": "390x844 field-notes every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 field-notes Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 field-notes close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 3592,
+    "after": 3592
+   }
+  },
+  {
+   "name": "390x844 field-notes focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "390x844 field-notes media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 3592,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Field Notes Press.\nA shelf with one voice."
+   }
+  },
+  {
+   "name": "390x844 field-notes trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 field-notes reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 field-notes Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 3592,
+    "after": 3592
+   }
+  },
+  {
+   "name": "390x844 field-notes keyboard Enter opens",
+   "pass": true,
+   "value": "field-notes"
+  },
+  {
+   "name": "390x844 field-notes close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 3592,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Field Notes Press.\nA shelf with one voice."
+   }
+  },
+  {
+   "name": "390x844 field-notes rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     137,
+     144,
+     136,
+     192,
+     163
+    ],
+    "y": 3592
+   }
+  },
+  {
+   "name": "390x844 tidewater opens the correct project",
+   "pass": true,
+   "value": "tidewater"
+  },
+  {
+   "name": "390x844 tidewater focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "390x844 tidewater page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "390x844 tidewater page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "390x844 tidewater all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "390x844 tidewater no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 tidewater demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 tidewater touch scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 496,
+    "pageY": 4088
+   }
+  },
+  {
+   "name": "390x844 tidewater overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 4088,
+    "yBefore": 4088
+   }
+  },
+  {
+   "name": "390x844 tidewater every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 tidewater Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 tidewater close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 4088,
+    "after": 4088
+   }
+  },
+  {
+   "name": "390x844 tidewater focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "390x844 tidewater media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4088,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Tidewater.\nThe sea, made legible."
+   }
+  },
+  {
+   "name": "390x844 tidewater trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 tidewater reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 tidewater Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 4088,
+    "after": 4088
+   }
+  },
+  {
+   "name": "390x844 tidewater keyboard Enter opens",
+   "pass": true,
+   "value": "tidewater"
+  },
+  {
+   "name": "390x844 tidewater close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4088,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Tidewater.\nThe sea, made legible."
+   }
+  },
+  {
+   "name": "390x844 tidewater rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     142,
+     148,
+     197,
+     137,
+     165
+    ],
+    "y": 4088
+   }
+  },
+  {
+   "name": "390x844 northline opens the correct project",
+   "pass": true,
+   "value": "northline"
+  },
+  {
+   "name": "390x844 northline focus moves into dialog",
+   "pass": true,
+   "value": "dialog"
+  },
+  {
+   "name": "390x844 northline page locked (html overflow hidden)",
+   "pass": true,
+   "value": "hidden"
+  },
+  {
+   "name": "390x844 northline page media suspended",
+   "pass": true,
+   "value": {
+    "playingBefore": 0
+   }
+  },
+  {
+   "name": "390x844 northline all template blocks present",
+   "pass": true,
+   "value": [
+    "csb--intro",
+    "csb--cmp",
+    "csb--asym csb--right",
+    "csb--asym csb--left",
+    "csb--show",
+    "csb--pair"
+   ]
+  },
+  {
+   "name": "390x844 northline no generic portfolio headings",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 northline demo-data note shown",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 northline touch scrolls the dialog only",
+   "pass": true,
+   "value": {
+    "dialogScrollTop": 498,
+    "pageY": 4583
+   }
+  },
+  {
+   "name": "390x844 northline overscroll at end does not move the page",
+   "pass": true,
+   "value": {
+    "pageY": 4583,
+    "yBefore": 4583
+   }
+  },
+  {
+   "name": "390x844 northline every image rendered",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 northline Tab stays in dialog",
+   "pass": true,
+   "value": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "name": "390x844 northline close button from end: scroll restored exactly",
+   "pass": true,
+   "value": {
+    "before": 4583,
+    "after": 4583
+   }
+  },
+  {
+   "name": "390x844 northline focus returns to trigger",
+   "pass": true,
+   "value": "pcta"
+  },
+  {
+   "name": "390x844 northline media resumed / page unlocked",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4583,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Northline.\nFind your way, first time."
+   }
+  },
+  {
+   "name": "390x844 northline trigger visible again",
+   "pass": true,
+   "value": null
+  },
+  {
+   "name": "390x844 northline reopens in initial state (scrollTop 0)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 northline Escape from middle: scroll restored",
+   "pass": true,
+   "value": {
+    "before": 4583,
+    "after": 4583
+   }
+  },
+  {
+   "name": "390x844 northline keyboard Enter opens",
+   "pass": true,
+   "value": "northline"
+  },
+  {
+   "name": "390x844 northline close from top via keyboard: scroll + focus restored",
+   "pass": true,
+   "value": {
+    "open": false,
+    "state": "closed",
+    "project": null,
+    "scrollTop": 0,
+    "scrollY": 4583,
+    "htmlOverflow": "",
+    "suspended": false,
+    "focusInDialog": false,
+    "focus": "pcta",
+    "title": "Northline.\nFind your way, first time."
+   }
+  },
+  {
+   "name": "390x844 northline rapid open/close settles closed + restored",
+   "pass": true,
+   "value": {
+    "rapid": [
+     140,
+     139,
+     163,
+     110,
+     165
+    ],
+    "y": 4583
+   }
+  },
+  {
+   "name": "open settles ≈1 s (reference 0.9–1.1 s)",
+   "pass": true,
+   "value": 903
+  },
+  {
+   "name": "close ≈0.8 s",
+   "pass": true,
+   "value": 841
+  },
+  {
+   "name": "reduced motion: fade only (no rise), fast",
+   "pass": true,
+   "value": {
+    "transformDuringOpen": "none",
+    "openMs": 191,
+    "barsStatic": true
+   }
+  },
+  {
+   "name": "reduced motion: comparison bars shown without growth",
+   "pass": true,
+   "value": true
+  }
+ ],
+ "summary": {
+  "passed": 171,
+  "failed": 0
+ }
+}

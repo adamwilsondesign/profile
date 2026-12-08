@@ -37,8 +37,10 @@ const tileTop = (p, i) => p.evaluate(i => document.querySelectorAll('.ptile')[i]
   }
   // CTA → openCaseStudy event for each tile (mouse + keyboard)
   { const { ctx, page } = await open(b, '1440x900'); await page.evaluate(() => { window.__cs = []; addEventListener('casestudy:open', e => window.__cs.push({ id: e.detail.id, trigger: e.detail.trigger.dataset.project })); });
-    for (let i = 0; i < 4; i++) { await page.evaluate(y => scrollTo(0, y), await tileTop(page, i)); await page.waitForTimeout(700); await page.locator('.pcta').nth(i).click(); }
-    await page.locator('.pcta').nth(0).focus(); await page.keyboard.press('Enter'); await page.keyboard.press(' ');
+    // Since Stage 11 each CTA really opens the shared modal: close it (Escape) before the next activation.
+    const shut = async () => { await page.waitForTimeout(400); await page.keyboard.press('Escape'); await page.waitForFunction(() => !document.querySelector('dialog.cs')?.open, null, { timeout: 4000 }); };
+    for (let i = 0; i < 4; i++) { await page.evaluate(y => scrollTo(0, y), await tileTop(page, i)); await page.waitForTimeout(700); await page.locator('.pcta').nth(i).click(); await shut(); }
+    await page.locator('.pcta').nth(0).focus(); await page.keyboard.press('Enter'); await shut(); await page.locator('.pcta').nth(0).focus(); await page.keyboard.press(' '); await shut();
     out.tests.ctaEvents = await page.evaluate(() => window.__cs);
     out.tests.ctaNames = await page.evaluate(() => [...document.querySelectorAll('.pcta')].map(c => ({ name: c.textContent.trim(), haspopup: c.getAttribute('aria-haspopup') })));
     // play-once video

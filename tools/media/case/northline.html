@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Northline case-study scenes (fictional demo project). Render: render.js still "<url>?s=<scene>" <out> <w> <h> 2 -->
+<link rel="stylesheet" href="phone.css"><style>
+@import url('/node_modules/@fontsource-variable/inter/index.css');
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans-serif;background:#000;color:#111418}
+.sc{display:none;position:absolute;inset:0;overflow:hidden;background:#f4f1ea}
+iframe{border:0;position:absolute;display:block}
+.bd{display:inline-grid;place-items:center;border-radius:50%;font-weight:800;color:#111418;flex:none}
+.tile{position:absolute;inset:0;background:#e8e4da;background-image:linear-gradient(#d6d1c4 1px,transparent 1px),linear-gradient(90deg,#d6d1c4 1px,transparent 1px);background-size:6vw 3vw}
+.sign{position:absolute;background:#111418;color:#fff;border-radius:1vw;box-shadow:0 30px 70px #11141855}
+.row .bd{margin-left:0}
+.pict{border-radius:1.2vw;background:#111418;display:grid;place-items:center}
+.pict svg{width:56%;height:56%;fill:none;stroke:#fff;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body>
+
+<!-- hero · the system map (existing composition) -->
+<div class="sc" data-s="hero"><iframe src="/tools/media/projects/northline.html" style="inset:0;width:100%;height:100%"></iframe></div>
+
+<!-- detail · line badges -->
+<div class="sc" data-s="detail" style="background:#000;display:none"><div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;gap:5vmin;padding:14vmin;box-sizing:border-box">
+ <span class="bd" style="background:#e4572e;font-size:16vmin;width:100%;aspect-ratio:1">N</span><span class="bd" style="background:#1fb5ac;font-size:16vmin;width:100%;aspect-ratio:1">2</span>
+ <span class="bd" style="background:#ffd23f;font-size:16vmin;width:100%;aspect-ratio:1">C</span><span class="bd" style="background:#7cb342;font-size:16vmin;width:100%;aspect-ratio:1">4</span></div></div>
+
+<!-- wideR · hanging platform sign -->
+<div class="sc" data-s="wideR"><div class="tile"></div>
+ <div style="position:absolute;left:30%;top:0;width:.5vw;height:18%;background:#555"></div><div style="position:absolute;left:84%;top:0;width:.5vw;height:18%;background:#555"></div>
+ <div class="sign" style="left:14%;right:-10%;top:18%;padding:3vw 3.4vw;display:flex;align-items:center;gap:3vw">
+  <span style="font-size:7vw;font-weight:300">←</span>
+  <div><div style="display:flex;gap:1vw"><span class="bd" style="background:#e4572e;width:4.4vw;height:4.4vw;font-size:2.2vw">N</span><span class="bd" style="background:#1fb5ac;width:4.4vw;height:4.4vw;font-size:2.2vw">2</span></div>
+   <div style="font-size:5.6vw;font-weight:800;letter-spacing:-.04em;margin-top:1vw">Northgate</div><div style="font-size:2vw;opacity:.65">Platforms 1–2 · Lifts</div></div></div>
+ <div style="position:absolute;left:14%;right:-10%;top:58%;height:3vw;background:#e4572e"></div>
+ <div style="position:absolute;left:14%;top:66%;font-size:2vw;font-weight:700;letter-spacing:.2em;color:#111418aa">HARBOUR · PLATFORM 2</div></div>
+
+<!-- wideL · pictogram set -->
+<div class="sc" data-s="wideL"><div style="position:absolute;left:-6%;right:6%;top:10%;bottom:10%;display:grid;grid-template-columns:repeat(4,1fr);gap:2vw">
+ <div class="pict"><svg viewBox="0 0 100 100"><rect x="28" y="18" width="44" height="64" rx="4"/><path d="M50 30v40M40 40l10-10 10 10M40 60l10 10 10-10"/></svg></div>
+ <div class="pict"><svg viewBox="0 0 100 100"><path d="M18 80h18V62h18V44h18V26h12"/></svg></div>
+ <div class="pict" style="background:#1fb5ac"><svg viewBox="0 0 100 100"><path d="M30 20h40M50 20v60M30 50h40"/><circle cx="50" cy="50" r="30"/></svg></div>
+ <div class="pict"><svg viewBox="0 0 100 100"><circle cx="30" cy="66" r="14"/><circle cx="72" cy="66" r="14"/><path d="M30 66l14-26h22l6 26M44 40l-6-10h-8M58 40l-6 26"/></svg></div>
+ <div class="pict" style="background:#e4572e"><svg viewBox="0 0 100 100"><path d="M60 22H30v56h30M48 50h32M68 38l12 12-12 12"/></svg></div>
+ <div class="pict"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="30"/><path d="M50 44v22"/><circle cx="50" cy="34" r="2" fill="#fff"/></svg></div>
+ <div class="pict"><svg viewBox="0 0 100 100"><rect x="26" y="20" width="48" height="50" rx="10"/><path d="M26 50h48M36 82l6-12M64 82l-6-12"/><circle cx="38" cy="60" r="2" fill="#fff"/><circle cx="62" cy="60" r="2" fill="#fff"/></svg></div>
+ <div class="pict" style="background:#ffd23f"><svg viewBox="0 0 100 100" style="stroke:#111418"><circle cx="50" cy="28" r="7"/><path d="M50 40v22M36 52h28M42 84l8-22 8 22"/></svg></div></div></div>
+
+<!-- showcase · map poster on a station wall -->
+<div class="sc" data-s="showcase" style="background:#1d2126"><div class="tile" style="opacity:.12"></div>
+ <div style="position:absolute;left:8%;right:8%;top:9%;bottom:9%;background:#f4f1ea;padding:1.2vw;box-sizing:border-box;box-shadow:0 0 0 1vw #2b2f36,0 40px 80px #000a;overflow:hidden">
+  <iframe src="/tools/media/projects/northline.html" style="left:0;top:0;width:150%;height:150%;transform:scale(.6667);transform-origin:0 0"></iframe></div></div>
+
+<!-- pairA · travel card -->
+<div class="sc" data-s="pairA" style="background:#ddd7ca"><div style="position:absolute;left:18%;top:16%;width:64%;aspect-ratio:1.586;border-radius:2.6vw;background:#111418;color:#fff;overflow:hidden;transform:rotate(-7deg);box-shadow:0 30px 60px #11141855">
+ <div style="position:absolute;left:0;right:0;bottom:24%;height:7%;background:#e4572e"></div><div style="position:absolute;left:0;right:0;bottom:17%;height:7%;background:#1fb5ac"></div><div style="position:absolute;left:0;right:0;bottom:10%;height:7%;background:#ffd23f"></div>
+ <div style="position:absolute;left:7%;top:12%;font-weight:800;font-size:4.6vw;letter-spacing:-.03em">Northline</div><div style="position:absolute;left:7%;top:30%;font-size:1.8vw;opacity:.6">Travel card · demo</div>
+ <div style="position:absolute;right:7%;top:12%;width:7vw;height:5.4vw;border-radius:1vw;background:linear-gradient(135deg,#d8c27a,#a88a3a)"></div></div></div>
+
+<!-- pairB · departures phone -->
+<div class="sc" data-s="pairB" style="background:#111418"><div class="phone" style="--pw:36vw;left:50%;top:76%"><div class="screen" style="background:#f4f1ea"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="h">Harbour</div><div class="sub">Departures · Platform 2</div>
+ <div class="row"><span class="bd" style="background:#e4572e;width:2.4em;height:2.4em">N</span><b>Northgate</b><span>2 min</span></div>
+ <div class="row"><span class="bd" style="background:#1fb5ac;width:2.4em;height:2.4em">2</span><b>Fairfield</b><span>6 min</span></div>
+ <div class="row"><span class="bd" style="background:#ffd23f;width:2.4em;height:2.4em">C</span><b>Coast Loop</b><span>9 min</span></div>
+ <div class="row"><span class="bd" style="background:#7cb342;width:2.4em;height:2.4em">4</span><b>Old Quay</b><span>12 min</span></div>
+ <div class="tabs"><i class="on" style="background:#e4572e"></i><i></i><i></i><i></i></div></div></div></div>
+
+<script>const s=new URLSearchParams(location.search).get('s');const el=document.querySelector(`.sc[data-s="${s}"]`);el.style.display='block';</script>
+</body></html>

@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Tidewater case-study scenes (fictional demo project; simulated data). Render: render.js still "<url>?s=<scene>" <out> <w> <h> 2 -->
+<link rel="stylesheet" href="phone.css"><style>
+@import url('/node_modules/@fontsource-variable/inter/index.css');
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans-serif;background:#000;color:#e6f6f7}
+.sc{display:none;position:absolute;inset:0;overflow:hidden;background:#021017}
+canvas.flow{position:absolute;inset:0;width:100%;height:100%;display:block}
+.land{position:absolute;inset:0;width:100%;height:100%}
+.lbl{position:absolute;font-size:var(--fs,1.2vw);letter-spacing:.24em;font-weight:700;color:#bfeff1}
+.lbl span{display:block;letter-spacing:.02em;font-weight:500;opacity:.6;margin-top:.5em}
+.panel{position:absolute;background:#04151dcc;border:1px solid #78e6eb22;border-radius:1.4vw;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.legend{display:block;height:.6vw;border-radius:.3vw;background:linear-gradient(90deg,#0d3d4a,#4fd1d9 55%,#ff9a6a)}
+.dot{position:absolute;width:1.1vw;height:1.1vw;border-radius:50%;background:#ffd166;box-shadow:0 0 0 .5vw #ffd16633}
+.chip{display:inline-block;padding:.5vw 1.1vw;border-radius:2vw;background:#78e6eb1f;font-size:1.1vw;font-weight:600;margin-right:.6vw}
+.chip.on{background:#4fd1d9;color:#021017}
+</style></head><body>
+
+<!-- hero · 2:1 -->
+<div class="sc" data-s="hero"><canvas class="flow"></canvas>
+ <svg class="land" viewBox="0 0 200 100" preserveAspectRatio="none"><path d="M0 0H62C58 8 64 14 58 22S44 30 40 40 30 56 20 60 6 70 0 74Z" fill="#010609" stroke="#4fd1d955" stroke-width=".35"/><path d="M200 0H150C154 10 146 18 152 28S170 36 172 50 186 64 200 66Z" fill="#010609" stroke="#4fd1d955" stroke-width=".35"/></svg>
+ <div class="lbl" style="left:4%;bottom:7%;--fs:1vw">TIDEWATER<span>Surface currents · simulated field, not observations</span></div></div>
+
+<!-- detail · buoy -->
+<div class="sc" data-s="detail" style="background:#000"><svg viewBox="0 0 100 100" style="position:absolute;inset:8%">
+ <defs><linearGradient id="by" x1="0" x2="1"><stop offset="0" stop-color="#f7b733"/><stop offset=".6" stop-color="#ffd166"/><stop offset="1" stop-color="#c98a1a"/></linearGradient></defs>
+ <circle cx="50" cy="14" r="5" fill="#4fd1d9"/><circle cx="50" cy="14" r="11" fill="#4fd1d9" opacity=".18"/>
+ <rect x="48.6" y="18" width="2.8" height="30" fill="#cfd8dc"/><path d="M38 50h24l-4 22H42z" fill="url(#by)"/><rect x="36" y="47" width="28" height="5" rx="2" fill="#1d2b3a"/>
+ <path d="M10 74c8-4 12-4 20 0s12 4 20 0 12-4 20 0 12 4 20 0" fill="none" stroke="#4fd1d9" stroke-width="2.4" stroke-linecap="round"/>
+ <path d="M18 84c8-4 12-4 20 0s12 4 20 0 12-4 20 0" fill="none" stroke="#4fd1d9" stroke-width="2.4" stroke-linecap="round" opacity=".45"/></svg></div>
+
+<!-- wideR · dashboard -->
+<div class="sc" data-s="wideR" style="background:#020b10">
+ <div class="panel" style="left:4%;top:7%;right:-8%;bottom:7%;overflow:hidden"><canvas class="flow" style="left:26%;width:74%"></canvas>
+  <div style="position:absolute;left:0;top:0;bottom:0;width:26%;padding:2.2vw;box-sizing:border-box;border-right:1px solid #78e6eb22">
+   <div style="font-weight:700;font-size:2.2vw;letter-spacing:-.02em">Tidewater</div><div style="font-size:1.2vw;opacity:.6;margin:.4vw 0 2.4vw">North basin · 06:00</div>
+   <div><span class="chip on">Currents</span><span class="chip">Heat</span></div>
+   <div style="margin-top:2.4vw;font-size:1.1vw;opacity:.7">Speed (m/s)</div><i class="legend" style="margin-top:.8vw"></i>
+   <div style="display:flex;justify-content:space-between;font-size:1vw;opacity:.6;margin-top:.5vw"><span>0</span><span>0.8</span></div>
+   <div style="position:absolute;left:2.2vw;right:2.2vw;bottom:2.2vw;font-size:1vw;opacity:.55">Simulated demo field</div></div>
+  <div class="panel" style="left:30%;right:14%;bottom:4%;height:11%;display:flex;align-items:center;gap:1.4vw;padding:0 1.6vw">
+   <span style="width:2.2vw;height:2.2vw;border-radius:50%;background:#4fd1d9;display:grid;place-items:center;color:#021017;font-size:1vw">▶</span>
+   <div style="flex:1;height:.4vw;border-radius:.2vw;background:#78e6eb33;position:relative"><i style="position:absolute;left:0;width:62%;top:0;bottom:0;border-radius:.2vw;background:#4fd1d9"></i></div><span style="font-size:1.1vw">Day 12</span></div>
+  <div class="dot" style="left:58%;top:34%"></div><div class="dot" style="left:71%;top:58%"></div></div></div>
+
+<!-- wideL · chart -->
+<div class="sc" data-s="wideL" style="background:#03131a"><svg viewBox="0 0 200 140" style="position:absolute;left:-4%;top:8%;width:92%;height:84%" preserveAspectRatio="none">
+ <g stroke="#78e6eb1c" stroke-width=".4"><path d="M0 20H200M0 50H200M0 80H200M0 110H200"/></g>
+ <path d="M0 96 C20 90 30 70 50 74 S80 96 100 80 130 40 150 46 180 64 200 50 V140 H0Z" fill="#4fd1d922"/>
+ <path d="M0 96 C20 90 30 70 50 74 S80 96 100 80 130 40 150 46 180 64 200 50" fill="none" stroke="#4fd1d9" stroke-width="1.6"/>
+ <path d="M0 110 C25 104 40 98 60 100 S100 108 120 96 160 76 200 84" fill="none" stroke="#ff9a6a" stroke-width="1.6" stroke-dasharray="3 2"/></svg>
+ <div class="lbl" style="right:6%;top:9%;text-align:right;--fs:1.3vw">SEA-SURFACE TEMPERATURE<span>Simulated series · demonstration only</span></div>
+ <div style="position:absolute;right:6%;bottom:9%;display:flex;gap:2vw;font-size:1.3vw"><span style="color:#4fd1d9">— This season</span><span style="color:#ff9a6a">- - Baseline</span></div></div>
+
+<!-- showcase · coastline map with stations -->
+<div class="sc" data-s="showcase"><canvas class="flow"></canvas>
+ <svg class="land" viewBox="0 0 160 100" preserveAspectRatio="none"><path d="M0 0H160V12C140 16 130 10 118 18S100 34 84 30 60 20 46 28 20 30 0 38Z" fill="#010609"/><path d="M0 38C20 30 46 28 60 20" fill="none" stroke="#4fd1d955" stroke-width=".4"/></svg>
+ <div class="dot" style="left:22%;top:52%"></div><div class="dot" style="left:47%;top:66%"></div><div class="dot" style="left:73%;top:48%"></div>
+ <div class="panel" style="left:3.5%;bottom:6%;padding:1.4vw 1.8vw;font-size:1.2vw;line-height:1.5"><b style="font-size:1.6vw">3 demo stations</b><br><span style="opacity:.6">Positions are illustrative</span></div></div>
+
+<!-- pairA · phone -->
+<div class="sc" data-s="pairA" style="background:radial-gradient(80% 80% at 50% 40%,#0b3a46,#021017 75%)">
+ <div class="phone dark" style="--pw:27vw;left:33%;top:60%;transform:rotate(-4deg)"><div class="screen" style="background:#03131a"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="h">Harbour mouth</div><div class="sub">Next turn of tide · 14:20</div>
+  <div class="card" style="background:linear-gradient(135deg,#0d3d4a,#4fd1d9)">Current now<b>0.42 m/s NE</b></div>
+  <div class="row"><div class="ic" style="background:#ffd166"></div><b>Buoy 3</b><span>12.4°</span></div><div class="row"><div class="ic" style="background:#4fd1d9"></div><b>Swell</b><span>1.2 m</span></div>
+  <div class="sub" style="margin-top:1em">Tide · next 12 h</div><svg viewBox="0 0 200 70" style="display:block;width:100%;height:22%"><path d="M0 50C30 50 40 12 70 12S110 58 140 58 180 20 200 18V70H0Z" fill="#4fd1d922"/><path d="M0 50C30 50 40 12 70 12S110 58 140 58 180 20 200 18" fill="none" stroke="#4fd1d9" stroke-width="2.5"/><circle cx="70" cy="12" r="4" fill="#ffd166"/></svg>
+  <div class="tabs"><i class="on" style="background:#4fd1d9"></i><i></i><i></i><i></i></div></div></div>
+ <div style="position:absolute;left:58%;top:30%;font-weight:800;letter-spacing:-.05em;font-size:15vw;line-height:.85;color:#bfeff1">0.42</div><div class="lbl" style="left:58.5%;top:56%;--fs:1.9vw">M/S · NORTH-EAST<span>Demo reading</span></div></div>
+
+<!-- pairB · poster -->
+<div class="sc" data-s="pairB" style="background:#d7e6e4"><div style="position:absolute;left:24%;top:7%;width:52%;bottom:7%;background:#f4f1ea;box-shadow:0 30px 60px #02101733;overflow:hidden">
+ <svg viewBox="0 0 100 140" style="position:absolute;inset:0;width:100%;height:100%" preserveAspectRatio="none"><g fill="none" stroke="#0d3d4a" stroke-width=".5" opacity=".8">
+  <path d="M-5 30C20 20 30 40 55 30S90 20 105 28"/><path d="M-5 38C20 28 30 48 55 38S90 28 105 36"/><path d="M-5 46C20 36 30 56 55 46S90 36 105 44"/><path d="M-5 54C20 44 30 64 55 54S90 44 105 52"/><path d="M-5 62C20 52 30 72 55 62S90 52 105 60"/><path d="M-5 70C20 60 30 80 55 70S90 60 105 68" stroke="#ff9a6a"/><path d="M-5 78C20 68 30 88 55 78S90 68 105 76"/><path d="M-5 86C20 76 30 96 55 86S90 76 105 84"/></g></svg>
+ <div style="position:absolute;left:8%;bottom:6%;font-weight:800;font-size:4.6vw;letter-spacing:-.04em;color:#0d3d4a;line-height:.9">Tide<br>water</div>
+ <div style="position:absolute;right:8%;top:5%;font-size:1.1vw;letter-spacing:.24em;font-weight:700;color:#0d3d4a">FIELD GUIDE</div></div></div>
+
+<script type="module">
+import { createTidewater } from '/src/sections/projects/tidewater.ts';
+const s = new URLSearchParams(location.search).get('s'); const el = document.querySelector(`.sc[data-s="${s}"]`); el.style.display = 'block';
+const anims = [...el.querySelectorAll('canvas.flow')].map(c => createTidewater(c, { reduced: true }));
+window.__seek = t => anims.forEach(a => a.seek(t + 4));
+</script>
+</body></html>

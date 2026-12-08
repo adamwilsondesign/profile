@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Halcyon case-study scenes (fictional demo project). Render: render.js still "<url>?s=<scene>" <out> <w> <h> 2 -->
+<link rel="stylesheet" href="phone.css"><style>
+@import url('/node_modules/@fontsource-variable/inter/index.css');
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans-serif;background:#000;color:#e8edff}
+.sc{display:none;position:absolute;inset:0;overflow:hidden}
+.navy{background:radial-gradient(80% 90% at 50% 60%,#1b2f6b 0%,#0b1430 50%,#03060f 90%)}
+.glow{position:absolute;border-radius:50%;filter:blur(60px);background:radial-gradient(circle,#4f7dff66,transparent 62%)}
+/* detail: app icon */
+.icon{position:absolute;left:50%;top:50%;width:52vmin;aspect-ratio:1;translate:-50% -50%;border-radius:23%;background:linear-gradient(150deg,#5b84ff 0%,#2a4fd6 45%,#14245e 100%);
+  box-shadow:0 0 0 1px #ffffff22 inset,0 40px 90px #2a4fd655,0 10px 30px #0008}
+.icon svg{position:absolute;inset:18%}
+.cap{position:absolute;left:0;right:0;bottom:7vmin;text-align:center;font-size:3.4vmin;font-weight:600;color:#9fb0e8;letter-spacing:.02em}
+/* notification cards */
+.note{position:absolute;display:flex;gap:1.1em;align-items:center;padding:1.1em 1.3em;border-radius:1.4em;background:#ffffffe6;color:#0b1430;box-shadow:0 30px 60px #0006;font-size:var(--fs);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+.note .ic{width:2.6em;height:2.6em;border-radius:.8em;flex:none;background:linear-gradient(150deg,#5b84ff,#14245e)}
+.note b{display:block;font-weight:700}.note span{opacity:.65}
+.note.dark{background:#141b36e6;color:#e8edff}
+/* system sheet */
+.sheet{position:absolute;inset:6% 5%;display:grid;grid-template-columns:1.1fr 1fr;gap:4vw;align-items:center}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4vw}.sw div{aspect-ratio:1;border-radius:1.6vw;padding:1vw;font-size:1.25vw;font-weight:600;display:flex;align-items:flex-end}
+.spec{font-size:15vw;font-weight:700;letter-spacing:-.06em;line-height:.8;color:#fff}.spec small{display:block;font-size:1.4vw;letter-spacing:.02em;font-weight:600;color:#9fb0e8;margin-top:2vw}
+.comps{display:flex;flex-wrap:wrap;gap:1.2vw;margin-top:3vw}.btn{padding:1vw 2vw;border-radius:3vw;font-size:1.3vw;font-weight:600;background:#3d63ff;color:#fff}.btn.g{background:#ffffff14;color:#e8edff}
+.tog{width:5vw;height:2.8vw;border-radius:2vw;background:#3ad29f;position:relative}.tog::after{content:'';position:absolute;right:.3vw;top:.3vw;width:2.2vw;height:2.2vw;border-radius:50%;background:#fff}
+.ring2{width:7vw;height:7vw;border-radius:50%;background:conic-gradient(#7aa2ff 0 72%,#1d2650 0)}.ring2{mask:radial-gradient(circle,transparent 55%,#000 56%);-webkit-mask:radial-gradient(circle,transparent 55%,#000 56%)}
+/* onboarding */
+.orb{position:absolute;border-radius:50%}
+</style></head><body>
+
+<!-- detail · 1:1 -->
+<div class="sc" data-s="detail"><div class="glow" style="left:20%;top:20%;width:60%;height:60%"></div>
+ <div class="icon"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M18 64c12-14 22-14 32 0s20 14 32 0"/><path d="M18 42c12-14 22-14 32 0s20 14 32 0" opacity=".55"/><circle cx="50" cy="20" r="5" fill="#fff" stroke="none"/></svg></div></div>
+
+<!-- wideR · goals phone + floating cards -->
+<div class="sc navy" data-s="wideR"><div class="glow" style="left:10%;top:10%;width:80%;height:90%"></div>
+ <div class="phone dark" style="--pw:25vw;left:40%;top:52%;transform:rotate(-6deg)"><div class="screen"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="h">Goals</div><div class="sub">3 of 4 on track</div>
+  <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#1d2650" stroke-width="9"/><circle cx="50" cy="50" r="42" fill="none" stroke="#7aa2ff" stroke-width="9" stroke-linecap="round" stroke-dasharray="190 264"/></svg><div>72%<small>Lisbon trip</small></div></div>
+  <div class="row"><div class="ic" style="background:#ff8a5c"></div><b>New bike</b><span>48%</span></div><div class="row"><div class="ic" style="background:#3ad29f"></div><b>Rainy day</b><span>91%</span></div><div class="card">Next milestone<b>€1,200 by June</b></div><div class="tabs"><i class="on"></i><i></i><i></i><i></i></div></div></div>
+ <div class="note" style="--fs:1.9vw;left:58%;top:22%"><div class="ic"></div><div><b>€50 moved to Lisbon trip</b><span>Round-ups · just now</span></div></div>
+ <div class="note dark" style="--fs:1.9vw;left:62%;top:62%"><div class="ic" style="background:#3ad29f"></div><div><b>Rainy day is 91% full</b><span>Two more weeks at this pace</span></div></div></div>
+
+<!-- wideL · spending phone -->
+<div class="sc" data-s="wideL" style="background:linear-gradient(160deg,#eef1f8,#cfd8f2)">
+ <div class="phone" style="--pw:25vw;left:55%;top:60%;transform:rotate(5deg);box-shadow:0 60px 120px #0b143044"><div class="screen"><div class="bar"><span>9:41</span><span>●●●</span></div><div class="h">Spending</div><div class="sub">This week · €163</div>
+  <svg class="chart" viewBox="0 0 200 110" preserveAspectRatio="none"><g fill="#3d63ff"><rect x="12" y="40" width="18" height="60" rx="5"/><rect x="40" y="20" width="18" height="80" rx="5"/><rect x="68" y="55" width="18" height="45" rx="5"/><rect x="96" y="30" width="18" height="70" rx="5" fill="#ff8a5c"/><rect x="124" y="62" width="18" height="38" rx="5"/><rect x="152" y="45" width="18" height="55" rx="5"/><rect x="180" y="70" width="14" height="30" rx="5"/></g></svg>
+  <div class="row"><div class="ic" style="background:#ffd166"></div><b>Groceries</b><span>€86</span></div><div class="row"><div class="ic" style="background:#9b8cff"></div><b>Transport</b><span>€24</span></div><div class="row"><div class="ic" style="background:#3ad29f"></div><b>Dining</b><span>€41</span></div><div class="row"><div class="ic" style="background:#ff8a5c"></div><b>Coffee</b><span>€12</span></div><div class="tabs"><i class="on"></i><i></i><i></i><i></i></div></div></div></div>
+
+<!-- showcase · design system sheet -->
+<div class="sc navy" data-s="showcase"><div class="sheet">
+ <div><div class="spec">Aa<small>INTER · 700 / 600 / 400 — HALCYON TYPE SCALE</small></div>
+  <div class="comps"><span class="btn">Move money</span><span class="btn g">Not now</span><span class="tog"></span><span class="ring2"></span></div></div>
+ <div class="sw"><div style="background:#0b1430;color:#9fb0e8;box-shadow:inset 0 0 0 1px #ffffff1f">Night</div><div style="background:#3d63ff">Halcyon blue</div><div style="background:#7aa2ff;color:#0b1430">Sky</div>
+  <div style="background:#ff8a5c;color:#0b1430">Ember</div><div style="background:#3ad29f;color:#0b1430">Mint</div><div style="background:#f6f7fb;color:#0b1430">Paper</div></div></div></div>
+
+<!-- pairA · lock screen notifications -->
+<div class="sc" data-s="pairA" style="background:radial-gradient(90% 70% at 30% 20%,#3d63ff 0%,#14245e 45%,#050913 100%)">
+ <div style="position:absolute;left:0;right:0;top:12%;text-align:center;font-weight:600;font-size:15vw;letter-spacing:-.04em;color:#ffffffe0">9:41</div>
+ <div style="position:absolute;left:0;right:0;top:40%;text-align:center;font-weight:600;font-size:3vw;color:#ffffffb0">Friday 14 March</div>
+ <div class="note" style="--fs:2.6vw;left:10%;right:10%;top:56%"><div class="ic"></div><div><b>Payday plan ready</b><span>Rent, savings and spending are set aside.</span></div></div>
+ <div class="note" style="--fs:2.6vw;left:13%;right:13%;top:75%;opacity:.85"><div class="ic" style="background:#ff8a5c"></div><div><b>Coffee budget: 3 left this week</b><span>Halcyon</span></div></div></div>
+
+<!-- pairB · onboarding -->
+<div class="sc" data-s="pairB" style="background:#f6f7fb;color:#0b1430">
+ <div class="orb" style="left:32%;top:7%;width:36%;aspect-ratio:1;background:radial-gradient(circle at 35% 30%,#7aa2ff,#3d63ff 60%,#14245e)"></div>
+ <div class="orb" style="left:61%;top:9%;width:12%;aspect-ratio:1;background:#ff8a5c"></div>
+ <div class="orb" style="left:27%;top:38%;width:8%;aspect-ratio:1;background:#3ad29f"></div>
+ <div style="position:absolute;left:12%;right:12%;top:66%;text-align:center"><div style="font-size:5.2vw;font-weight:700;letter-spacing:-.03em">Set your first goal</div>
+  <div style="font-size:2.4vw;opacity:.6;margin-top:1.2vw">Name it, pick a date — Halcyon does the maths.</div>
+  <div style="display:inline-block;margin-top:3vw;padding:1.6vw 4vw;border-radius:4vw;background:#3d63ff;color:#fff;font-weight:600;font-size:2.4vw">Get started</div></div></div>
+
+<script>const s=new URLSearchParams(location.search).get('s');document.querySelector(`.sc[data-s="${s}"]`).style.display='block';</script>
+</body></html>

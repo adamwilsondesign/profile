@@ -6,6 +6,7 @@
 .logo-strip__track { display: flex; width: max-content; will-change: transform;
   animation: logo-strip-loop var(--dur, 60s) linear infinite; }
 .logo-strip[data-offscreen='true'] .logo-strip__track,
+.is-suspended .logo-strip__track,
 .logo-strip:hover .logo-strip__track { animation-play-state: paused; }
 @keyframes logo-strip-loop { to { transform: translate3d(var(--loop, 0px), 0, 0); } }
 .logo-strip__set { display: flex; align-items: center; gap: var(--gap); padding-right: var(--gap); flex: none; }

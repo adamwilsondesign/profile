@@ -124,6 +124,19 @@ D-011 proposal of 620 px contained cards with an in-tile headline). The CTA pill
 sticky 30 px above the viewport bottom, 56 px circle → label, blue ⊕. It is contained by its own tile, so two
 half-tile pills never collide. Four fictional demo projects (PROJ-01…04) imply no client or result.
 
+## D-027 · Shared case-study modal implementation (decided, awaiting approval)
+One native `<dialog>` (`src/sections/case-study/`) serves all four projects from typed content blocks in
+`src/content/projects.ts`. The dialog is the scroll container (`overscroll-behavior: contain`), the page is locked
+with `html { overflow: hidden }` as in the reference, and the homepage is never unmounted or scrolled. Geometry
+follows the measured reference (panel, column, type, close position). Values not in the reference data come from
+local capture pixels (corner radius ≈ 27 → 28 px, all four corners; title 88 px below the panel top; hero 80 px
+below the title; 10 px below the panel at the end of the scroll) or are labelled estimates (block spacing 160 / 120
+/ 90 px, 200 px closing whitespace, easing curves, a rise of min(40 vh, 360 px)). The trigger pill morphs into the
+56 px close circle (FLIP), and a rapid close during opening reverses the running animations. Page media pauses
+through a shared suspension flag (`src/lib/page-suspend.ts`) and resumes exactly as it was. Every case study
+carries a "Temporary demo project" eyebrow; comparison figures carry "Demonstration data — placeholder values for
+layout review, not project results".
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)
