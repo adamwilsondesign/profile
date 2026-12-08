@@ -136,3 +136,26 @@ export const book = {
    *  85 %; visual verification showed the first turns happening with the book half below the fold (D-029). */
   progress: { startAt: 0.72, endAt: 0.4 },
 };
+
+/**
+ * 08 Leadership. TEMPORARY: partner names, descriptions and photographs are placeholders — no participation,
+ * partnership or affiliation is stated. Photographs are NASA public-domain documentary images (LEAD-01…04) used
+ * only as stand-ins; each caption says so. Count is content-driven (reference 4).
+ */
+export type Partner = { id: string; width: 'wide' | 'narrow'; leadIn: string; body: string; legal?: string;
+  image: { base: string; alt: string; focus?: string } };
+const tempPhoto = (credit: string) => `Temporary photograph: ${credit} (public domain), shown for layout only. No connection to this placeholder is implied.`;
+export const leadership = {
+  header: 'Leadership and partners.',
+  label: 'Partner organisations',
+  partners: [
+    { id: 'p1', width: 'wide', leadIn: 'Partner organisation one.', body: 'A placeholder for one of the organisations Adam works alongside. Its name, his role and a short description will replace this text.',
+      legal: tempPhoto('NASA/JPL-Caltech'), image: { base: '/media/leadership/p1', alt: 'Engineers in clean-room suits gather around a rover chassis on a test floor.' } },
+    { id: 'p2', width: 'narrow', leadIn: 'Partner two.', body: 'Placeholder text. A sentence or two on the work and why it matters goes here.',
+      legal: tempPhoto('NASA'), image: { base: '/media/leadership/p2', alt: 'An empty control room with rows of consoles and monitors.' } },
+    { id: 'p3', width: 'wide', leadIn: 'Partner three.', body: 'Placeholder text for a third organisation, to be replaced with real details once the partner list is confirmed.',
+      legal: tempPhoto('NASA/MSFC'), image: { base: '/media/leadership/p3', alt: 'Two technicians in clean-room suits assemble hardware at a laboratory bench.' } },
+    { id: 'p4', width: 'wide', leadIn: 'Partner four.', body: 'Placeholder text. Names, roles and photographs here are temporary and describe no real relationship.',
+      legal: tempPhoto('NASA'), image: { base: '/media/leadership/p4', alt: 'Technicians work inside the open fuselage of a large aircraft in a hangar.' } },
+  ] as Partner[],
+};

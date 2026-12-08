@@ -1,0 +1,2155 @@
+{
+ "generated": "2026-12-08T08:30:42.922Z",
+ "geometry": {
+  "1920x1080": {
+   "header": [
+    330,
+    63.9,
+    537.9,
+    52
+   ],
+   "font": 48,
+   "cards": [
+    [
+     330,
+     163.9,
+     833.3,
+     747
+    ],
+    [
+     1183.3,
+     163.9,
+     620,
+     747
+    ],
+    [
+     1823.3,
+     163.9,
+     833.3,
+     747
+    ],
+    [
+     2676.7,
+     163.9,
+     833.3,
+     747
+    ]
+   ],
+   "tiles": [
+    [
+     330,
+     163.9,
+     833.3,
+     612
+    ],
+    [
+     1183.3,
+     163.9,
+     620,
+     612
+    ],
+    [
+     1823.3,
+     163.9,
+     833.3,
+     612
+    ],
+    [
+     2676.7,
+     163.9,
+     833.3,
+     612
+    ]
+   ],
+   "caps": [
+    [
+     330,
+     775.9,
+     620,
+     135,
+     32,
+     16,
+     17
+    ],
+    [
+     1183.3,
+     775.9,
+     620,
+     114,
+     32,
+     16,
+     17
+    ],
+    [
+     1823.3,
+     775.9,
+     620,
+     114,
+     32,
+     16,
+     17
+    ],
+    [
+     2676.7,
+     775.9,
+     620,
+     114,
+     32,
+     16,
+     17
+    ]
+   ],
+   "paddles": [
+    [
+     1500,
+     932.9,
+     36,
+     36
+    ],
+    [
+     1554,
+     932.9,
+     36,
+     36
+    ]
+   ],
+   "sw": 3840,
+   "gap": 144,
+   "overflow": 0,
+   "radius": "28px"
+  },
+  "1440x900": {
+   "header": [
+    90,
+    63.6,
+    537.9,
+    52
+   ],
+   "font": 48,
+   "cards": [
+    [
+     90,
+     163.6,
+     833.3,
+     747
+    ],
+    [
+     943.3,
+     163.6,
+     620,
+     747
+    ],
+    [
+     1583.3,
+     163.6,
+     833.3,
+     747
+    ],
+    [
+     2436.7,
+     163.6,
+     833.3,
+     747
+    ]
+   ],
+   "tiles": [
+    [
+     90,
+     163.6,
+     833.3,
+     612
+    ],
+    [
+     943.3,
+     163.6,
+     620,
+     612
+    ],
+    [
+     1583.3,
+     163.6,
+     833.3,
+     612
+    ],
+    [
+     2436.7,
+     163.6,
+     833.3,
+     612
+    ]
+   ],
+   "caps": [
+    [
+     90,
+     775.6,
+     620,
+     135,
+     32,
+     16,
+     17
+    ],
+    [
+     943.3,
+     775.6,
+     620,
+     114,
+     32,
+     16,
+     17
+    ],
+    [
+     1583.3,
+     775.6,
+     620,
+     114,
+     32,
+     16,
+     17
+    ],
+    [
+     2436.7,
+     775.6,
+     620,
+     114,
+     32,
+     16,
+     17
+    ]
+   ],
+   "paddles": [
+    [
+     1260,
+     932.6,
+     36,
+     36
+    ],
+    [
+     1314,
+     932.6,
+     36,
+     36
+    ]
+   ],
+   "sw": 3360,
+   "gap": 144,
+   "overflow": 0,
+   "radius": "28px"
+  },
+  "1024x768": {
+   "header": [
+    64,
+    40.4,
+    451.1,
+    44
+   ],
+   "font": 40,
+   "cards": [
+    [
+     64,
+     124.4,
+     590.7,
+     620.1
+    ],
+    [
+     674.7,
+     124.4,
+     438,
+     620.1
+    ],
+    [
+     1132.7,
+     124.4,
+     590.7,
+     620.1
+    ],
+    [
+     1743.3,
+     124.4,
+     590.7,
+     620.1
+    ]
+   ],
+   "tiles": [
+    [
+     64,
+     124.4,
+     590.7,
+     485.1
+    ],
+    [
+     674.7,
+     124.4,
+     438,
+     485.1
+    ],
+    [
+     1132.7,
+     124.4,
+     590.7,
+     485.1
+    ],
+    [
+     1743.3,
+     124.4,
+     590.7,
+     485.1
+    ]
+   ],
+   "caps": [
+    [
+     64,
+     609.5,
+     438,
+     135,
+     32,
+     16,
+     17
+    ],
+    [
+     674.7,
+     609.5,
+     438,
+     114,
+     32,
+     16,
+     17
+    ],
+    [
+     1132.7,
+     609.5,
+     438,
+     135,
+     32,
+     16,
+     17
+    ],
+    [
+     1743.3,
+     609.5,
+     438,
+     135,
+     32,
+     16,
+     17
+    ]
+   ],
+   "paddles": [
+    [
+     870,
+     766.5,
+     36,
+     36
+    ],
+    [
+     924,
+     766.5,
+     36,
+     36
+    ]
+   ],
+   "sw": 2398,
+   "gap": 120,
+   "overflow": 0,
+   "radius": "28px"
+  },
+  "768x1024": {
+   "header": [
+    48,
+    40.2,
+    451.1,
+    44
+   ],
+   "font": 40,
+   "cards": [
+    [
+     48,
+     124.2,
+     441.3,
+     556.8
+    ],
+    [
+     509.3,
+     124.2,
+     326,
+     556.8
+    ],
+    [
+     855.3,
+     124.2,
+     441.3,
+     556.8
+    ],
+    [
+     1316.7,
+     124.2,
+     441.3,
+     556.8
+    ]
+   ],
+   "tiles": [
+    [
+     48,
+     124.2,
+     441.3,
+     363.8
+    ],
+    [
+     509.3,
+     124.2,
+     326,
+     363.8
+    ],
+    [
+     855.3,
+     124.2,
+     441.3,
+     363.8
+    ],
+    [
+     1316.7,
+     124.2,
+     441.3,
+     363.8
+    ]
+   ],
+   "caps": [
+    [
+     48,
+     488,
+     326,
+     193,
+     32,
+     16,
+     17
+    ],
+    [
+     509.3,
+     488,
+     326,
+     151,
+     32,
+     16,
+     17
+    ],
+    [
+     855.3,
+     488,
+     326,
+     172,
+     32,
+     16,
+     17
+    ],
+    [
+     1316.7,
+     488,
+     326,
+     172,
+     32,
+     16,
+     17
+    ]
+   ],
+   "paddles": [
+    [
+     630,
+     703,
+     36,
+     36
+    ],
+    [
+     684,
+     703,
+     36,
+     36
+    ]
+   ],
+   "sw": 1806,
+   "gap": 120,
+   "overflow": 0,
+   "radius": "28px"
+  },
+  "390x844": {
+   "header": [
+    24.4,
+    31.8,
+    224.9,
+    72
+   ],
+   "font": 32,
+   "cards": [
+    [
+     24.4,
+     135.8,
+     311.2,
+     544.1
+    ],
+    [
+     355.6,
+     135.8,
+     311.2,
+     544.1
+    ],
+    [
+     686.8,
+     135.8,
+     311.2,
+     544.1
+    ],
+    [
+     1018,
+     135.8,
+     311.2,
+     544.1
+    ]
+   ],
+   "tiles": [
+    [
+     24.4,
+     135.8,
+     311.2,
+     390.1
+    ],
+    [
+     355.6,
+     135.8,
+     311.2,
+     390.1
+    ],
+    [
+     686.8,
+     135.8,
+     311.2,
+     390.1
+    ],
+    [
+     1018,
+     135.8,
+     311.2,
+     390.1
+    ]
+   ],
+   "caps": [
+    [
+     24.4,
+     526,
+     311.2,
+     154,
+     29,
+     16,
+     14
+    ],
+    [
+     355.6,
+     526,
+     311.2,
+     136,
+     29,
+     16,
+     14
+    ],
+    [
+     686.8,
+     526,
+     311.2,
+     136,
+     29,
+     16,
+     14
+    ],
+    [
+     1018,
+     526,
+     311.2,
+     136,
+     29,
+     16,
+     14
+    ]
+   ],
+   "paddles": [
+    [
+     275.6,
+     702,
+     36,
+     36
+    ],
+    [
+     329.6,
+     702,
+     36,
+     36
+    ]
+   ],
+   "sw": 1354,
+   "gap": 112,
+   "overflow": 0,
+   "radius": "28px"
+  },
+  "375x667": {
+   "header": [
+    23.4,
+    32.3,
+    224.9,
+    72
+   ],
+   "font": 32,
+   "cards": [
+    [
+     23.4,
+     136.3,
+     299.3,
+     529.1
+    ],
+    [
+     342.7,
+     136.3,
+     299.3,
+     529.1
+    ],
+    [
+     661.9,
+     136.3,
+     299.3,
+     529.1
+    ],
+    [
+     981.2,
+     136.3,
+     299.3,
+     529.1
+    ]
+   ],
+   "tiles": [
+    [
+     23.4,
+     136.3,
+     299.3,
+     375.1
+    ],
+    [
+     342.7,
+     136.3,
+     299.3,
+     375.1
+    ],
+    [
+     661.9,
+     136.3,
+     299.3,
+     375.1
+    ],
+    [
+     981.2,
+     136.3,
+     299.3,
+     375.1
+    ]
+   ],
+   "caps": [
+    [
+     23.4,
+     511.4,
+     299.3,
+     154,
+     29,
+     16,
+     14
+    ],
+    [
+     342.7,
+     511.4,
+     299.3,
+     136,
+     29,
+     16,
+     14
+    ],
+    [
+     661.9,
+     511.4,
+     299.3,
+     136,
+     29,
+     16,
+     14
+    ],
+    [
+     981.2,
+     511.4,
+     299.3,
+     154,
+     29,
+     16,
+     14
+    ]
+   ],
+   "paddles": [
+    [
+     261.6,
+     687.4,
+     36,
+     36
+    ],
+    [
+     315.6,
+     687.4,
+     36,
+     36
+    ]
+   ],
+   "sw": 1304,
+   "gap": 112,
+   "overflow": 0,
+   "radius": "28px"
+  }
+ },
+ "stops": {
+  "1440x900": {
+   "forward": [
+    0,
+    853,
+    1493,
+    1920,
+    1920
+   ],
+   "back": [
+    1493,
+    853,
+    0,
+    0
+   ],
+   "states": [
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "1024x768": {
+   "forward": [
+    0,
+    611,
+    1069,
+    1374,
+    1374
+   ],
+   "back": [
+    1069,
+    611,
+    0,
+    0
+   ],
+   "states": [
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "390x844": {
+   "forward": [
+    0,
+    331,
+    662,
+    964,
+    964
+   ],
+   "back": [
+    662,
+    331,
+    0,
+    0
+   ],
+   "states": [
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  }
+ },
+ "timing": {
+  "1440x900": [
+   [
+    0,
+    0
+   ],
+   [
+    43,
+    120
+   ],
+   [
+    84,
+    219
+   ],
+   [
+    130,
+    349
+   ],
+   [
+    178,
+    459
+   ],
+   [
+    275,
+    630
+   ],
+   [
+    317,
+    673
+   ],
+   [
+    360,
+    727
+   ],
+   [
+    404,
+    769
+   ],
+   [
+    450,
+    791
+   ],
+   [
+    494,
+    816
+   ],
+   [
+    535,
+    829
+   ],
+   [
+    577,
+    841
+   ],
+   [
+    620,
+    849
+   ],
+   [
+    664,
+    851
+   ],
+   [
+    707,
+    853
+   ],
+   [
+    749,
+    853
+   ],
+   [
+    792,
+    853
+   ],
+   [
+    835,
+    853
+   ],
+   [
+    877,
+    853
+   ],
+   [
+    920,
+    853
+   ],
+   [
+    963,
+    853
+   ],
+   [
+    1006,
+    853
+   ],
+   [
+    1049,
+    853
+   ],
+   [
+    1091,
+    853
+   ],
+   [
+    1134,
+    853
+   ],
+   [
+    1177,
+    853
+   ],
+   [
+    1219,
+    853
+   ],
+   [
+    1262,
+    853
+   ],
+   [
+    1305,
+    853
+   ],
+   [
+    1348,
+    853
+   ],
+   [
+    1391,
+    853
+   ]
+  ],
+  "1024x768": [
+   [
+    0,
+    0
+   ],
+   [
+    43,
+    82
+   ],
+   [
+    85,
+    186
+   ],
+   [
+    128,
+    247
+   ],
+   [
+    173,
+    327
+   ],
+   [
+    219,
+    394
+   ],
+   [
+    261,
+    432
+   ],
+   [
+    302,
+    481
+   ],
+   [
+    344,
+    508
+   ],
+   [
+    386,
+    541
+   ],
+   [
+    429,
+    558
+   ],
+   [
+    472,
+    579
+   ],
+   [
+    519,
+    593
+   ],
+   [
+    564,
+    600
+   ],
+   [
+    606,
+    606
+   ],
+   [
+    648,
+    609
+   ],
+   [
+    691,
+    611
+   ],
+   [
+    733,
+    611
+   ],
+   [
+    776,
+    611
+   ],
+   [
+    818,
+    611
+   ],
+   [
+    861,
+    611
+   ],
+   [
+    904,
+    611
+   ],
+   [
+    947,
+    611
+   ],
+   [
+    989,
+    611
+   ],
+   [
+    1032,
+    611
+   ],
+   [
+    1075,
+    611
+   ],
+   [
+    1117,
+    611
+   ],
+   [
+    1164,
+    611
+   ],
+   [
+    1206,
+    611
+   ],
+   [
+    1249,
+    611
+   ],
+   [
+    1292,
+    611
+   ],
+   [
+    1334,
+    611
+   ],
+   [
+    1376,
+    611
+   ]
+  ],
+  "390x844": [
+   [
+    0,
+    0
+   ],
+   [
+    42,
+    47
+   ],
+   [
+    84,
+    85
+   ],
+   [
+    126,
+    136
+   ],
+   [
+    168,
+    165
+   ],
+   [
+    211,
+    204
+   ],
+   [
+    256,
+    236
+   ],
+   [
+    298,
+    254
+   ],
+   [
+    340,
+    277
+   ],
+   [
+    382,
+    289
+   ],
+   [
+    425,
+    304
+   ],
+   [
+    468,
+    312
+   ],
+   [
+    510,
+    320
+   ],
+   [
+    553,
+    326
+   ],
+   [
+    597,
+    329
+   ],
+   [
+    640,
+    331
+   ],
+   [
+    683,
+    332
+   ],
+   [
+    726,
+    332
+   ],
+   [
+    768,
+    331
+   ],
+   [
+    811,
+    331
+   ],
+   [
+    853,
+    331
+   ],
+   [
+    896,
+    331
+   ],
+   [
+    938,
+    331
+   ],
+   [
+    982,
+    331
+   ],
+   [
+    1025,
+    331
+   ],
+   [
+    1068,
+    331
+   ],
+   [
+    1111,
+    331
+   ],
+   [
+    1153,
+    331
+   ],
+   [
+    1196,
+    331
+   ],
+   [
+    1241,
+    331
+   ],
+   [
+    1283,
+    331
+   ],
+   [
+    1326,
+    331
+   ],
+   [
+    1369,
+    331
+   ]
+  ]
+ },
+ "checks": [
+  {
+   "name": "1920x1080 header x / size",
+   "pass": true,
+   "value": [
+    330,
+    48
+   ]
+  },
+  {
+   "name": "1920x1080 header → first card",
+   "pass": true,
+   "value": 48
+  },
+  {
+   "name": "1920x1080 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    833.3,
+    620,
+    833.3,
+    833.3
+   ]
+  },
+  {
+   "name": "1920x1080 tile height + radius 28",
+   "pass": true,
+   "value": [
+    612,
+    "28px"
+   ]
+  },
+  {
+   "name": "1920x1080 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "1920x1080 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     1500,
+     932.9,
+     36,
+     36
+    ],
+    [
+     1554,
+     932.9,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "1920x1080 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    3840,
+    3840
+   ]
+  },
+  {
+   "name": "1920x1080 gap after the Book block",
+   "pass": true,
+   "value": [
+    144,
+    144
+   ]
+  },
+  {
+   "name": "1920x1080 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 header x / size",
+   "pass": true,
+   "value": [
+    90,
+    48
+   ]
+  },
+  {
+   "name": "1440x900 header → first card",
+   "pass": true,
+   "value": 48
+  },
+  {
+   "name": "1440x900 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    833.3,
+    620,
+    833.3,
+    833.3
+   ]
+  },
+  {
+   "name": "1440x900 tile height + radius 28",
+   "pass": true,
+   "value": [
+    612,
+    "28px"
+   ]
+  },
+  {
+   "name": "1440x900 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ],
+    [
+     620,
+     32,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "1440x900 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     1260,
+     932.6,
+     36,
+     36
+    ],
+    [
+     1314,
+     932.6,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "1440x900 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    3360,
+    3360
+   ]
+  },
+  {
+   "name": "1440x900 gap after the Book block",
+   "pass": true,
+   "value": [
+    144,
+    144
+   ]
+  },
+  {
+   "name": "1440x900 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1024x768 header x / size",
+   "pass": true,
+   "value": [
+    64,
+    40
+   ]
+  },
+  {
+   "name": "1024x768 header → first card",
+   "pass": true,
+   "value": 40
+  },
+  {
+   "name": "1024x768 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    590.7,
+    438,
+    590.7,
+    590.7
+   ]
+  },
+  {
+   "name": "1024x768 tile height + radius 28",
+   "pass": true,
+   "value": [
+    485.1,
+    "28px"
+   ]
+  },
+  {
+   "name": "1024x768 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     438,
+     32,
+     16,
+     17
+    ],
+    [
+     438,
+     32,
+     16,
+     17
+    ],
+    [
+     438,
+     32,
+     16,
+     17
+    ],
+    [
+     438,
+     32,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "1024x768 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     870,
+     766.5,
+     36,
+     36
+    ],
+    [
+     924,
+     766.5,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "1024x768 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    2398,
+    2398
+   ]
+  },
+  {
+   "name": "1024x768 gap after the Book block",
+   "pass": true,
+   "value": [
+    120,
+    120
+   ]
+  },
+  {
+   "name": "1024x768 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "768x1024 header x / size",
+   "pass": true,
+   "value": [
+    48,
+    40
+   ]
+  },
+  {
+   "name": "768x1024 header → first card",
+   "pass": true,
+   "value": 40
+  },
+  {
+   "name": "768x1024 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    441.3,
+    326,
+    441.3,
+    441.3
+   ]
+  },
+  {
+   "name": "768x1024 tile height + radius 28",
+   "pass": true,
+   "value": [
+    363.8,
+    "28px"
+   ]
+  },
+  {
+   "name": "768x1024 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     326,
+     32,
+     16,
+     17
+    ],
+    [
+     326,
+     32,
+     16,
+     17
+    ],
+    [
+     326,
+     32,
+     16,
+     17
+    ],
+    [
+     326,
+     32,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "768x1024 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     630,
+     703,
+     36,
+     36
+    ],
+    [
+     684,
+     703,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "768x1024 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    1806,
+    1806
+   ]
+  },
+  {
+   "name": "768x1024 gap after the Book block",
+   "pass": true,
+   "value": [
+    120,
+    120
+   ]
+  },
+  {
+   "name": "768x1024 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "390x844 header x / size",
+   "pass": true,
+   "value": [
+    24.4,
+    32
+   ]
+  },
+  {
+   "name": "390x844 header → first card",
+   "pass": true,
+   "value": 32.000000000000014
+  },
+  {
+   "name": "390x844 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    311.2,
+    311.2,
+    311.2,
+    311.2
+   ]
+  },
+  {
+   "name": "390x844 tile height + radius 28",
+   "pass": true,
+   "value": [
+    390.1,
+    "28px"
+   ]
+  },
+  {
+   "name": "390x844 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     311.2,
+     29,
+     16,
+     14
+    ],
+    [
+     311.2,
+     29,
+     16,
+     14
+    ],
+    [
+     311.2,
+     29,
+     16,
+     14
+    ],
+    [
+     311.2,
+     29,
+     16,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "390x844 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     275.6,
+     702,
+     36,
+     36
+    ],
+    [
+     329.6,
+     702,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "390x844 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    1354,
+    1353
+   ]
+  },
+  {
+   "name": "390x844 gap after the Book block",
+   "pass": true,
+   "value": [
+    112,
+    112
+   ]
+  },
+  {
+   "name": "390x844 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "375x667 header x / size",
+   "pass": true,
+   "value": [
+    23.4,
+    32
+   ]
+  },
+  {
+   "name": "375x667 header → first card",
+   "pass": true,
+   "value": 32.000000000000014
+  },
+  {
+   "name": "375x667 card x = content column, widths, 20 px gaps",
+   "pass": true,
+   "value": [
+    299.3,
+    299.3,
+    299.3,
+    299.3
+   ]
+  },
+  {
+   "name": "375x667 tile height + radius 28",
+   "pass": true,
+   "value": [
+    375.1,
+    "28px"
+   ]
+  },
+  {
+   "name": "375x667 caption width, 32/29 top, 16 inset, size",
+   "pass": true,
+   "value": [
+    [
+     299.3,
+     29,
+     16,
+     14
+    ],
+    [
+     299.3,
+     29,
+     16,
+     14
+    ],
+    [
+     299.3,
+     29,
+     16,
+     14
+    ],
+    [
+     299.3,
+     29,
+     16,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "375x667 paddles 36 px at reference x, 22 px below the cards",
+   "pass": true,
+   "value": [
+    [
+     261.6,
+     687.4,
+     36,
+     36
+    ],
+    [
+     315.6,
+     687.4,
+     36,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "375x667 scrollWidth = reference (same card widths)",
+   "pass": true,
+   "value": [
+    1304,
+    1303
+   ]
+  },
+  {
+   "name": "375x667 gap after the Book block",
+   "pass": true,
+   "value": [
+    112,
+    112
+   ]
+  },
+  {
+   "name": "375x667 no page horizontal overflow",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "1440x900 stop sequence 0 → 853 → 1493 → 1920",
+   "pass": true,
+   "value": [
+    0,
+    853,
+    1493,
+    1920,
+    1920
+   ]
+  },
+  {
+   "name": "1440x900 finite: Prev disabled at start, Next disabled at end, extra Next does nothing",
+   "pass": true,
+   "value": {
+    "states": [
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      false,
+      true
+     ]
+    ],
+    "seq": [
+     0,
+     853,
+     1493,
+     1920,
+     1920
+    ]
+   }
+  },
+  {
+   "name": "1440x900 backward mirrors forward stops, Prev disabled again at 0",
+   "pass": true,
+   "value": {
+    "back": [
+     1493,
+     853,
+     0,
+     0
+    ],
+    "seq": [
+     0,
+     853,
+     1493,
+     1920,
+     1920
+    ]
+   }
+  },
+  {
+   "name": "1440x900 step animation 600–900 ms, eased",
+   "pass": true,
+   "value": [
+    707,
+    853
+   ]
+  },
+  {
+   "name": "1024x768 finite: Prev disabled at start, Next disabled at end, extra Next does nothing",
+   "pass": true,
+   "value": {
+    "states": [
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      false,
+      true
+     ]
+    ],
+    "seq": [
+     0,
+     611,
+     1069,
+     1374,
+     1374
+    ]
+   }
+  },
+  {
+   "name": "1024x768 backward mirrors forward stops, Prev disabled again at 0",
+   "pass": true,
+   "value": {
+    "back": [
+     1069,
+     611,
+     0,
+     0
+    ],
+    "seq": [
+     0,
+     611,
+     1069,
+     1374,
+     1374
+    ]
+   }
+  },
+  {
+   "name": "1024x768 step animation 600–900 ms, eased",
+   "pass": true,
+   "value": [
+    691,
+    611
+   ]
+  },
+  {
+   "name": "390x844 finite: Prev disabled at start, Next disabled at end, extra Next does nothing",
+   "pass": true,
+   "value": {
+    "states": [
+     [
+      true,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      false
+     ],
+     [
+      false,
+      true
+     ],
+     [
+      false,
+      true
+     ]
+    ],
+    "seq": [
+     0,
+     331,
+     662,
+     964,
+     964
+    ]
+   }
+  },
+  {
+   "name": "390x844 backward mirrors forward stops, Prev disabled again at 0",
+   "pass": true,
+   "value": {
+    "back": [
+     662,
+     331,
+     0,
+     0
+    ],
+    "seq": [
+     0,
+     331,
+     662,
+     964,
+     964
+    ]
+   }
+  },
+  {
+   "name": "390x844 step animation 600–900 ms, eased",
+   "pass": true,
+   "value": [
+    640,
+    331
+   ]
+  },
+  {
+   "name": "rapid input (4 clicks / 60 ms): lands exactly on a stop, never past the end",
+   "pass": true,
+   "value": {
+    "end": 1920,
+    "st": [
+     0,
+     853,
+     1493,
+     1920
+    ]
+   }
+  },
+  {
+   "name": "rapid Prev ×8 lands exactly at 0 (no overshoot)",
+   "pass": true,
+   "value": 0
+  },
+  {
+   "name": "keyboard: Enter / Space on Next advance one stop each; ArrowLeft on the gallery goes back one",
+   "pass": true,
+   "value": [
+    853,
+    1493,
+    853
+   ]
+  },
+  {
+   "name": "keyboard navigation does not scroll the page",
+   "pass": true,
+   "value": 9476
+  },
+  {
+   "name": "no autoplay: position unchanged after 5 s",
+   "pass": true,
+   "value": 853
+  },
+  {
+   "name": "390 native swipe snaps to a stop and enables Prev",
+   "pass": true,
+   "value": {
+    "s1": 331,
+    "st": [
+     0,
+     332,
+     663,
+     964
+    ],
+    "bs": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "name": "390 swiping to the end disables Next (finite, no wrap)",
+   "pass": true,
+   "value": {
+    "s2": 964,
+    "b2": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "name": "reduced motion: paddle jumps instantly to the next stop",
+   "pass": true,
+   "value": 853
+  },
+  {
+   "name": "four partner showcases, each marked as a temporary photograph",
+   "pass": true,
+   "value": {
+    "n": 4,
+    "legal": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "lazy": [
+     "auto",
+     "auto",
+     "lazy",
+     "lazy"
+    ],
+    "alts": true,
+    "region": "region",
+    "labels": [
+     "Previous partner",
+     "Next partner"
+    ],
+    "figures": 4
+   }
+  },
+  {
+   "name": "accessibility: labelled region, figures with captions, alt text, named paddles",
+   "pass": true,
+   "value": {
+    "n": 4,
+    "legal": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "lazy": [
+     "auto",
+     "auto",
+     "lazy",
+     "lazy"
+    ],
+    "alts": true,
+    "region": "region",
+    "labels": [
+     "Previous partner",
+     "Next partner"
+    ],
+    "figures": 4
+   }
+  },
+  {
+   "name": "images beyond the first two cards are lazy",
+   "pass": true,
+   "value": [
+    "auto",
+    "auto",
+    "lazy",
+    "lazy"
+   ]
+  }
+ ],
+ "summary": {
+  "passed": 75,
+  "failed": 0
+ }
+}

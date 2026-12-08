@@ -149,8 +149,8 @@ Page overflow (`overflow.json`): re-run, 0 unclipped at all 8 viewports.
 3. **The mapping start was changed** from the spec's provisional 85 % to 72 % after visual verification (D-029). It
    remains provisional until the user reviews it.
 4. **The CTA and the bottom padding are designed.** The reference has no CTA, and its block continues straight into
-   the next one. Pill button, 36 px gap and 128 / 96 / 80 px bottom padding are provisional. The padding will be
-   revisited with Leadership (reference: 144 px between the blocks).
+   the next one. The pill button and 36 px gap are provisional. The bottom padding is now 0: the measured 144 / 120 / 112 px gap
+   between the blocks belongs to Leadership (D-030). Book QA was re-run after this change: 60 / 60.
 5. **The CTA destination is pending:** `book.cta.href` in `src/content/site.ts`. Setting it to a URL or a `mailto:`
    turns the button into a link; nothing else changes.
 6. **Replacement requirements:**

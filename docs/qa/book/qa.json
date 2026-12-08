@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:16:40.363Z",
+ "generated": "2026-12-08T08:28:31.820Z",
  "geometry": {
   "1920x1080": {
    "eyebrow": [
@@ -43,7 +43,7 @@
     80,
     21
    ],
-   "section": 1319,
+   "section": 1191,
    "overflow": 0
   },
   "1440x900": {
@@ -88,7 +88,7 @@
     80,
     21
    ],
-   "section": 1319,
+   "section": 1191,
    "overflow": 0
   },
   "1024x768": {
@@ -133,7 +133,7 @@
     64,
     21
    ],
-   "section": 1183,
+   "section": 1087,
    "overflow": 0
   },
   "768x1024": {
@@ -178,7 +178,7 @@
     64,
     21
    ],
-   "section": 1057.75,
+   "section": 961.75,
    "overflow": 0
   },
   "390x844": {
@@ -223,7 +223,7 @@
     40,
     19
    ],
-   "section": 806.53125,
+   "section": 726.53125,
    "overflow": 0
   },
   "375x667": {
@@ -268,7 +268,7 @@
     40,
     19
    ],
-   "section": 796.859375,
+   "section": 716.859375,
    "overflow": 0
   }
  },
@@ -1461,12 +1461,12 @@
     "loaded": 0
    },
    {
-    "canvas": true,
-    "ink": true,
+    "canvas": false,
+    "ink": false,
     "poster": true,
     "lqip": true,
-    "frame": 16,
-    "loaded": 5
+    "frame": -1,
+    "loaded": 0
    },
    {
     "canvas": true,
@@ -1474,7 +1474,7 @@
     "poster": true,
     "lqip": true,
     "frame": 111,
-    "loaded": 13
+    "loaded": 2
    },
    {
     "canvas": true,
@@ -1482,11 +1482,11 @@
     "poster": true,
     "lqip": true,
     "frame": 40,
-    "loaded": 14
+    "loaded": 11
    },
    {
     "frame": 44,
-    "loaded": 45,
+    "loaded": 35,
     "p": 0.40033509341998375
    }
   ],
@@ -1504,28 +1504,28 @@
     "ink": true,
     "poster": true,
     "lqip": true,
-    "frame": 8,
-    "loaded": 10
+    "frame": 16,
+    "loaded": 5
    },
    {
     "canvas": true,
     "ink": true,
     "poster": true,
     "lqip": true,
-    "frame": 104,
+    "frame": 111,
+    "loaded": 12
+   },
+   {
+    "canvas": true,
+    "ink": true,
+    "poster": true,
+    "lqip": true,
+    "frame": 40,
     "loaded": 16
    },
    {
-    "canvas": true,
-    "ink": true,
-    "poster": true,
-    "lqip": true,
     "frame": 44,
-    "loaded": 22
-   },
-   {
-    "frame": 44,
-    "loaded": 112,
+    "loaded": 105,
     "p": 0.4001528373592609
    }
   ],
@@ -2081,12 +2081,12 @@
      "loaded": 0
     },
     {
-     "canvas": true,
-     "ink": true,
+     "canvas": false,
+     "ink": false,
      "poster": true,
      "lqip": true,
-     "frame": 16,
-     "loaded": 5
+     "frame": -1,
+     "loaded": 0
     },
     {
      "canvas": true,
@@ -2094,7 +2094,7 @@
      "poster": true,
      "lqip": true,
      "frame": 111,
-     "loaded": 13
+     "loaded": 2
     },
     {
      "canvas": true,
@@ -2102,11 +2102,11 @@
      "poster": true,
      "lqip": true,
      "frame": 40,
-     "loaded": 14
+     "loaded": 11
     },
     {
      "frame": 44,
-     "loaded": 45,
+     "loaded": 35,
      "p": 0.40033509341998375
     }
    ]
@@ -2128,28 +2128,28 @@
      "ink": true,
      "poster": true,
      "lqip": true,
-     "frame": 8,
-     "loaded": 10
+     "frame": 16,
+     "loaded": 5
     },
     {
      "canvas": true,
      "ink": true,
      "poster": true,
      "lqip": true,
-     "frame": 104,
+     "frame": 111,
+     "loaded": 12
+    },
+    {
+     "canvas": true,
+     "ink": true,
+     "poster": true,
+     "lqip": true,
+     "frame": 40,
      "loaded": 16
     },
     {
-     "canvas": true,
-     "ink": true,
-     "poster": true,
-     "lqip": true,
      "frame": 44,
-     "loaded": 22
-    },
-    {
-     "frame": 44,
-     "loaded": 112,
+     "loaded": 105,
      "p": 0.4001528373592609
     }
    ]

@@ -171,6 +171,21 @@ reversible and deterministic. There is no pin and no added scroll distance. Choi
 Evidence: `docs/qa/book/REPORT.md` (60/60).
 
 ---
+## D-030 · Leadership implementation (decided, awaiting approval)
+Stage 14 builds the reference's finite manual gallery with four configurable partner showcases. Choices:
+- **Native horizontal scroller + `scroll-snap`.** The paddles animate `scrollLeft` with an eased 750 ms step (inside
+  the measured 600–900 ms) and suspend snap while animating. Rapid input advances from the pending target. It is
+  finite, with disabled boundary paddles. There is no loop, autoplay, indicators, modal, CTA or vertical pin.
+  Phones keep the horizontal gallery.
+- **Spacing:** the gap above the header (144 / 120 / 112 px) is measured between the reference blocks and now
+  belongs to Leadership; the My Book bottom padding is 0. The bottom padding of 160 px is provisional.
+- **Lead-in weight 600** instead of the reference's computed 400, which renders heavier (spec 08 §12). Provisional.
+- **Temporary photography: four NASA public-domain documentary photographs** (LEAD-01…04). Each carries a visible
+  "temporary photograph … no connection implied" line. Insignia are avoided (cropped or softened), and one candidate
+  showing named teams was rejected. Partner names are placeholders, and no participation or affiliation is claimed.
+Evidence: `docs/qa/leadership/REPORT.md` (75/75).
+
+---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)
 

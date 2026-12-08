@@ -1,6 +1,6 @@
 # 08 — Leadership · canonical specification
 
-Status: **Specification ready** · Reference: iPhone Duo "Whatever shape your day takes." (`references/leadership/DOSSIER.md`)
+Status: **Interaction QA passed — awaiting approval** (`docs/qa/leadership/REPORT.md`, D-030) · Reference: iPhone Duo "Whatever shape your day takes." (`references/leadership/DOSSIER.md`)
 
 ## 1. Objective
 An editorial photography row celebrating partner organisations — large, rhythmically varied images with short inline
