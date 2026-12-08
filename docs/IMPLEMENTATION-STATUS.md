@@ -1,0 +1,32 @@
+# Implementation status
+
+States (MASTER-SPEC §17): Not started → Reference verified → Specification ready → Media ready → Implemented →
+Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
+separately.
+
+_Last updated: 2026-12-08._
+
+| # | Section | Status | Interaction | Media (temporary) | Blocking items |
+|---|---|---|---|---|---|
+| 01 | Hero | Specification ready | — | Not started | Decisions H-1 (small-viewport pin), H-2 (logo placement); video source |
+| 02 | Logo strip | Specification ready | — | Not started | Company list + logo files |
+| 03 | Information | Specification ready | — | Not started | Subject matter / copy |
+| 04 | History | Specification ready | — | Not started | Seven chapter contents |
+| 05 | Projects (gallery) | Specification ready | — | Not started | Half-tile design approval; four projects |
+| 05b | Case-study modal | Specification ready | — | Not started | Case-study content |
+| 06 | Side Quests | Specification ready | — | Not started | Five projects |
+| 07 | My Book | Specification ready | — | Not started | Title / cover; scroll-mapping verification |
+| 08 | Leadership | Specification ready | — | Not started | Partner list + photography |
+| 09 | Final CTA | Provisional | — | — | Creative direction |
+| 10 | Footer | Provisional | — | — | Creative direction |
+| — | Menu | Deferred | — | — | Separate design |
+
+Reference verification: complete for all seven referenced sections (see REFERENCE-REGISTRY, incl. known gaps).
+
+## Stage log
+| Date | Stage | Result |
+|---|---|---|
+| 2026-12-08 | Repository inspection + documentation foundation | Empty repo; docs established; capabilities recorded |
+| 2026-12-08 | Reference verification | 7 dossiers, 8 viewports, scroll traces, interaction tests |
+| 2026-12-08 | Canonical specifications | 11 specs (incl. 05b modal); conflicts C1–C14 resolved |
+| next | Design system + homepage foundation | — |

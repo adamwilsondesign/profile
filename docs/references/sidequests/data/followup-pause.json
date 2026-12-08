@@ -1,0 +1,2206 @@
+{
+ "1440x900": {
+  "start": [
+   {
+    "t": 1796696746818,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0.4,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696747331,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0.9,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696747846,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 1.4,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696748358,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 1.9,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696748870,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 2.4,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696749375,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 2.9,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696749881,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696750385,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   }
+  ],
+  "pausedAt": {
+   "t": 1796696750505,
+   "cur": 0,
+   "sl": 0,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 3.4,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     90,
+     1260
+    ],
+    [
+     1370,
+     1260
+    ],
+    [
+     2650,
+     1260
+    ]
+   ]
+  },
+  "whilePaused": [
+   {
+    "t": 1796696751508,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696752511,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696753516,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696754519,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696755528,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696756533,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696757537,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696758539,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696759543,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696760547,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   }
+  ],
+  "resumedAt": {
+   "t": 1796696760592,
+   "cur": 0,
+   "sl": 0,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 3.4,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     90,
+     1260
+    ],
+    [
+     1370,
+     1260
+    ],
+    [
+     2650,
+     1260
+    ]
+   ]
+  },
+  "afterResume": [
+   {
+    "t": 1796696761609,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ],
+     [
+      2650,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696762617,
+    "cur": 1,
+    "sl": 402,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -312,
+      1260
+     ],
+     [
+      968,
+      1260
+     ],
+     [
+      2248,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696763622,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696764633,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696765639,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696766642,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696767647,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696768651,
+    "cur": 1,
+    "sl": 1280,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ],
+     [
+      1370,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696769655,
+    "cur": 2,
+    "sl": 2394,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -2304,
+      1260
+     ],
+     [
+      -1024,
+      1260
+     ],
+     [
+      256,
+      1260
+     ]
+    ]
+   },
+   {
+    "t": 1796696770665,
+    "cur": 2,
+    "sl": 2560,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -2470,
+      1260
+     ],
+     [
+      -1190,
+      1260
+     ],
+     [
+      90,
+      1260
+     ]
+    ]
+   }
+  ],
+  "offscreen": {
+   "t": 1796696773642,
+   "cur": 2,
+   "sl": 2560,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 2.2,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     -2470,
+     1260
+    ],
+    [
+     -1190,
+     1260
+    ],
+    [
+     90,
+     1260
+    ]
+   ]
+  },
+  "returned": {
+   "t": 1796696776614,
+   "cur": 2,
+   "sl": 2560,
+   "btn": "Pause highlight gallery",
+   "vids": [
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 2.2,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     -2470,
+     1260
+    ],
+    [
+     -1190,
+     1260
+    ],
+    [
+     90,
+     1260
+    ]
+   ]
+  },
+  "scroller": {
+   "overflowX": "scroll",
+   "snap": "x mandatory",
+   "touchAction": "auto",
+   "cls": "media-gallery-wrapper"
+  }
+ },
+ "390x844": {
+  "start": [
+   {
+    "t": 1796696781585,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0.5,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696782089,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 1,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696782598,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 1.5,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696783102,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 2,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696783606,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 2.5,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696784114,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696784618,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696785121,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   }
+  ],
+  "pausedAt": {
+   "t": 1796696785227,
+   "cur": 0,
+   "sl": 0,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 3.4,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     24,
+     321
+    ],
+    [
+     366,
+     321
+    ],
+    [
+     707,
+     321
+    ]
+   ]
+  },
+  "whilePaused": [
+   {
+    "t": 1796696786231,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696787235,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696788240,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696789246,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696790250,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696791255,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696792259,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696793263,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696794267,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696795271,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Play highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   }
+  ],
+  "resumedAt": {
+   "t": 1796696795306,
+   "cur": 0,
+   "sl": 0,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 3.4,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     24,
+     321
+    ],
+    [
+     366,
+     321
+    ],
+    [
+     707,
+     321
+    ]
+   ]
+  },
+  "afterResume": [
+   {
+    "t": 1796696796311,
+    "cur": 0,
+    "sl": 0,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      24,
+      321
+     ],
+     [
+      366,
+      321
+     ],
+     [
+      707,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696797323,
+    "cur": 1,
+    "sl": 90,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -66,
+      321
+     ],
+     [
+      276,
+      321
+     ],
+     [
+      617,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696798328,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696799333,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696800337,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696801343,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696802348,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696803353,
+    "cur": 1,
+    "sl": 341,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -317,
+      321
+     ],
+     [
+      25,
+      321
+     ],
+     [
+      366,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696804365,
+    "cur": 2,
+    "sl": 634,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.2,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -610,
+      321
+     ],
+     [
+      -268,
+      321
+     ],
+     [
+      73,
+      321
+     ]
+    ]
+   },
+   {
+    "t": 1796696805369,
+    "cur": 2,
+    "sl": 683,
+    "btn": "Pause highlight gallery",
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.2,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     [
+      -659,
+      321
+     ],
+     [
+      -317,
+      321
+     ],
+     [
+      24,
+      321
+     ]
+    ]
+   }
+  ],
+  "offscreen": {
+   "t": 1796696808362,
+   "cur": 2,
+   "sl": 683,
+   "btn": "Play highlight gallery",
+   "vids": [
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 2.2,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     -659,
+     321
+    ],
+    [
+     -317,
+     321
+    ],
+    [
+     24,
+     321
+    ]
+   ]
+  },
+  "returned": {
+   "t": 1796696811337,
+   "cur": 2,
+   "sl": 683,
+   "btn": "Pause highlight gallery",
+   "vids": [
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 2.2,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    }
+   ],
+   "cards": [
+    [
+     -659,
+     321
+    ],
+    [
+     -317,
+     321
+    ],
+    [
+     24,
+     321
+    ]
+   ]
+  },
+  "scroller": {
+   "overflowX": "scroll",
+   "snap": "x mandatory",
+   "touchAction": "auto",
+   "cls": "media-gallery-wrapper"
+  }
+ }
+}

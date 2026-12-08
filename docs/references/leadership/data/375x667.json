@@ -1,0 +1,1046 @@
+{
+ "section": "leadership",
+ "url": "https://www.apple.com/ca/iphone-duo/",
+ "viewport": {
+  "name": "375x667",
+  "width": 375,
+  "height": 667,
+  "mobile": true
+ },
+ "capturedAt": "2026-12-08T02:26:14.752Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 6361.125,
+  "height": 598,
+  "bottom": 6959.125
+ },
+ "measureAtTop": {
+  "block": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -158.9,
+     "w": 375,
+     "h": 692,
+     "docY": 6267
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "112px",
+     "width": "375px",
+     "height": "692px",
+     "transition": "all"
+    },
+    "class": "margin-block-start-144-large margin-block-start-120-medium margin-block-start-112-small staggered-end"
+   }
+  ],
+  "header": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": -158.9,
+     "w": 328.1,
+     "h": 72,
+     "docY": 6267
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "36px",
+     "letterSpacing": "0.128px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "328.125px",
+     "height": "72px",
+     "transition": "all"
+    },
+    "text": "Whatever shape your day takes.",
+    "class": "section-header-headline typography-section-header-headline"
+   }
+  ],
+  "gallery": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -64.9,
+     "w": 375,
+     "h": 598,
+     "docY": 6361
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "375px",
+     "height": "598px",
+     "transition": "all"
+    },
+    "class": "gallery gallery-gallery scroll-gallery slide-gallery show"
+   }
+  ],
+  "scroller": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -64.9,
+     "w": 375,
+     "h": 598,
+     "docY": 6361
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "scroll auto",
+     "overflowX": "scroll",
+     "scrollSnapType": "x mandatory",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "10px",
+     "paddingBottom": "30px",
+     "marginTop": "-10px",
+     "marginBottom": "-30px",
+     "width": "375px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "class": "scroll-container",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1303,
+     "clientWidth": 375
+    }
+   }
+  ],
+  "itemContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -54.9,
+     "w": 1303.3,
+     "h": 558,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingRight": "23.4375px",
+     "paddingLeft": "23.4375px",
+     "width": "1256.44px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "class": "item-container"
+   }
+  ],
+  "cards": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 558,
+     "docY": 6371
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "text": "StandBy. Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets.",
+    "class": "card-container gallery-item width-66 current"
+   },
+   {
+    "rect": {
+     "x": 342.5,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 558,
+     "docY": 6371
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "text": "Siri AI. Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2",
+    "class": "card-container gallery-item width-50"
+   },
+   {
+    "rect": {
+     "x": 661.7,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 558,
+     "docY": 6371
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "text": "Flexible views. With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle. © 2026 MLS. All Major League Soccer trademarks and copyrights used by permission. All rights reserved.",
+    "class": "card-container gallery-item width-66"
+   },
+   {
+    "rect": {
+     "x": 980.8,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 558,
+     "docY": 6371
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start end",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "558px",
+     "transition": "all"
+    },
+    "text": "Hands‑free. iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone.",
+    "class": "card-container gallery-item width-66"
+   }
+  ],
+  "tiles": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 342.5,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 661.7,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 980.8,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   }
+  ],
+  "images": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "apps__d6ccnu5vua0y_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 342.5,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "media__ccpeh3rqgupe_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 661.7,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "flexible_viewing__b2291bar6eqa_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 980.8,
+     "y": -54.9,
+     "w": 299.1,
+     "h": 375,
+     "docY": 6371
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "299.109px",
+     "height": "375px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "facetime__es5go1wsw7ee_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   }
+  ],
+  "caption": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": 320.1,
+     "w": 299.1,
+     "h": 136,
+     "docY": 6746
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "267.109px",
+     "height": "108px",
+     "transition": "all"
+    },
+    "text": "StandBy. Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets.",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 342.5,
+     "y": 320.1,
+     "w": 299.1,
+     "h": 100,
+     "docY": 6746
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "267.109px",
+     "height": "72px",
+     "transition": "all"
+    },
+    "text": "Siri AI. Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 661.7,
+     "y": 320.1,
+     "w": 299.1,
+     "h": 118,
+     "docY": 6746
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "267.109px",
+     "height": "90px",
+     "transition": "all"
+    },
+    "text": "Flexible views. With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle.",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 980.8,
+     "y": 320.1,
+     "w": 299.1,
+     "h": 82,
+     "docY": 6746
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "267.109px",
+     "height": "54px",
+     "transition": "all"
+    },
+    "text": "Hands‑free. iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone.",
+    "class": "caption caption-primary"
+   }
+  ],
+  "captionHead": [
+   {
+    "rect": {
+     "x": 39.4,
+     "y": 349.1,
+     "w": 56.7,
+     "h": 16,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "StandBy.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 358.5,
+     "y": 349.1,
+     "w": 40.7,
+     "h": 16,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Siri AI.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 677.7,
+     "y": 349.1,
+     "w": 92,
+     "h": 16,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Flexible views.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 996.8,
+     "y": 349.1,
+     "w": 76.4,
+     "h": 16,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Hands‑free.",
+    "class": "caption-heading"
+   }
+  ],
+  "captionBody": [
+   {
+    "rect": {
+     "x": 39.4,
+     "y": 349.1,
+     "w": 264.9,
+     "h": 106,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets."
+   },
+   {
+    "rect": {
+     "x": 358.5,
+     "y": 349.1,
+     "w": 265.7,
+     "h": 70,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2"
+   },
+   {
+    "rect": {
+     "x": 677.7,
+     "y": 349.1,
+     "w": 259.2,
+     "h": 88,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle."
+   },
+   {
+    "rect": {
+     "x": 996.8,
+     "y": 349.1,
+     "w": 258.2,
+     "h": 52,
+     "docY": 6775
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone."
+   }
+  ],
+  "paddlenav": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": 503.1,
+     "w": 328.1,
+     "h": 68,
+     "docY": 6929
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "568px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "24px",
+     "width": "328.125px",
+     "height": "44px",
+     "transition": "opacity 0.2s ease-out"
+    },
+    "class": "scroll-gallery-paddlenav paddlenav paddlenav-alpha"
+   }
+  ],
+  "prev": [
+   {
+    "rect": {
+     "x": 261.6,
+     "y": 531.1,
+     "w": 36,
+     "h": 36,
+     "docY": 6957
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "22px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "17px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "opacity": "0.42",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Previous item in Versatility gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-previous",
+    "disabled": true
+   }
+  ],
+  "next": [
+   {
+    "rect": {
+     "x": 315.6,
+     "y": 531.1,
+     "w": 36,
+     "h": 36,
+     "docY": 6957
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "22px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "17px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Next item in Versatility gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-next",
+    "disabled": false
+   }
+  ],
+  "_page": {
+   "scrollY": 6426,
+   "innerWidth": 375,
+   "innerHeight": 667,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 27468
+  }
+ }
+}

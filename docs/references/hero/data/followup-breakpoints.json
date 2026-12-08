@@ -1,0 +1,716 @@
+{
+ "768x1024": {
+  "headline": [
+   {
+    "rect": {
+     "x": 90.5,
+     "y": 34,
+     "w": 587.1,
+     "h": 136,
+     "docY": 4547
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "700",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(255, 255, 255)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11px",
+     "width": "587.062px",
+     "height": "136px",
+     "transition": "color 1s"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 48,
+     "w": 768,
+     "h": 976,
+     "docY": 4561
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "top": "48px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "976px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -396.2,
+     "y": 48,
+     "w": 1560.4,
+     "h": 976,
+     "docY": 4561
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "1560.42px",
+     "height": "976px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/medium.mp4",
+     "duration": 14.5,
+     "currentTime": 0.23,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1068,
+     "videoHeight": 668
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 4513,
+   "innerWidth": 768,
+   "innerHeight": 1024,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 30504
+  }
+ },
+ "900x1024": {
+  "headline": [
+   {
+    "rect": {
+     "x": 156.5,
+     "y": 34,
+     "w": 587.1,
+     "h": 136,
+     "docY": 4547
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "700",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(255, 255, 255)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11px",
+     "width": "587.062px",
+     "height": "136px",
+     "transition": "color 1s"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 52,
+     "w": 900,
+     "h": 972,
+     "docY": 4565
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "top": "52px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "900px",
+     "height": "972px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -327,
+     "y": 52,
+     "w": 1554,
+     "h": 972,
+     "docY": 4565
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "1554.03px",
+     "height": "972px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/medium.mp4",
+     "duration": 14.5,
+     "currentTime": 0.33,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1068,
+     "videoHeight": 668
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 4513,
+   "innerWidth": 900,
+   "innerHeight": 1024,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 30588
+  }
+ },
+ "1068x800": {
+  "headline": [
+   {
+    "rect": {
+     "x": 240.5,
+     "y": 34,
+     "w": 587.1,
+     "h": 136,
+     "docY": 3763
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "700",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(255, 255, 255)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11px",
+     "width": "587.062px",
+     "height": "136px",
+     "transition": "color 1s"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 52,
+     "w": 1068,
+     "h": 748,
+     "docY": 3781
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "top": "52px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1068px",
+     "height": "748px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -63.9,
+     "y": 52,
+     "w": 1195.9,
+     "h": 748,
+     "docY": 3781
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "1195.89px",
+     "height": "748px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/medium.mp4",
+     "duration": 14.5,
+     "currentTime": 0.46,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1068,
+     "videoHeight": 668
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 3729,
+   "innerWidth": 1068,
+   "innerHeight": 800,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 27493
+  }
+ },
+ "1069x800": {
+  "headline": [
+   {
+    "rect": {
+     "x": 172.6,
+     "y": 40.5,
+     "w": 723.8,
+     "h": 168,
+     "docY": 3966
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "80px",
+     "fontWeight": "700",
+     "lineHeight": "84px",
+     "letterSpacing": "-1.2px",
+     "color": "rgb(255, 255, 255)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "13px",
+     "width": "723.75px",
+     "height": "168px",
+     "transition": "color 1s"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 52,
+     "w": 1069,
+     "h": 748,
+     "docY": 3977
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "top": "52px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1069px",
+     "height": "748px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -77.5,
+     "y": 52,
+     "w": 1224,
+     "h": 748,
+     "docY": 3977
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "1224px",
+     "height": "748px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/large.mp4",
+     "duration": 14.5,
+     "currentTime": 0.51,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1800,
+     "videoHeight": 1100
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 3925,
+   "innerWidth": 1069,
+   "innerHeight": 800,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 31197
+  }
+ },
+ "734x900": {
+  "headline": [
+   {
+    "rect": {
+     "x": 172,
+     "y": 147,
+     "w": 390,
+     "h": 88,
+     "docY": 3308
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "40px",
+     "fontWeight": "700",
+     "lineHeight": "44px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingRight": "7px",
+     "paddingLeft": "7px",
+     "marginTop": "14px",
+     "width": "376px",
+     "height": "88px",
+     "transition": "all"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 295,
+     "w": 734,
+     "h": 458,
+     "docY": 3456
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "734px",
+     "height": "458px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 295,
+     "w": 734,
+     "h": 458,
+     "docY": 3456
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "734px",
+     "height": "458px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/small.mp4",
+     "duration": 14.5,
+     "currentTime": 0.37,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 734,
+     "videoHeight": 458
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 3161,
+   "innerWidth": 734,
+   "innerHeight": 900,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 23353
+  }
+ },
+ "735x900": {
+  "headline": [
+   {
+    "rect": {
+     "x": 74,
+     "y": 34,
+     "w": 587.1,
+     "h": 136,
+     "docY": 4113
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "700",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(255, 255, 255)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11px",
+     "width": "587.062px",
+     "height": "136px",
+     "transition": "color 1s"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 48,
+     "w": 735,
+     "h": 852,
+     "docY": 4127
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "top": "48px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "735px",
+     "height": "852px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -313.6,
+     "y": 48,
+     "w": 1362.2,
+     "h": 852,
+     "docY": 4127
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "1362.17px",
+     "height": "852px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/medium.mp4",
+     "duration": 14.5,
+     "currentTime": 0.39,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1068,
+     "videoHeight": 668
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "_page": {
+   "scrollY": 4079,
+   "innerWidth": 735,
+   "innerHeight": 900,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 28756
+  }
+ }
+}

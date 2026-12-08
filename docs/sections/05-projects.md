@@ -1,0 +1,71 @@
+# 05 — Projects (gallery) · canonical specification
+
+Status: **Specification ready** · Reference: iPad Pro "M5. Creator. Accelerator." (`references/projects/DOSSIER.md` §A)
+The case-study modal is a **separate component**: `05b-case-study-modal.md`.
+
+## 1. Objective
+Present four flagship projects as cinematic showcases on a dark surface, each with a floating "Learn more" control that
+opens the shared editorial case study.
+
+## 2. User-approved adaptations
+**Exactly four** project showcases in the order **full width → half width → half width → full width**. Each opens
+the **same reusable** case-study modal populated with its own content.
+
+## 3. Verified reference composition (full-width tile)
+Black surface; oversized product media bleeding beyond the content column (1752 px box at 1440, clipped by viewport);
+centred 80 px near-white headline below the media (above it on small, left-aligned); centred 735 px lead paragraph
+(21/29 w600 `#86868b`, white emphasis); stats row; floating 375×56 "Learn how … ⊕" pill sticky 30 px above the viewport
+bottom while the tile is on screen, collapsing to a 56 px circle as the tile leaves.
+
+**No reference exists for the half-width tile** — every iPad Pro theme subsection is a full-width stacked block.
+
+## 4. Measured responsive geometry
+Full-width tile (reference): headline 80/84 (≥ 1069), 64/68 (medium), 40/44 left-aligned above media (small); lead
+paragraph 735 px / 341 px; media overflow ≈ 1.22× viewport width at 1440; pill 375×56 (324×56 small), bottom offset
+30 px; pill pinned ≈ 1280 px at 1440 / 1160 px at 390.
+
+Half-width tile (**designed, provisional**, to be validated in the foundation stage): two tiles side by side inside the
+1260 px content column with a 20 px gutter (design-system gallery gap) → 620 px each at 1440; media contained within
+the tile (no overflow, 28 px radius as in other Apple tile references); headline at section-header scale (48/52);
+paragraph optional/short; its own floating "Learn more" pill bottom-centred **within the tile** (not viewport-sticky,
+because two sticky pills side by side would collide). Below 735 px the two half tiles stack as full-width small tiles.
+
+## 5. Content architecture
+`projects[4]: { id, layout: 'full'|'half', title, lead, stats?[], media: {video|image by breakpoint, poster},
+ctaLabel, caseStudy: <ref to case-study content> }`. Validation: exactly four, layouts exactly
+[full, half, half, full].
+
+## 6. Media requirements
+Full tiles: oversized hero media (≈ 1.2× content width, transparent/black background so overflow reads as bleed),
+play-once or loop (reference plays once, 5.47 s). Half tiles: 4:5 or 1:1 contained media. Per-breakpoint encodes.
+Temporary: rendered device/product compositions or project imagery — never repeated across tiles.
+
+## 7. Observable interaction behaviour
+- Full tiles: media plays when the tile enters (once); pill expands from 56 px circle to full label as the tile
+  enters, stays sticky near the viewport bottom, collapses as the tile leaves.
+- Half tiles: in-tile CTA; hover lifts nothing (no card shadows — creative direction).
+- Activating any CTA opens the case-study modal with that project's content; on close, focus returns to that CTA and
+  scroll position is unchanged.
+
+## 8. Technical implementation approach
+Gallery is a plain section of four tiles (CSS grid for the half row). Sticky pill: `position: sticky; bottom: 30px`
+inside each full tile, width animation driven by an IntersectionObserver ratio (transform/clip, not width, for
+compositor-friendliness). The gallery only emits `openCaseStudy(projectId, triggerEl)`; it knows nothing about modal
+internals.
+
+## 9. Section-specific accessibility
+CTAs are buttons with project-specific names ("Learn more about <project>"); `aria-haspopup="dialog"`. Media alt
+text; reduced motion: posters only.
+
+## 10. Acceptance criteria
+Exactly four tiles in the specified arrangement at ≥ 735; stacked at ≤ 734; full-tile geometry per §4 (±2 px vs
+reference at 1440/1024/390); pill sticky range and collapse behaviour match reference within ±20 px; modal opens for
+each tile with the correct content.
+
+## 11. Required QA evidence
+Side-by-side full tile vs `_captures/projects/*-01-top.jpg`; half-tile row screenshots at 1440/1024/768 (no reference —
+design review instead); pill sticky trace; modal-open per tile.
+
+## 12. Unresolved assumptions
+Half-tile design (no reference) needs user approval; project list, media and copy (user); whether full-tile media
+should play once (reference) or loop.

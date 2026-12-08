@@ -1,0 +1,3515 @@
+{
+ "390x844": {
+  "viewport": {
+   "name": "390x844",
+   "width": 390,
+   "height": 844,
+   "mobile": true
+  },
+  "component": {
+   "top": 1923,
+   "height": 640,
+   "bottom": 2563
+  },
+  "initial": {
+   "scrollY": 1743,
+   "group": {
+    "x": 0,
+    "y": 744,
+    "w": 390,
+    "h": 56,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": 25,
+     "y": 744,
+     "w": 146,
+     "h": 56,
+     "bgw": 146,
+     "bgh": 56,
+     "cls": "control-item control-color control-color"
+    },
+    {
+     "x": 182,
+     "y": 744,
+     "w": 279,
+     "h": 56,
+     "bgw": 279,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 473,
+     "y": 744,
+     "w": 241,
+     "h": 56,
+     "bgw": 241,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 725,
+     "y": 744,
+     "w": 151,
+     "h": 56,
+     "bgw": 151,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 887,
+     "y": 744,
+     "w": 261,
+     "h": 56,
+     "bgw": 261,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1159,
+     "y": 744,
+     "w": 177,
+     "h": 56,
+     "bgw": 177,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1347,
+     "y": 744,
+     "w": 175,
+     "h": 56,
+     "bgw": 175,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": [
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 171,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 142,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 462,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 433,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 713,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 685,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 875,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 847,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1148,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 1119,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1336,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 1307,
+     "y": 712,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    }
+   ]
+  },
+  "steps": [
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 40,
+      "y": 525,
+      "w": 310,
+      "h": 155,
+      "bgw": 310,
+      "bgh": 155,
+      "cls": "control-item control-color expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1000,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 960,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1310,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 370,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 1863,
+    "group": {
+     "x": 0,
+     "y": 624,
+     "w": 390,
+     "h": 56,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": -280,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 40,
+      "y": 552,
+      "w": 310,
+      "h": 128,
+      "bgw": 310,
+      "bgh": 128,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 360,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 680,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1320,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1640,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 1960,
+      "y": 624,
+      "w": 310,
+      "h": 56,
+      "bgw": 310,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 30,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 0,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 350,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 320,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 670,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 640,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 990,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1280,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1630,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1600,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 1950,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 1920,
+      "y": 592,
+      "w": 40,
+      "h": 88,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 334,
+      "y": 80,
+      "w": 36,
+      "h": 36,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 50,
+     "y": 636,
+     "disabled": false
+    }
+   }
+  ],
+  "atComponent": {
+   "scrollY": 1863,
+   "group": {
+    "x": 0,
+    "y": 624,
+    "w": 390,
+    "h": 56,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": 24,
+     "y": 624,
+     "w": 146,
+     "h": 56,
+     "bgw": 146,
+     "bgh": 56,
+     "cls": "control-item control-color control-color"
+    },
+    {
+     "x": 182,
+     "y": 624,
+     "w": 279,
+     "h": 56,
+     "bgw": 279,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 473,
+     "y": 624,
+     "w": 240,
+     "h": 56,
+     "bgw": 240,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 725,
+     "y": 624,
+     "w": 151,
+     "h": 56,
+     "bgw": 151,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 888,
+     "y": 624,
+     "w": 260,
+     "h": 56,
+     "bgw": 260,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1160,
+     "y": 624,
+     "w": 177,
+     "h": 56,
+     "bgw": 177,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1348,
+     "y": 624,
+     "w": 175,
+     "h": 56,
+     "bgw": 175,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": [
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 170,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 142,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 461,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 433,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 713,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 685,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 876,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 848,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1148,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 1120,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1336,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 1308,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    }
+   ]
+  },
+  "afterClose": {
+   "scrollY": 1863,
+   "group": {
+    "x": 0,
+    "y": 624,
+    "w": 390,
+    "h": 56,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": -102,
+     "y": 624,
+     "w": 146,
+     "h": 56,
+     "bgw": 146,
+     "bgh": 56,
+     "cls": "control-item control-color"
+    },
+    {
+     "x": 56,
+     "y": 624,
+     "w": 279,
+     "h": 56,
+     "bgw": 279,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 346,
+     "y": 624,
+     "w": 240,
+     "h": 56,
+     "bgw": 240,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 599,
+     "y": 624,
+     "w": 151,
+     "h": 56,
+     "bgw": 151,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 761,
+     "y": 624,
+     "w": 260,
+     "h": 56,
+     "bgw": 260,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1033,
+     "y": 624,
+     "w": 177,
+     "h": 56,
+     "bgw": 177,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 1222,
+     "y": 624,
+     "w": 175,
+     "h": 56,
+     "bgw": 175,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": [
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 44,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 16,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 334,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 306,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 587,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 559,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 749,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 721,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1021,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 993,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Next item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-next",
+     "x": 1210,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    },
+    {
+     "aria": "Previous item in Take a closer look gallery",
+     "cls": "paddlenav-button paddlenav-prev",
+     "x": 1182,
+     "y": 592,
+     "w": 40,
+     "h": 88,
+     "disabled": false,
+     "op": "1"
+    }
+   ]
+  },
+  "swipe": {
+   "scrollable": true,
+   "cls": "controls activated intro-complete",
+   "scrollWidth": 1504,
+   "clientWidth": 390,
+   "scrollLeft": 0,
+   "snap": "none"
+  }
+ },
+ "768x1024": {
+  "viewport": {
+   "name": "768x1024",
+   "width": 768,
+   "height": 1024,
+   "mobile": true
+  },
+  "component": {
+   "top": 2242,
+   "height": 720,
+   "bottom": 2962
+  },
+  "initial": {
+   "scrollY": 2038,
+   "group": {
+    "x": 48,
+    "y": 332,
+    "w": 315,
+    "h": 464,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": 48,
+     "y": 332,
+     "w": 150,
+     "h": 56,
+     "bgw": 150,
+     "bgh": 56,
+     "cls": "control-item control-color control-color"
+    },
+    {
+     "x": 48,
+     "y": 400,
+     "w": 315,
+     "h": 56,
+     "bgw": 315,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 468,
+     "w": 269,
+     "h": 56,
+     "bgw": 269,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 536,
+     "w": 161,
+     "h": 56,
+     "bgw": 161,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 604,
+     "w": 293,
+     "h": 56,
+     "bgw": 293,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 672,
+     "w": 193,
+     "h": 56,
+     "bgw": 193,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 740,
+     "w": 190,
+     "h": 56,
+     "bgw": 190,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": []
+  },
+  "steps": [
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 127,
+     "w": 374,
+     "h": 586,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 127,
+      "w": 374,
+      "h": 178,
+      "bgw": 374,
+      "bgh": 178,
+      "cls": "control-item control-color expanded"
+     },
+     {
+      "x": 48,
+      "y": 317,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 385,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 453,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 521,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 589,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 657,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": true,
+      "op": "0.36"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 138,
+     "w": 374,
+     "h": 564,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 138,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 206,
+      "w": 374,
+      "h": 156,
+      "bgw": 374,
+      "bgh": 156,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 48,
+      "y": 374,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 442,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 510,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 578,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 646,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 126,
+     "w": 374,
+     "h": 589,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 126,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 194,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 262,
+      "w": 374,
+      "h": 181,
+      "bgw": 374,
+      "bgh": 181,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 48,
+      "y": 455,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 523,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 591,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 659,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 113,
+     "w": 374,
+     "h": 614,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 113,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 181,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 249,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 317,
+      "w": 374,
+      "h": 206,
+      "bgw": 374,
+      "bgh": 206,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 48,
+      "y": 535,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 603,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 671,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 126,
+     "w": 374,
+     "h": 589,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 126,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 194,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 262,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 330,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 398,
+      "w": 374,
+      "h": 181,
+      "bgw": 374,
+      "bgh": 181,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 48,
+      "y": 591,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 659,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 113,
+     "w": 374,
+     "h": 614,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 113,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 181,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 249,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 317,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 385,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 453,
+      "w": 374,
+      "h": 206,
+      "bgw": 374,
+      "bgh": 206,
+      "cls": "control-item expanded"
+     },
+     {
+      "x": 48,
+      "y": 671,
+      "w": 190,
+      "h": 56,
+      "bgw": 190,
+      "bgh": 56,
+      "cls": "control-item"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 101,
+     "w": 374,
+     "h": 639,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 101,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 169,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 237,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 305,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 373,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 441,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 509,
+      "w": 374,
+      "h": 231,
+      "bgw": 374,
+      "bgh": 231,
+      "cls": "control-item expanded"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": true,
+      "op": "0.36"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": false
+    }
+   },
+   {
+    "scrollY": 2182,
+    "group": {
+     "x": 48,
+     "y": 101,
+     "w": 374,
+     "h": 639,
+     "transform": "none",
+     "overflowX": "visible",
+     "scrollLeft": 0,
+     "parentScrollLeft": 0
+    },
+    "items": [
+     {
+      "x": 48,
+      "y": 101,
+      "w": 150,
+      "h": 56,
+      "bgw": 150,
+      "bgh": 56,
+      "cls": "control-item control-color"
+     },
+     {
+      "x": 48,
+      "y": 169,
+      "w": 315,
+      "h": 56,
+      "bgw": 315,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 237,
+      "w": 269,
+      "h": 56,
+      "bgw": 269,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 305,
+      "w": 161,
+      "h": 56,
+      "bgw": 161,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 373,
+      "w": 293,
+      "h": 56,
+      "bgw": 293,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 441,
+      "w": 193,
+      "h": 56,
+      "bgw": 193,
+      "bgh": 56,
+      "cls": "control-item"
+     },
+     {
+      "x": 48,
+      "y": 509,
+      "w": 374,
+      "h": 231,
+      "bgw": 374,
+      "bgh": 231,
+      "cls": "control-item expanded"
+     }
+    ],
+    "btns": [
+     {
+      "aria": "Previous item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-prev",
+      "x": 2,
+      "y": 366,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     },
+     {
+      "aria": "Next item in Take a closer look gallery",
+      "cls": "paddlenav-button paddlenav-next",
+      "x": 2,
+      "y": 430,
+      "w": 44,
+      "h": 44,
+      "disabled": true,
+      "op": "0.36"
+     },
+     {
+      "aria": "Close",
+      "cls": "close-button visible",
+      "x": 708,
+      "y": 76,
+      "w": 44,
+      "h": 44,
+      "disabled": false,
+      "op": "1"
+     }
+    ],
+    "clickedNext": {
+     "x": 24,
+     "y": 452,
+     "disabled": true
+    }
+   }
+  ],
+  "atComponent": {
+   "scrollY": 2182,
+   "group": {
+    "x": 48,
+    "y": 188,
+    "w": 315,
+    "h": 464,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": 48,
+     "y": 188,
+     "w": 150,
+     "h": 56,
+     "bgw": 150,
+     "bgh": 56,
+     "cls": "control-item control-color control-color"
+    },
+    {
+     "x": 48,
+     "y": 256,
+     "w": 315,
+     "h": 56,
+     "bgw": 315,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 324,
+     "w": 269,
+     "h": 56,
+     "bgw": 269,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 392,
+     "w": 161,
+     "h": 56,
+     "bgw": 161,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 460,
+     "w": 293,
+     "h": 56,
+     "bgw": 293,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 528,
+     "w": 193,
+     "h": 56,
+     "bgw": 193,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 596,
+     "w": 190,
+     "h": 56,
+     "bgw": 190,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": []
+  },
+  "afterClose": {
+   "scrollY": 2182,
+   "group": {
+    "x": 48,
+    "y": 188,
+    "w": 315,
+    "h": 464,
+    "transform": "none",
+    "overflowX": "visible",
+    "scrollLeft": 0,
+    "parentScrollLeft": 0
+   },
+   "items": [
+    {
+     "x": 48,
+     "y": 188,
+     "w": 150,
+     "h": 56,
+     "bgw": 150,
+     "bgh": 56,
+     "cls": "control-item control-color"
+    },
+    {
+     "x": 48,
+     "y": 256,
+     "w": 315,
+     "h": 56,
+     "bgw": 315,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 324,
+     "w": 269,
+     "h": 56,
+     "bgw": 269,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 392,
+     "w": 161,
+     "h": 56,
+     "bgw": 161,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 460,
+     "w": 293,
+     "h": 56,
+     "bgw": 293,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 528,
+     "w": 193,
+     "h": 56,
+     "bgw": 193,
+     "bgh": 56,
+     "cls": "control-item"
+    },
+    {
+     "x": 48,
+     "y": 596,
+     "w": 190,
+     "h": 56,
+     "bgw": 190,
+     "bgh": 56,
+     "cls": "control-item"
+    }
+   ],
+   "btns": []
+  },
+  "swipe": {
+   "scrollable": true,
+   "cls": "control-group",
+   "scrollWidth": 720,
+   "clientWidth": 315,
+   "scrollLeft": 0,
+   "snap": "none"
+  }
+ }
+}

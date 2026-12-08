@@ -1,0 +1,999 @@
+{
+ "section": "history",
+ "url": "https://www.apple.com/ca/apple-watch-ultra-4/",
+ "viewport": {
+  "name": "375x667",
+  "width": 375,
+  "height": 667,
+  "mobile": true
+ },
+ "capturedAt": "2026-12-08T02:18:08.159Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 1743,
+  "height": 932,
+  "bottom": 2675
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 375,
+     "h": 932,
+     "docY": 1743
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(17, 17, 17)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "112px",
+     "paddingBottom": "112px",
+     "width": "375px",
+     "height": "708px",
+     "transition": "all"
+    },
+    "class": "section section-product-viewer theme-dark background-alt staggered-end"
+   }
+  ],
+  "header": [
+   {
+    "rect": {
+     "x": 23.4,
+     "y": 112,
+     "w": 328.1,
+     "h": 36,
+     "docY": 1855
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "36px",
+     "letterSpacing": "0.128px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "328.125px",
+     "height": "36px",
+     "transition": "all"
+    },
+    "text": "Take a closer look.",
+    "class": "section-header-headline typography-section-header-headline"
+   }
+  ],
+  "component": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 180,
+     "w": 375,
+     "h": 640,
+     "docY": 1923
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "375px",
+     "height": "640px",
+     "maxWidth": "1440px",
+     "transition": "all"
+    },
+    "aria": "product viewer",
+    "class": "product-viewer-component"
+   }
+  ],
+  "landing": [
+   {
+    "rect": {
+     "x": -179.5,
+     "y": 180,
+     "w": 734,
+     "h": 640,
+     "docY": 1923
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "734px",
+     "height": "640px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "product_finishes__dbkgeoads3e6_small.jpg",
+     "naturalWidth": 734,
+     "naturalHeight": 640
+    }
+   }
+  ],
+  "controls": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 363,
+     "w": 375,
+     "h": 304,
+     "docY": 2106
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, -0.00925126)",
+     "paddingBottom": "20px",
+     "marginTop": "-20px",
+     "width": "375px",
+     "height": "284px",
+     "transition": "all"
+    },
+    "class": "controls activated intro-complete",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1622,
+     "clientWidth": 375
+    }
+   }
+  ],
+  "items": [
+   {
+    "rect": {
+     "x": 23.5,
+     "y": 591,
+     "w": 145.9,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 23.4637, 0)",
+     "width": "145.891px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Black Finishes Finishes. Choose from two aerospace-grade titanium finishes — natural and black. Ultra 4 shown in Black. Finishes. Black Natural",
+    "class": "control-item control-color control-color",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 260,
+     "clientWidth": 146
+    }
+   },
+   {
+    "rect": {
+     "x": 181.4,
+     "y": 591,
+     "w": 278.7,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 181.388, 0)",
+     "width": "278.672px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Battery life and fast charging Battery life and fast charging. Get long-lasting battery life with up to 50 hours of normal use.6 Fast-charge in just 15 minutes for up to 18 hours of use.7",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 327,
+     "clientWidth": 279
+    }
+   },
+   {
+    "rect": {
+     "x": 472.1,
+     "y": 591,
+     "w": 240.1,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 472.117, 0)",
+     "width": "240.062px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Health Sensing System Health Sensing System. Redesigned with more capable optical and electrical sensors and larger, more power-efficient green LEDs, the sensing system unlocks deeper health and fitness insights.",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 308,
+     "clientWidth": 240
+    }
+   },
+   {
+    "rect": {
+     "x": 724.2,
+     "y": 591,
+     "w": 150.5,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 724.227, 0)",
+     "width": "150.5px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Durability Durability. Ultra 4 is built to last with a rugged titanium case and a display crafted from sapphire crystal — one of the strongest naturally occurring materials on Earth. And it’s MIL-STD-810H–tested for extreme environments.8",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 263,
+     "clientWidth": 151
+    }
+   },
+   {
+    "rect": {
+     "x": 886.8,
+     "y": 591,
+     "w": 260,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 886.76, 0)",
+     "width": "259.969px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Water and dust resistance Water and dust resistance. Ultra 4 is rated WR100 — fit for recreational scuba diving to 40 metres and high-speed water sports.9 It’s also IP6X dust-resistant.10",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 317,
+     "clientWidth": 260
+    }
+   },
+   {
+    "rect": {
+     "x": 1158.8,
+     "y": 591,
+     "w": 176.5,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 1158.79, 0)",
+     "width": "176.5px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Action button Action button. One quick press gives you precise, physical control over a variety of customizable functions — like starting a workout, marking a segment, advancing to the next interval or turning on the flashlight.",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 276,
+     "clientWidth": 177
+    }
+   },
+   {
+    "rect": {
+     "x": 1347.3,
+     "y": 591,
+     "w": 174.6,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "228px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 1347.32, 0)",
+     "width": "174.625px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Make it yours Make it yours. Choose from beautiful, endlessly versatile band styles that meet the demands of your daily activities, from workouts to nights out. And create limitless watch face combinations, including the new Siri Modular watch face.",
+    "class": "control-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 275,
+     "clientWidth": 175
+    }
+   }
+  ],
+  "itemBg": [
+   {
+    "rect": {
+     "x": 23.5,
+     "y": 591,
+     "w": 145.9,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "145.891px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 181.4,
+     "y": 591,
+     "w": 278.7,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "278.672px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 472.1,
+     "y": 591,
+     "w": 240.1,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "240.062px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 724.2,
+     "y": 591,
+     "w": 150.5,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "150.5px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 886.8,
+     "y": 591,
+     "w": 260,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "259.969px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 1158.8,
+     "y": 591,
+     "w": 176.5,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "176.5px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   },
+   {
+    "rect": {
+     "x": 1347.3,
+     "y": 591,
+     "w": 174.6,
+     "h": 56,
+     "docY": 2334
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "174.625px",
+     "height": "55.9844px",
+     "backdropFilter": "blur(20.0982px)",
+     "boxShadow": "rgba(0, 0, 0, 0.11) 0px 0px 0.5px 0px inset",
+     "transition": "background-color 0.25s linear"
+    },
+    "class": "control-item-bg"
+   }
+  ],
+  "itemLabel": [
+   {
+    "rect": {
+     "x": 39.5,
+     "y": 607,
+     "w": 98,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "97.9531px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Black Finishes",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 197.4,
+     "y": 607,
+     "w": 230.8,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "230.781px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Battery life and fast charging",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 488.1,
+     "y": 607,
+     "w": 192.2,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "192.156px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Health Sensing System",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 740.2,
+     "y": 607,
+     "w": 102.6,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "102.562px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Durability",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 902.8,
+     "y": 607,
+     "w": 212.1,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "212.078px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Water and dust resistance",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 1174.8,
+     "y": 607,
+     "w": 128.6,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "128.562px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Action button",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   },
+   {
+    "rect": {
+     "x": 1363.3,
+     "y": 607,
+     "w": 126.7,
+     "h": 24,
+     "docY": 2350
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "600",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "126.688px",
+     "height": "24px",
+     "transition": "opacity 0.3s ease-out 0.2s, transform 0.3s ease-out 0.2s"
+    },
+    "text": "Make it yours",
+    "class": "control-item-label typography-all-access-pass-pv-item-label"
+   }
+  ],
+  "colornav": [
+   {
+    "rect": {
+     "x": 135,
+     "y": 732,
+     "w": 32,
+     "h": 35,
+     "docY": 2475
+    },
+    "style": {
+     "display": "list-item",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "-1px",
+     "marginBottom": "-1px",
+     "width": "32px",
+     "height": "35px",
+     "transition": "all"
+    },
+    "text": "Black",
+    "class": "colornav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 66,
+     "clientWidth": 32
+    }
+   },
+   {
+    "rect": {
+     "x": 175,
+     "y": 732,
+     "w": 32,
+     "h": 35,
+     "docY": 2475
+    },
+    "style": {
+     "display": "list-item",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "-1px",
+     "marginBottom": "-1px",
+     "width": "32px",
+     "height": "35px",
+     "transition": "all"
+    },
+    "text": "Natural",
+    "class": "colornav-item"
+   }
+  ],
+  "_page": {
+   "scrollY": 1743,
+   "innerWidth": 375,
+   "innerHeight": 667,
+   "dpr": 1,
+   "bodyBg": "rgb(0, 0, 0)",
+   "docHeight": 31222
+  }
+ }
+}

@@ -1,0 +1,1384 @@
+{
+ "section": "projects",
+ "url": "https://www.apple.com/ca/ipad-pro/",
+ "viewport": {
+  "name": "1024x768",
+  "width": 1024,
+  "height": 768,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:16:09.995Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 2980.515625,
+  "height": 1485,
+  "bottom": 4465.515625
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.5,
+     "w": 1024,
+     "h": 1485,
+     "docY": 2981
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "140px",
+     "width": "1024px",
+     "height": "1345px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-chip"
+   }
+  ],
+  "themes": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.5,
+     "w": 1024,
+     "h": 17021.2,
+     "docY": 2981
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "17021.2px",
+     "transition": "all"
+    },
+    "class": "section section-themes",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1052,
+     "clientWidth": 1024
+    }
+   }
+  ],
+  "themeSubsections": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.5,
+     "w": 1024,
+     "h": 1485,
+     "docY": 2981
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "140px",
+     "width": "1024px",
+     "height": "1345px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-chip"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 1624.5,
+     "w": 1024,
+     "h": 2409,
+     "docY": 4606
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "2409px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-ipados",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1052,
+     "clientWidth": 1024
+    }
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 4083.5,
+     "w": 1024,
+     "h": 3173,
+     "docY": 7065
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "90px",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "3083px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-intelligence"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 7306.5,
+     "w": 1024,
+     "h": 1734,
+     "docY": 10288
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "2",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "139px",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "1595px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-display"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 8950.5,
+     "w": 1024,
+     "h": 1969,
+     "docY": 11932
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1024px",
+     "height": "1969px",
+     "transition": "all"
+    },
+    "text": "Design. A powerhouse of portability. Despite an unbelievably thin and light design, iPad Pro delivers astonishing power and all-day battery life5 for game-changing productivity. And now with fast charging, get up to 50 percent charge in around 30 minutes.11 Dive into materials and design",
+    "class": "subsection subsection-design"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 10969.5,
+     "w": 1024,
+     "h": 1040,
+     "docY": 13951
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "1040px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-apple-pencil-pro"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 12059.5,
+     "w": 1024,
+     "h": 1735.6,
+     "docY": 15041
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "90px",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "1645.59px",
+     "transition": "all"
+    },
+    "text": "Magic Keyboard. Precision at your fingertips. Magic Keyboard delivers an amazing typing and trackpad experience in a sleek, portable design with an aluminum palm rest.12 The keyboard includes a function row and a large glass trackpad with haptic feedback for precise work and Multi‑Touch gestures. Learn more about keyboards for iPad Tap into the Magic Keyboard",
+    "class": "subsection subsection-magic-keyboard"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 13795.1,
+     "w": 1024,
+     "h": 1441.8,
+     "docY": 16776
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "90px",
+     "width": "1024px",
+     "height": "1441.8px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-cameras"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 15286.9,
+     "w": 1024,
+     "h": 1733.8,
+     "docY": 18268
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "140px",
+     "width": "1024px",
+     "height": "1733.8px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-connectivity"
+   }
+  ],
+  "headlineLarge": [
+   {
+    "rect": {
+     "x": 166,
+     "y": 659.5,
+     "w": 692,
+     "h": 136,
+     "docY": 3641
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "600",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "136px",
+     "maxWidth": "100%",
+     "transition": "all"
+    },
+    "text": "M5. Creator. Accelerator.",
+    "class": "subsection-headline typography-site-headline-elevated large-12 small-hide"
+   }
+  ],
+  "headlineSmall": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "docY": 2981
+    },
+    "style": {
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "600",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "maxWidth": "100%",
+     "transition": "all"
+    },
+    "text": "M5.Creator. Accelerator.",
+    "class": "subsection-headline typography-site-headline-elevated large-12 large-hide small-show"
+   }
+  ],
+  "hero": [
+   {
+    "rect": {
+     "x": 166,
+     "y": -0.5,
+     "w": 692,
+     "h": 660,
+     "docY": 2981
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "13.6px",
+     "width": "692px",
+     "height": "660px",
+     "transition": "all"
+    },
+    "class": "chip-hero",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 842,
+     "clientWidth": 692
+    }
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 16,
+     "y": -0.5,
+     "w": 992,
+     "h": 830,
+     "docY": 2981
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "992px",
+     "height": "830px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/ca/ipad-pro/2025/adee90db-c01e-430d-b726-fe64c0063f08/anim/chip-hero/medium.mp4",
+     "duration": 5.466667,
+     "currentTime": 1.52,
+     "paused": false,
+     "loop": false,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 992,
+     "videoHeight": 830
+    },
+    "aria": "Animation of iPad Pro displaying a flutter of apps, iPad is attached to Magic Keyboard in landscape orientation"
+   }
+  ],
+  "copy": [
+   {
+    "rect": {
+     "x": 166,
+     "y": 833.5,
+     "w": 692,
+     "h": 174,
+     "docY": 3815
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "16px",
+     "width": "692px",
+     "height": "174px",
+     "transition": "all"
+    },
+    "text": "The M5 chip pushes the limits of what’s possible on iPad Pro to drive performance and efficiency like never before. A next-generation 10‑core GPU with powerful new Neural Accelerators dramatically speeds up AI tasks — from large language model (LLM) token generation to generative imagery. And the multithreaded CPU performance and faster memory deliver breakthrough speed for your workflows.",
+    "class": "typography-site-body description-copy-color"
+   }
+  ],
+  "touts": [
+   {
+    "rect": {
+     "x": 175,
+     "y": 1047.5,
+     "w": 126,
+     "h": 223,
+     "docY": 4029
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "126px",
+     "height": "223px",
+     "transition": "all"
+    },
+    "class": "small-12 icon-wrapper"
+   },
+   {
+    "rect": {
+     "x": 301,
+     "y": 1060.5,
+     "w": 274,
+     "h": 210,
+     "docY": 4042
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingLeft": "52px",
+     "marginTop": "13px",
+     "width": "222px",
+     "height": "210px",
+     "transition": "all"
+    },
+    "text": "Up to 6.7x faster pro rendering performance with ray tracing than iPad Pro with M13",
+    "class": "small-12 stat-container"
+   },
+   {
+    "rect": {
+     "x": 575,
+     "y": 1060.5,
+     "w": 274,
+     "h": 210,
+     "docY": 4042
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingLeft": "52px",
+     "marginTop": "13px",
+     "width": "222px",
+     "height": "210px",
+     "transition": "all"
+    },
+    "text": "Up to 4x faster AI image generation than iPad Pro with M14",
+    "class": "small-12 stat-container"
+   }
+  ],
+  "stat": [
+   {
+    "rect": {
+     "x": 353,
+     "y": 1093.5,
+     "w": 222,
+     "h": 44,
+     "docY": 4075
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "40px",
+     "fontWeight": "600",
+     "lineHeight": "44px",
+     "letterSpacing": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "4px",
+     "marginBottom": "4px",
+     "width": "222px",
+     "height": "44px",
+     "transition": "all"
+    },
+    "text": "6.7x faster"
+   },
+   {
+    "rect": {
+     "x": 627,
+     "y": 1093.5,
+     "w": 222,
+     "h": 44,
+     "docY": 4075
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "40px",
+     "fontWeight": "600",
+     "lineHeight": "44px",
+     "letterSpacing": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "4px",
+     "marginBottom": "4px",
+     "width": "222px",
+     "height": "44px",
+     "transition": "all"
+    },
+    "text": "4x faster"
+   }
+  ],
+  "aapContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.5,
+     "w": 1024,
+     "h": 1485,
+     "docY": 2981
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "zIndex": "100",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1024px",
+     "height": "1485px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "all-access-pass__container"
+   }
+  ],
+  "aap": [
+   {
+    "rect": {
+     "x": 324.7,
+     "y": 682,
+     "w": 374.6,
+     "h": 56,
+     "docY": 3663
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "marginTop": "30px",
+     "marginBottom": "100px",
+     "width": "374.641px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "all-access-pass"
+   }
+  ],
+  "aapBtn": [
+   {
+    "rect": {
+     "x": 324.7,
+     "y": 682,
+     "w": 374.6,
+     "h": 56,
+     "docY": 3663
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "32px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "374.641px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "aap-base",
+    "disabled": false
+   }
+  ],
+  "aapText": [
+   {
+    "rect": {
+     "x": 348.7,
+     "y": 684,
+     "w": 288.6,
+     "h": 52,
+     "docY": 3665
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "600",
+     "lineHeight": "21.0001px",
+     "letterSpacing": "-0.17px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "15px",
+     "paddingBottom": "16px",
+     "width": "288.641px",
+     "height": "21px",
+     "maxWidth": "510px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "aap-base__text"
+   }
+  ],
+  "aapIcon": [
+   {
+    "rect": {
+     "x": 653.3,
+     "y": 692,
+     "w": 36,
+     "h": 36,
+     "docY": 3673
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "28px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgb(0, 113, 227)",
+     "borderRadius": "50px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, -18)",
+     "paddingTop": "9px",
+     "paddingRight": "9px",
+     "paddingBottom": "9px",
+     "paddingLeft": "9px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "all"
+    },
+    "class": "aap-base__icon"
+   }
+  ],
+  "_page": {
+   "scrollY": 2981,
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "dpr": 1,
+   "bodyBg": "rgb(0, 0, 0)",
+   "docHeight": 27554
+  }
+ },
+ "interaction": {
+  "openTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open modal-touch-lock",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 768,
+    "op": "1",
+    "tf": "none"
+   }
+  ],
+  "modal": {
+   "cands": [
+    {
+     "tag": "HTML",
+     "id": "",
+     "cls": "js no-touch progressive-image enhanced inline-media-component no-reduced-motion no-ar-quicklook no-safari ac-ls-visible vp-valid not-small-desktop single-breakp",
+     "role": null,
+     "aria": null,
+     "rect": [
+      0,
+      -3507,
+      1024,
+      27554
+     ],
+     "pos": "static",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "overflowY": "hidden",
+     "scrollH": 27554,
+     "clientH": 768,
+     "z": "auto"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about financing",
+     "rect": [
+      46,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about Apple Trade in.",
+     "rect": [
+      404,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more, Apple Education pricing",
+     "rect": [
+      762,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about your new iPad",
+     "rect": [
+      1120,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about delivery and pickup options",
+     "rect": [
+      1478,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about engraving your iPad",
+     "rect": [
+      1836,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about shopping with a Specialist",
+     "rect": [
+      2194,
+      16778,
+      334,
+      355
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 355,
+     "clientH": 355,
+     "z": "1"
+    }
+   ],
+   "heads": [
+    {
+     "tag": "H2",
+     "text": "M5. Creator. Accelerator.",
+     "x": 160,
+     "w": 703,
+     "fs": "48px",
+     "fw": "600",
+     "lh": "52.0077px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Extreme performance by design.",
+     "x": 166,
+     "w": 461,
+     "fs": "40px",
+     "fw": "600",
+     "lh": "44px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H4",
+     "text": "M5 compared to previous iPad Pro models",
+     "x": 166,
+     "w": 692,
+     "fs": "28px",
+     "fw": "600",
+     "lh": "32px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "AI by the power of M5.",
+     "x": 166,
+     "w": 231,
+     "fs": "40px",
+     "fw": "600",
+     "lh": "44px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Graphics at light speed.",
+     "x": 166,
+     "w": 461,
+     "fs": "40px",
+     "fw": "600",
+     "lh": "44px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Watch and work in high resolution.",
+     "x": 166,
+     "w": 346,
+     "fs": "40px",
+     "fw": "600",
+     "lh": "44px",
+     "color": "rgb(245, 245, 247)"
+    }
+   ],
+   "closeBtns": [
+    {
+     "aria": "Close country or region selector",
+     "cls": "ac-ls-close ac-ls-actions-item ac-ls-icon",
+     "rect": [
+      986,
+      -3481,
+      18,
+      18
+     ],
+     "pos": "static",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "0px"
+    },
+    {
+     "aria": null,
+     "cls": "aap-l2-close",
+     "rect": [
+      484,
+      682,
+      56,
+      56
+     ],
+     "pos": "static",
+     "bg": "rgba(73, 73, 76, 0.725)",
+     "radius": "50%"
+    }
+   ],
+   "media": [
+    {
+     "tag": "IMG",
+     "src": "hero__dvebaktighme_medium.jpg",
+     "rect": [
+      -12,
+      63,
+      1048,
+      665
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "performance__cbqkgay5nfn6_medium.jpg",
+     "rect": [
+      -12,
+      927,
+      1049,
+      444
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      512,
+      2429,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      166,
+      3011,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      262,
+      3860,
+      503,
+      503
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      168,
+      4917,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      535,
+      4917,
+      1,
+      1
+     ],
+     "radius": "0px"
+    }
+   ],
+   "paras": [
+    {
+     "text": "M5 is built on third-generation 3-nanometre technology delivering even more performance while mainta",
+     "x": 166,
+     "w": 634,
+     "fs": "21px",
+     "lh": "29.001px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "600"
+    },
+    {
+     "text": "M5",
+     "x": 166,
+     "w": 502,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M4",
+     "x": 166,
+     "w": 502,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M1",
+     "x": 166,
+     "w": 502,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M5",
+     "x": 166,
+     "w": 502,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M4",
+     "x": 166,
+     "w": 502,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    }
+   ],
+   "bodyOverflow": "visible",
+   "htmlOverflow": "hidden",
+   "scrollY": 3507
+  },
+  "fixedBefore": 21,
+  "modalScroll": [
+   {
+    "st": 732,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 1465,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 2197,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 2930,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 3662,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 4394,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 5091,
+    "pageScrollY": 3507
+   },
+   {
+    "st": 5091,
+    "pageScrollY": 3507
+   }
+  ],
+  "scrollerInfo": {
+   "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+   "sh": 5859,
+   "ch": 768
+  },
+  "afterEscape": {
+   "dialogs": 0,
+   "scrollY": 3891,
+   "focus": "aap-base"
+  }
+ }
+}

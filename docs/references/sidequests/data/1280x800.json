@@ -1,0 +1,1464 @@
+{
+ "section": "sidequests",
+ "url": "https://www.apple.com/ca/macbook-neo/",
+ "viewport": {
+  "name": "1280x800",
+  "width": 1280,
+  "height": 800,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:19:26.540Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 1004,
+  "height": 1166,
+  "bottom": 2170
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 1166,
+     "docY": 1004
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "144px",
+     "paddingBottom": "216px",
+     "width": "1280px",
+     "height": "806px",
+     "transition": "all"
+    },
+    "class": "section section-highlights staggered-end"
+   }
+  ],
+  "header": [
+   {
+    "rect": {
+     "x": 80,
+     "y": 144,
+     "w": 840,
+     "h": 52,
+     "docY": 1148
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "48px",
+     "fontWeight": "600",
+     "lineHeight": "52.0077px",
+     "letterSpacing": "-0.144px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "-4px",
+     "width": "840px",
+     "height": "52px",
+     "maxWidth": "75%",
+     "transition": "all"
+    },
+    "text": "Get the highlights.",
+    "class": "section-header-headline typography-section-header-headline"
+   }
+  ],
+  "gallery": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 240,
+     "w": 1280,
+     "h": 710,
+     "docY": 1244
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "scroll hidden",
+     "overflowX": "scroll",
+     "scrollSnapType": "x mandatory",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "30px",
+     "width": "1280px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "class": "gallery media-gallery scroll-container media-gallery-initialized",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 8120,
+     "clientWidth": 1280
+    }
+   }
+  ],
+  "cards": [
+   {
+    "rect": {
+     "x": 80,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "card-container gallery-item media-gallery-item-1 media-gallery-item-design theme-light current"
+   },
+   {
+    "rect": {
+     "x": 1220,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "card-container gallery-item media-gallery-item-2 media-gallery-item-battery theme-light"
+   },
+   {
+    "rect": {
+     "x": 2360,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "card-container gallery-item media-gallery-item-3 media-gallery-item-display theme-light"
+   },
+   {
+    "rect": {
+     "x": 3500,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "card-container gallery-item media-gallery-item-4 media-gallery-item-apple-intelligence theme-light"
+   },
+   {
+    "rect": {
+     "x": 4640,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "card-container gallery-item media-gallery-item-5 media-gallery-item-continuity theme-light"
+   },
+   {
+    "rect": {
+     "x": 5780,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "card-container gallery-item media-gallery-item-6 media-gallery-item-macos theme-dark"
+   },
+   {
+    "rect": {
+     "x": 6920,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "all"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "card-container gallery-item media-gallery-item-7 media-gallery-item-security theme-light"
+   }
+  ],
+  "tile": [
+   {
+    "rect": {
+     "x": 80,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1190,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 1220,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1260,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 2360,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1190,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 3500,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1338,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 4640,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1500,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 5780,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1662,
+     "clientWidth": 1120
+    }
+   },
+   {
+    "rect": {
+     "x": 6920,
+     "y": 240,
+     "w": 1120,
+     "h": 680,
+     "docY": 1244
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1120px",
+     "height": "680px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1824,
+     "clientWidth": 1120
+    }
+   }
+  ],
+  "caption": [
+   {
+    "rect": {
+     "x": 348,
+     "y": 288,
+     "w": 584,
+     "h": 64,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "64px",
+     "transition": "all"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 1650,
+     "y": 288,
+     "w": 584,
+     "h": 64,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "64px",
+     "transition": "all"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 2732,
+     "y": 288,
+     "w": 584,
+     "h": 96,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "96px",
+     "transition": "all"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 4254,
+     "y": 288,
+     "w": 584,
+     "h": 96,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "96px",
+     "transition": "all"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 5556,
+     "y": 288,
+     "w": 584,
+     "h": 64,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "64px",
+     "transition": "all"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 6858,
+     "y": 288,
+     "w": 584,
+     "h": 64,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(255, 255, 255, 0.92)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "64px",
+     "transition": "all"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 8160,
+     "y": 288,
+     "w": 584,
+     "h": 96,
+     "docY": 1292
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "28px",
+     "fontWeight": "600",
+     "lineHeight": "32px",
+     "letterSpacing": "0.196px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "584px",
+     "height": "96px",
+     "transition": "all"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "caption typography-media-card-gallery-headline"
+   }
+  ],
+  "aap": [
+   {
+    "rect": {
+     "x": 484,
+     "y": 712,
+     "w": 312,
+     "h": 56,
+     "docY": 1716
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "zIndex": "1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, -0.0215943)",
+     "marginTop": "32px",
+     "marginBottom": "100px",
+     "width": "312px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Colours and design Performance and battery Display AI Mac + iPhone macOS Privacy and security",
+    "class": "all-access-pass aap-media-card-gallery activated"
+   }
+  ],
+  "dotnavPill": [
+   {
+    "rect": {
+     "x": 484,
+     "y": 712,
+     "w": 239.9,
+     "h": 56,
+     "docY": 1716
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "28px",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(232, 232, 237, 0.72)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, -119.961, -28.0156)",
+     "width": "239.922px",
+     "height": "56.0312px",
+     "backdropFilter": "blur(7.02731px)",
+     "transition": "all"
+    },
+    "class": "all-access-pass__background"
+   }
+  ],
+  "playPill": [
+   {
+    "rect": {
+     "x": 740,
+     "y": 712,
+     "w": 55.9,
+     "h": 56,
+     "docY": 1716
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "28px",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(232, 232, 237, 0.72)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(0.999809, 0, 0, 0.999809, -27.9766, -28.0156)",
+     "width": "55.9531px",
+     "height": "56.0312px",
+     "backdropFilter": "blur(7.02731px)",
+     "transition": "all"
+    },
+    "class": "all-access-pass__background"
+   }
+  ],
+  "playBtn": [
+   {
+    "rect": {
+     "x": 740,
+     "y": 712,
+     "w": 56,
+     "h": 56,
+     "docY": 1716
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "32px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "56px",
+     "height": "56px",
+     "transition": "background-color 0.1s linear, opacity 0.1s ease-in 0.94s, transform 0.2s ease-out 0.94s"
+    },
+    "aria": "Pause highlight gallery",
+    "class": "play-pause-button all-access-pass__play-pause-button aap-media-card-gallery__button",
+    "disabled": false
+   }
+  ],
+  "dots": [
+   {
+    "rect": {
+     "x": 508,
+     "y": 736,
+     "w": 48,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "48px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Colours and design",
+    "class": "dotnav-item current aap-media-card-gallery__dotnav-item"
+   },
+   {
+    "rect": {
+     "x": 572,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Performance and battery",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 596,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Display",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 620,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "AI",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 644,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Mac + iPhone",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 668,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "macOS",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 692,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Privacy and security",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   }
+  ],
+  "dotLinks": [
+   {
+    "rect": {
+     "x": 508,
+     "y": 736,
+     "w": 48,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "48px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Colours and design",
+    "class": "dotnav-link current",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 56,
+     "clientWidth": 48
+    }
+   },
+   {
+    "rect": {
+     "x": 572,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Performance and battery",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 596,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Display",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 620,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "AI",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 644,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Mac + iPhone",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 668,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "macOS",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 692,
+     "y": 736,
+     "w": 8,
+     "h": 8,
+     "docY": 1740
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Privacy and security",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   }
+  ],
+  "_page": {
+   "scrollY": 1004,
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 30944
+  }
+ }
+}

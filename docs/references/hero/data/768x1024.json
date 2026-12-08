@@ -1,0 +1,722 @@
+{
+ "section": "hero",
+ "url": "https://www.apple.com/apple-vision-pro/",
+ "viewport": {
+  "name": "768x1024",
+  "width": 768,
+  "height": 1024,
+  "mobile": true
+ },
+ "capturedAt": "2026-12-08T02:16:09.708Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 3810.734375,
+  "height": 1861.734375,
+  "bottom": 5672.46875
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.3,
+     "w": 768,
+     "h": 1861.7,
+     "docY": 3811
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "130px",
+     "width": "768px",
+     "height": "1731.73px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-entertainment spacer-top portal-layout background-gradient-base"
+   }
+  ],
+  "eyebrow": [
+   {
+    "rect": {
+     "x": 71.5,
+     "y": 129.7,
+     "w": 625,
+     "h": 23,
+     "docY": 3941
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "19px",
+     "fontWeight": "700",
+     "lineHeight": "23px",
+     "letterSpacing": "0.228px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "625px",
+     "height": "23px",
+     "transition": "all"
+    },
+    "text": "Entertainment",
+    "class": "section-eyebrow typography-section-eyebrow"
+   }
+  ],
+  "headline": [
+   {
+    "rect": {
+     "x": 71.5,
+     "y": 163.7,
+     "w": 625,
+     "h": 136,
+     "docY": 3975
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "700",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11px",
+     "width": "625px",
+     "height": "136px",
+     "transition": "all"
+    },
+    "text": "The ultimate theater. Wherever you are.",
+    "class": "section-headline typography-section-headline"
+   }
+  ],
+  "scrollContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 373.7,
+     "w": 768,
+     "h": 494.7,
+     "docY": 4185
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "494.734px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "scroll-container"
+   }
+  ],
+  "sticky": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 373.7,
+     "w": 768,
+     "h": 494.7,
+     "docY": 4185
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "494.734px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "sticky-element"
+   }
+  ],
+  "videoContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 373.7,
+     "w": 768,
+     "h": 494.7,
+     "docY": 4185
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "494.734px",
+     "maxWidth": "1800px",
+     "transition": "all"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "video-container type-portal with-media-ui"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 373.7,
+     "w": 768,
+     "h": 494.7,
+     "docY": 4185
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "494.734px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-vision-pro/2026/9ff62809-ef4b-4a85-874f-28254359e269/anim/experience-entertainment/medium.mp4",
+     "duration": 14.5,
+     "currentTime": 1.71,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1068,
+     "videoHeight": 668
+    },
+    "aria": "Video of people using Apple Vision Pro to watch movies and play video games",
+    "class": "portal-video"
+   }
+  ],
+  "startframe": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 373.7,
+     "w": 768,
+     "h": 480.4,
+     "docY": 4185
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "480.359px",
+     "maxWidth": "100%",
+     "transition": "all"
+    },
+    "img": {
+     "src": "experience-entertainment_startframe__flk9z5uxulim_medium.jpg",
+     "naturalWidth": 1068,
+     "naturalHeight": 668
+    }
+   }
+  ],
+  "playBtn": [
+   {
+    "rect": {
+     "x": 709,
+     "y": 394.7,
+     "w": 38,
+     "h": 38,
+     "docY": 4206
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "50%",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "16px",
+     "width": "38px",
+     "height": "38px",
+     "transition": "opacity 0.1s linear, transform 0.2s"
+    },
+    "aria": "pause Entertainment animation",
+    "class": "play-pause-button",
+    "disabled": false
+   }
+  ],
+  "attribution": [
+   {
+    "rect": {
+     "x": 409.3,
+     "y": 808.5,
+     "w": 318.8,
+     "h": 20,
+     "docY": 4619
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "434.734px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "right",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "318.75px",
+     "height": "20px",
+     "transition": "opacity 0.2s ease-in-out"
+    },
+    "text": "Stream Wolfs on Apple TV with a subscription",
+    "class": "video-attribution-wrapper"
+   }
+  ],
+  "portalContent": [
+   {
+    "rect": {
+     "x": 38,
+     "y": 868.5,
+     "w": 692,
+     "h": 179,
+     "docY": 4679
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "35px",
+     "width": "692px",
+     "height": "144px",
+     "transition": "all"
+    },
+    "text": "Transform any room into your own personal theater — with more pixels than a 4K TV for each eye. Experience mind‑blowing immersion with Spatial Audio and expand movies, shows, and games on a giant screen. Whether you’re on the couch or a long flight, enjoy stunning content anywhere.",
+    "class": "portal-content section-content"
+   }
+  ],
+  "body": [
+   {
+    "rect": {
+     "x": 38,
+     "y": 928.5,
+     "w": 692,
+     "h": 84,
+     "docY": 4739
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "600",
+     "lineHeight": "21.0012px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(134, 134, 139)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "84px",
+     "transition": "all"
+    },
+    "text": "Transform any room into your own personal theater — with more pixels than a 4K TV for each eye. Experience mind‑blowing immersion with Spatial Audio and expand movies, shows, and games on a giant screen. Whether you’re on the couch or a long flight, enjoy stunning content anywhere.",
+    "class": "typography-section-body"
+   }
+  ],
+  "drawerGallery": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 1088.5,
+     "w": 768,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "class": "gallery"
+   }
+  ],
+  "galleryItem": [
+   {
+    "rect": {
+     "x": 38,
+     "y": 1088.5,
+     "w": 692,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "text": "Apple Immersive Video is a 180-degree, 3D 8K recording format captured with Spatial Audio — putting you right inside the action and transporting you to places you’ve never been.",
+    "class": "gallery-item item-wide current"
+   },
+   {
+    "rect": {
+     "x": 750,
+     "y": 1088.5,
+     "w": 692,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "text": "Immerse yourself with the Spatial Gallery app — an evolving collection of spatial photos, videos, and panoramas curated by Apple. Discover unique perspectives from trailblazing creators, stories from iconic brands, and behind-the-scenes moments from Apple Music and Apple TV.",
+    "class": "gallery-item item-wide "
+   },
+   {
+    "rect": {
+     "x": 1462,
+     "y": 1088.5,
+     "w": 692,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "text": "visionOS games offer thrilling ways to play using the space around you. With hand tracking at up to 90Hz, spatial games feel more fluid and responsive than ever. You can also experience select games, like Pickle Pro, in six degrees of freedom using the PlayStation VR2 Sense controller.3",
+    "class": "gallery-item item-wide "
+   },
+   {
+    "rect": {
+     "x": 2174,
+     "y": 1088.5,
+     "w": 692,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "text": "Enjoy your favorite movies and TV shows from Apple TV and other streaming services. Even watch them with friends using Apple Vision Pro in the same room.4",
+    "class": "gallery-item item-wide "
+   },
+   {
+    "rect": {
+     "x": 2886,
+     "y": 1088.5,
+     "w": 692,
+     "h": 583,
+     "docY": 4899
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "692px",
+     "height": "583px",
+     "transition": "all"
+    },
+    "text": "Apple Vision Pro is fantastic on the move. With Travel Mode, whatever you’re watching will feel smooth — whether on a train, bus, car, or at 30,000 feet. And you can seamlessly pair AirPods Pro with Apple Vision Pro so you can focus on what you’re watching.",
+    "class": "gallery-item item-wide "
+   }
+  ],
+  "paddle": [
+   {
+    "rect": {
+     "x": 640,
+     "y": 1721.5,
+     "w": 36,
+     "h": 36,
+     "docY": 5532
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "18px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "53px",
+     "fontWeight": "300",
+     "lineHeight": "53px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "opacity": "0.42",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background-color 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Previous, entertainment gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-previous",
+    "disabled": true
+   },
+   {
+    "rect": {
+     "x": 694,
+     "y": 1721.5,
+     "w": 36,
+     "h": 36,
+     "docY": 5532
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "18px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "53px",
+     "fontWeight": "300",
+     "lineHeight": "53px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background-color 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Next, entertainment gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-next",
+    "disabled": false
+   }
+  ],
+  "section": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.3,
+     "w": 768,
+     "h": 9533.9,
+     "docY": 3811
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "768px",
+     "height": "9533.86px",
+     "transition": "all"
+    },
+    "class": "section section-experiences"
+   }
+  ],
+  "_page": {
+   "scrollY": 3811,
+   "innerWidth": 768,
+   "innerHeight": 1024,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 24436
+  }
+ }
+}

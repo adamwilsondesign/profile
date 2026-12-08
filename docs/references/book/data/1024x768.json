@@ -1,0 +1,1341 @@
+{
+ "section": "book",
+ "url": "https://www.apple.com/ca/iphone-duo/",
+ "viewport": {
+  "name": "1024x768",
+  "width": 1024,
+  "height": 768,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:21:35.529Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 6224.78125,
+  "height": 1983.25,
+  "bottom": 8208.03125
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -0.2,
+     "w": 1024,
+     "h": 1983.3,
+     "docY": 6225
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "96px",
+     "paddingBottom": "96px",
+     "width": "1024px",
+     "height": "1791.25px",
+     "transition": "all"
+    },
+    "class": "section section-versatility section-product-stories"
+   }
+  ],
+  "layout": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 95.8,
+     "w": 1024,
+     "h": 937.1,
+     "docY": 6321
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1024px",
+     "height": "937.109px",
+     "transition": "all"
+    },
+    "class": "media-type-layout"
+   }
+  ],
+  "eyebrow": [
+   {
+    "rect": {
+     "x": 464.8,
+     "y": 95.8,
+     "w": 94.5,
+     "h": 21,
+     "docY": 6321
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "21px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "94.5px",
+     "height": "21px",
+     "transition": "all"
+    },
+    "text": "Versatility",
+    "class": "ric-type-lockup-element typography-ric-type-lockup-xxl-eyebrow ric-type-lockup-eyebrow"
+   }
+  ],
+  "headline": [
+   {
+    "rect": {
+     "x": 241.7,
+     "y": 134.8,
+     "w": 540.5,
+     "h": 136,
+     "docY": 6360
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "64px",
+     "fontWeight": "600",
+     "lineHeight": "68px",
+     "letterSpacing": "-0.576px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "540.531px",
+     "height": "136px",
+     "transition": "all"
+    },
+    "text": "Reimagined iOS. Anything’s posable.",
+    "class": "ric-type-lockup-element typography-ric-type-lockup-xxl-headline ric-type-lockup-headline ric-small-10"
+   }
+  ],
+  "mediaWrap": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 270.8,
+     "w": 896,
+     "h": 617.1,
+     "docY": 6496
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "895.984px",
+     "height": "617.109px",
+     "transition": "all"
+    },
+    "class": "inline-media-component-container versatility-hero-video ric-large-10 ric-medium-12 with-media-ui-button loaded ready playing"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 270.8,
+     "w": 896,
+     "h": 617.1,
+     "docY": 6496
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "895.984px",
+     "height": "617.109px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/ww/iphone-duo/2026/350b2add-c10c-41d9-b8d1-e5b2204b8bcd/anim/versatility-hero/medium.mp4",
+     "duration": 3.666667,
+     "currentTime": 1.11,
+     "paused": false,
+     "loop": false,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 934,
+     "videoHeight": 636
+    },
+    "class": "pin-offset play-initiated"
+   }
+  ],
+  "startframe": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 270.8,
+     "w": 896,
+     "h": 617.1,
+     "docY": 6496
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "895.984px",
+     "height": "617.109px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "versatility-hero_startframe__brm2n6yoyr6q_medium.jpg",
+     "naturalWidth": 934,
+     "naturalHeight": 636
+    }
+   }
+  ],
+  "playBtn": [],
+  "copy": [
+   {
+    "rect": {
+     "x": 138.7,
+     "y": 887.9,
+     "w": 746.7,
+     "h": 145,
+     "docY": 7113
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "400",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "746.656px",
+     "height": "145px",
+     "transition": "all"
+    },
+    "text": "A posable design and reimagined iOS 27 open up totally new iPhone experiences — and transitioning between displays and orientations is seamless. Get things done on the outer display or large inner display. Angle iPhone Duo for the perfect view of movies and shows. Stand it up and take hands‑free videos and calls. Sometimes all you need is a change of space."
+   }
+  ],
+  "_page": {
+   "scrollY": 6225,
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 27393
+  }
+ },
+ "interaction": {
+  "approach": [
+   {
+    "sy": 5399,
+    "media": {
+     "t": 1097,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 1097,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5439,
+    "media": {
+     "t": 1057,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 1057,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5479,
+    "media": {
+     "t": 1017,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 1017,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5519,
+    "media": {
+     "t": 977,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 977,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5559,
+    "media": {
+     "t": 937,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 937,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5599,
+    "media": {
+     "t": 897,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 897,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5639,
+    "media": {
+     "t": 857,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 857,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5679,
+    "media": {
+     "t": 817,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 817,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5719,
+    "media": {
+     "t": 777,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 777,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5759,
+    "media": {
+     "t": 737,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 737,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5799,
+    "media": {
+     "t": 697,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 697,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5839,
+    "media": {
+     "t": 657,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 657,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5879,
+    "media": {
+     "t": 617,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 617,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5919,
+    "media": {
+     "t": 577,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 577,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5959,
+    "media": {
+     "t": 537,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 537,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5999,
+    "media": {
+     "t": 497,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 497,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6039,
+    "media": {
+     "t": 457,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 457,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6079,
+    "media": {
+     "t": 417,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 417,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6119,
+    "media": {
+     "t": 377,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 377,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6159,
+    "media": {
+     "t": 337,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 337,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6199,
+    "media": {
+     "t": 297,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 297,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6239,
+    "media": {
+     "t": 257,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 257,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6279,
+    "media": {
+     "t": 217,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 217,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6319,
+    "media": {
+     "t": 177,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 177,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6359,
+    "media": {
+     "t": 137,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 137,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6399,
+    "media": {
+     "t": 97,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 97,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6439,
+    "media": {
+     "t": 57,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 57,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6479,
+    "media": {
+     "t": 17,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": 17,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6519,
+    "media": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617
+    },
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   }
+  ],
+  "hold": [
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6519,
+    "video": {
+     "t": -23,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   }
+  ],
+  "reverse": [
+   {
+    "sy": 6521,
+    "video": {
+     "t": -25,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6522,
+    "video": {
+     "t": -26,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6521,
+    "video": {
+     "t": -25,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6461,
+    "video": {
+     "t": 35,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6401,
+    "video": {
+     "t": 95,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6341,
+    "video": {
+     "t": 155,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6281,
+    "video": {
+     "t": 215,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6221,
+    "video": {
+     "t": 275,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6161,
+    "video": {
+     "t": 335,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6101,
+    "video": {
+     "t": 395,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6041,
+    "video": {
+     "t": 455,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5981,
+    "video": {
+     "t": 515,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5921,
+    "video": {
+     "t": 575,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5861,
+    "video": {
+     "t": 635,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5801,
+    "video": {
+     "t": 695,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5741,
+    "video": {
+     "t": 755,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5681,
+    "video": {
+     "t": 815,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5621,
+    "video": {
+     "t": 875,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 5561,
+    "video": {
+     "t": 935,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   }
+  ],
+  "btn": {
+   "btn": [],
+   "ui": [],
+   "_page": {
+    "scrollY": 5561,
+    "innerWidth": 1024,
+    "innerHeight": 768,
+    "dpr": 1,
+    "bodyBg": "rgb(255, 255, 255)",
+    "docHeight": 27393
+   }
+  },
+  "reentry": [
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    },
+    "ui": null
+   }
+  ],
+  "endBtn": {
+   "btn": [],
+   "_page": {
+    "scrollY": 6321,
+    "innerWidth": 1024,
+    "innerHeight": 768,
+    "dpr": 1,
+    "bodyBg": "rgb(255, 255, 255)",
+    "docHeight": 27393
+   }
+  },
+  "clickErr": "page.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('section#versatility .versatility-hero-video .play-pause-button')\u001b[22m\n",
+  "afterClick": [
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   },
+   {
+    "sy": 6321,
+    "video": {
+     "t": 175,
+     "x": 64,
+     "w": 896,
+     "h": 617,
+     "ct": 0,
+     "paused": true
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "section": "information",
+ "url": "https://www.apple.com/apple-homeview/",
+ "viewport": {
+  "name": "1280x800",
+  "width": 1280,
+  "height": 800,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:16:11.362Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 2920,
+  "height": 1004.546875,
+  "bottom": 3924.546875
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 1004.5,
+     "docY": 2920
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip visible",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "144px",
+     "width": "1280px",
+     "height": "860.547px",
+     "transition": "all"
+    },
+    "text": "Delights up the house. Apple HomeView is designed to bring more joy and convenience to everyone in your household. Siri AI comes built in for personalized AI assistance that’s truly useful in your everyday life. And with a vibrant display and powerful acoustics, your music, videos, and calls look and sound amazing. Meet the new heart of your home.",
+    "class": "section section-experiences section-experiences-intro no-pad-top preserve-pad-bottom has-gradient"
+   }
+  ],
+  "headline": [
+   {
+    "rect": {
+     "x": 261.4,
+     "y": 0,
+     "w": 757.3,
+     "h": 84,
+     "docY": 2920
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "25.5px",
+     "fontWeight": "600",
+     "lineHeight": "37.5px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "757.25px",
+     "height": "84px",
+     "transition": "all"
+    },
+    "text": "Delights up the house.",
+    "class": "ric-type-lockup-element ric-type-lockup-headline-container ric-type-lockup-xxl-headline-container"
+   }
+  ],
+  "headlineSpan": [
+   {
+    "rect": {
+     "x": 261.4,
+     "y": 0,
+     "w": 757.3,
+     "h": 84,
+     "docY": 2920
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "80px",
+     "fontWeight": "600",
+     "lineHeight": "84px",
+     "letterSpacing": "-1.2px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "757.25px",
+     "height": "84px",
+     "transition": "all"
+    },
+    "text": "Delights up the house.",
+    "class": "ric-type-lockup-element typography-ric-type-lockup-xxl-headline ric-type-lockup-headline"
+   }
+  ],
+  "mediaBlock": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 134,
+     "w": 1280,
+     "h": 531.5,
+     "docY": 3054
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1280px",
+     "height": "531.547px",
+     "transition": "all"
+    },
+    "class": "media-type-layout-media media-type-video crop-full-bleed"
+   }
+  ],
+  "stack": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 134,
+     "w": 1280,
+     "h": 531.5,
+     "docY": 3054
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1280px",
+     "height": "531.547px",
+     "transition": "all"
+    },
+    "aria": "Animation of Apple HomeView devices rotating clockwise, displaying a variety of capabilities, starting with rose pink color, showing a FaceTime call between two participants, silver color, displaying Apple Music app, space gray color, displaying an image of a person blowing a bubble, and starlight color (pale gold), displaying a butternut squash soup recipe",
+    "class": "video-element-stack pin-center"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 130.5,
+     "w": 1280,
+     "h": 538.5,
+     "docY": 3051
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "1280px",
+     "height": "538.547px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/us/apple-homeview/2026/f7ce47a8-10f2-455c-b99f-bf9b85a35cb6/anim/carousel/large.mp4",
+     "duration": 8,
+     "currentTime": 1.94,
+     "paused": false,
+     "loop": true,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1440,
+     "videoHeight": 598
+    },
+    "class": "pin-offset play-initiated"
+   }
+  ],
+  "mediaUi": [
+   {
+    "rect": {
+     "x": 1224,
+     "y": 685.5,
+     "w": 56,
+     "h": 56,
+     "docY": 3606
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "531.547px",
+     "zIndex": "2",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "20px",
+     "width": "56px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "class": "inline-media-ui inline-media-ui-button loaded playing"
+   }
+  ],
+  "playBtn": [
+   {
+    "rect": {
+     "x": 1224,
+     "y": 685.5,
+     "w": 36,
+     "h": 36,
+     "docY": 3606
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "50%",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "20px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "opacity 0.1s linear, transform 0.2s"
+    },
+    "aria": "Pause the carousel of HomeView devices animation",
+    "class": "play-pause-button",
+    "disabled": false
+   }
+  ],
+  "copyWrap": [
+   {
+    "rect": {
+     "x": 266.7,
+     "y": 745.5,
+     "w": 746.7,
+     "h": 145,
+     "docY": 3666
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "opacity": "0",
+     "transform": "matrix(1, 0, 0, 1, 0, 30)",
+     "width": "746.656px",
+     "height": "145px"
+    },
+    "text": "Apple HomeView is designed to bring more joy and convenience to everyone in your household. Siri AI comes built in for personalized AI assistance that’s truly useful in your everyday life. And with a vibrant display and powerful acoustics, your music, videos, and calls look and sound amazing. Meet the new heart of your home.",
+    "class": "ric-type-lockup-element ric-type-lockup-copy typography-ric-type-lockup-xxl-copy ric-large-8 ric-small-12"
+   }
+  ],
+  "copy": [
+   {
+    "rect": {
+     "x": 266.7,
+     "y": 745.5,
+     "w": 746.7,
+     "h": 145,
+     "docY": 3666
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "746.656px",
+     "height": "145px",
+     "transition": "all"
+    },
+    "text": "Apple HomeView is designed to bring more joy and convenience to everyone in your household. Siri AI comes built in for personalized AI assistance that’s truly useful in your everyday life. And with a vibrant display and powerful acoustics, your music, videos, and calls look and sound amazing. Meet the new heart of your home."
+   }
+  ],
+  "_page": {
+   "scrollY": 2920,
+   "innerWidth": 1280,
+   "innerHeight": 800,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 23065
+  }
+ }
+}

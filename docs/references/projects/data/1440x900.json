@@ -1,0 +1,4179 @@
+{
+ "section": "projects",
+ "url": "https://www.apple.com/ca/ipad-pro/",
+ "viewport": {
+  "name": "1440x900",
+  "width": 1440,
+  "height": 900,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:15:24.416Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 3575,
+  "height": 1807,
+  "bottom": 5382
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 1807,
+     "docY": 3575
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "200px",
+     "width": "1440px",
+     "height": "1607px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-chip",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1596,
+     "clientWidth": 1440
+    }
+   }
+  ],
+  "themes": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 18574.4,
+     "docY": 3575
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "18574.4px",
+     "transition": "all"
+    },
+    "class": "section section-themes",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1596,
+     "clientWidth": 1440
+    }
+   }
+  ],
+  "themeSubsections": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 1807,
+     "docY": 3575
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "200px",
+     "width": "1440px",
+     "height": "1607px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-chip",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1596,
+     "clientWidth": 1440
+    }
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 2007,
+     "w": 1440,
+     "h": 2750,
+     "docY": 5582
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "2750px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-ipados",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1492,
+     "clientWidth": 1440
+    }
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 4867,
+     "w": 1440,
+     "h": 2507,
+     "docY": 8442
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "100px",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "2407px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-intelligence"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 7484,
+     "w": 1440,
+     "h": 2107,
+     "docY": 11059
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "2",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "182px",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "1925px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-display"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 9501,
+     "w": 1440,
+     "h": 2085,
+     "docY": 13076
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1440px",
+     "height": "2085px",
+     "transition": "all"
+    },
+    "text": "Design. A powerhouse of portability. Despite an unbelievably thin and light design, iPad Pro delivers astonishing power and all-day battery life5 for game-changing productivity. And now with fast charging, get up to 50 percent charge in around 30 minutes.11 Dive into materials and design",
+    "class": "subsection subsection-design"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 11696,
+     "w": 1440,
+     "h": 1219,
+     "docY": 15271
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "1219px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-apple-pencil-pro"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 13025,
+     "w": 1440,
+     "h": 1805.6,
+     "docY": 16600
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "100px",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "1705.59px",
+     "transition": "all"
+    },
+    "text": "Magic Keyboard. Precision at your fingertips. Magic Keyboard delivers an amazing typing and trackpad experience in a sleek, portable design with an aluminum palm rest.12 The keyboard includes a function row and a large glass trackpad with haptic feedback for precise work and Multi‑Touch gestures. Learn more about keyboards for iPad Tap into the Magic Keyboard",
+    "class": "subsection subsection-magic-keyboard"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 14930.6,
+     "w": 1440,
+     "h": 1777,
+     "docY": 18506
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "190px",
+     "width": "1440px",
+     "height": "1777px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-cameras"
+   },
+   {
+    "rect": {
+     "x": 0,
+     "y": 16817.6,
+     "w": 1440,
+     "h": 1756.8,
+     "docY": 20393
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "200px",
+     "width": "1440px",
+     "height": "1756.8px",
+     "transition": "all"
+    },
+    "class": "subsection subsection-connectivity"
+   }
+  ],
+  "headlineLarge": [
+   {
+    "rect": {
+     "x": 230,
+     "y": 948,
+     "w": 980,
+     "h": 168,
+     "docY": 4523
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "80px",
+     "fontWeight": "600",
+     "lineHeight": "84px",
+     "letterSpacing": "-1.2px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "980px",
+     "height": "168px",
+     "maxWidth": "100%",
+     "transition": "all"
+    },
+    "text": "M5. Creator. Accelerator.",
+    "class": "subsection-headline typography-site-headline-elevated large-12 small-hide"
+   }
+  ],
+  "headlineSmall": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0,
+     "docY": 3575
+    },
+    "style": {
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "80px",
+     "fontWeight": "600",
+     "lineHeight": "84px",
+     "letterSpacing": "-1.2px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "maxWidth": "100%",
+     "transition": "all"
+    },
+    "text": "M5.Creator. Accelerator.",
+    "class": "subsection-headline typography-site-headline-elevated large-12 large-hide small-show"
+   }
+  ],
+  "hero": [
+   {
+    "rect": {
+     "x": 230,
+     "y": 0,
+     "w": 980,
+     "h": 948,
+     "docY": 3575
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "13.6px",
+     "width": "980px",
+     "height": "948px",
+     "transition": "all"
+    },
+    "class": "chip-hero",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1366,
+     "clientWidth": 980
+    }
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": -156,
+     "y": 0,
+     "w": 1752,
+     "h": 1392,
+     "docY": 3575
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "1752px",
+     "height": "1392px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/ca/ipad-pro/2025/adee90db-c01e-430d-b726-fe64c0063f08/anim/chip-hero/large.mp4",
+     "duration": 5.466667,
+     "currentTime": 1.9,
+     "paused": false,
+     "loop": false,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1752,
+     "videoHeight": 1392
+    },
+    "aria": "Animation of iPad Pro displaying a flutter of apps, iPad is attached to Magic Keyboard in landscape orientation"
+   }
+  ],
+  "copy": [
+   {
+    "rect": {
+     "x": 352.5,
+     "y": 1154,
+     "w": 735,
+     "h": 174,
+     "docY": 4729
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "16px",
+     "width": "735px",
+     "height": "174px",
+     "transition": "all"
+    },
+    "text": "The M5 chip pushes the limits of what’s possible on iPad Pro to drive performance and efficiency like never before. A next-generation 10‑core GPU with powerful new Neural Accelerators dramatically speeds up AI tasks — from large language model (LLM) token generation to generative imagery. And the multithreaded CPU performance and faster memory deliver breakthrough speed for your workflows.",
+    "class": "typography-site-body description-copy-color"
+   }
+  ],
+  "touts": [
+   {
+    "rect": {
+     "x": 302,
+     "y": 1388,
+     "w": 164,
+     "h": 205,
+     "docY": 4963
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "164px",
+     "height": "205px",
+     "transition": "all"
+    },
+    "class": "small-12 icon-wrapper"
+   },
+   {
+    "rect": {
+     "x": 466,
+     "y": 1388,
+     "w": 308,
+     "h": 205,
+     "docY": 4963
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingLeft": "72px",
+     "width": "236px",
+     "height": "205px",
+     "transition": "all"
+    },
+    "text": "Up to 6.7x faster pro rendering performance with ray tracing than iPad Pro with M13",
+    "class": "small-12 stat-container"
+   },
+   {
+    "rect": {
+     "x": 774,
+     "y": 1388,
+     "w": 364,
+     "h": 205,
+     "docY": 4963
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingLeft": "72px",
+     "width": "292px",
+     "height": "205px",
+     "transition": "all"
+    },
+    "text": "Up to 4x faster AI image generation than iPad Pro with M14",
+    "class": "small-12 stat-container"
+   }
+  ],
+  "stat": [
+   {
+    "rect": {
+     "x": 538,
+     "y": 1421,
+     "w": 236,
+     "h": 52,
+     "docY": 4996
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "48px",
+     "fontWeight": "600",
+     "lineHeight": "52.0077px",
+     "letterSpacing": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "4px",
+     "marginBottom": "4px",
+     "width": "236px",
+     "height": "52px",
+     "transition": "all"
+    },
+    "text": "6.7x faster"
+   },
+   {
+    "rect": {
+     "x": 846,
+     "y": 1421,
+     "w": 292,
+     "h": 52,
+     "docY": 4996
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "48px",
+     "fontWeight": "600",
+     "lineHeight": "52.0077px",
+     "letterSpacing": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "4px",
+     "marginBottom": "4px",
+     "width": "292px",
+     "height": "52px",
+     "transition": "all"
+    },
+    "text": "4x faster"
+   }
+  ],
+  "aapContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 1807,
+     "docY": 3575
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "zIndex": "100",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1440px",
+     "height": "1807px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "all-access-pass__container"
+   }
+  ],
+  "aap": [
+   {
+    "rect": {
+     "x": 532.7,
+     "y": 814,
+     "w": 374.6,
+     "h": 56,
+     "docY": 4389
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "marginTop": "30px",
+     "marginBottom": "100px",
+     "width": "374.641px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "all-access-pass"
+   }
+  ],
+  "aapBtn": [
+   {
+    "rect": {
+     "x": 532.7,
+     "y": 814,
+     "w": 374.6,
+     "h": 56,
+     "docY": 4389
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "32px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "374.641px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "aap-base",
+    "disabled": false
+   }
+  ],
+  "aapText": [
+   {
+    "rect": {
+     "x": 556.7,
+     "y": 816,
+     "w": 288.6,
+     "h": 52,
+     "docY": 4391
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "600",
+     "lineHeight": "21.0001px",
+     "letterSpacing": "-0.17px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "left",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "15px",
+     "paddingBottom": "16px",
+     "width": "288.641px",
+     "height": "21px",
+     "maxWidth": "510px",
+     "transition": "all"
+    },
+    "text": "Learn how M5 powers performance",
+    "class": "aap-base__text"
+   }
+  ],
+  "aapIcon": [
+   {
+    "rect": {
+     "x": 861.3,
+     "y": 824,
+     "w": 36,
+     "h": 36,
+     "docY": 4399
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "28px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(245, 245, 247)",
+     "textAlign": "center",
+     "backgroundColor": "rgb(0, 113, 227)",
+     "borderRadius": "50px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, -18)",
+     "paddingTop": "9px",
+     "paddingRight": "9px",
+     "paddingBottom": "9px",
+     "paddingLeft": "9px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "all"
+    },
+    "class": "aap-base__icon"
+   }
+  ],
+  "_page": {
+   "scrollY": 3575,
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "dpr": 1,
+   "bodyBg": "rgb(0, 0, 0)",
+   "docHeight": 29809
+  }
+ },
+ "scrollTrace": {
+  "step": 40,
+  "from": 2675,
+  "to": 5652,
+  "sectionTop": 3575,
+  "sectionBottom": 5382,
+  "rows": [
+   {
+    "sy": 2675,
+    "hero": {
+     "t": 900,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 900,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1848,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 1016,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 2054,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2715,
+    "hero": {
+     "t": 860,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 860,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1808,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 976,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 2014,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2755,
+    "hero": {
+     "t": 820,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 820,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1768,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 936,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 1974,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2795,
+    "hero": {
+     "t": 780,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 780,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1728,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 1614,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 1934,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2835,
+    "hero": {
+     "t": 740,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 740,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1688,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 1574,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 1894,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2875,
+    "hero": {
+     "t": 700,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 700,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1648,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 1534,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": 1854,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2915,
+    "hero": {
+     "t": 660,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 660,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1608,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 871,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,56.847"
+    },
+    "copy": {
+     "t": 1814,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2955,
+    "hero": {
+     "t": 620,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 620,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1568,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 832,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,17.816"
+    },
+    "copy": {
+     "t": 1774,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 2995,
+    "hero": {
+     "t": 580,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 580,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1528,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,-0.271",
+     "sl": 0
+    },
+    "copy": {
+     "t": 1734,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3035,
+    "hero": {
+     "t": 540,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 540,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1488,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 812,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,-2.405",
+     "sl": 0
+    },
+    "copy": {
+     "t": 1694,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3075,
+    "hero": {
+     "t": 500,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 500,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1448,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 813,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,-1.114",
+     "sl": 0
+    },
+    "copy": {
+     "t": 1654,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3115,
+    "hero": {
+     "t": 460,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 460,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1408,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,-0.246"
+    },
+    "copy": {
+     "t": 1614,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3155,
+    "hero": {
+     "t": 420,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 420,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1368,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1574,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3195,
+    "hero": {
+     "t": 380,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 380,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1328,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 627,
+     "w": 185,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1534,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3235,
+    "hero": {
+     "t": 340,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 340,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1288,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 541,
+     "w": 357,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1494,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3275,
+    "hero": {
+     "t": 300,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 300,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1248,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 528,
+     "w": 384,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1454,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3315,
+    "hero": {
+     "t": 260,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 260,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1208,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 531,
+     "w": 377,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1414,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3355,
+    "hero": {
+     "t": 220,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 220,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1168,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1374,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3395,
+    "hero": {
+     "t": 180,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 180,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1128,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1334,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3435,
+    "hero": {
+     "t": 140,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 140,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1088,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1294,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3475,
+    "hero": {
+     "t": 100,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 100,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1048,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1254,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3515,
+    "hero": {
+     "t": 60,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 60,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 1008,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1214,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3555,
+    "hero": {
+     "t": 20,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": 20,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 968,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1174,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3595,
+    "hero": {
+     "t": -20,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -20,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 928,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1134,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3635,
+    "hero": {
+     "t": -60,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -60,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 888,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1094,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3675,
+    "hero": {
+     "t": -100,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -100,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 848,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1054,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3715,
+    "hero": {
+     "t": -140,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -140,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 808,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 1014,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3755,
+    "hero": {
+     "t": -180,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -180,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 768,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 974,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3795,
+    "hero": {
+     "t": -220,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -220,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 728,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 934,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3835,
+    "hero": {
+     "t": -260,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -260,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 688,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 894,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3875,
+    "hero": {
+     "t": -300,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -300,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 648,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 854,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3915,
+    "hero": {
+     "t": -340,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -340,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 608,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 814,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3955,
+    "hero": {
+     "t": -380,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -380,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 568,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 774,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 3995,
+    "hero": {
+     "t": -420,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -420,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 528,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 734,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4035,
+    "hero": {
+     "t": -460,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -460,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 488,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 694,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4075,
+    "hero": {
+     "t": -500,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -500,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 448,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 654,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4115,
+    "hero": {
+     "t": -540,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -540,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 408,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 614,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4155,
+    "hero": {
+     "t": -580,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -580,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 368,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 574,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4195,
+    "hero": {
+     "t": -620,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -620,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 328,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 534,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4235,
+    "hero": {
+     "t": -660,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -660,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 288,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 494,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4275,
+    "hero": {
+     "t": -700,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -700,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 248,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 454,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4315,
+    "hero": {
+     "t": -740,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -740,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 208,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 414,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4355,
+    "hero": {
+     "t": -780,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -780,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 168,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 374,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4395,
+    "hero": {
+     "t": -820,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -820,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 128,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 814,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 334,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4435,
+    "hero": {
+     "t": -860,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -860,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 88,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 791,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 294,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4475,
+    "hero": {
+     "t": -900,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -900,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 48,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 751,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 254,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4515,
+    "hero": {
+     "t": -940,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -940,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": 8,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 711,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 214,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4555,
+    "hero": {
+     "t": -980,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -980,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -32,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 671,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 174,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4595,
+    "hero": {
+     "t": -1020,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1020,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -72,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 631,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 134,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4635,
+    "hero": {
+     "t": -1060,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1060,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -112,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 591,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 94,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4675,
+    "hero": {
+     "t": -1100,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1100,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -152,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 551,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 54,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4715,
+    "hero": {
+     "t": -1140,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1140,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -192,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 511,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": 14,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4755,
+    "hero": {
+     "t": -1180,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1180,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -232,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 471,
+     "x": 533,
+     "w": 375,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -26,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4795,
+    "hero": {
+     "t": -1220,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1220,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -272,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 431,
+     "x": 555,
+     "w": 331,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -66,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4835,
+    "hero": {
+     "t": -1260,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1260,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -312,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 391,
+     "x": 691,
+     "w": 58,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -106,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4875,
+    "hero": {
+     "t": -1300,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1300,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -352,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 351,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -146,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4915,
+    "hero": {
+     "t": -1340,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1340,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -392,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 311,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -186,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4955,
+    "hero": {
+     "t": -1380,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1380,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -432,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": 271,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -226,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 4995,
+    "hero": {
+     "t": -1420,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1420,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -472,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -672,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -266,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5035,
+    "hero": {
+     "t": -1460,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1460,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -512,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -712,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -306,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5075,
+    "hero": {
+     "t": -1500,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1500,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -552,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -752,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -346,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5115,
+    "hero": {
+     "t": -1540,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1540,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -592,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -792,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -386,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5155,
+    "hero": {
+     "t": -1580,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1580,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -632,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -832,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -426,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5195,
+    "hero": {
+     "t": -1620,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1620,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -672,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -872,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -466,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5235,
+    "hero": {
+     "t": -1660,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1660,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -712,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -912,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -506,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5275,
+    "hero": {
+     "t": -1700,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1700,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -752,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -952,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -546,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5315,
+    "hero": {
+     "t": -1740,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1740,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -792,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -992,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -586,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5355,
+    "hero": {
+     "t": -1780,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1780,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -832,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1032,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,0"
+    },
+    "copy": {
+     "t": -626,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5395,
+    "hero": {
+     "t": -1820,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1820,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -872,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -986,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -666,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5435,
+    "hero": {
+     "t": -1860,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1860,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -912,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1026,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -706,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5475,
+    "hero": {
+     "t": -1900,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1900,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -952,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1066,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -746,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5515,
+    "hero": {
+     "t": -1940,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1940,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -992,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1106,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -786,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5555,
+    "hero": {
+     "t": -1980,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -1980,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -1032,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1146,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -826,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5595,
+    "hero": {
+     "t": -2020,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -2020,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -1072,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1186,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -866,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   },
+   {
+    "sy": 5635,
+    "hero": {
+     "t": -2060,
+     "x": 230,
+     "w": 980,
+     "h": 948,
+     "sl": 0
+    },
+    "video": {
+     "t": -2060,
+     "x": -156,
+     "w": 1752,
+     "h": 1392,
+     "ct": 5.47,
+     "paused": true
+    },
+    "headline": {
+     "t": -1112,
+     "x": 230,
+     "w": 980,
+     "h": 168
+    },
+    "aap": {
+     "t": -1226,
+     "x": 692,
+     "w": 56,
+     "h": 56,
+     "tf": "1,0,0,1,0,86"
+    },
+    "copy": {
+     "t": -906,
+     "x": 353,
+     "w": 735,
+     "h": 174
+    }
+   }
+  ]
+ },
+ "interaction": {
+  "openTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open modal-touch-lock",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "t": 0,
+    "h": 900,
+    "op": "1",
+    "tf": "none"
+   }
+  ],
+  "modal": {
+   "cands": [
+    {
+     "tag": "HTML",
+     "id": "",
+     "cls": "js no-touch progressive-image enhanced inline-media-component no-reduced-motion no-ar-quicklook no-safari ac-ls-visible vp-valid not-small-desktop single-breakp",
+     "role": null,
+     "aria": null,
+     "rect": [
+      0,
+      -3745,
+      1440,
+      29809
+     ],
+     "pos": "static",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "0px",
+     "overflowY": "hidden",
+     "scrollH": 29809,
+     "clientH": 900,
+     "z": "auto"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about financing",
+     "rect": [
+      90,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about Apple Trade in.",
+     "rect": [
+      487,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more, Apple Education pricing",
+     "rect": [
+      884,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about your new iPad",
+     "rect": [
+      1281,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about delivery and pickup options",
+     "rect": [
+      1678,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about engraving your iPad",
+     "rect": [
+      2075,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    },
+    {
+     "tag": "BUTTON",
+     "id": "",
+     "cls": "icon modal-trigger",
+     "role": null,
+     "aria": "Learn more about shopping with a Specialist",
+     "rect": [
+      2472,
+      18725,
+      372,
+      341
+     ],
+     "pos": "absolute",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "28px",
+     "overflowY": "visible",
+     "scrollH": 341,
+     "clientH": 341,
+     "z": "1"
+    }
+   ],
+   "heads": [
+    {
+     "tag": "H2",
+     "text": "M5. Creator. Accelerator.",
+     "x": 230,
+     "w": 979,
+     "fs": "56px",
+     "fw": "600",
+     "lh": "60px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Extreme performance by design.",
+     "x": 312,
+     "w": 490,
+     "fs": "48px",
+     "fw": "600",
+     "lh": "52.0077px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H4",
+     "text": "M5 compared to previous iPad Pro models",
+     "x": 312,
+     "w": 817,
+     "fs": "28px",
+     "fw": "600",
+     "lh": "32px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "AI by the power of M5.",
+     "x": 312,
+     "w": 245,
+     "fs": "48px",
+     "fw": "600",
+     "lh": "52.0077px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Graphics at light speed.",
+     "x": 312,
+     "w": 653,
+     "fs": "48px",
+     "fw": "600",
+     "lh": "52.0077px",
+     "color": "rgb(245, 245, 247)"
+    },
+    {
+     "tag": "H3",
+     "text": "Watch and work in high resolution.",
+     "x": 312,
+     "w": 408,
+     "fs": "48px",
+     "fw": "600",
+     "lh": "52.0077px",
+     "color": "rgb(245, 245, 247)"
+    }
+   ],
+   "closeBtns": [
+    {
+     "aria": "Close country or region selector",
+     "cls": "ac-ls-close ac-ls-actions-item ac-ls-icon",
+     "rect": [
+      1194,
+      -3719,
+      18,
+      18
+     ],
+     "pos": "static",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "0px"
+    },
+    {
+     "aria": null,
+     "cls": "aap-l2-close",
+     "rect": [
+      692,
+      814,
+      56,
+      56
+     ],
+     "pos": "static",
+     "bg": "rgba(0, 0, 0, 0)",
+     "radius": "50%"
+    }
+   ],
+   "media": [
+    {
+     "tag": "IMG",
+     "src": "hero__dvebaktighme_large.jpg",
+     "rect": [
+      10,
+      62,
+      1420,
+      901
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "performance__cbqkgay5nfn6_large.jpg",
+     "rect": [
+      12,
+      983,
+      1416,
+      924
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      752,
+      2770,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      230,
+      3410,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      365,
+      4339,
+      710,
+      710
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      232,
+      5737,
+      1,
+      1
+     ],
+     "radius": "0px"
+    },
+    {
+     "tag": "IMG",
+     "src": "gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+     "rect": [
+      744,
+      5737,
+      1,
+      1
+     ],
+     "radius": "0px"
+    }
+   ],
+   "paras": [
+    {
+     "text": "M5 is built on third-generation 3-nanometre technology delivering even more performance while mainta",
+     "x": 312,
+     "w": 653,
+     "fs": "21px",
+     "lh": "29.001px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "600"
+    },
+    {
+     "text": "M5",
+     "x": 312,
+     "w": 627,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M4",
+     "x": 312,
+     "w": 627,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M1",
+     "x": 312,
+     "w": 627,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M5",
+     "x": 312,
+     "w": 627,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    },
+    {
+     "text": "M4",
+     "x": 312,
+     "w": 627,
+     "fs": "12px",
+     "lh": "16.0005px",
+     "color": "rgb(134, 134, 139)",
+     "fw": "400"
+    }
+   ],
+   "bodyOverflow": "visible",
+   "htmlOverflow": "hidden",
+   "scrollY": 3745
+  },
+  "fixedBefore": 21,
+  "modalScroll": [
+   {
+    "st": 850,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 1701,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 2551,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 3401,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 4251,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 5102,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 5902,
+    "pageScrollY": 3745
+   },
+   {
+    "st": 5902,
+    "pageScrollY": 3745
+   }
+  ],
+  "scrollerInfo": {
+   "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+   "sh": 6802,
+   "ch": 900
+  },
+  "afterEscape": {
+   "dialogs": 0,
+   "scrollY": 4708,
+   "focus": "aap-base"
+  }
+ }
+}

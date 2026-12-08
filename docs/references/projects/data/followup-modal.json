@@ -1,0 +1,1617 @@
+{
+ "1920x1080": {
+  "scrollBefore": 4055,
+  "trigger": {
+   "x": 960,
+   "y": 1022,
+   "w": 376.59375,
+   "h": 56,
+   "top": 994
+  },
+  "openTimeline": [
+   {
+    "scrimOp": "1",
+    "ms": 85
+   },
+   {
+    "scrimOp": "1",
+    "ms": 178
+   },
+   {
+    "scrimOp": "1",
+    "ms": 269
+   },
+   {
+    "scrimOp": "1",
+    "ms": 353
+   },
+   {
+    "scrimOp": "1",
+    "ms": 445
+   },
+   {
+    "scrimOp": "1",
+    "ms": 528
+   },
+   {
+    "scrimOp": "1",
+    "ms": 615
+   },
+   {
+    "scrimOp": "1",
+    "ms": 709
+   },
+   {
+    "scrimOp": "1",
+    "ms": 795
+   },
+   {
+    "scrimOp": "1",
+    "ms": 896
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1001
+   },
+   {
+    "scrimOp": "1",
+    "y": 62,
+    "x": 260,
+    "w": 1400,
+    "op": "1",
+    "tf": "none",
+    "ms": 1090
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1183
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1276
+   }
+  ],
+  "info": {
+   "scrim": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "blur(20px)",
+    "z": "11000",
+    "sh": 6802,
+    "ch": 1080
+   },
+   "panels": [
+    {
+     "tag": "DIV",
+     "cls": "modal-content-wrapper",
+     "x": 260,
+     "y": 62,
+     "w": 1400,
+     "h": 6730,
+     "radius": "0px",
+     "bg": "rgb(0, 0, 0)",
+     "pos": "relative",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "text": [
+    {
+     "tag": "H2",
+     "t": "M5.\nCreator. Accelerator.",
+     "x": 470,
+     "w": 979,
+     "fs": "56px",
+     "lh": "60px",
+     "fw": "600",
+     "ls": "-0.28px",
+     "color": "rgb(245, 245, 247)",
+     "align": "center"
+    },
+    {
+     "tag": "H3",
+     "t": "Extreme performance by design.",
+     "x": 552,
+     "w": 490,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "M5 is built on third-generation 3-nanometre techno",
+     "x": 552,
+     "w": 653,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H4",
+     "t": "M5 compared to previous iPad Pro models",
+     "x": 552,
+     "w": 817,
+     "fs": "28px",
+     "lh": "32px",
+     "fw": "600",
+     "ls": "0.196px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "AI by the power of M5.",
+     "x": 552,
+     "w": 245,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "The M5 Neural Engine takes AI and machine learning",
+     "x": 552,
+     "w": 327,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "Graphics at light speed.",
+     "x": 552,
+     "w": 653,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "Experience more immersive and realistic gaming wit",
+     "x": 552,
+     "w": 817,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    }
+   ],
+   "close": [
+    {
+     "tag": "BUTTON",
+     "cls": "aap-l2-close",
+     "x": 932,
+     "y": 994,
+     "w": 56,
+     "h": 56,
+     "radius": "50%",
+     "bg": "rgba(0, 0, 0, 0)",
+     "pos": "static",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "focus": "Modal",
+   "role": "dialog",
+   "ariaModal": "true"
+  },
+  "tabs": [
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 7, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 8, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 4, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 9, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Close"
+   },
+   {
+    "inModal": false,
+    "label": "Choose another country or region to see "
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   }
+  ],
+  "closeTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   }
+  ],
+  "after": {
+   "scrollY": 4055,
+   "htmlOverflow": "hidden",
+   "focus": "aap-base"
+  }
+ },
+ "1440x900": {
+  "scrollBefore": 3875,
+  "trigger": {
+   "x": 720,
+   "y": 842,
+   "w": 377.09375,
+   "h": 56,
+   "top": 814
+  },
+  "openTimeline": [
+   {
+    "scrimOp": "1",
+    "ms": 84
+   },
+   {
+    "scrimOp": "1",
+    "ms": 167
+   },
+   {
+    "scrimOp": "1",
+    "ms": 251
+   },
+   {
+    "scrimOp": "1",
+    "ms": 336
+   },
+   {
+    "scrimOp": "1",
+    "ms": 419
+   },
+   {
+    "scrimOp": "1",
+    "ms": 503
+   },
+   {
+    "scrimOp": "1",
+    "ms": 587
+   },
+   {
+    "scrimOp": "1",
+    "ms": 671
+   },
+   {
+    "scrimOp": "1",
+    "ms": 758
+   },
+   {
+    "scrimOp": "1",
+    "ms": 842
+   },
+   {
+    "scrimOp": "1",
+    "ms": 929
+   },
+   {
+    "scrimOp": "1",
+    "y": 62,
+    "x": 20,
+    "w": 1400,
+    "op": "1",
+    "tf": "none",
+    "ms": 1013
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1097
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1186
+   }
+  ],
+  "info": {
+   "scrim": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "blur(20px)",
+    "z": "11000",
+    "sh": 6802,
+    "ch": 900
+   },
+   "panels": [
+    {
+     "tag": "DIV",
+     "cls": "modal-content-wrapper",
+     "x": 20,
+     "y": 62,
+     "w": 1400,
+     "h": 6730,
+     "radius": "0px",
+     "bg": "rgb(0, 0, 0)",
+     "pos": "relative",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "text": [
+    {
+     "tag": "H2",
+     "t": "M5.\nCreator. Accelerator.",
+     "x": 230,
+     "w": 979,
+     "fs": "56px",
+     "lh": "60px",
+     "fw": "600",
+     "ls": "-0.28px",
+     "color": "rgb(245, 245, 247)",
+     "align": "center"
+    },
+    {
+     "tag": "H3",
+     "t": "Extreme performance by design.",
+     "x": 312,
+     "w": 490,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "M5 is built on third-generation 3-nanometre techno",
+     "x": 312,
+     "w": 653,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H4",
+     "t": "M5 compared to previous iPad Pro models",
+     "x": 312,
+     "w": 817,
+     "fs": "28px",
+     "lh": "32px",
+     "fw": "600",
+     "ls": "0.196px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "AI by the power of M5.",
+     "x": 312,
+     "w": 245,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "The M5 Neural Engine takes AI and machine learning",
+     "x": 312,
+     "w": 327,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "Graphics at light speed.",
+     "x": 312,
+     "w": 653,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "Experience more immersive and realistic gaming wit",
+     "x": 312,
+     "w": 817,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    }
+   ],
+   "close": [
+    {
+     "tag": "BUTTON",
+     "cls": "aap-l2-close",
+     "x": 692,
+     "y": 814,
+     "w": 56,
+     "h": 56,
+     "radius": "50%",
+     "bg": "rgba(0, 0, 0, 0)",
+     "pos": "static",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "focus": "Modal",
+   "role": "dialog",
+   "ariaModal": "true"
+  },
+  "tabs": [
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 7, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 8, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 4, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 9, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Close"
+   },
+   {
+    "inModal": false,
+    "label": "Choose another country or region to see "
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   }
+  ],
+  "closeTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   }
+  ],
+  "after": {
+   "scrollY": 3875,
+   "htmlOverflow": "hidden",
+   "focus": "aap-base"
+  }
+ },
+ "1024x768": {
+  "scrollBefore": 3281,
+  "trigger": {
+   "x": 512,
+   "y": 710,
+   "w": 376.71875,
+   "h": 56,
+   "top": 682
+  },
+  "openTimeline": [
+   {
+    "scrimOp": "1",
+    "ms": 84
+   },
+   {
+    "scrimOp": "1",
+    "ms": 180
+   },
+   {
+    "scrimOp": "1",
+    "ms": 264
+   },
+   {
+    "scrimOp": "1",
+    "ms": 348
+   },
+   {
+    "scrimOp": "1",
+    "ms": 442
+   },
+   {
+    "scrimOp": "1",
+    "ms": 526
+   },
+   {
+    "scrimOp": "1",
+    "ms": 610
+   },
+   {
+    "scrimOp": "1",
+    "ms": 694
+   },
+   {
+    "scrimOp": "1",
+    "ms": 784
+   },
+   {
+    "scrimOp": "1",
+    "ms": 874
+   },
+   {
+    "scrimOp": "1",
+    "y": 62,
+    "x": 10,
+    "w": 1004,
+    "op": "1",
+    "tf": "none",
+    "ms": 958
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1041
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1124
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1207
+   }
+  ],
+  "info": {
+   "scrim": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "blur(20px)",
+    "z": "11000",
+    "sh": 5859,
+    "ch": 768
+   },
+   "panels": [
+    {
+     "tag": "DIV",
+     "cls": "modal-content-wrapper",
+     "x": 10,
+     "y": 62,
+     "w": 1004,
+     "h": 5787,
+     "radius": "0px",
+     "bg": "rgb(0, 0, 0)",
+     "pos": "relative",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "text": [
+    {
+     "tag": "H2",
+     "t": "M5.\nCreator. Accelerator.",
+     "x": 160,
+     "w": 703,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "center"
+    },
+    {
+     "tag": "H3",
+     "t": "Extreme performance by design.",
+     "x": 166,
+     "w": 461,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "M5 is built on third-generation 3-nanometre techno",
+     "x": 166,
+     "w": 634,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H4",
+     "t": "M5 compared to previous iPad Pro models",
+     "x": 166,
+     "w": 692,
+     "fs": "28px",
+     "lh": "32px",
+     "fw": "600",
+     "ls": "0.196px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "AI by the power of M5.",
+     "x": 166,
+     "w": 231,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "The M5 Neural Engine takes AI and machine learning",
+     "x": 166,
+     "w": 288,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "Graphics at light speed.",
+     "x": 166,
+     "w": 461,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "Experience more immersive and realistic gaming wit",
+     "x": 166,
+     "w": 692,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    }
+   ],
+   "close": [
+    {
+     "tag": "BUTTON",
+     "cls": "aap-l2-close",
+     "x": 484,
+     "y": 682,
+     "w": 56,
+     "h": 56,
+     "radius": "50%",
+     "bg": "rgba(0, 0, 0, 0)",
+     "pos": "static",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "focus": "Modal",
+   "role": "dialog",
+   "ariaModal": "true"
+  },
+  "tabs": [
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 7, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 8, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 4, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 9, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Close"
+   },
+   {
+    "inModal": false,
+    "label": "Choose another country or region to see "
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   }
+  ],
+  "closeTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   }
+  ],
+  "after": {
+   "scrollY": 3281,
+   "htmlOverflow": "hidden",
+   "focus": "aap-base"
+  }
+ },
+ "768x1024": {
+  "scrollBefore": 3724,
+  "trigger": {
+   "x": 383.9921875,
+   "y": 966,
+   "w": 374.640625,
+   "h": 56,
+   "top": 938
+  },
+  "openTimeline": [
+   {
+    "scrimOp": "1",
+    "ms": 89
+   },
+   {
+    "scrimOp": "1",
+    "ms": 173
+   },
+   {
+    "scrimOp": "1",
+    "ms": 256
+   },
+   {
+    "scrimOp": "1",
+    "ms": 339
+   },
+   {
+    "scrimOp": "1",
+    "ms": 435
+   },
+   {
+    "scrimOp": "1",
+    "ms": 520
+   },
+   {
+    "scrimOp": "1",
+    "ms": 604
+   },
+   {
+    "scrimOp": "1",
+    "ms": 689
+   },
+   {
+    "scrimOp": "1",
+    "ms": 772
+   },
+   {
+    "scrimOp": "1",
+    "ms": 865
+   },
+   {
+    "scrimOp": "1",
+    "y": 58,
+    "x": 10,
+    "w": 748,
+    "op": "1",
+    "tf": "none",
+    "ms": 952
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1036
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1120
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1203
+   }
+  ],
+  "info": {
+   "scrim": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "blur(20px)",
+    "z": "11000",
+    "sh": 5855,
+    "ch": 1024
+   },
+   "panels": [
+    {
+     "tag": "DIV",
+     "cls": "modal-content-wrapper",
+     "x": 10,
+     "y": 58,
+     "w": 748,
+     "h": 5787,
+     "radius": "0px",
+     "bg": "rgb(0, 0, 0)",
+     "pos": "relative",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "text": [
+    {
+     "tag": "H2",
+     "t": "M5.\nCreator. Accelerator.",
+     "x": 32,
+     "w": 703,
+     "fs": "48px",
+     "lh": "52.0077px",
+     "fw": "600",
+     "ls": "-0.144px",
+     "color": "rgb(245, 245, 247)",
+     "align": "center"
+    },
+    {
+     "tag": "H3",
+     "t": "Extreme performance by design.",
+     "x": 38,
+     "w": 461,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "M5 is built on third-generation 3-nanometre techno",
+     "x": 38,
+     "w": 634,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H4",
+     "t": "M5 compared to previous iPad Pro models",
+     "x": 38,
+     "w": 692,
+     "fs": "28px",
+     "lh": "32px",
+     "fw": "600",
+     "ls": "0.196px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "AI by the power of M5.",
+     "x": 38,
+     "w": 231,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "The M5 Neural Engine takes AI and machine learning",
+     "x": 38,
+     "w": 288,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "Graphics at light speed.",
+     "x": 38,
+     "w": 461,
+     "fs": "40px",
+     "lh": "44px",
+     "fw": "600",
+     "ls": "-0.8px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "Experience more immersive and realistic gaming wit",
+     "x": 38,
+     "w": 692,
+     "fs": "21px",
+     "lh": "29.001px",
+     "fw": "600",
+     "ls": "0.231px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    }
+   ],
+   "close": [
+    {
+     "tag": "BUTTON",
+     "cls": "aap-l2-close",
+     "x": 356,
+     "y": 938,
+     "w": 56,
+     "h": 56,
+     "radius": "50%",
+     "bg": "rgba(73, 73, 76, 0.725)",
+     "pos": "static",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "focus": "Modal",
+   "role": "dialog",
+   "ariaModal": "true"
+  },
+  "tabs": [
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 7, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 8, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 4, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 9, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Close"
+   },
+   {
+    "inModal": false,
+    "label": "Choose another country or region to see "
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   }
+  ],
+  "closeTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur",
+    "op": "0",
+    "disp": "none"
+   }
+  ],
+  "after": {
+   "scrollY": 3724,
+   "htmlOverflow": "visible",
+   "focus": "aap-base"
+  }
+ },
+ "390x844": {
+  "scrollBefore": 3129,
+  "trigger": {
+   "x": 194.9921875,
+   "y": 786,
+   "w": 323.703125,
+   "h": 56,
+   "top": 758
+  },
+  "openTimeline": [
+   {
+    "scrimOp": "1",
+    "ms": 84
+   },
+   {
+    "scrimOp": "1",
+    "ms": 166
+   },
+   {
+    "scrimOp": "1",
+    "ms": 251
+   },
+   {
+    "scrimOp": "1",
+    "ms": 334
+   },
+   {
+    "scrimOp": "1",
+    "ms": 421
+   },
+   {
+    "scrimOp": "1",
+    "ms": 509
+   },
+   {
+    "scrimOp": "1",
+    "ms": 595
+   },
+   {
+    "scrimOp": "1",
+    "ms": 679
+   },
+   {
+    "scrimOp": "1",
+    "ms": 780
+   },
+   {
+    "scrimOp": "1",
+    "ms": 866
+   },
+   {
+    "scrimOp": "1",
+    "ms": 950
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1034
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1118
+   },
+   {
+    "scrimOp": "1",
+    "ms": 1201
+   }
+  ],
+  "info": {
+   "scrim": {
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "blur(20px)",
+    "z": "11000",
+    "sh": 5547,
+    "ch": 844
+   },
+   "panels": [
+    {
+     "tag": "DIV",
+     "cls": "modal-content-wrapper",
+     "x": 8,
+     "y": 58,
+     "w": 375,
+     "h": 5479,
+     "radius": "0px",
+     "bg": "rgb(0, 0, 0)",
+     "pos": "relative",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "text": [
+    {
+     "tag": "H2",
+     "t": "M5.\nCreator. Accelerator.",
+     "x": 59,
+     "w": 156,
+     "fs": "32px",
+     "lh": "36px",
+     "fw": "600",
+     "ls": "0.128px",
+     "color": "rgb(245, 245, 247)",
+     "align": "left"
+    },
+    {
+     "tag": "H3",
+     "t": "Extreme performance by design.",
+     "x": 59,
+     "w": 273,
+     "fs": "32px",
+     "lh": "36px",
+     "fw": "600",
+     "ls": "0.128px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "M5 is built on third-generation 3-nanometre techno",
+     "x": 59,
+     "w": 273,
+     "fs": "19px",
+     "lh": "27.0009px",
+     "fw": "600",
+     "ls": "0.228px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H4",
+     "t": "M5 compared to previous iPad Pro models",
+     "x": 59,
+     "w": 273,
+     "fs": "28px",
+     "lh": "32px",
+     "fw": "600",
+     "ls": "0.196px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "AI by the power of M5.",
+     "x": 59,
+     "w": 182,
+     "fs": "32px",
+     "lh": "36px",
+     "fw": "600",
+     "ls": "0.128px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "The M5 Neural Engine takes AI and machine learning",
+     "x": 59,
+     "w": 273,
+     "fs": "19px",
+     "lh": "27.0009px",
+     "fw": "600",
+     "ls": "0.228px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    },
+    {
+     "tag": "H3",
+     "t": "Graphics at light speed.",
+     "x": 59,
+     "w": 273,
+     "fs": "32px",
+     "lh": "36px",
+     "fw": "600",
+     "ls": "0.128px",
+     "color": "rgb(245, 245, 247)",
+     "align": "start"
+    },
+    {
+     "tag": "P",
+     "t": "Experience more immersive and realistic gaming wit",
+     "x": 59,
+     "w": 273,
+     "fs": "19px",
+     "lh": "27.0009px",
+     "fw": "600",
+     "ls": "0.228px",
+     "color": "rgb(134, 134, 139)",
+     "align": "start"
+    }
+   ],
+   "close": [
+    {
+     "tag": "BUTTON",
+     "cls": "aap-l2-close",
+     "x": 167,
+     "y": 758,
+     "w": 56,
+     "h": 56,
+     "radius": "50%",
+     "bg": "rgba(73, 73, 76, 0.725)",
+     "pos": "static",
+     "overflowY": "visible",
+     "pad": "0px 0px 0px 0px",
+     "backdrop": "none",
+     "maxW": "none"
+    }
+   ],
+   "focus": "Modal",
+   "role": "dialog",
+   "ariaModal": "true"
+  },
+  "tabs": [
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 7, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 8, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 4, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 9, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Close"
+   },
+   {
+    "inModal": false,
+    "label": "Choose another country or region to see "
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 5, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 6, Close"
+   },
+   {
+    "inModal": true,
+    "label": "Footnote 3, Close"
+   }
+  ],
+  "closeTimeline": [
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur modal-open",
+    "op": "1",
+    "disp": "flex"
+   },
+   {
+    "cls": "modal-l2 modal-scrim theme-dark modal-scrim-blur",
+    "op": "0",
+    "disp": "none"
+   }
+  ],
+  "after": {
+   "scrollY": 3129,
+   "htmlOverflow": "visible",
+   "focus": "aap-base"
+  }
+ }
+}

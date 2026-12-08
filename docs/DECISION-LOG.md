@@ -1,0 +1,99 @@
+# Decision log
+
+Newest last. Each entry: context → decision → evidence → consequences. "Proposed" entries need user confirmation.
+
+## D-001 · Repository is public → reference media never committed (2026-12-08, decided)
+Context: `gh api repos/adamwilsondesign/profile` → `private: false`. MASTER-SPEC §9 forbids publishing proprietary
+reference assets. Decision: Apple screenshots/media stay in gitignored `docs/references/_captures/`; only our own
+measurements are committed. No public deployment of any kind. Recommendation to user: make the repository private.
+
+## D-002 · No recordings supplied → live pages are the behavioural evidence (decided)
+Context: no recordings in uploads/attachments/repo. Decision: dossiers use live-page evidence (authority 3) and flag
+it. If recordings arrive and differ, the recording wins and the dossier is amended (MASTER-SPEC §4).
+
+## D-003 · No earlier section briefs available (decided, needs user input)
+Context: the consolidation task refers to "previously supplied section briefs"; none exist in this session or the
+repository. Decision: canonical specs are built from the master spec, the user's correction list (2026-12-08) and the
+dossiers. `docs/sections/archive/` records this. **Action for user:** supply the earlier briefs so any unique
+requirement not visible in the correction list can be merged.
+
+## D-004 · Typeface: SF Pro may not be used (decided); substitute (open → design-system stage)
+SF Pro Display/Text are measured on every reference but are licensed for Apple platforms only. Metrics (sizes, line
+heights, tracking) are kept; the face is substituted. Choice deferred to the design-system task with side-by-side
+metric comparison.
+
+## D-005 · Breakpoints and content column adopted from measurements (decided)
+≤ 734 / 735–1068 / ≥ 1069 px; content width 87.5 vw max 1260 px. Evidence: REFERENCE-REGISTRY cross-reference table.
+
+## D-006 · Pin offset uses a variable, not Apple's 52 px (decided)
+Apple pins under its 52 px local nav. Menu is deferred → `top: var(--nav-height, 0px)`.
+
+## D-007 · No animation framework by default (decided)
+Every measured behaviour is achievable with CSS sticky, transforms/opacity, native scroll-snap, `<video>`,
+IntersectionObserver, rAF and `<dialog>`. Adding a library requires a new entry with the behaviour that needs it
+(MASTER-SPEC §6, §10).
+
+## D-008 · My Book: scroll-controlled page turns override the reference's time-based video (decided by authority)
+Reference media is time-based and play-once (dossier §3); the user's adaptation (authority 1) requires reversible
+scroll control. Reference remains authoritative for composition and for having **no extended pinned distance**.
+Mapping: progress from the frame's natural travel through the viewport; a short sticky hold (≤ 0.5 vh) only after
+visual verification and a new log entry.
+
+## D-009 · My Book renderer: pre-rendered Blender/Cycles frame sequence (decided for v1)
+Alternatives: real-time three.js page-curl (photorealism hard; cannot be performance-verified without a GPU here),
+CSS 3D flip (not photoreal). Pre-rendered frames give photorealism, exact reversibility and zero GPU dependency.
+Replaces any "empty production renderer" approach: the v1 must ship a working rendered sequence.
+
+## D-010 · Projects: gallery and case-study modal are separate components (decided)
+Gallery emits `openCaseStudy(id, trigger)`; modal (`05b`) owns dialog behaviour. Modal implemented with native
+`<dialog>`.
+
+## D-011 · Projects half-width tile has no reference (proposed design, needs approval)
+Two 620 px tiles at 1440 (20 px gutter), contained media, 48/52 headline, in-tile CTA (not viewport-sticky).
+
+## D-012 · Side Quests media engines limited to image + video for v1 (decided)
+Additional engines (Lottie, WebGL, canvas, embeds) only when a confirmed project needs one.
+
+## D-013 · History mobile follows the reference's distinct model (decided)
+Horizontal pill row → card carousel on ≤ 734; vertical expanding pills ≥ 735. Escape-to-close added (reference does
+not) as an accessibility improvement with no visual change.
+
+## D-014 · Hero on small viewports (proposed default, needs user decision)
+Reference: no pin ≤ 734 / touch tablets. Adaptation: "pinned background". Default: follow the reference on small
+viewports until the user decides (spec 01 §12 H-1).
+
+## D-015 · Hero logo placement (proposed, needs approval)
+Default: logo in the eyebrow position above the headline.
+
+## D-016 · Manual pause is always preserved (decided)
+MASTER-SPEC §11 requirement; verified in the Information reference; applied to all autoplaying media including Side
+Quests (reference unverified there).
+
+## D-017 · Application stack (open → homepage-foundation stage)
+Repository was empty; nothing to preserve. To be decided next with the design system. Leaning: a static-first build
+(e.g. Astro or Vite + TypeScript) with per-section scripts and no global client framework, because every section
+engine is small and independent.
+
+---
+
+## Conflict-resolution summary (consolidation, 2026-12-08)
+
+Earlier briefs were not available (D-003). The following conflicts are inferred from the user's correction list and
+from evidence, and resolved as shown.
+
+| # | Earlier position (inferred) | Evidence / higher authority | Resolution |
+|---|---|---|---|
+| C1 | Logo strip combined with the Hero | MASTER-SPEC order 01/02; user correction | Separate section `02-logo-strip.md` |
+| C2 | Provisional Information layout | User correction; HomeView dossier | Replaced by the HomeView composition (`03`) |
+| C3 | History chapter count not fixed at seven | MASTER-SPEC; reference has exactly 7 | Exactly seven, enforced by content validation |
+| C4 | Projects gallery and modal specified as one unit | User correction | Split into `05` + `05b` (D-010) |
+| C5 | Projects arrangement | MASTER-SPEC: full / half / half / full | Preserved; half tile designed (D-011) — no reference |
+| C6 | Side Quests with many media engines | User correction | image + video only (D-012) |
+| C7 | My Book with an empty production renderer | User correction; Blender verified | Working pre-rendered page-turn sequence (D-009) |
+| C8 | My Book with an extended scroll distance | User correction; reference has no pin | Natural-travel mapping; short hold only after verification (D-008) |
+| C9 | "Reversible scroll-controlled" described as reference behaviour | Dossier: reference is time-based play-once | Recorded as a user adaptation, not a reference trait |
+| C10 | Leadership as anything other than finite manual gallery | User correction; reference finite | Finite, manual, no autoplay (`08`) |
+| C11 | Final CTA / Footer finalised | MASTER-SPEC | Provisional (`09`, `10`) |
+| C12 | Menu designed | MASTER-SPEC | Deferred; pin offset via variable (D-006) |
+| C13 | Estimated dimensions in briefs | Measured values | All geometry replaced by measurements; estimates labelled provisional |
+| C14 | Duplicated global requirements in each brief | MASTER-SPEC §6 | Specs reference MASTER-SPEC / DESIGN-SYSTEM / QA-STANDARDS instead |

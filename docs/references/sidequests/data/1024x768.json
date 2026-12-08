@@ -1,0 +1,12289 @@
+{
+ "section": "sidequests",
+ "url": "https://www.apple.com/ca/macbook-neo/",
+ "viewport": {
+  "name": "1024x768",
+  "width": 1024,
+  "height": 768,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:19:34.583Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 869,
+  "height": 1066,
+  "bottom": 1935
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0,
+     "w": 1024,
+     "h": 1066,
+     "docY": 869
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "120px",
+     "paddingBottom": "206px",
+     "width": "1024px",
+     "height": "740px",
+     "transition": "all"
+    },
+    "class": "section section-highlights staggered-end"
+   }
+  ],
+  "header": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 120,
+     "w": 672,
+     "h": 44,
+     "docY": 989
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "40px",
+     "fontWeight": "600",
+     "lineHeight": "44px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginBottom": "-2px",
+     "width": "672px",
+     "height": "44px",
+     "maxWidth": "75%",
+     "transition": "all"
+    },
+    "text": "Get the highlights.",
+    "class": "section-header-headline typography-section-header-headline"
+   }
+  ],
+  "gallery": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 202,
+     "w": 1024,
+     "h": 658,
+     "docY": 1071
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "scroll hidden",
+     "overflowX": "scroll",
+     "scrollSnapType": "x mandatory",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingBottom": "30px",
+     "width": "1024px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "class": "gallery media-gallery scroll-container media-gallery-initialized",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 6520,
+     "clientWidth": 1024
+    }
+   }
+  ],
+  "cards": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "card-container gallery-item media-gallery-item-1 media-gallery-item-design theme-light current"
+   },
+   {
+    "rect": {
+     "x": 980,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "card-container gallery-item media-gallery-item-2 media-gallery-item-battery theme-light"
+   },
+   {
+    "rect": {
+     "x": 1896,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "card-container gallery-item media-gallery-item-3 media-gallery-item-display theme-light"
+   },
+   {
+    "rect": {
+     "x": 2812,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "card-container gallery-item media-gallery-item-4 media-gallery-item-apple-intelligence theme-light"
+   },
+   {
+    "rect": {
+     "x": 3728,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "card-container gallery-item media-gallery-item-5 media-gallery-item-continuity theme-light"
+   },
+   {
+    "rect": {
+     "x": 4644,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "card-container gallery-item media-gallery-item-6 media-gallery-item-macos theme-dark"
+   },
+   {
+    "rect": {
+     "x": 5560,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "center",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "all"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "card-container gallery-item media-gallery-item-7 media-gallery-item-security theme-light"
+   }
+  ],
+  "tile": [
+   {
+    "rect": {
+     "x": 64,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 915,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 980,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 934,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 1896,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 923,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 2812,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1212,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 3728,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1374,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 4644,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1536,
+     "clientWidth": 896
+    }
+   },
+   {
+    "rect": {
+     "x": 5560,
+     "y": 202,
+     "w": 896,
+     "h": 628,
+     "docY": 1071
+    },
+    "style": {
+     "display": "grid",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgb(245, 245, 247)",
+     "borderRadius": "28px",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "896px",
+     "height": "628px",
+     "transition": "background-color 0.344s"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "card tile tile-rounded",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1698,
+     "clientWidth": 896
+    }
+   }
+  ],
+  "caption": [
+   {
+    "rect": {
+     "x": 234.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Silver, Blush, Citrus and Indigo. Four stunning colours. One durable design.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 1312.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Fast for all your everyday tasks. And up to 16 hours of battery life to go, go, go.1",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 2264,
+     "y": 246,
+     "w": 555,
+     "h": 84,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "84px",
+     "transition": "all"
+    },
+    "text": "13-inch Liquid Retina display.2 Exceptionally vibrant and bright. One billion colours. Open up and say wow.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 3468.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "A powerful platform for AI. With Apple Intelligence built right in.3 Smarter than smart.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 4546.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Magically pairs with your iPhone to unlock even more features.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 5624.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(255, 255, 255, 0.92)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "macOS. Easy to use. Runs all your go-to apps. Puts the fun in functional.",
+    "class": "caption typography-media-card-gallery-headline"
+   },
+   {
+    "rect": {
+     "x": 6702.5,
+     "y": 246,
+     "w": 555,
+     "h": 56,
+     "docY": 1115
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "zIndex": "0",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "24px",
+     "fontWeight": "600",
+     "lineHeight": "28px",
+     "letterSpacing": "0.216px",
+     "color": "rgba(0, 0, 0, 0.88)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "555px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Free software updates. Built-in privacy, security and antivirus protection. Complete peace of mind.",
+    "class": "caption typography-media-card-gallery-headline"
+   }
+  ],
+  "aap": [
+   {
+    "rect": {
+     "x": 356,
+     "y": 680,
+     "w": 312,
+     "h": 56,
+     "docY": 1549
+    },
+    "style": {
+     "display": "flex",
+     "position": "sticky",
+     "zIndex": "1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, -0.0309687)",
+     "marginTop": "32px",
+     "marginBottom": "100px",
+     "width": "312px",
+     "height": "56px",
+     "transition": "all"
+    },
+    "text": "Colours and design Performance and battery Display AI Mac + iPhone macOS Privacy and security",
+    "class": "all-access-pass aap-media-card-gallery activated"
+   }
+  ],
+  "dotnavPill": [
+   {
+    "rect": {
+     "x": 356.1,
+     "y": 680,
+     "w": 239.9,
+     "h": 56,
+     "docY": 1549
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "28px",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(232, 232, 237, 0.72)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, -119.953, -28.0156)",
+     "width": "239.906px",
+     "height": "56.0312px",
+     "backdropFilter": "blur(7.02647px)",
+     "transition": "all"
+    },
+    "class": "all-access-pass__background"
+   }
+  ],
+  "playPill": [
+   {
+    "rect": {
+     "x": 612,
+     "y": 680,
+     "w": 55.9,
+     "h": 56,
+     "docY": 1549
+    },
+    "style": {
+     "display": "block",
+     "position": "absolute",
+     "top": "28px",
+     "zIndex": "-1",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(232, 232, 237, 0.72)",
+     "borderRadius": "28px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(0.999793, 0, 0, 0.999793, -27.9766, -28.0156)",
+     "width": "55.9531px",
+     "height": "56.0312px",
+     "backdropFilter": "blur(7.02647px)",
+     "transition": "all"
+    },
+    "class": "all-access-pass__background"
+   }
+  ],
+  "playBtn": [
+   {
+    "rect": {
+     "x": 612,
+     "y": 680,
+     "w": 56,
+     "h": 56,
+     "docY": 1549
+    },
+    "style": {
+     "display": "flex",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "32px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "56px",
+     "height": "56px",
+     "transition": "background-color 0.1s linear, opacity 0.1s ease-in 0.94s, transform 0.2s ease-out 0.94s"
+    },
+    "aria": "Pause highlight gallery",
+    "class": "play-pause-button all-access-pass__play-pause-button aap-media-card-gallery__button",
+    "disabled": false
+   }
+  ],
+  "dots": [
+   {
+    "rect": {
+     "x": 380,
+     "y": 704,
+     "w": 48,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "48px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Colours and design",
+    "class": "dotnav-item current aap-media-card-gallery__dotnav-item"
+   },
+   {
+    "rect": {
+     "x": 444,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Performance and battery",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 468,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Display",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 492,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "AI",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 516,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Mac + iPhone",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 540,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "macOS",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 564,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "list-item",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transform": "matrix(1, 0, 0, 1, 0, 0)",
+     "width": "8px",
+     "height": "8px",
+     "transition": "opacity 0.1s ease-in 0.74s"
+    },
+    "text": "Privacy and security",
+    "class": "dotnav-item aap-media-card-gallery__dotnav-item",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   }
+  ],
+  "dotLinks": [
+   {
+    "rect": {
+     "x": 380,
+     "y": 704,
+     "w": 48,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "48px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Colours and design",
+    "class": "dotnav-link current",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 56,
+     "clientWidth": 48
+    }
+   },
+   {
+    "rect": {
+     "x": 444,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Performance and battery",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 468,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Display",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 492,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "AI",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 516,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Mac + iPhone",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 540,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "macOS",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   },
+   {
+    "rect": {
+     "x": 564,
+     "y": 704,
+     "w": 8,
+     "h": 8,
+     "docY": 1573
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(0, 102, 204)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(29, 29, 31, 0.6)",
+     "borderRadius": "10px",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "8px",
+     "height": "8px",
+     "maxWidth": "48px",
+     "transition": "background-color 0.25s linear"
+    },
+    "text": "Privacy and security",
+    "class": "dotnav-link",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 16,
+     "clientWidth": 8
+    }
+   }
+  ],
+  "_page": {
+   "scrollY": 869,
+   "innerWidth": 1024,
+   "innerHeight": 768,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 25706
+  }
+ },
+ "interaction": {
+  "autoplay": [
+   {
+    "t": 1796696383635,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696384208,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696384719,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696385227,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696385737,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696386242,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696386747,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696387262,
+    "cur": 1,
+    "sl": 75,
+    "curDotW": 11,
+    "fill": [
+     {
+      "w": 10.6,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.4,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -11,
+      "op": 1
+     },
+     {
+      "x": 905,
+      "op": 1
+     },
+     {
+      "x": 1821,
+      "op": 1
+     },
+     {
+      "x": 2737,
+      "op": 1
+     },
+     {
+      "x": 3653,
+      "op": 1
+     },
+     {
+      "x": 4569,
+      "op": 1
+     },
+     {
+      "x": 5485,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696387773,
+    "cur": 1,
+    "sl": 771,
+    "curDotW": 41,
+    "fill": [
+     {
+      "w": 40.7,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -707,
+      "op": 1
+     },
+     {
+      "x": 209,
+      "op": 1
+     },
+     {
+      "x": 1125,
+      "op": 1
+     },
+     {
+      "x": 2041,
+      "op": 1
+     },
+     {
+      "x": 2957,
+      "op": 1
+     },
+     {
+      "x": 3873,
+      "op": 1
+     },
+     {
+      "x": 4789,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696388279,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696388785,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696389352,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696389855,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696390360,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696390865,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696391370,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696391881,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696392388,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696392892,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696393398,
+    "cur": 1,
+    "sl": 916,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696393903,
+    "cur": 2,
+    "sl": 967,
+    "curDotW": 10,
+    "fill": [
+     {
+      "w": 9.7,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -903,
+      "op": 1
+     },
+     {
+      "x": 13,
+      "op": 1
+     },
+     {
+      "x": 929,
+      "op": 1
+     },
+     {
+      "x": 1845,
+      "op": 1
+     },
+     {
+      "x": 2761,
+      "op": 1
+     },
+     {
+      "x": 3677,
+      "op": 1
+     },
+     {
+      "x": 4593,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696394535,
+    "cur": 2,
+    "sl": 1758,
+    "curDotW": 44,
+    "fill": [
+     {
+      "w": 44.2,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1694,
+      "op": 1
+     },
+     {
+      "x": -778,
+      "op": 1
+     },
+     {
+      "x": 138,
+      "op": 1
+     },
+     {
+      "x": 1054,
+      "op": 1
+     },
+     {
+      "x": 1970,
+      "op": 1
+     },
+     {
+      "x": 2886,
+      "op": 1
+     },
+     {
+      "x": 3802,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696395045,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.8,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696395549,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696396052,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.8,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696396557,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696397065,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696397569,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696398073,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696398580,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696399090,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696399657,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696400163,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696400671,
+    "cur": 3,
+    "sl": 1957,
+    "curDotW": 13,
+    "fill": [
+     {
+      "w": 13,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1893,
+      "op": 1
+     },
+     {
+      "x": -977,
+      "op": 1
+     },
+     {
+      "x": -61,
+      "op": 1
+     },
+     {
+      "x": 855,
+      "op": 1
+     },
+     {
+      "x": 1771,
+      "op": 1
+     },
+     {
+      "x": 2687,
+      "op": 1
+     },
+     {
+      "x": 3603,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696401184,
+    "cur": 3,
+    "sl": 2662,
+    "curDotW": 43,
+    "fill": [
+     {
+      "w": 43.3,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2598,
+      "op": 1
+     },
+     {
+      "x": -1682,
+      "op": 1
+     },
+     {
+      "x": -766,
+      "op": 1
+     },
+     {
+      "x": 150,
+      "op": 1
+     },
+     {
+      "x": 1066,
+      "op": 1
+     },
+     {
+      "x": 1982,
+      "op": 1
+     },
+     {
+      "x": 2898,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696401688,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.8,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696402198,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696402707,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.8,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696403220,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696403728,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.8,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696404232,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 3.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696404803,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 3.9,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696405307,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 4.4,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696405827,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 4.9,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696406332,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696406836,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696407368,
+    "cur": 4,
+    "sl": 2874,
+    "curDotW": 13,
+    "fill": [
+     {
+      "w": 12.8,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2810,
+      "op": 1
+     },
+     {
+      "x": -1894,
+      "op": 1
+     },
+     {
+      "x": -978,
+      "op": 1
+     },
+     {
+      "x": -62,
+      "op": 1
+     },
+     {
+      "x": 854,
+      "op": 1
+     },
+     {
+      "x": 1770,
+      "op": 1
+     },
+     {
+      "x": 2686,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696407885,
+    "cur": 4,
+    "sl": 3588,
+    "curDotW": 44,
+    "fill": [
+     {
+      "w": 44.2,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3524,
+      "op": 1
+     },
+     {
+      "x": -2608,
+      "op": 1
+     },
+     {
+      "x": -1692,
+      "op": 1
+     },
+     {
+      "x": -776,
+      "op": 1
+     },
+     {
+      "x": 140,
+      "op": 1
+     },
+     {
+      "x": 1056,
+      "op": 1
+     },
+     {
+      "x": 1972,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696408388,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696408893,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696409398,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696409981,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696410487,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696410995,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696411500,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696412003,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696412510,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696413014,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696413522,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696414036,
+    "cur": 5,
+    "sl": 3791,
+    "curDotW": 13,
+    "fill": [
+     {
+      "w": 12.9,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3727,
+      "op": 1
+     },
+     {
+      "x": -2811,
+      "op": 1
+     },
+     {
+      "x": -1895,
+      "op": 1
+     },
+     {
+      "x": -979,
+      "op": 1
+     },
+     {
+      "x": -63,
+      "op": 1
+     },
+     {
+      "x": 853,
+      "op": 1
+     },
+     {
+      "x": 1769,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696414551,
+    "cur": 5,
+    "sl": 4494,
+    "curDotW": 44,
+    "fill": [
+     {
+      "w": 43.6,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4430,
+      "op": 1
+     },
+     {
+      "x": -3514,
+      "op": 1
+     },
+     {
+      "x": -2598,
+      "op": 1
+     },
+     {
+      "x": -1682,
+      "op": 1
+     },
+     {
+      "x": -766,
+      "op": 1
+     },
+     {
+      "x": 150,
+      "op": 1
+     },
+     {
+      "x": 1066,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696415137,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696415646,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696416150,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696416654,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696417161,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696417665,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696418170,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696418679,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696419183,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696419686,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696420250,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696420753,
+    "cur": 6,
+    "sl": 4747,
+    "curDotW": 14,
+    "fill": [
+     {
+      "w": 14.4,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4683,
+      "op": 1
+     },
+     {
+      "x": -3767,
+      "op": 1
+     },
+     {
+      "x": -2851,
+      "op": 1
+     },
+     {
+      "x": -1935,
+      "op": 1
+     },
+     {
+      "x": -1019,
+      "op": 1
+     },
+     {
+      "x": -103,
+      "op": 1
+     },
+     {
+      "x": 813,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696421267,
+    "cur": 6,
+    "sl": 5433,
+    "curDotW": 45,
+    "fill": [
+     {
+      "w": 44.8,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5369,
+      "op": 1
+     },
+     {
+      "x": -4453,
+      "op": 1
+     },
+     {
+      "x": -3537,
+      "op": 1
+     },
+     {
+      "x": -2621,
+      "op": 1
+     },
+     {
+      "x": -1705,
+      "op": 1
+     },
+     {
+      "x": -789,
+      "op": 1
+     },
+     {
+      "x": 127,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696421849,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696422360,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696422868,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696423371,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696423878,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696424382,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696424887,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696425458,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696425962,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696426467,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696426973,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696427478,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696427982,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696428486,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696428990,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696429501,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   }
+  ],
+  "paused": [
+   {
+    "t": 1796696430558,
+    "cur": 0,
+    "sl": 4047,
+    "curDotW": 8,
+    "fill": [
+     {
+      "w": 8,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3983,
+      "op": 1
+     },
+     {
+      "x": -3067,
+      "op": 1
+     },
+     {
+      "x": -2151,
+      "op": 1
+     },
+     {
+      "x": -1235,
+      "op": 1
+     },
+     {
+      "x": -319,
+      "op": 1
+     },
+     {
+      "x": 597,
+      "op": 1
+     },
+     {
+      "x": 1513,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696433568,
+    "cur": 0,
+    "sl": 0,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     },
+     {
+      "x": 4644,
+      "op": 1
+     },
+     {
+      "x": 5560,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   }
+  ],
+  "afterDot3": [
+   {
+    "t": 1796696434224,
+    "cur": 2,
+    "sl": 223,
+    "curDotW": 8,
+    "fill": [
+     {
+      "w": 8,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.3,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -159,
+      "op": 1
+     },
+     {
+      "x": 757,
+      "op": 1
+     },
+     {
+      "x": 1673,
+      "op": 1
+     },
+     {
+      "x": 2589,
+      "op": 1
+     },
+     {
+      "x": 3505,
+      "op": 1
+     },
+     {
+      "x": 4421,
+      "op": 1
+     },
+     {
+      "x": 5337,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696434488,
+    "cur": 2,
+    "sl": 897,
+    "curDotW": 8,
+    "fill": [
+     {
+      "w": 8,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 3.3,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -833,
+      "op": 1
+     },
+     {
+      "x": 83,
+      "op": 1
+     },
+     {
+      "x": 999,
+      "op": 1
+     },
+     {
+      "x": 1915,
+      "op": 1
+     },
+     {
+      "x": 2831,
+      "op": 1
+     },
+     {
+      "x": 3747,
+      "op": 1
+     },
+     {
+      "x": 4663,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696434750,
+    "cur": 2,
+    "sl": 1640,
+    "curDotW": 38,
+    "fill": [
+     {
+      "w": 37.6,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.3,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1576,
+      "op": 1
+     },
+     {
+      "x": -660,
+      "op": 1
+     },
+     {
+      "x": 256,
+      "op": 1
+     },
+     {
+      "x": 1172,
+      "op": 1
+     },
+     {
+      "x": 2088,
+      "op": 1
+     },
+     {
+      "x": 3004,
+      "op": 1
+     },
+     {
+      "x": 3920,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Play highlight gallery"
+   },
+   {
+    "t": 1796696435007,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.5,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Play highlight gallery"
+   },
+   {
+    "t": 1796696435266,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0.8,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Play highlight gallery"
+   },
+   {
+    "t": 1796696435522,
+    "cur": 2,
+    "sl": 1832,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 1.1,
+      "p": false
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     },
+     {
+      "x": 3728,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Play highlight gallery"
+   }
+  ],
+  "afterWheelX": {
+   "t": 1796696436874,
+   "cur": 3,
+   "sl": 2748,
+   "curDotW": 48,
+   "fill": [
+    {
+     "w": 48,
+     "tf": "",
+     "bg": "rgba(29, 29, 31, 0.6)"
+    },
+    {
+     "w": 1,
+     "tf": "",
+     "bg": "rgba(0, 0, 0, 0)"
+    }
+   ],
+   "vids": [
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 0,
+     "p": true
+    },
+    {
+     "ct": 1.1,
+     "p": false
+    }
+   ],
+   "cards": [
+    {
+     "x": -2684,
+     "op": 1
+    },
+    {
+     "x": -1768,
+     "op": 1
+    },
+    {
+     "x": -852,
+     "op": 1
+    },
+    {
+     "x": 64,
+     "op": 1
+    },
+    {
+     "x": 980,
+     "op": 1
+    },
+    {
+     "x": 1896,
+     "op": 1
+    },
+    {
+     "x": 2812,
+     "op": 1
+    }
+   ],
+   "aapCls": "all-access-pass aap-media-card-gallery activated",
+   "btn": "Play highlight gallery"
+  },
+  "end": [
+   {
+    "t": 1796696437978,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 2.2,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696438986,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 3.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696439993,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 4.3,
+      "p": false
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696441000,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696442005,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696443011,
+    "cur": 3,
+    "sl": 2748,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 5,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     },
+     {
+      "x": 2812,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696444017,
+    "cur": 4,
+    "sl": 3645,
+    "curDotW": 47,
+    "fill": [
+     {
+      "w": 46.9,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3581,
+      "op": 1
+     },
+     {
+      "x": -2665,
+      "op": 1
+     },
+     {
+      "x": -1749,
+      "op": 1
+     },
+     {
+      "x": -833,
+      "op": 1
+     },
+     {
+      "x": 83,
+      "op": 1
+     },
+     {
+      "x": 999,
+      "op": 1
+     },
+     {
+      "x": 1915,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696445021,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696446030,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696447035,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696448038,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696449047,
+    "cur": 4,
+    "sl": 3664,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     },
+     {
+      "x": 1896,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696450063,
+    "cur": 5,
+    "sl": 3718,
+    "curDotW": 10,
+    "fill": [
+     {
+      "w": 9.9,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -3654,
+      "op": 1
+     },
+     {
+      "x": -2738,
+      "op": 1
+     },
+     {
+      "x": -1822,
+      "op": 1
+     },
+     {
+      "x": -906,
+      "op": 1
+     },
+     {
+      "x": 10,
+      "op": 1
+     },
+     {
+      "x": 926,
+      "op": 1
+     },
+     {
+      "x": 1842,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696451067,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696452077,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696453097,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696454103,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696455109,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696456114,
+    "cur": 5,
+    "sl": 4580,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     },
+     {
+      "x": 980,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696457119,
+    "cur": 6,
+    "sl": 5262,
+    "curDotW": 37,
+    "fill": [
+     {
+      "w": 36.9,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5198,
+      "op": 1
+     },
+     {
+      "x": -4282,
+      "op": 1
+     },
+     {
+      "x": -3366,
+      "op": 1
+     },
+     {
+      "x": -2450,
+      "op": 1
+     },
+     {
+      "x": -1534,
+      "op": 1
+     },
+     {
+      "x": -618,
+      "op": 1
+     },
+     {
+      "x": 298,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696458131,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696459141,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696460153,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696461162,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696462166,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Pause highlight gallery"
+   },
+   {
+    "t": 1796696463170,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696464174,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696465179,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696466185,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696467191,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696468199,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696469204,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696470208,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696471218,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696472222,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696473227,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696474232,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696475238,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696476247,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696477252,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696478256,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696479261,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696480266,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696481270,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696482277,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696483285,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696484290,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696485295,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696486302,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696487309,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696488313,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696489321,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696490328,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696491332,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696492336,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696493346,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696494351,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696495364,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696496369,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696497376,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696498383,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696499388,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696500391,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696501396,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696502399,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696503406,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696504411,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696505416,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696506420,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   },
+   {
+    "t": 1796696507425,
+    "cur": 6,
+    "sl": 5496,
+    "curDotW": 48,
+    "fill": [
+     {
+      "w": 48,
+      "tf": "",
+      "bg": "rgba(29, 29, 31, 0.6)"
+     },
+     {
+      "w": 1,
+      "tf": "",
+      "bg": "rgba(0, 0, 0, 0)"
+     }
+    ],
+    "vids": [
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     },
+     {
+      "ct": 0,
+      "p": true
+     }
+    ],
+    "cards": [
+     {
+      "x": -5432,
+      "op": 1
+     },
+     {
+      "x": -4516,
+      "op": 1
+     },
+     {
+      "x": -3600,
+      "op": 1
+     },
+     {
+      "x": -2684,
+      "op": 1
+     },
+     {
+      "x": -1768,
+      "op": 1
+     },
+     {
+      "x": -852,
+      "op": 1
+     },
+     {
+      "x": 64,
+      "op": 1
+     }
+    ],
+    "aapCls": "all-access-pass aap-media-card-gallery activated",
+    "btn": "Replay highlight gallery"
+   }
+  ]
+ }
+}

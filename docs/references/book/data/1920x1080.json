@@ -1,0 +1,298 @@
+{
+ "section": "book",
+ "url": "https://www.apple.com/ca/iphone-duo/",
+ "viewport": {
+  "name": "1920x1080",
+  "width": 1920,
+  "height": 1080,
+  "mobile": false
+ },
+ "capturedAt": "2026-12-08T02:17:29.460Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 6771.390625,
+  "height": 2249,
+  "bottom": 9020.390625
+ },
+ "measureAtTop": {
+  "root": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 0.4,
+     "w": 1920,
+     "h": 2249,
+     "docY": 6771
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "128px",
+     "paddingBottom": "128px",
+     "width": "1920px",
+     "height": "1993px",
+     "transition": "all"
+    },
+    "class": "section section-versatility section-product-stories"
+   }
+  ],
+  "layout": [
+   {
+    "rect": {
+     "x": 0,
+     "y": 128.4,
+     "w": 1920,
+     "h": 1009,
+     "docY": 6899
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1920px",
+     "height": "1009px",
+     "transition": "all"
+    },
+    "class": "media-type-layout"
+   }
+  ],
+  "eyebrow": [
+   {
+    "rect": {
+     "x": 912.8,
+     "y": 128.4,
+     "w": 94.5,
+     "h": 21,
+     "docY": 6899
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "600",
+     "lineHeight": "21px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "94.5px",
+     "height": "21px",
+     "transition": "all"
+    },
+    "text": "Versatility",
+    "class": "ric-type-lockup-element typography-ric-type-lockup-xxl-eyebrow ric-type-lockup-eyebrow"
+   }
+  ],
+  "headline": [
+   {
+    "rect": {
+     "x": 626.7,
+     "y": 169.4,
+     "w": 666.5,
+     "h": 168,
+     "docY": 6940
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "80px",
+     "fontWeight": "600",
+     "lineHeight": "84px",
+     "letterSpacing": "-1.2px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "666.547px",
+     "height": "168px",
+     "transition": "all"
+    },
+    "text": "Reimagined iOS. Anything’s posable.",
+    "class": "ric-type-lockup-element typography-ric-type-lockup-xxl-headline ric-type-lockup-headline ric-small-10"
+   }
+  ],
+  "mediaWrap": [
+   {
+    "rect": {
+     "x": 435,
+     "y": 337.4,
+     "w": 1050,
+     "h": 655,
+     "docY": 7108
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "1050px",
+     "height": "655px",
+     "maxWidth": "1680px",
+     "transition": "all"
+    },
+    "class": "inline-media-component-container versatility-hero-video ric-large-10 ric-medium-12 with-media-ui-button loaded ready playing"
+   }
+  ],
+  "video": [
+   {
+    "rect": {
+     "x": 435,
+     "y": 337.4,
+     "w": 1050,
+     "h": 655,
+     "docY": 7108
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "1050px",
+     "height": "655px",
+     "transition": "all"
+    },
+    "video": {
+     "src": "https://www.apple.com/105/media/ww/iphone-duo/2026/350b2add-c10c-41d9-b8d1-e5b2204b8bcd/anim/versatility-hero/large.mp4",
+     "duration": 3.666667,
+     "currentTime": 1.93,
+     "paused": false,
+     "loop": false,
+     "muted": true,
+     "autoplay": false,
+     "videoWidth": 1050,
+     "videoHeight": 648
+    },
+    "class": "pin-offset play-initiated"
+   }
+  ],
+  "startframe": [
+   {
+    "rect": {
+     "x": 435,
+     "y": 337.4,
+     "w": 1050,
+     "h": 655,
+     "docY": 7108
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "contain",
+     "objectPosition": "50% 50%",
+     "width": "1050px",
+     "height": "655px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "versatility-hero_startframe__brm2n6yoyr6q_large.jpg",
+     "naturalWidth": 1050,
+     "naturalHeight": 648
+    }
+   }
+  ],
+  "playBtn": [],
+  "copy": [
+   {
+    "rect": {
+     "x": 540,
+     "y": 992.4,
+     "w": 840,
+     "h": 145,
+     "docY": 7763
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "21px",
+     "fontWeight": "400",
+     "lineHeight": "29.001px",
+     "letterSpacing": "0.231px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "840px",
+     "height": "145px",
+     "transition": "all"
+    },
+    "text": "A posable design and reimagined iOS 27 open up totally new iPhone experiences — and transitioning between displays and orientations is seamless. Get things done on the outer display or large inner display. Angle iPhone Duo for the perfect view of movies and shows. Stand it up and take hands‑free videos and calls. Sometimes all you need is a change of space."
+   }
+  ],
+  "_page": {
+   "scrollY": 6771,
+   "innerWidth": 1920,
+   "innerHeight": 1080,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 30245
+  }
+ }
+}

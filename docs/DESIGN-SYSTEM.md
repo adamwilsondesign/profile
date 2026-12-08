@@ -1,0 +1,80 @@
+# Design system
+
+Status: **Foundation inputs recorded — full system is the next stage.** Authority 5 (MASTER-SPEC §4): it may not
+override verified reference characteristics or user adaptations. Section-specific overrides are allowed and must be
+listed in §9.
+
+Every value below marked **(measured)** traces to `docs/REFERENCE-REGISTRY.md` / section `MEASUREMENTS.md`.
+Values marked **(provisional)** are engineering defaults awaiting visual validation.
+
+## 1. Breakpoints (measured)
+| Name | Range | Notes |
+|---|---|---|
+| small | ≤ 734 px | phone layouts, dedicated portrait media |
+| medium | 735–1068 px | |
+| large | ≥ 1069 px | xlarge (≥ 1441) keeps large values with centred 1260 px content |
+Touch tablets may take small-style layouts in specific sections (Hero, measured at 768×1024) — per-section decision.
+
+## 2. Layout (measured)
+- Content column: `width: min(87.5vw, 1260px)`, centred. Insets: 330 @1920, 90 @1440, 80 @1280, 64 @1024, 48 @768,
+  26.9 @430, 24.4 @390, 23.4 @375.
+- Reading widths: 840 px (8 of 12 columns at 1260) for centred lead paragraphs; 735 px (9 cols) Projects lead; 820 px
+  Hero body; 653 px modal lead.
+- Gallery gap: 20 px (Side Quests, Leadership).
+- Full-bleed media allowed to exceed the content column; oversized bleed (Projects) clipped by the viewport.
+
+## 3. Typography (metrics measured; face to be substituted — D-004)
+| Role | large | medium | small | Weight / tracking (large) |
+|---|---|---|---|---|
+| Display headline | 80/84 | 64/68 | 40/44 or 48/52 (per section) | 600 (Hero eyebrow-lockup 700) / −1.2 px |
+| Section header | 48/52 | 40/44 | 32/36 | 600 / −0.144 px |
+| Modal title | 56/60 | 48/52 | 32/36 | 600 / −0.28 px |
+| Sub-head | 28/32 | 28/32 | 28/32 | 600 |
+| Card caption (Side Quests) | 28/32 | 24/28 | 17/21 | 600 |
+| Lead paragraph | 21/29 | 21/29 | 19/27 | 600 (Book: 400) / +0.231 px |
+| Eyebrow | 21/21 (Book), 24/28 (Hero) | 19–21 | 19/23 | 600–700 |
+| Body | 17/25 | 17/25 | 17/25 | 400 / −0.374 px |
+| Gallery caption | 17/21 | 17/21 | 14/18 | lead-in emphasis + secondary body |
+| Control label | 17/21 | 17/21 | 14/18 | 600 |
+Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by metric overlay at the sizes above
+(provisional shortlist: Inter Display/Inter variable as a free baseline; licensed grotesques if the user prefers).
+
+## 4. Colour (measured)
+| Token | Light surface | Dark surface |
+|---|---|---|
+| text-primary | `#1d1d1f` | `#f5f5f7` |
+| text-secondary | `#6e6e73` | `#86868b` |
+| caption-on-light-media | `rgba(0,0,0,.88)` | — |
+| surface | `#ffffff`; light band `#f5f5f7` (visual estimate, Hero small) | `#000000`; header band dark grey (History; value to measure) |
+| control-fill-light | `rgba(210,210,215,.64)` | — |
+| control-fill-dark | — | `rgba(42,42,45,.72)`; touch close `rgba(73,73,76,.725)` |
+| accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted**; site accent is a design decision |
+
+## 5. Shape (measured)
+Radius 28 px for media tiles, pills and floating control groups; circular controls at 36 (paddles, media buttons),
+38 (Hero media button), 44 (tablet chevrons/close), 56 px (floating play, modal close). Panel radius (modal):
+unmeasured.
+
+## 6. Spacing (partly measured)
+Headline → media 50 px (large) / 40 (small) (Information); media → copy 30 / 50; header → gallery ≈ 48 (unverified);
+section top padding and inter-section rhythm: **to define** in the foundation stage from full-page captures.
+
+## 7. Motion (measured where noted)
+- Gallery advance ≈ 1.0 s ease-out (Side Quests); paddle step ≈ 0.6–0.9 s (Leadership); modal open ≈ 1 s, close
+  ≈ 0.8 s; History expansion ≤ 1.65 s (sampled). Easing curves: unmeasured → provisional `cubic-bezier(.25,.1,.25,1)`.
+- Scroll-linked effects: transform/opacity only; no scroll hijacking.
+- Reduced motion: no parallax, no autoplay, instant scroll, posters/end frames.
+
+## 8. Layering (provisional)
+Page content < sticky section elements (pinned media, floating controls) < modal (top layer via `<dialog>`).
+Future menu sits above sticky elements, below the modal.
+
+## 9. Section-specific overrides (allowed, documented)
+| Section | Override |
+|---|---|
+| Hero | Display headline weight 700, white on media (large/medium); media height = viewport − nav |
+| Projects | Media bleeds ≈ 1.2× viewport width; dark surface |
+| History | Dark surface; 423 px open-card width; pill 56 px |
+| Side Quests | Card 1260×680 / 321×480; caption 28/32 |
+| Leadership | Mixed 66 % / 50 % card widths; 612 px image height |
+| Case-study modal | Panel max 1400 px, 20/10/8 px gutters, top 62/58 px |

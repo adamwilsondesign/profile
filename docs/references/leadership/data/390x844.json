@@ -1,0 +1,2946 @@
+{
+ "section": "leadership",
+ "url": "https://www.apple.com/ca/iphone-duo/",
+ "viewport": {
+  "name": "390x844",
+  "width": 390,
+  "height": 844,
+  "mobile": true
+ },
+ "capturedAt": "2026-12-08T02:25:26.521Z",
+ "browser": "Chromium 158.0.8127.88 (Playwright, headless)",
+ "zoom": "100%",
+ "dpr": 1,
+ "sectionRect": {
+  "top": 6369.921875,
+  "height": 595,
+  "bottom": 6964.921875
+ },
+ "measureAtTop": {
+  "block": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -149.1,
+     "w": 390,
+     "h": 689,
+     "docY": 6276
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "112px",
+     "width": "390px",
+     "height": "689px",
+     "transition": "all"
+    },
+    "class": "margin-block-start-144-large margin-block-start-120-medium margin-block-start-112-small staggered-end"
+   }
+  ],
+  "header": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": -149.1,
+     "w": 341.3,
+     "h": 72,
+     "docY": 6276
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "32px",
+     "fontWeight": "600",
+     "lineHeight": "36px",
+     "letterSpacing": "0.128px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "341.25px",
+     "height": "72px",
+     "transition": "all"
+    },
+    "text": "Whatever shape your day takes.",
+    "class": "section-header-headline typography-section-header-headline"
+   }
+  ],
+  "gallery": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -55.1,
+     "w": 390,
+     "h": 595,
+     "docY": 6370
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "390px",
+     "height": "595px",
+     "transition": "all"
+    },
+    "class": "gallery gallery-gallery scroll-gallery slide-gallery show"
+   }
+  ],
+  "scroller": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -55.1,
+     "w": 390,
+     "h": 595,
+     "docY": 6370
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "scroll auto",
+     "overflowX": "scroll",
+     "scrollSnapType": "x mandatory",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "10px",
+     "paddingBottom": "30px",
+     "marginTop": "-10px",
+     "marginBottom": "-30px",
+     "width": "390px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "class": "scroll-container",
+    "scroll": {
+     "scrollLeft": 0,
+     "scrollWidth": 1353,
+     "clientWidth": 390
+    }
+   }
+  ],
+  "itemContainer": [
+   {
+    "rect": {
+     "x": 0,
+     "y": -45.1,
+     "w": 1353.3,
+     "h": 555,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingRight": "24.375px",
+     "paddingLeft": "24.375px",
+     "width": "1304.56px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "class": "item-container"
+   }
+  ],
+  "cards": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 555,
+     "docY": 6380
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "text": "StandBy. Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets.",
+    "class": "card-container gallery-item width-66 current"
+   },
+   {
+    "rect": {
+     "x": 355.5,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 555,
+     "docY": 6380
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "text": "Siri AI. Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2",
+    "class": "card-container gallery-item width-50"
+   },
+   {
+    "rect": {
+     "x": 686.7,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 555,
+     "docY": 6380
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "text": "Flexible views. With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle. © 2026 MLS. All Major League Soccer trademarks and copyrights used by permission. All rights reserved.",
+    "class": "card-container gallery-item width-66"
+   },
+   {
+    "rect": {
+     "x": 1017.8,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 555,
+     "docY": 6380
+    },
+    "style": {
+     "display": "grid",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "scrollSnapAlign": "start end",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "555px",
+     "transition": "all"
+    },
+    "text": "Hands‑free. iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone.",
+    "class": "card-container gallery-item width-66"
+   }
+  ],
+  "tiles": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 355.5,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 686.7,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   },
+   {
+    "rect": {
+     "x": 1017.8,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "relative",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderRadius": "28px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "background-color 0.344s"
+    },
+    "class": "card tile tile-rounded"
+   }
+  ],
+  "images": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "apps__d6ccnu5vua0y_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 355.5,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "media__ccpeh3rqgupe_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 686.7,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "flexible_viewing__b2291bar6eqa_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   },
+   {
+    "rect": {
+     "x": 1017.8,
+     "y": -45.1,
+     "w": 311.1,
+     "h": 390,
+     "docY": 6380
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "clip",
+     "overflowX": "clip",
+     "objectFit": "cover",
+     "objectPosition": "50% 50%",
+     "width": "311.141px",
+     "height": "390px",
+     "transition": "all"
+    },
+    "img": {
+     "src": "facetime__es5go1wsw7ee_small.jpg",
+     "naturalWidth": 386,
+     "naturalHeight": 480
+    }
+   }
+  ],
+  "caption": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": 344.9,
+     "w": 311.1,
+     "h": 118,
+     "docY": 6770
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "279.141px",
+     "height": "90px",
+     "transition": "all"
+    },
+    "text": "StandBy. Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets.",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 355.5,
+     "y": 344.9,
+     "w": 311.1,
+     "h": 82,
+     "docY": 6770
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "279.141px",
+     "height": "54px",
+     "transition": "all"
+    },
+    "text": "Siri AI. Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 686.7,
+     "y": 344.9,
+     "w": 311.1,
+     "h": 100,
+     "docY": 6770
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "279.141px",
+     "height": "72px",
+     "transition": "all"
+    },
+    "text": "Flexible views. With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle.",
+    "class": "caption caption-primary"
+   },
+   {
+    "rect": {
+     "x": 1017.8,
+     "y": 344.9,
+     "w": 311.1,
+     "h": 82,
+     "docY": 6770
+    },
+    "style": {
+     "display": "block",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "28px",
+     "paddingRight": "16px",
+     "paddingLeft": "16px",
+     "width": "279.141px",
+     "height": "54px",
+     "transition": "all"
+    },
+    "text": "Hands‑free. iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone.",
+    "class": "caption caption-primary"
+   }
+  ],
+  "captionHead": [
+   {
+    "rect": {
+     "x": 40.4,
+     "y": 373.9,
+     "w": 56.7,
+     "h": 16,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "StandBy.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 371.5,
+     "y": 373.9,
+     "w": 40.7,
+     "h": 16,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Siri AI.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 702.7,
+     "y": 373.9,
+     "w": 92,
+     "h": 16,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Flexible views.",
+    "class": "caption-heading"
+   },
+   {
+    "rect": {
+     "x": 1033.8,
+     "y": 373.9,
+     "w": 76.4,
+     "h": 16,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "transition": "all"
+    },
+    "text": "Hands‑free.",
+    "class": "caption-heading"
+   }
+  ],
+  "captionBody": [
+   {
+    "rect": {
+     "x": 40.4,
+     "y": 373.9,
+     "w": 268.7,
+     "h": 88,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "Use StandBy just about anywhere, even when you aren’t charging, and turn your iPhone Duo into a clock, photo frame or a display for the weather, calendar or your favourite widgets."
+   },
+   {
+    "rect": {
+     "x": 371.5,
+     "y": 373.9,
+     "w": 274,
+     "h": 52,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "Ask questions, get answers and use the rich conversation window. A larger canvas makes iPhone Duo great for Siri AI.2"
+   },
+   {
+    "rect": {
+     "x": 702.7,
+     "y": 373.9,
+     "w": 279.1,
+     "h": 70,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "With a dual-display system, you’ve always got options. Like watching your favourite movies or shows on the outer display at just the right angle."
+   },
+   {
+    "rect": {
+     "x": 1033.8,
+     "y": 373.9,
+     "w": 258.2,
+     "h": 52,
+     "docY": 6799
+    },
+    "style": {
+     "display": "inline",
+     "position": "static",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "14px",
+     "fontWeight": "400",
+     "lineHeight": "18.0008px",
+     "letterSpacing": "-0.224px",
+     "color": "rgb(110, 110, 115)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "11.2px",
+     "transition": "all"
+    },
+    "text": "iPhone Duo can stand on its own, so you can take FaceTime calls without holding up your phone."
+   }
+  ],
+  "paddlenav": [
+   {
+    "rect": {
+     "x": 24.4,
+     "y": 509.9,
+     "w": 341.3,
+     "h": 68,
+     "docY": 6935
+    },
+    "style": {
+     "display": "flex",
+     "position": "absolute",
+     "top": "565px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "25px",
+     "letterSpacing": "-0.374px",
+     "color": "rgb(29, 29, 31)",
+     "textAlign": "start",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "overflow": "visible",
+     "overflowX": "visible",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "paddingTop": "24px",
+     "width": "341.25px",
+     "height": "44px",
+     "transition": "opacity 0.2s ease-out"
+    },
+    "class": "scroll-gallery-paddlenav paddlenav paddlenav-alpha"
+   }
+  ],
+  "prev": [
+   {
+    "rect": {
+     "x": 275.6,
+     "y": 537.9,
+     "w": 36,
+     "h": 36,
+     "docY": 6963
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "22px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "17px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "opacity": "0.42",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Previous item in Versatility gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-previous",
+    "disabled": true
+   }
+  ],
+  "next": [
+   {
+    "rect": {
+     "x": 329.6,
+     "y": 537.9,
+     "w": 36,
+     "h": 36,
+     "docY": 6963
+    },
+    "style": {
+     "display": "flex",
+     "position": "relative",
+     "top": "22px",
+     "fontFamily": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+     "fontSize": "17px",
+     "fontWeight": "400",
+     "lineHeight": "17px",
+     "color": "rgba(0, 0, 0, 0.56)",
+     "textAlign": "center",
+     "backgroundColor": "rgba(210, 210, 215, 0.64)",
+     "borderRadius": "36px",
+     "overflow": "hidden",
+     "overflowX": "hidden",
+     "objectFit": "fill",
+     "objectPosition": "50% 50%",
+     "marginTop": "-18px",
+     "width": "36px",
+     "height": "36px",
+     "transition": "background 0.1s linear, color 0.1s linear, opacity 0.1s linear"
+    },
+    "aria": "Next item in Versatility gallery",
+    "class": "paddlenav-arrow paddlenav-arrow-next",
+    "disabled": false
+   }
+  ],
+  "_page": {
+   "scrollY": 6425,
+   "innerWidth": 390,
+   "innerHeight": 844,
+   "dpr": 1,
+   "bodyBg": "rgb(255, 255, 255)",
+   "docHeight": 27343
+  }
+ },
+ "scrollTrace": {
+  "step": 40,
+  "from": 5526,
+  "to": 7134,
+  "sectionTop": 6370,
+  "sectionBottom": 6965,
+  "rows": [
+   {
+    "sy": 5526,
+    "header": {
+     "t": 750,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 844,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 854,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 854,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1409,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5566,
+    "header": {
+     "t": 710,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 804,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 814,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 814,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1369,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5606,
+    "header": {
+     "t": 670,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 764,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 774,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 774,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1329,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5646,
+    "header": {
+     "t": 630,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 724,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 734,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 734,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1289,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5686,
+    "header": {
+     "t": 590,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 684,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 694,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 694,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1249,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5726,
+    "header": {
+     "t": 550,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 644,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 654,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 654,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1209,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5766,
+    "header": {
+     "t": 510,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 604,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 614,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 614,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1169,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5806,
+    "header": {
+     "t": 470,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 564,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 574,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 574,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1129,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5846,
+    "header": {
+     "t": 430,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 524,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 534,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 534,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1089,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5886,
+    "header": {
+     "t": 390,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 484,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 494,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 494,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1049,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5926,
+    "header": {
+     "t": 350,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 444,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 454,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 454,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 1009,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 5966,
+    "header": {
+     "t": 310,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 404,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 414,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 414,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 969,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6006,
+    "header": {
+     "t": 270,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 364,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 374,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 374,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 929,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6046,
+    "header": {
+     "t": 230,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 324,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 334,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 334,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 889,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6086,
+    "header": {
+     "t": 190,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 284,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 294,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 294,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 849,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6126,
+    "header": {
+     "t": 150,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 244,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 254,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 254,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 809,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6166,
+    "header": {
+     "t": 110,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 204,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 214,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 214,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 769,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6206,
+    "header": {
+     "t": 70,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 164,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 174,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 174,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 729,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6246,
+    "header": {
+     "t": 30,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 124,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 134,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 134,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 689,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6286,
+    "header": {
+     "t": -10,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 84,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 94,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 94,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 649,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6326,
+    "header": {
+     "t": -50,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 44,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 54,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 54,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 609,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6366,
+    "header": {
+     "t": -90,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": 4,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": 14,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": 14,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 569,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6406,
+    "header": {
+     "t": -130,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -36,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -26,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -26,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 529,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6446,
+    "header": {
+     "t": -170,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -76,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -66,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -66,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 489,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6486,
+    "header": {
+     "t": -210,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -116,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -106,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -106,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 449,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6526,
+    "header": {
+     "t": -250,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -156,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -146,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -146,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 409,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6566,
+    "header": {
+     "t": -290,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -196,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -186,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -186,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 369,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6606,
+    "header": {
+     "t": -330,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -236,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -226,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -226,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 329,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6646,
+    "header": {
+     "t": -370,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -276,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -266,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -266,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 289,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6686,
+    "header": {
+     "t": -410,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -316,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -306,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -306,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 249,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6726,
+    "header": {
+     "t": -450,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -356,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -346,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -346,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 209,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6766,
+    "header": {
+     "t": -490,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -396,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -386,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -386,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 169,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6806,
+    "header": {
+     "t": -530,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -436,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -426,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -426,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 129,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6846,
+    "header": {
+     "t": -570,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -476,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -466,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -466,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 89,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6886,
+    "header": {
+     "t": -610,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -516,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -506,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -506,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 49,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6926,
+    "header": {
+     "t": -650,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -556,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -546,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -546,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": 9,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 6966,
+    "header": {
+     "t": -690,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -596,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -586,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -586,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": -31,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 7006,
+    "header": {
+     "t": -730,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -636,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -626,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -626,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": -71,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 7046,
+    "header": {
+     "t": -770,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -676,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -666,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -666,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": -111,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 7086,
+    "header": {
+     "t": -810,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -716,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -706,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -706,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": -151,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   },
+   {
+    "sy": 7126,
+    "header": {
+     "t": -850,
+     "x": 24,
+     "w": 341,
+     "h": 72
+    },
+    "gallery": {
+     "t": -756,
+     "x": 0,
+     "w": 390,
+     "h": 595
+    },
+    "card1": {
+     "t": -746,
+     "x": 24,
+     "w": 311,
+     "h": 555
+    },
+    "card2": {
+     "t": -746,
+     "x": 356,
+     "w": 311,
+     "h": 555
+    },
+    "paddle": {
+     "t": -191,
+     "x": 24,
+     "w": 341,
+     "h": 68
+    }
+   }
+  ]
+ },
+ "interaction": {
+  "clicks": [
+   {
+    "sl": 331,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": -307,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 25,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 687,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ],
+    "slSequence": [
+     53,
+     217,
+     323,
+     331,
+     331,
+     331
+    ]
+   },
+   {
+    "sl": 662,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": -638,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -306,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 25,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ],
+    "slSequence": [
+     387,
+     546,
+     653,
+     662,
+     662,
+     662
+    ]
+   },
+   {
+    "sl": 963,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": true,
+    "nextOp": "0.42",
+    "cards": [
+     {
+      "x": -939,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -607,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -276,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 55,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     }
+    ],
+    "slSequence": [
+     711,
+     861,
+     955,
+     963,
+     963,
+     963
+    ]
+   },
+   {
+    "sl": 963,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": true,
+    "nextOp": "0.42",
+    "cards": [
+     {
+      "x": -939,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -607,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -276,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 55,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     }
+    ],
+    "slSequence": [
+     963,
+     963,
+     963,
+     963,
+     963,
+     963
+    ]
+   },
+   {
+    "sl": 963,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": true,
+    "nextOp": "0.42",
+    "cards": [
+     {
+      "x": -939,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -607,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -276,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 55,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     }
+    ],
+    "slSequence": [
+     963,
+     963,
+     963,
+     963,
+     963,
+     963
+    ]
+   }
+  ],
+  "initial": {
+   "sl": 0,
+   "sw": 1353,
+   "cw": 390,
+   "prevDisabled": true,
+   "prevOp": "0.42",
+   "nextDisabled": false,
+   "nextOp": "1",
+   "cards": [
+    {
+     "x": 24,
+     "w": 311,
+     "cur": true,
+     "op": "1"
+    },
+    {
+     "x": 356,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 687,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 1018,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    }
+   ]
+  },
+  "nextErr3": "page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#versatility-gallery .paddlenav-arrow-next')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" disabled=\"true\" class=\"paddlenav-arrow paddlenav-arrow-next\" aria-label=\"Next item in Versatility gallery\" data-focus-expression=\"{\"expression\":\"max(a0t - (50vh - 50a0h), a0b - 100vh + h)\",\"anchors-closest\":[\".gallery\"],\"focus-delay\":\"true\",\"tabindex\":\"0\"}\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n",
+  "nextErr4": "page.click: Timeout 3000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#versatility-gallery .paddlenav-arrow-next')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" disabled=\"true\" class=\"paddlenav-arrow paddlenav-arrow-next\" aria-label=\"Next item in Versatility gallery\" data-focus-expression=\"{\"expression\":\"max(a0t - (50vh - 50a0h), a0b - 100vh + h)\",\"anchors-closest\":[\".gallery\"],\"focus-delay\":\"true\",\"tabindex\":\"0\"}\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n",
+  "back": [
+   {
+    "sl": 662,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": -638,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": -306,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 25,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "sl": 331,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": false,
+    "prevOp": "1",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": -307,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 25,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 687,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "sl": 0,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": true,
+    "prevOp": "0.42",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": 24,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 687,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 1018,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "sl": 0,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": true,
+    "prevOp": "0.42",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": 24,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 687,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 1018,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ]
+   },
+   {
+    "sl": 0,
+    "sw": 1353,
+    "cw": 390,
+    "prevDisabled": true,
+    "prevOp": "0.42",
+    "nextDisabled": false,
+    "nextOp": "1",
+    "cards": [
+     {
+      "x": 24,
+      "w": 311,
+      "cur": true,
+      "op": "1"
+     },
+     {
+      "x": 356,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 687,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     },
+     {
+      "x": 1018,
+      "w": 311,
+      "cur": false,
+      "op": "1"
+     }
+    ]
+   }
+  ],
+  "rapid": {
+   "sl": 331,
+   "sw": 1353,
+   "cw": 390,
+   "prevDisabled": false,
+   "prevOp": "1",
+   "nextDisabled": false,
+   "nextOp": "1",
+   "cards": [
+    {
+     "x": -307,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 25,
+     "w": 311,
+     "cur": true,
+     "op": "1"
+    },
+    {
+     "x": 356,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 687,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    }
+   ]
+  },
+  "afterWheel250": {
+   "sl": 331,
+   "sw": 1353,
+   "cw": 390,
+   "prevDisabled": false,
+   "prevOp": "1",
+   "nextDisabled": false,
+   "nextOp": "1",
+   "cards": [
+    {
+     "x": -307,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 25,
+     "w": 311,
+     "cur": true,
+     "op": "1"
+    },
+    {
+     "x": 356,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 687,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    }
+   ]
+  },
+  "afterKeyEnter": {
+   "sl": 662,
+   "sw": 1353,
+   "cw": 390,
+   "prevDisabled": false,
+   "prevOp": "1",
+   "nextDisabled": false,
+   "nextOp": "1",
+   "cards": [
+    {
+     "x": -638,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": -306,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    },
+    {
+     "x": 25,
+     "w": 311,
+     "cur": true,
+     "op": "1"
+    },
+    {
+     "x": 356,
+     "w": 311,
+     "cur": false,
+     "op": "1"
+    }
+   ]
+  }
+ }
+}
