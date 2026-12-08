@@ -154,15 +154,17 @@ def area(name, loc, size, energy, color=(1, 1, 1)):
     o.location = loc; d = Vector((0, 0, 0.6)) - Vector(loc); o.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler(); return o
 area('key', (-3.6, -3.4, 4.6), 3.5, 420, (1, 0.96, 0.9)); area('fill', (4.4, -3.0, 2.2), 5, 120, (0.9, 0.94, 1)); area('rim', (0.5, 4.8, 3.8), 3, 260)
 # --- Camera
-cam = bpy.data.cameras.new('cam'); cam.lens = 82; co = bpy.data.objects.new('cam', cam); bpy.context.collection.objects.link(co); sc.camera = co
-co.location = (0, -12.6, 2.5); co.rotation_euler = (Vector((0, 0, 0.66)) - co.location).to_track_quat('-Z', 'Y').to_euler()
+# Stage 21: lens / camera height / look-at / depth are parameters so the same scene renders the portrait (small) cut:
+#   python scene.py -- w=960 h=960 rx=0.95 ry=1.3 lens=70 camz=4.2 lookz=0.55 ...  (front object large, two behind)
+cam = bpy.data.cameras.new('cam'); cam.lens = float(args.get('lens', 82)); co = bpy.data.objects.new('cam', cam); bpy.context.collection.objects.link(co); sc.camera = co
+co.location = (0, -12.6, float(args.get('camz', 2.5))); co.rotation_euler = (Vector((0, 0, float(args.get('lookz', 0.66)))) - co.location).to_track_quat('-Z', 'Y').to_euler()
 # --- Animation: 3 × (hold 34 f, move 30 f) = 192 f (8 s @ 24), seamless: frame 193 == frame 1
 for k in range(4):
     f0 = 1 + k * 64
     for f in ([f0] if k == 3 else [f0, f0 + 34]):
         carousel.rotation_euler = (0, 0, -k * 2 * math.pi / 3); carousel.keyframe_insert('rotation_euler', index=2, frame=f)
 # Elliptical carousel (wider row, same depth): sample the eased carousel angle, then key each slot on an ellipse.
-RX, RY = float(args.get('rx', 2.2)), 1.22
+RX, RY = float(args.get('rx', 2.2)), float(args.get('ry', 1.22))
 BASE = [0, 2 * math.pi / 3, 4 * math.pi / 3]
 ang = {}
 for f in range(1, 194):

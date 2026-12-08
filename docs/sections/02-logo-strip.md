@@ -55,3 +55,7 @@ keyboard-focus screenshot.
 ## 12. Unresolved assumptions
 Company list and logo files; permission to display marks; monochrome vs colour; whether logos link anywhere; speed
 and size to be tuned visually against the Hero.
+
+
+## Stage 21 amendment (D-037, user-directed)
+Phones: 24 px cap height and 56 px gap (was 21 / 52), so the marks keep their optical presence at 375–430.

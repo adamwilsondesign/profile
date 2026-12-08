@@ -12,8 +12,9 @@ const SMALL = '(max-width: 734px)';
 const PLUS = '<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 6.5v9M6.5 11h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
 const CHEV = (d: 'up' | 'down' | 'left' | 'right') => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${{ up: 'M7 14l5-5 5 5', down: 'M7 10l5 5 5-5', left: 'M14 7l-5 5 5 5', right: 'M10 7l5 5-5 5' }[d]}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const CLOSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
-const srcset = (base: string, ext: string) => [['(max-width: 734px)', 'small'], ['(max-width: 1068px)', 'medium'], ['all', 'large']].map(([q, s]) => ({ query: q, src: `${base}-${s}.${ext}`, poster: `${base}-${s}.jpg` }));
-const picture = (m: { base: string; alt: string }, eager = false) => `<picture><source media="(max-width: 734px)" srcset="${m.base}-small.jpg"><source media="(max-width: 1068px)" srcset="${m.base}-medium.jpg"><img src="${m.base}-large.jpg" alt="${m.alt}" ${eager ? '' : 'loading="lazy"'} decoding="async"></picture>`;
+// Stage 21: portrait tablets take the portrait cut (the landscape medium cut showed ≈36 % of its frame at 768×1024).
+const srcset = (base: string, ext: string) => [['(max-width: 734px), (max-width: 1068px) and (orientation: portrait)', 'small'], ['(max-width: 1068px)', 'medium'], ['all', 'large']].map(([q, s]) => ({ query: q, src: `${base}-${s}.${ext}`, poster: `${base}-${s}.jpg` }));
+const picture = (m: { base: string; alt: string }, eager = false) => `<picture><source media="(max-width: 734px), (max-width: 1068px) and (orientation: portrait)" srcset="${m.base}-small.jpg"><source media="(max-width: 1068px)" srcset="${m.base}-medium.jpg"><img src="${m.base}-large.jpg" alt="${m.alt}" ${eager ? '' : 'loading="lazy"'} decoding="async"></picture>`;
 
 export function mountHistory(root: HTMLElement) {
   const C = content.chapters;

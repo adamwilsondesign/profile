@@ -32,7 +32,7 @@
   background: #000; border-radius: var(--radius); overflow: clip; padding: 88px 0 200px; /* title line box at panel+88 (c); closing whitespace (e) */
   min-height: calc(100% - var(--top) - 10px); container-type: inline-size; }
 .cs__panel * { --side-px: calc((100cqw - var(--col)) / 2); }
-.cs__close { position: fixed; left: 0; right: 0; margin-inline: auto; bottom: 30px; width: 56px; height: 56px; border-radius: 28px; z-index: 2;
+.cs__close { position: fixed; left: 0; right: 0; margin-inline: auto; bottom: calc(30px + env(safe-area-inset-bottom, 0px)); width: 56px; height: 56px; border-radius: 28px; z-index: 2;
   color: #f5f5f7; background: rgba(66, 66, 69, .7);   /* (m) aap-*-close material on apple.com/ipad-pro: rgba(66,66,69,.7) + blur(7px) */
   -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px); box-shadow: 0 0 1px rgba(232, 232, 237, .11); overflow: hidden; transition: background-color var(--dur-control) linear, color var(--dur-control) linear; }
 .cs__close svg { width: 20px; height: 20px; }

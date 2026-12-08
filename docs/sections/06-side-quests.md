@@ -78,3 +78,7 @@ behaviour.
   the ended state. A swipe pauses until a dot is chosen or the section is left. Reduced motion never autoplays.
 - Open accessibility risk: WCAG 2.2.2.
 - The "temporary demo" note is no longer rendered.
+
+
+## Stage 21 amendment (D-037, user-directed)
+The controls bottom offset adds `env(safe-area-inset-bottom)`. Portrait art reviewed at all five viewports; no change.

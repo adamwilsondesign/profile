@@ -12,6 +12,7 @@
   --surface: #ffffff;
   --surface-band: #f5f5f7;
   --surface-dark: #000000;
+  --surface-dark-band: #161617;     /* History + Projects share one dark band (user, Stage 21); stages/media stay #000 */
   --control-fill-light: rgba(210, 210, 215, .64);
   --control-fill-dark: rgba(42, 42, 45, .72);
 

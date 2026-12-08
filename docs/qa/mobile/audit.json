@@ -1,0 +1,2532 @@
+{
+ "375x667": {
+  "doc": {
+   "scrollWidth": 375,
+   "innerWidth": 375,
+   "scrollHeight": 9844
+  },
+  "heads": [
+   {
+    "sel": "hero__headline",
+    "text": "Designing what comes next.",
+    "size": 40,
+    "lines": 2,
+    "x": 39,
+    "y": 148,
+    "w": 296,
+    "h": 88
+   },
+   {
+    "sel": "information__headline",
+    "text": "Made with care. Built to last.",
+    "size": 48,
+    "lines": 3,
+    "x": 48,
+    "y": 1418,
+    "w": 280,
+    "h": 156
+   },
+   {
+    "sel": "history__title",
+    "text": "The story so far.",
+    "size": 32,
+    "lines": 1,
+    "x": 23,
+    "y": 2421,
+    "w": 328,
+    "h": 36
+   },
+   {
+    "sel": "projects__title",
+    "text": "Projects.",
+    "size": 40,
+    "lines": 1,
+    "x": 23,
+    "y": 3225,
+    "w": 328,
+    "h": 44
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Halcyon.Money, made calm.",
+    "size": 36,
+    "lines": 2,
+    "x": 31,
+    "y": 3972,
+    "w": 312,
+    "h": 80
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Field Notes Press.A shelf with one voice",
+    "size": 36,
+    "lines": 3,
+    "x": 31,
+    "y": 4772,
+    "w": 312,
+    "h": 120
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Tidewater.The sea, made legible.",
+    "size": 36,
+    "lines": 3,
+    "x": 31,
+    "y": 5586,
+    "w": 312,
+    "h": 120
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Northline.Find your way, first time.",
+    "size": 36,
+    "lines": 3,
+    "x": 31,
+    "y": 6617,
+    "w": 312,
+    "h": 120
+   },
+   {
+    "sel": "sq__title",
+    "text": "Side quests.",
+    "size": 32,
+    "lines": 1,
+    "x": 23,
+    "y": 7122,
+    "w": 328,
+    "h": 36
+   },
+   {
+    "sel": "book__headline",
+    "text": "A book,in the works.",
+    "size": 40,
+    "lines": 2,
+    "x": 23,
+    "y": 8007,
+    "w": 328,
+    "h": 88
+   },
+   {
+    "sel": "lead__header",
+    "text": "Leadership and partners.",
+    "size": 32,
+    "lines": 2,
+    "x": 0,
+    "y": 8748,
+    "w": 375,
+    "h": 72
+   }
+  ],
+  "small": [],
+  "targetCount": 17,
+  "media": [
+   {
+    "src": "aurora-portrait.mp4",
+    "box": [
+     328,
+     643
+    ],
+    "natural": [
+     540,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "objects-square.mp4",
+    "box": [
+     375,
+     375
+    ],
+    "natural": [
+     900,
+     900
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "landing-small.jpg",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.84
+   },
+   {
+    "src": "ch1-small.jpg",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.84
+   },
+   {
+    "src": "Sunrise breaking over the curve of the E",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch3-small.jpg",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.84
+   },
+   {
+    "src": "ch4-small.jpg",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.84
+   },
+   {
+    "src": "Ocean and scattered clouds drifting belo",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch6-small.jpg",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.84
+   },
+   {
+    "src": "City lights fading into dawn along the h",
+    "box": [
+     328,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "halcyon-small.mp4",
+    "box": [
+     328,
+     627
+    ],
+    "natural": [
+     780,
+     1688
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "fieldnotes-small.jpg",
+    "box": [
+     328,
+     410
+    ],
+    "natural": [
+     780,
+     976
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Animated ocean-current streamlines flowi",
+    "box": [
+     328,
+     410
+    ],
+    "natural": [
+     328,
+     410
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "northline-small.jpg",
+    "box": [
+     328,
+     627
+    ],
+    "natural": [
+     780,
+     1640
+    ],
+    "fit": "cover",
+    "shownFraction": 0.91
+   },
+   {
+    "src": "variable-small.mp4",
+    "box": [
+     308,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "weatherbox-small.jpg",
+    "box": [
+     308,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "Stems grow and bloom into glowing flower",
+    "box": [
+     308,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "smallbatch-small.jpg",
+    "box": [
+     308,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "A violet-to-teal equaliser pulses above ",
+    "box": [
+     308,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "f000.webp",
+    "box": [
+     443,
+     326
+    ],
+    "natural": [
+     682,
+     504
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "CANVAS",
+    "box": [
+     443,
+     326
+    ],
+    "natural": [
+     443,
+     326
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p1-small.jpg",
+    "box": [
+     299,
+     375
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p2-small.jpg",
+    "box": [
+     299,
+     375
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p3-small.jpg",
+    "box": [
+     299,
+     375
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p4-small.jpg",
+    "box": [
+     299,
+     375
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   }
+  ],
+  "sections": {
+   "#hero": {
+    "x": 0,
+    "y": 0,
+    "w": 375,
+    "h": 1190
+   },
+   "#logos": {
+    "x": 0,
+    "y": 1190,
+    "w": 375,
+    "h": 156
+   },
+   "#information": {
+    "x": 0,
+    "y": 1346,
+    "w": 375,
+    "h": 979
+   },
+   "#history": {
+    "x": 0,
+    "y": 2325,
+    "w": 375,
+    "h": 900
+   },
+   "#projects": {
+    "x": 0,
+    "y": 3225,
+    "w": 375,
+    "h": 3784
+   },
+   "#side-quests": {
+    "x": 0,
+    "y": 7010,
+    "w": 375,
+    "h": 884
+   },
+   "#my-book": {
+    "x": 0,
+    "y": 7894,
+    "w": 375,
+    "h": 742
+   },
+   "#leadership": {
+    "x": 0,
+    "y": 8636,
+    "w": 375,
+    "h": 864
+   },
+   "#closing": {
+    "x": 0,
+    "y": 9500,
+    "w": 375,
+    "h": 262
+   }
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "safeAreaVarUsed": false
+ },
+ "390x844": {
+  "doc": {
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "scrollHeight": 10149
+  },
+  "heads": [
+   {
+    "sel": "hero__headline",
+    "text": "Designing what comes next.",
+    "size": 40,
+    "lines": 2,
+    "x": 40,
+    "y": 178,
+    "w": 309,
+    "h": 88
+   },
+   {
+    "sel": "information__headline",
+    "text": "Made with care. Built to last.",
+    "size": 48,
+    "lines": 3,
+    "x": 55,
+    "y": 1673,
+    "w": 280,
+    "h": 156
+   },
+   {
+    "sel": "history__title",
+    "text": "The story so far.",
+    "size": 32,
+    "lines": 1,
+    "x": 24,
+    "y": 2691,
+    "w": 341,
+    "h": 36
+   },
+   {
+    "sel": "projects__title",
+    "text": "Projects.",
+    "size": 40,
+    "lines": 1,
+    "x": 24,
+    "y": 3495,
+    "w": 341,
+    "h": 44
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Halcyon.Money, made calm.",
+    "size": 36,
+    "lines": 2,
+    "x": 32,
+    "y": 4255,
+    "w": 325,
+    "h": 80
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Field Notes Press.A shelf with one voice",
+    "size": 36,
+    "lines": 3,
+    "x": 32,
+    "y": 5046,
+    "w": 325,
+    "h": 120
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Tidewater.The sea, made legible.",
+    "size": 36,
+    "lines": 3,
+    "x": 32,
+    "y": 5876,
+    "w": 325,
+    "h": 120
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Northline.Find your way, first time.",
+    "size": 36,
+    "lines": 3,
+    "x": 32,
+    "y": 6920,
+    "w": 325,
+    "h": 120
+   },
+   {
+    "sel": "sq__title",
+    "text": "Side quests.",
+    "size": 32,
+    "lines": 1,
+    "x": 24,
+    "y": 7425,
+    "w": 341,
+    "h": 36
+   },
+   {
+    "sel": "book__headline",
+    "text": "A book,in the works.",
+    "size": 40,
+    "lines": 2,
+    "x": 24,
+    "y": 8310,
+    "w": 341,
+    "h": 88
+   },
+   {
+    "sel": "lead__header",
+    "text": "Leadership and partners.",
+    "size": 32,
+    "lines": 2,
+    "x": 0,
+    "y": 9038,
+    "w": 390,
+    "h": 72
+   }
+  ],
+  "small": [],
+  "targetCount": 17,
+  "media": [
+   {
+    "src": "aurora-portrait.mp4",
+    "box": [
+     341,
+     820
+    ],
+    "natural": [
+     540,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.78
+   },
+   {
+    "src": "objects-square.mp4",
+    "box": [
+     390,
+     390
+    ],
+    "natural": [
+     900,
+     900
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "landing-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "ch1-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "Sunrise breaking over the curve of the E",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch3-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "ch4-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "Ocean and scattered clouds drifting belo",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch6-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "City lights fading into dawn along the h",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "halcyon-small.mp4",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     780,
+     1688
+    ],
+    "fit": "cover",
+    "shownFraction": 0.87
+   },
+   {
+    "src": "fieldnotes-small.jpg",
+    "box": [
+     341,
+     427
+    ],
+    "natural": [
+     780,
+     976
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Animated ocean-current streamlines flowi",
+    "box": [
+     341,
+     427
+    ],
+    "natural": [
+     341,
+     427
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "northline-small.jpg",
+    "box": [
+     341,
+     640
+    ],
+    "natural": [
+     780,
+     1640
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "variable-small.mp4",
+    "box": [
+     321,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "weatherbox-small.jpg",
+    "box": [
+     321,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Stems grow and bloom into glowing flower",
+    "box": [
+     321,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "smallbatch-small.jpg",
+    "box": [
+     321,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "A violet-to-teal equaliser pulses above ",
+    "box": [
+     321,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "f000.webp",
+    "box": [
+     460,
+     339
+    ],
+    "natural": [
+     682,
+     504
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "CANVAS",
+    "box": [
+     460,
+     339
+    ],
+    "natural": [
+     460,
+     339
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p1-small.jpg",
+    "box": [
+     311,
+     390
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p2-small.jpg",
+    "box": [
+     311,
+     390
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p3-small.jpg",
+    "box": [
+     311,
+     390
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p4-small.jpg",
+    "box": [
+     311,
+     390
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   }
+  ],
+  "sections": {
+   "#hero": {
+    "x": 0,
+    "y": 0,
+    "w": 390,
+    "h": 1445
+   },
+   "#logos": {
+    "x": 0,
+    "y": 1445,
+    "w": 390,
+    "h": 156
+   },
+   "#information": {
+    "x": 0,
+    "y": 1601,
+    "w": 390,
+    "h": 994
+   },
+   "#history": {
+    "x": 0,
+    "y": 2595,
+    "w": 390,
+    "h": 900
+   },
+   "#projects": {
+    "x": 0,
+    "y": 3495,
+    "w": 390,
+    "h": 3818
+   },
+   "#side-quests": {
+    "x": 0,
+    "y": 7313,
+    "w": 390,
+    "h": 884
+   },
+   "#my-book": {
+    "x": 0,
+    "y": 8197,
+    "w": 390,
+    "h": 728
+   },
+   "#leadership": {
+    "x": 0,
+    "y": 8926,
+    "w": 390,
+    "h": 879
+   },
+   "#closing": {
+    "x": 0,
+    "y": 9805,
+    "w": 390,
+    "h": 262
+   }
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "safeAreaVarUsed": false
+ },
+ "430x932": {
+  "doc": {
+   "scrollWidth": 430,
+   "innerWidth": 430,
+   "scrollHeight": 10323
+  },
+  "heads": [
+   {
+    "sel": "hero__headline",
+    "text": "Designing what comes next.",
+    "size": 40,
+    "lines": 2,
+    "x": 43,
+    "y": 193,
+    "w": 344,
+    "h": 88
+   },
+   {
+    "sel": "information__headline",
+    "text": "Made with care. Built to last.",
+    "size": 48,
+    "lines": 3,
+    "x": 75,
+    "y": 1771,
+    "w": 280,
+    "h": 156
+   },
+   {
+    "sel": "history__title",
+    "text": "The story so far.",
+    "size": 32,
+    "lines": 1,
+    "x": 27,
+    "y": 2829,
+    "w": 376,
+    "h": 36
+   },
+   {
+    "sel": "projects__title",
+    "text": "Projects.",
+    "size": 40,
+    "lines": 1,
+    "x": 27,
+    "y": 3633,
+    "w": 376,
+    "h": 44
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Halcyon.Money, made calm.",
+    "size": 36,
+    "lines": 2,
+    "x": 35,
+    "y": 4393,
+    "w": 360,
+    "h": 80
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Field Notes Press.A shelf with one voice",
+    "size": 36,
+    "lines": 3,
+    "x": 35,
+    "y": 5227,
+    "w": 360,
+    "h": 120
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Tidewater.The sea, made legible.",
+    "size": 36,
+    "lines": 2,
+    "x": 35,
+    "y": 6102,
+    "w": 360,
+    "h": 80
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Northline.Find your way, first time.",
+    "size": 36,
+    "lines": 3,
+    "x": 35,
+    "y": 7081,
+    "w": 360,
+    "h": 120
+   },
+   {
+    "sel": "sq__title",
+    "text": "Side quests.",
+    "size": 32,
+    "lines": 1,
+    "x": 27,
+    "y": 7561,
+    "w": 376,
+    "h": 36
+   },
+   {
+    "sel": "book__headline",
+    "text": "A book,in the works.",
+    "size": 40,
+    "lines": 2,
+    "x": 27,
+    "y": 8446,
+    "w": 376,
+    "h": 88
+   },
+   {
+    "sel": "lead__header",
+    "text": "Leadership and partners.",
+    "size": 32,
+    "lines": 1,
+    "x": 0,
+    "y": 9208,
+    "w": 430,
+    "h": 36
+   }
+  ],
+  "small": [],
+  "targetCount": 17,
+  "media": [
+   {
+    "src": "aurora-portrait.mp4",
+    "box": [
+     376,
+     908
+    ],
+    "natural": [
+     540,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.78
+   },
+   {
+    "src": "objects-square.mp4",
+    "box": [
+     430,
+     430
+    ],
+    "natural": [
+     900,
+     900
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "landing-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "ch1-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "Sunrise breaking over the curve of the E",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch3-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "ch4-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "Ocean and scattered clouds drifting belo",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch6-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.96
+   },
+   {
+    "src": "City lights fading into dawn along the h",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "halcyon-small.mp4",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     780,
+     1688
+    ],
+    "fit": "cover",
+    "shownFraction": 0.79
+   },
+   {
+    "src": "fieldnotes-small.jpg",
+    "box": [
+     376,
+     470
+    ],
+    "natural": [
+     780,
+     976
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Animated ocean-current streamlines flowi",
+    "box": [
+     376,
+     470
+    ],
+    "natural": [
+     376,
+     470
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "northline-small.jpg",
+    "box": [
+     376,
+     640
+    ],
+    "natural": [
+     780,
+     1640
+    ],
+    "fit": "cover",
+    "shownFraction": 0.81
+   },
+   {
+    "src": "variable-small.mp4",
+    "box": [
+     356,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.9
+   },
+   {
+    "src": "weatherbox-small.jpg",
+    "box": [
+     356,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.9
+   },
+   {
+    "src": "Stems grow and bloom into glowing flower",
+    "box": [
+     356,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "smallbatch-small.jpg",
+    "box": [
+     356,
+     480
+    ],
+    "natural": [
+     642,
+     960
+    ],
+    "fit": "cover",
+    "shownFraction": 0.9
+   },
+   {
+    "src": "A violet-to-teal equaliser pulses above ",
+    "box": [
+     356,
+     480
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "f000.webp",
+    "box": [
+     507,
+     374
+    ],
+    "natural": [
+     682,
+     504
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "CANVAS",
+    "box": [
+     507,
+     374
+    ],
+    "natural": [
+     507,
+     374
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p1-small.jpg",
+    "box": [
+     343,
+     430
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p2-small.jpg",
+    "box": [
+     343,
+     430
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p3-small.jpg",
+    "box": [
+     343,
+     430
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p4-small.jpg",
+    "box": [
+     343,
+     430
+    ],
+    "natural": [
+     622,
+     780
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   }
+  ],
+  "sections": {
+   "#hero": {
+    "x": 0,
+    "y": 0,
+    "w": 430,
+    "h": 1543
+   },
+   "#logos": {
+    "x": 0,
+    "y": 1543,
+    "w": 430,
+    "h": 156
+   },
+   "#information": {
+    "x": 0,
+    "y": 1699,
+    "w": 430,
+    "h": 1034
+   },
+   "#history": {
+    "x": 0,
+    "y": 2733,
+    "w": 430,
+    "h": 900
+   },
+   "#projects": {
+    "x": 0,
+    "y": 3633,
+    "w": 430,
+    "h": 3816
+   },
+   "#side-quests": {
+    "x": 0,
+    "y": 7449,
+    "w": 430,
+    "h": 884
+   },
+   "#my-book": {
+    "x": 0,
+    "y": 8333,
+    "w": 430,
+    "h": 763
+   },
+   "#leadership": {
+    "x": 0,
+    "y": 9096,
+    "w": 430,
+    "h": 883
+   },
+   "#closing": {
+    "x": 0,
+    "y": 9979,
+    "w": 430,
+    "h": 262
+   }
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "safeAreaVarUsed": false
+ },
+ "768x1024": {
+  "doc": {
+   "scrollWidth": 768,
+   "innerWidth": 768,
+   "scrollHeight": 11054
+  },
+  "heads": [
+   {
+    "sel": "hero__headline",
+    "text": "Designing what comes next.",
+    "size": 64,
+    "lines": 2,
+    "x": 64,
+    "y": 209,
+    "w": 640,
+    "h": 136
+   },
+   {
+    "sel": "information__headline",
+    "text": "Made with care. Built to last.",
+    "size": 64,
+    "lines": 2,
+    "x": 0,
+    "y": 1951,
+    "w": 768,
+    "h": 136
+   },
+   {
+    "sel": "history__title",
+    "text": "The story so far.",
+    "size": 40,
+    "lines": 1,
+    "x": 48,
+    "y": 2968,
+    "w": 672,
+    "h": 44
+   },
+   {
+    "sel": "projects__title",
+    "text": "Projects.",
+    "size": 48,
+    "lines": 1,
+    "x": 48,
+    "y": 3924,
+    "w": 672,
+    "h": 52
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Halcyon.Money, made calm.",
+    "size": 64,
+    "lines": 2,
+    "x": 64,
+    "y": 5000,
+    "w": 640,
+    "h": 136
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Field Notes Press.A shelf with one voice",
+    "size": 40,
+    "lines": 4,
+    "x": 64,
+    "y": 5895,
+    "w": 294,
+    "h": 176
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Tidewater.The sea, made legible.",
+    "size": 40,
+    "lines": 3,
+    "x": 410,
+    "y": 5895,
+    "w": 294,
+    "h": 132
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Northline.Find your way, first time.",
+    "size": 64,
+    "lines": 3,
+    "x": 64,
+    "y": 7356,
+    "w": 640,
+    "h": 204
+   },
+   {
+    "sel": "sq__title",
+    "text": "Side quests.",
+    "size": 40,
+    "lines": 1,
+    "x": 48,
+    "y": 7963,
+    "w": 672,
+    "h": 44
+   },
+   {
+    "sel": "book__headline",
+    "text": "A book,in the works.",
+    "size": 64,
+    "lines": 2,
+    "x": 48,
+    "y": 9044,
+    "w": 672,
+    "h": 136
+   },
+   {
+    "sel": "lead__header",
+    "text": "Leadership and partners.",
+    "size": 40,
+    "lines": 1,
+    "x": 0,
+    "y": 9930,
+    "w": 768,
+    "h": 44
+   }
+  ],
+  "small": [],
+  "targetCount": 19,
+  "media": [
+   {
+    "src": "aurora-portrait.mp4",
+    "box": [
+     672,
+     984
+    ],
+    "natural": [
+     540,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.78
+   },
+   {
+    "src": "objects-medium.mp4",
+    "box": [
+     768,
+     323
+    ],
+    "natural": [
+     1066,
+     448
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "landing-small.jpg",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "ch1-small.jpg",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "Sunrise breaking over the curve of the E",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch3-small.jpg",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "ch4-small.jpg",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "Ocean and scattered clouds drifting belo",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch6-small.jpg",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     618,
+     1012
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "City lights fading into dawn along the h",
+    "box": [
+     497,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "halcyon-small.mp4",
+    "box": [
+     672,
+     896
+    ],
+    "natural": [
+     780,
+     1688
+    ],
+    "fit": "cover",
+    "shownFraction": 0.62
+   },
+   {
+    "src": "fieldnotes-small.jpg",
+    "box": [
+     326,
+     408
+    ],
+    "natural": [
+     780,
+     976
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Animated ocean-current streamlines flowi",
+    "box": [
+     326,
+     408
+    ],
+    "natural": [
+     326,
+     408
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "northline-medium.jpg",
+    "box": [
+     672,
+     896
+    ],
+    "natural": [
+     1536,
+     2048
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "variable-medium.mp4",
+    "box": [
+     672,
+     628
+    ],
+    "natural": [
+     1120,
+     896
+    ],
+    "fit": "cover",
+    "shownFraction": 0.86
+   },
+   {
+    "src": "weatherbox-medium.jpg",
+    "box": [
+     672,
+     628
+    ],
+    "natural": [
+     1120,
+     896
+    ],
+    "fit": "cover",
+    "shownFraction": 0.86
+   },
+   {
+    "src": "Stems grow and bloom into glowing flower",
+    "box": [
+     672,
+     628
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "smallbatch-medium.jpg",
+    "box": [
+     672,
+     628
+    ],
+    "natural": [
+     1120,
+     896
+    ],
+    "fit": "cover",
+    "shownFraction": 0.86
+   },
+   {
+    "src": "A violet-to-teal equaliser pulses above ",
+    "box": [
+     672,
+     628
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "f000.webp",
+    "box": [
+     672,
+     463
+    ],
+    "natural": [
+     1400,
+     875
+    ],
+    "fit": "cover",
+    "shownFraction": 0.91
+   },
+   {
+    "src": "CANVAS",
+    "box": [
+     672,
+     463
+    ],
+    "natural": [
+     672,
+     463
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p1-large.jpg",
+    "box": [
+     441,
+     364
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "p2-large.jpg",
+    "box": [
+     326,
+     364
+    ],
+    "natural": [
+     1240,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "p3-large.jpg",
+    "box": [
+     441,
+     364
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "p4-large.jpg",
+    "box": [
+     441,
+     364
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   }
+  ],
+  "sections": {
+   "#hero": {
+    "x": 0,
+    "y": 0,
+    "w": 768,
+    "h": 1647
+   },
+   "#logos": {
+    "x": 0,
+    "y": 1647,
+    "w": 768,
+    "h": 208
+   },
+   "#information": {
+    "x": 0,
+    "y": 1855,
+    "w": 768,
+    "h": 970
+   },
+   "#history": {
+    "x": 0,
+    "y": 2824,
+    "w": 768,
+    "h": 1100
+   },
+   "#projects": {
+    "x": 0,
+    "y": 3924,
+    "w": 768,
+    "h": 3919
+   },
+   "#side-quests": {
+    "x": 0,
+    "y": 7843,
+    "w": 768,
+    "h": 1066
+   },
+   "#my-book": {
+    "x": 0,
+    "y": 8909,
+    "w": 768,
+    "h": 901
+   },
+   "#leadership": {
+    "x": 0,
+    "y": 9810,
+    "w": 768,
+    "h": 853
+   },
+   "#closing": {
+    "x": 0,
+    "y": 10663,
+    "w": 768,
+    "h": 325
+   }
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "safeAreaVarUsed": false
+ },
+ "1024x768": {
+  "doc": {
+   "scrollWidth": 1024,
+   "innerWidth": 1024,
+   "scrollHeight": 10535
+  },
+  "heads": [
+   {
+    "sel": "hero__headline",
+    "text": "Designing what comes next.",
+    "size": 64,
+    "lines": 2,
+    "x": 80,
+    "y": 296,
+    "w": 864,
+    "h": 136
+   },
+   {
+    "sel": "information__headline",
+    "text": "Made with care. Built to last.",
+    "size": 64,
+    "lines": 1,
+    "x": 0,
+    "y": 1553,
+    "w": 1024,
+    "h": 68
+   },
+   {
+    "sel": "history__title",
+    "text": "The story so far.",
+    "size": 40,
+    "lines": 1,
+    "x": 64,
+    "y": 2580,
+    "w": 896,
+    "h": 44
+   },
+   {
+    "sel": "projects__title",
+    "text": "Projects.",
+    "size": 48,
+    "lines": 1,
+    "x": 64,
+    "y": 3536,
+    "w": 896,
+    "h": 52
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Halcyon.Money, made calm.",
+    "size": 64,
+    "lines": 2,
+    "x": 80,
+    "y": 4444,
+    "w": 864,
+    "h": 136
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Field Notes Press.A shelf with one voice",
+    "size": 40,
+    "lines": 2,
+    "x": 80,
+    "y": 5479,
+    "w": 406,
+    "h": 88
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Tidewater.The sea, made legible.",
+    "size": 40,
+    "lines": 2,
+    "x": 538,
+    "y": 5479,
+    "w": 406,
+    "h": 88
+   },
+   {
+    "sel": "ptile__headline",
+    "text": "Northline.Find your way, first time.",
+    "size": 64,
+    "lines": 2,
+    "x": 80,
+    "y": 6659,
+    "w": 864,
+    "h": 136
+   },
+   {
+    "sel": "sq__title",
+    "text": "Side quests.",
+    "size": 40,
+    "lines": 1,
+    "x": 64,
+    "y": 7198,
+    "w": 896,
+    "h": 44
+   },
+   {
+    "sel": "book__headline",
+    "text": "A book,in the works.",
+    "size": 64,
+    "lines": 2,
+    "x": 64,
+    "y": 8279,
+    "w": 896,
+    "h": 136
+   },
+   {
+    "sel": "lead__header",
+    "text": "Leadership and partners.",
+    "size": 40,
+    "lines": 1,
+    "x": 0,
+    "y": 9290,
+    "w": 1024,
+    "h": 44
+   }
+  ],
+  "small": [],
+  "targetCount": 19,
+  "media": [
+   {
+    "src": "aurora-medium.mp4",
+    "box": [
+     896,
+     728
+    ],
+    "natural": [
+     1068,
+     668
+    ],
+    "fit": "cover",
+    "shownFraction": 0.77
+   },
+   {
+    "src": "objects-medium.mp4",
+    "box": [
+     1024,
+     430
+    ],
+    "natural": [
+     1066,
+     448
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "landing-medium.jpg",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     1068,
+     562
+    ],
+    "fit": "cover",
+    "shownFraction": 0.48
+   },
+   {
+    "src": "ch1-medium.jpg",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     1068,
+     562
+    ],
+    "fit": "cover",
+    "shownFraction": 0.48
+   },
+   {
+    "src": "Sunrise breaking over the curve of the E",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch3-medium.jpg",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     1068,
+     562
+    ],
+    "fit": "cover",
+    "shownFraction": 0.48
+   },
+   {
+    "src": "ch4-medium.jpg",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     1068,
+     562
+    ],
+    "fit": "cover",
+    "shownFraction": 0.48
+   },
+   {
+    "src": "Ocean and scattered clouds drifting belo",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "ch6-medium.jpg",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     1068,
+     562
+    ],
+    "fit": "cover",
+    "shownFraction": 0.48
+   },
+   {
+    "src": "City lights fading into dawn along the h",
+    "box": [
+     663,
+     720
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "halcyon-large.mp4",
+    "box": [
+     896,
+     728
+    ],
+    "natural": [
+     1920,
+     1080
+    ],
+    "fit": "cover",
+    "shownFraction": 0.69
+   },
+   {
+    "src": "fieldnotes-small.jpg",
+    "box": [
+     438,
+     548
+    ],
+    "natural": [
+     780,
+     976
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "Animated ocean-current streamlines flowi",
+    "box": [
+     438,
+     548
+    ],
+    "natural": [
+     438,
+     548
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "northline-large.jpg",
+    "box": [
+     896,
+     728
+    ],
+    "natural": [
+     2880,
+     1800
+    ],
+    "fit": "cover",
+    "shownFraction": 0.77
+   },
+   {
+    "src": "variable-medium.mp4",
+    "box": [
+     896,
+     628
+    ],
+    "natural": [
+     1120,
+     896
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "weatherbox-medium.jpg",
+    "box": [
+     896,
+     628
+    ],
+    "natural": [
+     1120,
+     896
+    ],
+    "fit": "cover",
+    "shownFraction": 0.88
+   },
+   {
+    "src": "Stems grow and bloom into glowing flower",
+    "box": [
+     896,
+     628
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "IMG",
+    "box": [
+     896,
+     628
+    ],
+    "natural": [
+     896,
+     628
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "A violet-to-teal equaliser pulses above ",
+    "box": [
+     896,
+     628
+    ],
+    "natural": [
+     0,
+     0
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "f000.webp",
+    "box": [
+     896,
+     617
+    ],
+    "natural": [
+     1400,
+     875
+    ],
+    "fit": "cover",
+    "shownFraction": 0.91
+   },
+   {
+    "src": "CANVAS",
+    "box": [
+     896,
+     617
+    ],
+    "natural": [
+     896,
+     617
+    ],
+    "fit": "cover",
+    "shownFraction": 1
+   },
+   {
+    "src": "p1-large.jpg",
+    "box": [
+     591,
+     485
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "p2-large.jpg",
+    "box": [
+     438,
+     485
+    ],
+    "natural": [
+     1240,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "p3-large.jpg",
+    "box": [
+     591,
+     485
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   },
+   {
+    "src": "p4-large.jpg",
+    "box": [
+     591,
+     485
+    ],
+    "natural": [
+     1666,
+     1224
+    ],
+    "fit": "cover",
+    "shownFraction": 0.89
+   }
+  ],
+  "sections": {
+   "#hero": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 1249
+   },
+   "#logos": {
+    "x": 0,
+    "y": 1249,
+    "w": 1024,
+    "h": 208
+   },
+   "#information": {
+    "x": 0,
+    "y": 1457,
+    "w": 1024,
+    "h": 979
+   },
+   "#history": {
+    "x": 0,
+    "y": 2436,
+    "w": 1024,
+    "h": 1100
+   },
+   "#projects": {
+    "x": 0,
+    "y": 3536,
+    "w": 1024,
+    "h": 3542
+   },
+   "#side-quests": {
+    "x": 0,
+    "y": 7078,
+    "w": 1024,
+    "h": 1066
+   },
+   "#my-book": {
+    "x": 0,
+    "y": 8144,
+    "w": 1024,
+    "h": 1026
+   },
+   "#leadership": {
+    "x": 0,
+    "y": 9170,
+    "w": 1024,
+    "h": 974
+   },
+   "#closing": {
+    "x": 0,
+    "y": 10144,
+    "w": 1024,
+    "h": 325
+   }
+  },
+  "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "safeAreaVarUsed": false
+ }
+}

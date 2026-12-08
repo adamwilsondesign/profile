@@ -77,3 +77,7 @@ a recording/real device); case-study content (user).
 
 ## Stage 20 amendment (D-036, user-directed)
 The hero, asymmetric, showcase and pair images are fully rounded (18 px, 14 px small) and inset 20 px from the panel edge; none bleed edge to edge.
+
+
+## Stage 21 amendment (D-037, user-directed)
+The close control bottom offset adds `env(safe-area-inset-bottom)`.

@@ -1,12 +1,12 @@
 /* 05 Projects gallery. Full tiles ≈ viewport height; half row shares one height; 12 px seams; no card framing (D-026). */
-.projects { background: #000; padding: 0 0 12px; }
+.projects { background: var(--surface-dark-band); padding: 0 0 12px; }
 /* D-036: tiles sit on the content column with 28 px corners (style references), not full-bleed. */
 .projects__grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--tile-gap); width: var(--tile-width); margin-inline: auto; }
-.projects__header { padding: 144px var(--content-inset) 48px; }
+.projects__header { padding: 0 var(--content-inset) 48px; }   /* continuous band with History: its 144 px bottom padding is the gap */
 .projects__title { color: #f5f5f7; font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }   /* same header as History */
 /* Tile = media + copy (apple.com/ipad-pro section-themes: big media, then centred H3 80/84 and a 21/29 lead, D-035).
    The pass rail spans the whole tile so the pill stays sticky through the copy, as on the reference. */
-.ptile { position: relative; overflow: clip; background: #000; }
+.ptile { position: relative; overflow: clip; background: transparent; }
 .ptile__media { position: relative; overflow: clip; background: #0b0b0d; min-height: 560px; border-radius: var(--radius-tile); isolation: isolate; }
 .ptile--full { grid-column: 1 / -1; }
 .ptile--full .ptile__media { height: max(640px, min(100vh - 2 * var(--tile-gap), 1000px)); }
@@ -30,7 +30,7 @@
 
 /* Floating CTA: sticky inside its own tile (rail spans the tile), never escapes it. */
 .ptile__rail { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 0 16px 30px; pointer-events: none; }
-.pcta { --pw: 375px; position: sticky; bottom: 30px; width: var(--pw); height: 56px; pointer-events: auto; display: flex; align-items: center; justify-content: space-between;
+.pcta { --pw: 375px; position: sticky; bottom: calc(30px + env(safe-area-inset-bottom, 0px)); width: var(--pw); height: 56px; pointer-events: auto; display: flex; align-items: center; justify-content: space-between;
   padding: 0 10px 0 20px; border-radius: 28px; color: #f5f5f7; font-size: 17px; line-height: 21px; font-weight: 600; letter-spacing: -0.022em; text-align: left; }
 .pcta__bg { position: absolute; inset: 0 -12px; border-radius: 28px; background: rgba(66, 66, 69, .7); -webkit-backdrop-filter: blur(7px); backdrop-filter: blur(7px);   /* (m) apple.com/ipad-pro #aap-chip material, every tile (D-035) */
   clip-path: inset(0 12px 0 12px round 28px); }   /* 12 px hidden bleed each side so the width spring's overshoot (≈ +9 px) can paint */
@@ -59,11 +59,19 @@
   .projects__grid { grid-template-columns: 1fr; gap: 0; }
   .ptile--full .ptile__media { height: min(100svh - 2 * var(--tile-gap), 640px); min-height: 480px; }
   .ptile--half .ptile__media { height: auto; aspect-ratio: 4 / 5; min-height: 0; }
-  .projects__header { padding: 96px var(--content-inset) 32px; }
+  .projects__header { padding: 0 var(--content-inset) 32px; }
   .projects__title { font-size: 40px; line-height: 44px; }
   .ptile__copy { padding: 48px 24px 112px; }
   .ptile__headline, .ptile--half .ptile__headline { font-size: 40px; line-height: 44px; }
   .ptile__lead, .ptile--half .ptile__lead { margin-top: 20px; font-size: 17px; line-height: 25px; }
   .pcta { height: 56px; font-size: 17px; }
+  /* Stage 21: on phones the pass rides over the copy only, never over the artwork (Northline's sign, Halcyon's phones). */
+  .ptile__rail { top: var(--media-h, 0px); }
+  .ptile__copy { padding: 44px 8px 120px; }
+  .ptile__headline, .ptile--half .ptile__headline { font-size: 36px; line-height: 40px; letter-spacing: -0.003em; }
+}
+/* Stage 21: portrait tablets — full tiles take a 3:4 portrait frame (with portrait art) instead of a 984 px slab. */
+@media (min-width: 735px) and (max-width: 1068px) and (orientation: portrait) {
+  .ptile--full .ptile__media { height: auto; aspect-ratio: 3 / 4; min-height: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .pcta, .pcta__bg, .pcta__label, .pcta__icon { transition: none !important; } .pcta[data-collapsed='true'] { translate: none; pointer-events: auto; } .pcta[data-collapsed='true'] .pcta__bg, .pcta[data-collapsed='true'] .pcta__icon { scale: 1; } }

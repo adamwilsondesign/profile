@@ -47,7 +47,7 @@ Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by
 | text-primary | `#1d1d1f` | `#f5f5f7` |
 | text-secondary | `#6e6e73` | `#86868b` |
 | caption-on-light-media | `rgba(0,0,0,.88)` | — |
-| surface | `#ffffff`; light band `#f5f5f7` (visual estimate, Hero small) | `#000000`; header band dark grey (History; value to measure) |
+| surface | `#ffffff`; light band `#f5f5f7` (visual estimate, Hero small) | `#000000`; dark band `#161617` (`--surface-dark-band`, History + Projects, D-037) |
 | control-fill-light | `rgba(210,210,215,.64)` | — |
 | control-fill-dark | — | `rgba(42,42,45,.72)`; touch close `rgba(73,73,76,.725)` |
 | accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted** as a decision; site accent is a design decision. **In use (provisional):** `#0071e3` for every action (Projects ⊕, Book CTA, focus ring) — open question for the user (D-032) |

@@ -84,3 +84,7 @@ chapter media are offset right (`left: 26%`) and masked to black on the left (0â
 
 ## Stage 20 amendment (D-036, user-directed)
 The stage is a 28 px rounded tile at the content-column width (no longer 1440 px edge to edge). The list inset is min(90px, 6.25vw); small-screen row pills start 20 px into the stage.
+
+
+## Stage 21 amendment (D-037, user-directed)
+The band colour is `--surface-dark-band` (#161617), shared with Projects. Portrait tablets (â‰¤ 1068 px, portrait) use the small portrait art, in both `srcset` and `<picture>` sources.

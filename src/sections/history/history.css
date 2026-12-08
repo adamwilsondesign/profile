@@ -1,5 +1,5 @@
 /* 04 History — measured geometry (docs/references/history/DOSSIER.md). */
-.history { --stage-inset: min(90px, 6.25vw);   /* list inset inside the stage: 90 @1440 (reference) */ --band: #161617; --pill: rgba(42, 42, 45, .72); --ease: cubic-bezier(.32, .08, .24, 1); background: var(--band); color: var(--text-primary-dark); padding-bottom: 144px; }
+.history { --stage-inset: min(90px, 6.25vw);   /* list inset inside the stage: 90 @1440 (reference) */ --band: var(--surface-dark-band); --pill: rgba(42, 42, 45, .72); --ease: cubic-bezier(.32, .08, .24, 1); background: var(--band); color: var(--text-primary-dark); padding-bottom: 144px; }
 .history__header { padding: 144px var(--content-inset) 48px; }
 .history__title { font-size: 48px; line-height: 52px; font-weight: 600; letter-spacing: -0.003em; }
 .history__stage { position: relative; height: 760px; width: var(--tile-width); margin-inline: auto; background: #000; overflow: hidden; border-radius: var(--radius-tile); isolation: isolate; } /* D-036 rounded tile */

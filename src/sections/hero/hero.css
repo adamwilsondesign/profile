@@ -32,24 +32,28 @@
   .hero__body { width: 597px; }
 }
 
-/* Stacked (≤734, touch tablets): reference does not pin (D-014 default). */
+/* Phones + touch tablets (Stage 21, D-037): a dedicated portrait composition, not the reference's stacked strip. The film is a
+   pinned portrait tile; the lockup sits on its dark sky and scrolls off as on desktop. Heights use svh so the pinned
+   tile does not resize (and jank) as mobile browser chrome shows and hides; the strip it leaves is page canvas. */
 @media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
-  .hero { background: linear-gradient(var(--surface-band) 430px, var(--surface) 530px); padding-top: 110px; }
-  .hero__track { height: auto; display: flex; flex-direction: column-reverse; }
-  .hero__sticky { position: relative; top: 0; height: auto; background: transparent; overflow: visible; }
-  .hero__media { height: auto; margin-top: 0; aspect-ratio: 1.603; }
-  .hero__video { object-fit: cover; }
-  .hero__scrim { display: none; }
-  .hero__lockup { position: relative; top: 0; color: var(--text-primary); padding: 0 var(--content-inset) 60px; }
+  .hero { --media-h: 100svh; --tile-gap: 12px; }
+  .hero__track { height: calc(var(--media-h) + 44svh); }
+  .hero__media { padding-top: 0; }
+  .hero__lockup { top: calc(var(--media-h) * .17); padding-inline: calc(var(--content-inset) + 16px); }
   .hero__logo { font-size: 19px; line-height: 23px; height: 23px; }
-  .hero__logo img { width: 28px; height: 23px; filter: none; }
-  .hero__headline { margin-top: 14px; font-size: 40px; line-height: 44px; letter-spacing: 0; }
-  .hero__attribution { left: 0; right: 0; bottom: 15px; margin-inline: auto; max-width: 160px; text-align: center; line-height: 16px; }
-  .hero__attribution a { font-size: 12px; line-height: 16px; letter-spacing: 0; }
-  .hero__copy { padding-top: 46px; }
+  .hero__logo img { width: 28px; height: 23px; }
+  .hero__headline { margin-top: 12px; font-size: 40px; line-height: 44px; letter-spacing: 0; }
+  .hero__copy { padding-top: 56px; }
+  .hero__toggle { top: auto; bottom: 16px; right: 16px; }
+  .hero__toggle::before { content: ''; position: absolute; inset: -9px; }   /* 56 px touch target */
 }
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
-  .hero__headline { font-size: 64px; line-height: 68px; }
+  .hero { --tile-gap: 20px; }
+  .hero__headline { font-size: 64px; line-height: 68px; letter-spacing: -0.009em; }
+  .hero__logo { font-size: 21px; line-height: 25px; }
+}
+@media (max-width: 1068px) and (hover: none) and (pointer: coarse) and (orientation: landscape) {
+  .hero__lockup { top: calc(var(--media-h) * .34); }
 }
 @media (min-width: 735px) and (max-width: 900px) { .hero__body { width: 448px; } }
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {

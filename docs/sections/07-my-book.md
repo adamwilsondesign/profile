@@ -83,3 +83,7 @@ side-by-side composition vs `_captures/book/*-01-top.jpg`; payload report; reduc
 ## Stage 19 amendment (D-035, user-directed)
 The "proposal link to come" note is removed. Without a proposal URL, the CTA renders as a disabled button
 (`aria-disabled`).
+
+
+## Stage 21 amendment (D-037, user-directed)
+Phones: the render bleeds to `min(118vw, 520px)`, centred, with `overflow-x: clip` on the section, so the cover and spread read at about 1.4× their previous size.

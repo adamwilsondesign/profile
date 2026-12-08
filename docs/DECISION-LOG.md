@@ -351,3 +351,23 @@ user-supplied references (item 2).
   bold 700"). The other display sizes already matched: 80/84 at -0.015em, 48/52 at -0.003em, all weight 600.
 - **Kept, with reason:** the Information and My Book renders stay edge-free on white, as the light reference shows
   renders without a containing card.
+
+## D-037 · Stage 21 independent mobile and tablet art direction (awaiting approval)
+Source: the user, 2026-12-08: the Stage 18 "Independent Mobile and Tablet Art Direction" brief ("do not treat mobile
+as a reduced version of desktop") and "'The story so far.' and 'Projects' should have the same color background."
+Authority: explicit user instruction (§4 item 1). Evidence: `docs/qa/mobile/REPORT.md`. All testing was Chromium
+emulation; no physical-device testing.
+- **Shared dark band:** History and Projects both use `--surface-dark-band: #161617`; the Projects header top
+  padding is removed so the two read as one band.
+- **Mobile hero (overrides the H-1 stacked default and the D-014 small-screen reference):** phones, and touch tablets
+  in portrait, get a pinned portrait tile at `100svh` using a portrait cut of the same shot (HERO-VID-02). The
+  lockup sits on the film; 40/44 on phones, 64/68 on touch tablets. `svh` keeps the tile stable under dynamic
+  browser chrome (unverified on devices).
+- **Information:** a dedicated square render (INFO-VID-02) on phones, shown at `min(100vw, 520px)`, unmasked.
+- **Portrait tablets** (`max-width: 1068px` and portrait) use portrait art for the hero, History, Halcyon and Field
+  Notes. Projects full tiles become 3:4.
+- **Projects on phones:** headlines 36/40; the pass rail starts below the media so the pass never covers artwork;
+  a "Learn more" short label (full label kept as `aria-label`) when the label does not fit.
+- **Touch and safe areas:** `viewport-fit=cover`; bottom-pinned controls add `env(safe-area-inset-bottom)`;
+  44 px minimum hit areas via `::before` (media toggles 56, Leadership paddles 44).
+- **Logo strip** on phones: 24 px cap, 56 px gap. **My Book** on phones: the render bleeds to `min(118vw, 520px)`.

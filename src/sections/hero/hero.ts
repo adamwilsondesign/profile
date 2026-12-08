@@ -62,7 +62,6 @@ export function mountHero(root: HTMLElement) {
   const clamp = (v: number) => Math.min(1, Math.max(0, v));
   const update = () => {
     ticking = false;
-    if (stacked.matches) { scrim.style.opacity = '0'; if (attr) attr.style.opacity = ''; return; }
     const y = scrollY - trackTop;
     const p = clamp((y - SCRIM_FADE_START * mediaH) / ((SCRIM_FADE_END - SCRIM_FADE_START) * mediaH));
     scrim.style.opacity = (SCRIM_MAX * (1 - (1 - Math.cos((p * Math.PI) / 2)))).toFixed(4); // ease-in (sine), as sampled

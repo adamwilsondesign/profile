@@ -32,8 +32,10 @@
   .information { padding: 72px 0 112px; }
   .information__headline { font-size: 48px; line-height: 52px; letter-spacing: -0.003em; max-width: 280px; margin-inline: auto; padding: 0; }
   .information__media { margin-top: 40px; }
-  .information__stage { aspect-ratio: auto; height: 278px; }
-  .information__video { width: 632px; max-width: none; aspect-ratio: 632 / 285; }
+  /* Stage 21 (D-037): a dedicated square composition, edge-free on white — the three subjects stay large instead of a
+     632 px strip cropped at both ends. */
+  .information__stage { aspect-ratio: auto; height: min(100vw, 520px); }
+  .information__video { width: min(100vw, 520px); max-width: none; aspect-ratio: 1; -webkit-mask-image: none; mask-image: none; }
   .information__controls { height: 36px; }
   .information__toggle { top: 0; right: 20px; }
   .information__copy { margin-top: 14px; }

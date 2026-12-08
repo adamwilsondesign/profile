@@ -24,15 +24,16 @@ export interface CaseStudy { demo: true; title: string; hero: Pic; heroFocus?: s
 /** Shown in every comparison block: the numbers are layout placeholders, never results. */
 export const DEMO_DATA_NOTE = '';
 const pic = (p: string, n: string, alt: string): Pic => ({ src: `/media/case/${p}-${n}.jpg`, alt });
-const img = (n: string, portraitMedium = false) => [
-  { query: '(max-width: 734px)', src: `/media/projects/${n}-small.jpg` },
+const img = (n: string, portraitMedium = false, halfTile = false) => [
+  // half tiles are 4:5 up to 1068 px (spec 05 §6), the shape of the small art (Stage 21)
+  { query: halfTile ? '(max-width: 1068px)' : '(max-width: 734px)', src: `/media/projects/${n}-small.jpg` },
   ...(portraitMedium ? [{ query: '(max-width: 1068px) and (orientation: portrait)', src: `/media/projects/${n}-medium.jpg` }] : []),
   { query: 'all', src: `/media/projects/${n}-large.jpg` },
 ];
 export const projects: Project[] = [
   { id: 'halcyon', name: 'Halcyon', layout: 'full',
     home: { tone: 'dark', cta: 'Learn more about Halcyon', visual: { kind: 'video', playOnce: true, alt: 'Three phones showing the Halcyon money app: balance, spending and savings goals.',
-      sources: [{ query: '(max-width: 734px)', src: '/media/projects/halcyon-small.mp4', poster: '/media/projects/halcyon-small.jpg' }, { query: 'all', src: '/media/projects/halcyon-large.mp4', poster: '/media/projects/halcyon-large.jpg' }] } },
+      sources: [{ query: '(max-width: 734px), (max-width: 1068px) and (orientation: portrait)', src: '/media/projects/halcyon-small.mp4', poster: '/media/projects/halcyon-small.jpg' }, { query: 'all', src: '/media/projects/halcyon-large.mp4', poster: '/media/projects/halcyon-large.jpg' }] } },
     caseStudy: { demo: true, title: 'Halcyon.\nMoney, made calm.',
       hero: pic('halcyon', 'hero', 'Three phones showing Halcyon’s balance, spending and goals screens on a deep-blue field.'),
       blocks: [
@@ -52,7 +53,7 @@ export const projects: Project[] = [
                   { visual: pic('halcyon', 'pair-b', 'Halcyon onboarding screen reading “Set your first goal” with a Get started button.'), text: 'Onboarding asks for **one goal and one date**. Everything else can wait until the second week.' }] },
       ] } },
   { id: 'field-notes', name: 'Field Notes Press', layout: 'half',
-    home: { tone: 'light', cta: 'Learn more about Field Notes Press', visual: { kind: 'image', alt: 'Three Field Notes Press book jackets in vermilion, navy and saffron.', sources: img('fieldnotes') } },
+    home: { tone: 'light', cta: 'Learn more about Field Notes Press', visual: { kind: 'image', alt: 'Three Field Notes Press book jackets in vermilion, navy and saffron.', sources: img('fieldnotes', false, true) } },
     caseStudy: { demo: true, title: 'Field Notes Press.\nA shelf with one voice.',
       hero: pic('fieldnotes', 'hero', 'Five Field Notes Press book jackets in vermilion, sage, navy, saffron and ink on warm paper.'),
       blocks: [

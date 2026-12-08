@@ -49,9 +49,13 @@ export function mountProjects(root: HTMLElement) {
     // container-aware pill geometry: label width + icon, capped by the tile; collapse offset for the 56 px circle
     const fit = () => {
       const lab = cta.querySelector<HTMLElement>('.pcta__label')!;
+      // Stage 21: where the full label cannot fit (≤ 390 px phones), show "Learn more"; the accessible name stays complete.
+      lab.textContent = p.home.cta; cta.removeAttribute('aria-label');
+      if (Math.ceil(lab.scrollWidth) + 82 > tile.clientWidth - 32) { cta.setAttribute('aria-label', p.home.cta); lab.textContent = 'Learn more'; }
       // left pad 20 + label + gap 16 + icon 36 + right pad 10; on narrow tiles the gap collapses before the label truncates
       const wnt = Math.min(Math.ceil(lab.scrollWidth) + 20 + 16 + 46, tile.clientWidth - 32);
       cta.style.setProperty('--pw', `${wnt}px`); cta.style.setProperty('--half', `${wnt / 2 - 28}px`);
+      tile.style.setProperty('--media-h', `${tile.querySelector<HTMLElement>('.ptile__media')!.offsetHeight}px`);
     };
     new ResizeObserver(fit).observe(tile); document.fonts?.ready.then(fit);
     // expand while the tile meaningfully occupies the viewport (reference: 56 → 375 morph as the tile enters)

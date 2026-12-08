@@ -20,7 +20,8 @@ export const hero = {
   video: {
     label: 'aurora video',
     sources: [
-      { query: BP.small, src: '/media/hero/aurora-small.mp4', poster: '/media/hero/aurora-small.jpg' },
+      // Stage 21: portrait cut for phones and portrait touch tablets (centre column of the same shot, native resolution)
+      { query: `${BP.small}, (max-width: 1068px) and (orientation: portrait) and (hover: none) and (pointer: coarse)`, src: '/media/hero/aurora-portrait.mp4', poster: '/media/hero/aurora-portrait.jpg' },
       { query: '(max-width: 1068px)', src: '/media/hero/aurora-medium.mp4', poster: '/media/hero/aurora-medium.jpg' },
       { query: 'all', src: '/media/hero/aurora-large.mp4', poster: '/media/hero/aurora-large.jpg' },
     ],
@@ -60,7 +61,8 @@ export const information = {
     label: 'three objects animation',
     alt: 'A green linen table lamp, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
     sources: [
-      { query: '(max-width: 734px)', src: '/media/information/objects-small.mp4', poster: '/media/information/objects-small.jpg' },
+      // Stage 21: dedicated square composition for phones (objects arranged in depth, front object large) — objects-small kept as fallback asset
+      { query: '(max-width: 734px)', src: '/media/information/objects-square.mp4', poster: '/media/information/objects-square.jpg' },
       { query: '(max-width: 1068px)', src: '/media/information/objects-medium.mp4', poster: '/media/information/objects-medium.jpg' },
       { query: 'all', src: '/media/information/objects-large.mp4', poster: '/media/information/objects-large.jpg' },
     ],

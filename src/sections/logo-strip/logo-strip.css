@@ -21,7 +21,7 @@
 .logo-mark--mono-caps { font-family: ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; font-weight: 600; letter-spacing: .04em; font-size: calc(var(--cap) * .78 * var(--s, 1)); }
 .logo-mark--italic { font-style: italic; font-weight: 500; letter-spacing: -0.02em; font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; }
 
-@media (max-width: 734px) { .logo-strip { --gap: 52px; --cap: 21px; padding: 64px 0 44px; } } /* Stage 16: top 44 → 64 */
+@media (max-width: 734px) { .logo-strip { --gap: 56px; --cap: 24px; padding: 64px 0 44px; } } /* Stage 16: top 44 → 64; Stage 21: marks 21 → 24 px cap so they hold their own on phones */
 
 /* Reduced motion: stationary, manually scrollable. */
 .logo-strip[data-static] .logo-strip__track { animation: none; }

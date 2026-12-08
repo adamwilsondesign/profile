@@ -68,3 +68,7 @@ renders darker); real-device swipe/momentum.
 
 ## Stage 19 amendment (D-035, user-directed)
 The visible "temporary photograph" legal lines are removed; the credits are in ASSET-MANIFEST LEAD-01…04.
+
+
+## Stage 21 amendment (D-037, user-directed)
+Paddles keep their 36 px visual size with a 44 px hit area (`::before`).

@@ -85,3 +85,7 @@ should play once (reference) or loop.
 
 ## Stage 20 amendment (D-036, user-directed)
 Media are 28 px rounded tiles on the content column with a 20 px gap (no longer full-bleed). Copy sits below each tile, on black.
+
+
+## Stage 21 amendment (D-037, user-directed)
+The section background is `--surface-dark-band`, shared with History; header padding `0 inset 48px` (small 32px). Phones: headlines 36/40; the pass rail starts below the media (`--media-h`), so the pass rides over copy only; a "Learn more" short label with the full `aria-label` when the label does not fit; pass bottom offset adds the safe-area inset. Portrait tablets: portrait art and a 3:4 full-tile media box; Field Notes uses portrait art up to 1068 px. Medium half tiles: headline 40/44, lead 17/25.

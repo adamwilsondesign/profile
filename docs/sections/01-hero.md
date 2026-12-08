@@ -99,3 +99,7 @@ white `**emphasis**`. The NASA attribution link is no longer rendered; the credi
 
 ## Stage 20 amendment (D-036, user-directed)
 The pinned film is a 28 px rounded tile on the content column, inset 20 px from the top and bottom of the viewport, on the white canvas. On small screens it is a rounded tile with the same 1.603 aspect. The headline and lockup are weight 600.
+
+
+## Stage 21 amendment (D-037, user-directed)
+Supersedes H-1. On phones (≤ 734) and touch tablets in portrait, the film is a pinned portrait tile at `100svh` (HERO-VID-02, `aurora-portrait`), 12 px tile gap on phones and 20 px on tablets. The lockup sits on the film at 17 % of its height (34 % on touch landscape), with the desktop scrim fade. Headline 40/44 on phones, 64/68 on touch tablets; logo 19/23. The track is `100svh + 44svh`. The media toggle moves to the bottom right with a 56 px hit area.

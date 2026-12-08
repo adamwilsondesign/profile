@@ -22,7 +22,7 @@
 .sq__cta:hover { text-decoration: underline; }
 
 /* Floating controls: dot pill (24 px padding, 8 px dots, 16 px gaps, active 48 / 32) + 56 px play button, 16 px apart (m). */
-.sq__controls { position: sticky; bottom: var(--ctl-bottom); z-index: 2; display: flex; justify-content: center; gap: 16px;
+.sq__controls { position: sticky; bottom: calc(var(--ctl-bottom) + env(safe-area-inset-bottom, 0px)); z-index: 2; display: flex; justify-content: center; gap: 16px;
   height: 56px; margin-top: 42px; pointer-events: none; }  /* (m) natural top = gallery bottom + 42 (vt 992 @1920, 730→728 @390); pinned 32 px above the viewport bottom while the card is in view, released at rel +180 @1440 (dossier §4) */
 .sq__dots { pointer-events: auto; height: 56px; border-radius: 28px; background: rgba(232, 232, 237, .7);
   -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8); }

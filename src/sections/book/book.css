@@ -38,4 +38,8 @@ a.book__cta:hover { background: #0077ed; }
   .book__headline { font-size: 40px; line-height: 44px; letter-spacing: 0; }
   .book__copy { font-size: 19px; line-height: 27px; letter-spacing: .012em; text-align: start; }                     /* (m) 19/27, start-aligned */
   .book__actions { align-items: flex-start; }
+  /* Stage 21: the frames carry wide white margins, so at 341 px the closed cover was ≈170 px. On phones the edge-free
+     render is set wider than the column (its white surround runs off-screen) so spread and cover stay substantial. */
+  .book { overflow-x: clip; }
+  .book__media { width: min(118vw, 520px); margin-left: 50%; translate: -50% 0; }
 }

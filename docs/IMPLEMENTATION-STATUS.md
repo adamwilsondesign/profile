@@ -4,9 +4,16 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 20)._
+_Last updated: 2026-12-08 (Stage 21)._
 
-**Current gate: Stage 20 rounded-tile approval** (D-036). The hero film, History stage and Projects media are now
+**Current gate: mobile approval** (Stage 21, D-037, `docs/qa/mobile/REPORT.md`). The site was art-directed for
+375, 390, 430, 768 and 1024 touch viewports: a pinned portrait hero film, a square Information render, portrait art on
+portrait tablets, Projects headline and pass fixes, 44 px touch targets, safe areas, and a larger logo strip and book.
+History and Projects share one dark band. Results: 0 overflow and 0 small touch targets at all five viewports;
+18/18 touch checks. **All testing was Chromium emulation; no physical iOS Safari or Android Chrome testing.**
+Section states are unchanged: interaction models are the same, and the regression suites were re-run.
+
+Previous gate, still awaiting approval: **Stage 20 rounded-tile approval** (D-036). The hero film, History stage and Projects media are now
 28 px rounded tiles on the content column, like the Side Quests and Leadership cards. Case-study images are inset and
 rounded, and display headlines are weight 600. The user's three DESIGN.md style references are filed under
 `docs/references/style-references/`.
@@ -70,3 +77,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 18 — Motion polish against the iPad Pro page (motion inventory + frame traces of Apple; header entrances in 5 sections + Leadership cards, Apple pass choreography for project CTA and Side Quests controls, hero intro, control hover timings; `tools/qa/motion-polish.js` 22/22) | Regression passed; **motion-polish approval gate** |
 | 2026-12-08 | Stage 19 — Cleanup (History 1440 stage + masks, Projects titles/glass pass/hysteresis/modal veils + morph, hero paragraph, copy cleanup, SQ pause removed; D-035) | Regression re-run; **Stage 19 cleanup approval gate** |
 | 2026-12-08 | Stage 20 — Rounded-tile system from the user's DESIGN.md style references (hero film, History stage, Projects media as 28 px tiles on the content column; inset rounded case-study images; 600-weight display type; D-036) | Regression re-run; **Stage 20 rounded-tile approval gate** |
+| 2026-12-08 | Stage 21 — Independent mobile and tablet art direction (5 viewports; portrait hero film HERO-VID-02, square Information render INFO-VID-02, portrait tablet art, Projects small headlines + pass rail, touch targets, safe areas, shared History/Projects dark band; D-037; emulation only) | Regression re-run; **mobile approval gate** |

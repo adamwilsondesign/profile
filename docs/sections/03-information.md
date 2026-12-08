@@ -66,3 +66,7 @@ pause-persistence trace JSON; reduced-motion and blocked-video screenshots.
 
 ## 12. Unresolved assumptions
 Subject matter and copy (user); whether the three subjects are products, portraits or artefacts; loop length.
+
+
+## Stage 21 amendment (D-037, user-directed)
+Phones use a dedicated square render (INFO-VID-02, `objects-square`, 900 × 900) shown at `min(100vw, 520px)` square, without the edge mask. The three objects are arranged in depth with a longer lens so none is cropped.
