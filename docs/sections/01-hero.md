@@ -26,7 +26,7 @@ light-grey band, then a 16:10 video strip with `contain`, then the paragraph; no
 | Headline | 80/84, −1.2 px, white, centred, ≈ 724 px box | 64/68, −0.576 px | 40/44, dark, centred |
 | Eyebrow | 24/28 w700 | 19/23 w700 | 19/23 w700 |
 | Media | sticky, `100vh − nav` tall, full width, `cover` | same | in-flow, full width, 16:10 (390×243), `contain` |
-| Pin travel | ≈ 560 px at 1440×900 (scroll-container = media + 607 px) | proportional | none |
+| Pin travel | 607 px at 1440×900 (scroll-container = media + 607 px; 697 @1080, 521 @768) | proportional | none |
 | Headline entry | translateY 209 → 0 over ≈ 560 px before pin | same | none |
 | Pause control | 38×38, inset 21 px top/right | same | same |
 | Body paragraph | 820 px, left of content column | 692 px | content width |
@@ -70,7 +70,7 @@ labelled if meaningful. Reduced motion: no parallax, poster frame only, pin reta
 Overlay text contrast ≥ 4.5:1 against every poster/frame region it crosses.
 
 ## 10. Acceptance criteria
-- At 1440×900 pin begins when media top reaches the pin offset and lasts 560 ± 10 px; headline translate 209 → 0
+- At 1440×900 pin begins when media top reaches the pin offset and lasts 607 ± 30 px (scaled 67.4 vh); headline translate 209 → 0
   over the preceding ≈ 560 px.
 - Typography per §4 at 1920/1440/1280/1024; stacked layout at ≤ 734.
 - No jank: transform-only updates; no layout shift on video start (poster reserves space).

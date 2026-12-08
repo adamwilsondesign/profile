@@ -69,10 +69,29 @@ Default: logo in the eyebrow position above the headline.
 MASTER-SPEC §11 requirement; verified in the Information reference; applied to all autoplaying media including Side
 Quests (reference unverified there).
 
-## D-017 · Application stack (open → homepage-foundation stage)
+## D-017 · Application stack (decided 2026-12-08, Stage 06; was open)
 Repository was empty; nothing to preserve. To be decided next with the design system. Leaning: a static-first build
 (e.g. Astro or Vite + TypeScript) with per-section scripts and no global client framework, because every section
 engine is small and independent.
+**Decision:** Vite 7 + vanilla TypeScript, static output, one module + stylesheet per section under
+`src/sections/`, content in `src/content/site.ts`, shared helpers in `src/lib/` (inline-video controller). No client
+framework, no animation library (D-007). Private local preview only.
+
+## D-018 · Provisional typeface: Inter Variable with optical sizing (decided for v1, replaceable)
+`@fontsource-variable/inter` (`opsz` axis, SIL OFL). Reference metrics (size/line-height/weight/tracking) are kept.
+Tracking is expressed in `em` so it survives a face change. Revisit when the user chooses a licensed face (D-004).
+
+## D-019 · Hero darkening scrim is a verified reference behaviour (decided)
+Deep capture found `.video-wrapper::after` (black, 0.5 → 0, sine ease-in) — the earlier dossier statement "no opacity
+change" was wrong and is corrected. Implemented with the measured ratios; pin travel corrected from 560 to 607 px.
+
+## D-020 · Hero temporary film: NASA ISS aurora footage (decided for v1, temporary)
+Public-domain, genuinely cinematic, dark upper frame with the subject band in the lower centre (spec 01 §6). Credited
+in the attribution slot, which the reference already provides.
+
+## D-021 · QA evidence policy (decided)
+Our own screenshots/recordings/traces are committed under `docs/qa/`. Side-by-side composites that contain Apple
+captures go to the gitignored `docs/qa/_compare/` only (D-001).
 
 ---
 

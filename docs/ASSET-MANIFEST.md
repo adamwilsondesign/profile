@@ -8,10 +8,10 @@ Every asset used by the site, plus every reference asset held locally for resear
 
 ## Site assets
 
-_None yet. No production media has been created. Media are produced in the "Media ready" stage of each section._
-
 | ID | Section | File | Type | Provenance / tool | Licence / permission | Status | Replacement requirement |
 |---|---|---|---|---|---|---|---|
+| HERO-VID-01 | 01 Hero | `public/media/hero/aurora-{large,medium,small}.mp4` + `.jpg` posters | H.264 video loop 11.7 s, 1920×1012 / 1068×668 / 734×458 | NASA JSC "Earth from Space in 4K – Expedition 65 Edition" (jsc2022m000172), shot at 40:34–40:47; cut + 1 s crossfade loop + encodes with FFmpeg | NASA media: public domain (no endorsement implied; credit shown in attribution) | temporary | Final cinematic hero film from the user; three encodes + posters per spec 01 §6 |
+| BRAND-LOGO-01 | 01 Hero | `public/brand/logo-temporary.svg` + wordmark text | SVG monogram (single-stroke zig-zag) | Drawn for this project | Own work | temporary | User's personal logo (SVG) |
 
 ## Reference-only assets (local, gitignored)
 

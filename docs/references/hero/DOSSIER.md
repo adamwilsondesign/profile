@@ -47,13 +47,13 @@ Height of the whole subsection (incl. Apple's drawer gallery) 2295 px at 1440. M
 1440×900, section docTop 4275:
 - Headline lockup enters with a **translateY parallax 209 px → 0** between rel −920 and rel −360 (≈ 560 px of
   scroll), eased (non-linear values 197 → 174 → … → 2.5 → 0.19 → 0).
-- `.sticky-element` (`position: sticky`) **pins at viewport top 52 px from rel −360 to rel +200 → 560 px of pinned
-  travel** (= scroll-container 1455 px − media 848 px − 52 px ≈ 555 px).
+- `.sticky-element` (`position: sticky`) **pins at viewport top 52 px for 607 px of pinned travel** (30-px deep trace; 40-px trace read 560) (= scroll-container 1455 px − media 848 px).
 - During the pin the headline scrolls upward *over* the stationary video (foreground scrolls independently).
 - At rel +240 the media **releases** and scrolls away at 1:1 with the page; the body paragraph follows directly
   beneath (no gap animation, no fade).
-- No opacity, clip-path or scale changes were detected on the media, wrapper or headline (only the headline
-  translate). The "portal" class name does not correspond to any measured mask animation.
+- **Correction (deep capture, `data/deep.json`):** a darkening scrim exists on `.video-wrapper::after` — black,
+  opacity 0.5 while the headline is over the media, easing (sine-in) to 0 between ≈ 0.106 and ≈ 0.55–0.57 × media
+  height of pinned travel; the attribution fades 1 → 0 over ≈ 60 px around the release. No clip-path or scale.
 - The scroll container begins 345 px *above* the headline (negative offset), so the video is already pinned/visible
   behind the headline when the headline reaches mid-viewport.
 

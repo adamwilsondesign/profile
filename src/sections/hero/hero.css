@@ -1,0 +1,51 @@
+/* 01 Hero. Geometry ratios from docs/references/hero/DOSSIER.md + data/deep.json. */
+.hero { --media-h: calc(100vh - var(--nav-height)); position: relative; background: var(--surface); }
+.hero__track { position: relative; height: calc(var(--media-h) + 67.4vh); } /* media + pinned travel (607 @900, 521 @768, 697 @1080 vh) */
+.hero__sticky { position: sticky; top: var(--nav-height); height: var(--media-h); overflow: hidden; background: #000; }
+.hero__media { position: relative; width: 100%; height: 100%; }
+.hero__video { width: 100%; height: 100%; object-fit: cover; }
+.hero__scrim { position: absolute; inset: 0; background: #000; opacity: .5; pointer-events: none; }
+.hero__toggle { top: 21px; right: 21px; }
+.hero__attribution { position: absolute; right: 60px; bottom: 60px; z-index: 2; font-size: 17px; line-height: 25px; text-align: right; }
+.hero__attribution a { color: #e8e8ed; font-size: 14px; line-height: 18px; font-weight: 600; letter-spacing: -0.224px; text-decoration: none; }
+.hero__attribution a:hover { text-decoration: underline; }
+.hero__attribution a::after { content: ' \2197'; }
+
+.hero__lockup { position: absolute; z-index: 2; left: 0; right: 0; top: calc(var(--media-h) * .408); text-align: center;
+  color: #fff; pointer-events: none; }
+.hero__logo { display: flex; justify-content: center; align-items: center; gap: 9px; height: 28px; font-size: 24px; line-height: 28px; font-weight: 700; letter-spacing: .009em; }
+.hero__logo img { width: 34px; height: 28px; filter: invert(1); }
+.hero__headline { margin: 13px auto 0; font-size: 80px; line-height: 84px; font-weight: 700; letter-spacing: -0.015em; }
+.hero__headline span { display: block; }
+.hero__copy { padding-top: 80px; }
+.hero__body { max-width: 820px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: var(--text-secondary-dark); }
+
+@media (min-width: 735px) and (max-width: 1068px) {
+  .hero__logo { font-size: 19px; line-height: 23px; height: 23px; }
+  .hero__logo img { width: 28px; height: 23px; }
+  .hero__headline { font-size: 64px; line-height: 68px; letter-spacing: -0.009em; }
+  .hero__body { max-width: 692px; }
+}
+
+/* Stacked (≤734, touch tablets): reference does not pin (D-014 default). */
+@media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero { background: linear-gradient(var(--surface-band) 430px, var(--surface) 530px); padding-top: 110px; }
+  .hero__track { height: auto; display: flex; flex-direction: column-reverse; }
+  .hero__sticky { position: relative; top: 0; height: auto; aspect-ratio: 1.603; background: transparent; }
+  .hero__video { object-fit: contain; }
+  .hero__scrim { display: none; }
+  .hero__lockup { position: relative; top: 0; color: var(--text-primary); padding: 0 var(--content-inset) 60px; }
+  .hero__logo { font-size: 19px; line-height: 23px; height: 23px; }
+  .hero__logo img { width: 28px; height: 23px; filter: none; }
+  .hero__headline { margin-top: 14px; font-size: 40px; line-height: 44px; letter-spacing: 0; }
+  .hero__attribution { left: 0; right: 0; bottom: 15px; margin-inline: auto; max-width: 160px; text-align: center; line-height: 16px; }
+  .hero__attribution a { font-size: 12px; line-height: 16px; letter-spacing: 0; }
+  .hero__copy { padding-top: 46px; }
+  .hero__body { font-size: 17px; line-height: 21px; }
+}
+@media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero__headline { font-size: 64px; line-height: 68px; }
+}
+@media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero__sticky { aspect-ratio: 768 / 495; } /* measured 768×495 at 768×1024 touch */
+}

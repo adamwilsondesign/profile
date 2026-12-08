@@ -1,0 +1,20 @@
+/* Design tokens — values traced in docs/DESIGN-SYSTEM.md. (measured) unless noted. */
+:root {
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* D-004 substitute */
+  --nav-height: 0px;                 /* D-006: menu deferred */
+  --content-width: min(87.5vw, 1260px);
+  --content-inset: calc((100vw - var(--scrollbar, 0px) - var(--content-width)) / 2);
+
+  --text-primary: #1d1d1f;
+  --text-secondary: #6e6e73;
+  --text-primary-dark: #f5f5f7;
+  --text-secondary-dark: #86868b;
+  --surface: #ffffff;
+  --surface-band: #f5f5f7;
+  --surface-dark: #000000;
+  --control-fill-light: rgba(210, 210, 215, .64);
+  --control-fill-dark: rgba(42, 42, 45, .72);
+
+  --radius-tile: 28px;
+  --ease-standard: cubic-bezier(.25, .1, .25, 1); /* provisional */
+}

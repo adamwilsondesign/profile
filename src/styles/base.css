@@ -1,0 +1,28 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--surface); color: var(--text-primary);
+  font-family: var(--font-sans); font-size: 17px; line-height: 25px; letter-spacing: -0.022em;
+  font-optical-sizing: auto; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+h1, h2, h3, h4, p, figure, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+img, video, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
+.content { width: var(--content-width); margin-inline: auto; }
+:focus-visible { outline: 2px solid #0071e3; outline-offset: 3px; }
+
+/* Shared circular media toggle with playback-progress ring (reference: Apple inline-media PlayProgress). */
+.media-toggle { position: absolute; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
+  color: #fff; transition: opacity .1s linear, transform .2s; z-index: 3; }
+.media-toggle svg { width: 100%; height: 100%; }
+.media-toggle .ring-track { stroke: rgba(255, 255, 255, .36); }
+.media-toggle .ring-progress { stroke: currentColor; transition: none; }
+.media-toggle .glyph-play { display: none; }
+.media-toggle[data-state='paused'] .glyph-pause, .media-toggle[data-state='ended'] .glyph-pause { display: none; }
+.media-toggle[data-state='paused'] .glyph-play, .media-toggle[data-state='ended'] .glyph-play { display: inline; }
+.media-toggle[hidden] { display: none; }
+.media-toggle:active { transform: scale(.94); }

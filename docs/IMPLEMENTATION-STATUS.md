@@ -8,7 +8,7 @@ _Last updated: 2026-12-08._
 
 | # | Section | Status | Interaction | Media (temporary) | Blocking items |
 |---|---|---|---|---|---|
-| 01 | Hero | Specification ready | — | Not started | Decisions H-1 (small-viewport pin), H-2 (logo placement); video source |
+| 01 | Hero | **Interaction QA passed — awaiting approval** | passed (`docs/qa/hero/REPORT.md`) | Temporary: NASA aurora loop, temporary logo | Decisions H-1 (small-viewport pin), H-2 (logo); final film + logo |
 | 02 | Logo strip | Specification ready | — | Not started | Company list + logo files |
 | 03 | Information | Specification ready | — | Not started | Subject matter / copy |
 | 04 | History | Specification ready | — | Not started | Seven chapter contents |
@@ -29,4 +29,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Repository inspection + documentation foundation | Empty repo; docs established; capabilities recorded |
 | 2026-12-08 | Reference verification | 7 dossiers, 8 viewports, scroll traces, interaction tests |
 | 2026-12-08 | Canonical specifications | 11 specs (incl. 05b modal); conflicts C1–C14 resolved |
-| next | Design system + homepage foundation | — |
+| 2026-12-08 | Stage 06 — Hero + foundation (Vite/TS, tokens, Inter, inline-video controller) | Interaction QA passed; awaiting approval |
