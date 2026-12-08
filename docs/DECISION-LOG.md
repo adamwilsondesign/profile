@@ -274,3 +274,32 @@ Evidence: `docs/qa/motion/REPORT.md`; raw traces `docs/qa/motion/{before,after}*
 - **Verified and kept (measured):** Hero pin, travel, scrim and release; logo-strip speed and loop boundary;
   Information is neither pinned nor scrubbed; modal open/close duration, zero layout shift and exact scroll restore;
   Leadership step duration and rapid-input stepping; reduced-motion behaviour.
+
+## D-034 · Stage 18 motion language adopted from the iPad Pro page (user-directed, awaiting approval)
+Source: the user directed a review of "timing, fidelity, structure, and prevalence of the UI animations, animate-in,
+animate-out, micro interactions" against https://www.apple.com/ipad-pro/ (2026-12-08). Authority: an explicit user
+instruction (MASTER-SPEC §4, item 1), applied **only where no section reference already measures the same
+behaviour**. Section dossiers still win for their own measured motion. Evidence: `docs/references/ipad-pro/MOTION.md`;
+verification `tools/qa/motion-polish.js` → `docs/qa/motion-polish/after.json` (22/22).
+- **Motion tokens** (`tokens.css`): `--ease-reveal cubic-bezier(0,0,.5,1)`, `--dur-reveal .5s`, `--reveal-distance
+  25px`, `--ease-dotnav`, `--dur-control .1s`, `--dur-pass-bg .25s`, and five `linear()` springs fitted to Apple's
+  frame traces of the floating pass (rise, pop, width, collapse, scale-out).
+- **Section-header entrance** (`src/lib/reveal.ts`, `.reveal-up`). Applied to History, Side Quests, My Book,
+  Leadership and Closing headers, and to Leadership cards with an 80 ms stagger (the stagger is provisional; the
+  Leadership dossier records the reveal). Fires at 0.85 vh and re-arms only when fully below the viewport.
+  Information keeps its own dossier entrance. No `visibility` toggle, for accessibility (a deliberate deviation).
+- **Project CTA pass:** the 0.6 s clip-path morph is replaced by Apple's measured entrance and exit. The pass is now
+  hidden (scaled to 0.01, no pointer events) when its tile is out of view, where before a circle stayed visible.
+  Keyboard focus always brings it in. **This supersedes the Projects dossier's "collapsed circle" resting state.**
+- **Side Quests controls:** the progress pill and play button now enter and leave on the same pass choreography
+  with gallery visibility. Before, they were static.
+- **Hero intro:** first load at the top of the page only. The lockup appears when the film is ready (≤ 1.2 s, or on
+  first scroll) and the headline fades in over 1.8 s ease-in after 0.25 s. Opacity only: the pinned-scroll engine keeps
+  sole control of position.
+- **Control micro-interactions:** hover transitions use Apple's timings (0.1 s linear for paddles, close buttons and
+  play/pause; 0.25 s linear for the pass and dots; dot width 0.4 s `(.33,0,.67,1)`). Dark media toggles gained a
+  hover fill (tint provisional). Blue CTAs stay instant, as on Apple.
+- **Not adopted** (reasons in MOTION.md §3): card hover scale, the hint ring, and content-specific effects
+  (scroll-linked fan-in, colour pop, gradient sweep).
+- **QA harness:** `tools/qa/motion.js` modal test now waits for the pass entrance before clicking, and counts only
+  the dialog's own animations. Its old page-wide count included the pass and reported a 1.12 s close.

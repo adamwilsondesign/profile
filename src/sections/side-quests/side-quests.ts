@@ -1,6 +1,7 @@
 import './side-quests.css';
 import { sideQuests as content, type SideQuest } from '../../content/site';
 import { isSuspended, onSuspendChange } from '../../lib/page-suspend';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 06 Side Quests — reference: MacBook Neo "Get the highlights." (docs/sections/06-side-quests.md).
@@ -27,7 +28,7 @@ export function mountSideQuests(root: HTMLElement) {
   // Hook for QA/design review only: ?sq-cta-preview shows the optional CTA treatment on card 1 (no real destinations yet).
   const ctaPreview = new URLSearchParams(location.search).has('sq-cta-preview');
   const el = document.createElement('section');
-  el.id = 'side-quests'; el.className = 'sq'; el.dataset.state = 'paused'; el.setAttribute('aria-labelledby', 'sq-title');
+  el.id = 'side-quests'; el.className = 'sq'; el.dataset.state = 'paused'; el.dataset.pass = 'out'; el.setAttribute('aria-labelledby', 'sq-title');
   el.setAttribute('aria-roledescription', 'gallery');
   el.innerHTML = `
     <div class="sq__header"><h2 class="sq__title" id="sq-title">${esc(content.header)}</h2><p class="sq__note">${esc(content.note)}</p></div>
@@ -46,6 +47,7 @@ export function mountSideQuests(root: HTMLElement) {
       <button class="sq__play" type="button" aria-label="Play ${content.label}">${ICONS}</button>
     </div></div>`;
   root.append(el);
+  reveal([el.querySelector<HTMLElement>('.sq__title')]);   // D-034 header entrance
 
   const gallery = el.querySelector<HTMLElement>('.sq__gallery')!;
   const cards = [...el.querySelectorAll<HTMLElement>('.sq__card')];
@@ -156,9 +158,16 @@ export function mountSideQuests(root: HTMLElement) {
   // ── visibility: auto-pause on leave, resume on return unless manually paused (MASTER-SPEC §11)
   new IntersectionObserver(([e]) => {
     const was = visible; visible = e.isIntersecting && e.intersectionRatio >= .5;
+    passIn();
     if (visible && !was && state === 'paused' && !manual && !reduce.matches) state = 'playing';
     evaluate();
   }, { threshold: [0, .5, .75] }).observe(gallery);
+  // Floating controls enter with the gallery and leave with it (D-034); keyboard focus inside them keeps them in.
+  let ctlFocus = false;
+  function passIn() { el.dataset.pass = visible || ctlFocus ? 'in' : 'out'; }
+  const ctl = el.querySelector<HTMLElement>('.sq__controls')!;
+  ctl.addEventListener('focusin', () => { ctlFocus = true; passIn(); });
+  ctl.addEventListener('focusout', () => { ctlFocus = false; passIn(); });
   onSuspendChange(evaluate);
   reduce.addEventListener('change', () => { if (reduce.matches && state === 'playing') { state = 'paused'; } evaluate(); });
   videos.forEach((v, i) => v?.addEventListener('error', () => { cards[i].dataset.mediaFailed = 'true'; }));

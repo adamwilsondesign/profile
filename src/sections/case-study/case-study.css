@@ -24,7 +24,7 @@
 .cs__panel * { --side-px: calc((100cqw - var(--col)) / 2); }
 .cs__close { position: fixed; left: calc(50% - 28px); bottom: 30px; width: 56px; height: 56px; border-radius: 28px; z-index: 2;
   display: grid; place-items: center; color: #fff; background: rgba(73, 73, 76, .725);   /* (m) touch fill; desktop (c) similar */
-  -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); transform-origin: center; }
+  -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6); transform-origin: center; transition: background-color var(--dur-control) linear, color var(--dur-control) linear; }
 .cs__close svg { width: 20px; height: 20px; }
 .cs__close:hover { background: rgba(88, 88, 92, .8); }
 

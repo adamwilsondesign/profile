@@ -1,5 +1,6 @@
 import './closing.css';
 import { closing as content } from '../../content/site';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 09 Final CTA — PROVISIONAL (docs/sections/09-final-cta.md). No reference: a quiet, typography-led close.
@@ -18,4 +19,5 @@ export function mountClosing(root: HTMLElement) {
       ${a.href && a.label ? `<p class="closing__actions"><a class="closing__action" href="${esc(a.href)}">${esc(a.label)}</a></p>` : ''}
     </div>`;
   root.append(el);
+  reveal([...el.querySelectorAll<HTMLElement>('.closing__statement, .closing__body, .closing__actions')]);   // D-034 header entrance
 }

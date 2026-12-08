@@ -1,6 +1,7 @@
 import './history.css';
 import { history as content } from '../../content/site';
 import { createInlineVideo, ICON } from '../../lib/inline-video';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 04 History — reference: Apple Watch Ultra 4 "Take a closer look." (docs/sections/04-history.md).
@@ -48,6 +49,7 @@ export function mountHistory(root: HTMLElement) {
       </div>
     </div>`;
   root.append(el);
+  reveal([el.querySelector<HTMLElement>('.history__title')]);   // D-034 header entrance
 
   const $ = <T extends Element>(s: string) => el.querySelector<T>(s)!;
   const $$ = <T extends Element>(s: string) => [...el.querySelectorAll<T>(s)];

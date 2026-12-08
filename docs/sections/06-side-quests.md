@@ -69,3 +69,5 @@ card at 1440/1024/390; reduced-motion; blocked-video fallback.
 ## 12. Unresolved assumptions
 Project list/media/copy (user); CTA visual treatment (no reference); dot-pill width for 5 dots; swipe-pauses-autoplay
 behaviour.
+
+**Motion (D-034):** the dot pill and play button enter and leave with gallery visibility on the floating-pass choreography (rise and scale spring; exit scale 0.45 s). Focus keeps them in. Dot width animates `.4s cubic-bezier(.33,0,.67,1)` and backgrounds `.25s linear`. The header uses the shared entrance. Static under reduced motion.

@@ -38,6 +38,16 @@ export function mountHero(root: HTMLElement) {
   createInlineVideo({ video, toggle: el.querySelector<HTMLButtonElement>('.hero__toggle'), observe: media, sources: content.video.sources,
     playRatio: 0.32, resetOnExit: true, label: content.video.label });
 
+  // Load intro (D-034, apple.com/ipad-pro hero): only when the page opens at the top and motion is allowed. The logo line
+  // appears as soon as the film's first frame is ready (cap 1.2 s); the headline then fades in (1.8 s ease-in, +0.25 s).
+  if (scrollY < 10 && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    el.classList.add('hero--intro');
+    let done = false; const go = () => { if (done) return; done = true; requestAnimationFrame(() => el.classList.add('hero--intro-in')); };
+    video.addEventListener('loadeddata', go, { once: true }); video.addEventListener('error', go, { once: true });
+    if (video.readyState >= 2) go(); setTimeout(go, 1200);
+    addEventListener('scroll', go, { once: true, passive: true });   // never hold the headline back from a reader who is already scrolling
+  }
+
   // Scroll-linked opacities (transform/opacity only; no layout writes).
   const track = el.querySelector<HTMLElement>('.hero__track')!;
   const sticky = el.querySelector<HTMLElement>('.hero__sticky')!;

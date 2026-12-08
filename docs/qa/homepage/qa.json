@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:05:53.710Z",
+ "generated": "2026-12-08T19:17:10.118Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -288,15 +288,15 @@
  },
  "transition": {
   "1440x900": {
-   "paddlesToStatement": 172,
-   "bodyToFooter": 200,
+   "paddlesToStatement": 197,
+   "bodyToFooter": 175,
    "statementFont": 80,
    "statementW": 840,
    "footerH": 66
   },
   "390x844": {
-   "paddlesToStatement": 156,
-   "bodyToFooter": 120,
+   "paddlesToStatement": 181,
+   "bodyToFooter": 95,
    "statementFont": 40,
    "statementW": 341,
    "footerH": 102

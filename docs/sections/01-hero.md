@@ -88,3 +88,5 @@ failure screenshots.
 - **H-2 Logo placement** (no reference): proposed default — logo as the eyebrow position above the headline (where
   Apple places "Entertainment"); alternative top-left mark. Needs user approval with mock-ups.
 - Real iPad behaviour, parallax easing curve (sampled only).
+
+**Motion (D-034, `references/ipad-pro/MOTION.md`):** on first load at the top of the page, the lockup appears when the film is ready (≤ 1.2 s, or on first scroll) and the headline fades in `opacity 1.8s ease-in .25s`. Opacity only; the pin engine owns position. Off under reduced motion.

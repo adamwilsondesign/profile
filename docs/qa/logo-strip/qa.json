@@ -56,7 +56,7 @@
    34,
    34,
    34,
-   36.3
+   34
   ],
   "wrapIdentical": true,
   "preWrapBytesEqualToStart": false,
@@ -180,8 +180,8 @@
   "coverage": true,
   "speedPxPerS": [
    34,
-   34,
    35.1,
+   34,
    34
   ],
   "wrapIdentical": true,
@@ -306,7 +306,7 @@
   "coverage": true,
   "speedPxPerS": [
    26,
-   26.9,
+   26,
    26,
    26
   ],
@@ -370,7 +370,7 @@
   "speedPxPerS": [
    26,
    26,
-   26.9,
+   26,
    26
   ],
   "wrapIdentical": true,

@@ -2,6 +2,7 @@ import './book.css';
 import { book as content } from '../../content/site';
 import { bindLocalProgress, travelMap, type ProgressRenderer } from '../../lib/local-progress';
 import { createFrameSequence } from './frame-sequence';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 07 My Book — composition from iPhone Duo "Versatility" (docs/sections/07-my-book.md); playback is the user-approved
@@ -41,6 +42,7 @@ export function mountBook(root: HTMLElement) {
     <p class="book__copy">${rich(content.paragraph)}</p>
     <div class="book__actions">${ctaHtml}</div>`;
   root.append(el);
+  reveal([el.querySelector<HTMLElement>('.book__eyebrow'), el.querySelector<HTMLElement>('.book__headline')]);   // D-034: eyebrow + headline move as one header
 
   const frame = el.querySelector<HTMLElement>('.book__media')!;
   const seq = content.sequence;

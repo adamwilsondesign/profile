@@ -4,9 +4,14 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 17)._
+_Last updated: 2026-12-08 (Stage 18)._
 
-**Current gate: motion-design approval** (`docs/qa/motion/REPORT.md`, D-033). Stage 17 measured every interaction
+**Current gate: motion-polish approval** (`docs/references/ipad-pro/MOTION.md`, D-034). Stage 18 measured
+Apple's iPad Pro page motion and adopted its language: header entrances, the floating-pass choreography (project CTA
+and Side Quests controls), the hero intro and control hover timings. The pass matches Apple's frame trace within
+0.4 px and 0.005 scale; `motion-polish.js` 22/22; regression suites re-run and passing. Section states are unchanged.
+
+Previous gate, still awaiting approval: **motion-design approval** (`docs/qa/motion/REPORT.md`, D-033). Stage 17 measured every interaction
 engine frame by frame and corrected five defects: History cross-fade dip, Leadership and Side Quests fighting direct
 manipulation, Side Quests cutting slow films, and My Book spreads never resting. Section states are unchanged:
 interaction models, geometry and order are the same, and the regression suites were re-run. The Stage 16
@@ -47,3 +52,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 15 — Provisional Final CTA + Footer; run-out removed; full homepage verified | Interaction QA passed; **complete-homepage approval gate** |
 | 2026-12-08 | Stage 16 — Full-page creative-direction pass (issue register, 10 fixes: Information film v2, Northline map v2, SQ-01/SQ-02, LEAD-02, media edge feathering, text-wrap, logo-strip spacing) | Regression passed; **full-page creative-direction approval gate** |
 | 2026-12-08 | Stage 17 — Motion & interaction precision audit (`tools/qa/motion.js`; 17 measured checks; 5 corrections: History cross-fade timer + chevron fade, cancel-on-touch for Leadership/Side Quests, film-driven Side Quests progress, My Book spread holds) | Regression passed; **motion-design approval gate** |
+| 2026-12-08 | Stage 18 — Motion polish against the iPad Pro page (motion inventory + frame traces of Apple; header entrances in 5 sections + Leadership cards, Apple pass choreography for project CTA and Side Quests controls, hero intro, control hover timings; `tools/qa/motion-polish.js` 22/22) | Regression passed; **motion-polish approval gate** |

@@ -34,6 +34,8 @@ plus targeted follow-ups.
 | 09 | Final CTA | — | — | — | TBD by user |
 | 10 | Footer | — | — | — | TBD by user |
 
+**Page-wide motion reference (D-034):** https://www.apple.com/ipad-pro/ — whole page, 1440×900 — `references/ipad-pro/MOTION.md`. Applies only where a section reference does not already measure the same behaviour.
+
 Book and Leadership share one Apple section (`#versatility`) but are separate homepage sections with separate dossiers.
 
 ## Cross-reference findings (apply to the design system, not to any single section)

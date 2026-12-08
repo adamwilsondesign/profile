@@ -76,3 +76,5 @@ side-by-side composition vs `_captures/book/*-01-top.jpg`; payload report; reduc
 - Exact p-mapping thresholds (provisional) and whether natural travel is long enough — **to verify visually**.
 - Book title, cover art, page imagery, publisher CTA target (user).
 - Frames vs video encoding choice (decide by measured weight/quality).
+
+**Motion (D-034):** the eyebrow and headline use the shared header entrance (`reveal()`). The book's scroll-driven sequence is unchanged.

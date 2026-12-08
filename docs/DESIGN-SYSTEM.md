@@ -64,6 +64,15 @@ section top padding and inter-section rhythm: **to define** in the foundation st
 ## 7. Motion (measured where noted)
 - Gallery advance ≈ 1.0 s ease-out (Side Quests); paddle step ≈ 0.6–0.9 s (Leadership); modal open ≈ 1 s, close
   ≈ 0.8 s; History expansion ≤ 1.65 s (sampled). Easing curves: unmeasured → provisional `cubic-bezier(.25,.1,.25,1)`.
+- **Apple iPad Pro motion language (D-034, measured; `references/ipad-pro/MOTION.md`):**
+  - Header entrance: `.reveal-up` / `reveal()` — 25 px rise + fade, `.5s cubic-bezier(0,0,.5,1)`, trigger at 0.85 vh,
+    re-arms when fully below the viewport. Headers and Leadership cards only; body copy is never animated.
+  - Floating pass: rise 86 px → 0 and circle 0.01 → 1 on `--ease-pass-rise` (0.8 s); icon pop on `--ease-pass-pop`
+    (0.29 s, delay 0.66 s); circle → pill on `--ease-pass-width` (0.58 s, delay 0.87 s); label 0.3 s linear (delay
+    1.17 s). Exit: label 0.1 s, width 0.15 s `--ease-pass-collapse`, then scale to 0.01 over 0.45 s `--ease-pass-out`.
+  - Controls: `--dur-control` (0.1 s linear) for paddle/close/play backgrounds; `--dur-pass-bg` (0.25 s linear) for
+    the pass and dots; dot width 0.4 s `--ease-dotnav`. Blue CTAs and text links change instantly.
+  - Hero intro: headline `opacity 1.8s ease-in .25s` on first load at the top of the page.
 - Scroll-linked effects: transform/opacity only; no scroll hijacking.
 - Reduced motion: no parallax, no autoplay, instant scroll, posters/end frames.
 

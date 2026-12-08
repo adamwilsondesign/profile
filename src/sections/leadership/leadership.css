@@ -19,7 +19,7 @@
 .lead__legal { display: block; margin-top: 8px; font-size: 12px; line-height: 16px; letter-spacing: -.01em; color: var(--text-secondary); }
 .lead__paddles { position: absolute; top: calc(100% - 30px + 22px); right: var(--content-inset); display: flex; gap: 18px; } /* (m) 22 below the cards, 18 apart */
 .lead__paddle { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: rgba(0, 0, 0, .56);
-  background: rgba(210, 210, 215, .64); transition: opacity .2s, background-color .2s; }                         /* (m) */
+  background: rgba(210, 210, 215, .64); transition: opacity var(--dur-control) linear, background-color var(--dur-control) linear, color var(--dur-control) linear; } /* D-034 (Apple paddles: 0.1 s linear) */                         /* (m) */
 .lead__paddle svg { width: 36px; height: 36px; }
 .lead__paddle:hover:not(:disabled) { background: rgba(223, 223, 227, .7); color: rgba(0, 0, 0, .64); }
 .lead__paddle:disabled { opacity: .42; cursor: default; }                                                      /* (m) */

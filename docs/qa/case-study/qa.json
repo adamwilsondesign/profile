@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:12:24.079Z",
+ "generated": "2026-12-08T19:14:59.649Z",
  "geometry": {
   "1920x1080": {
    "panel": {
@@ -475,7 +475,7 @@
  "acceptance": {
   "1440x900": {
    "halcyon": {
-    "openMs": 1099,
+    "openMs": 1083,
     "open": {
      "open": true,
      "state": "open",
@@ -509,7 +509,7 @@
      true,
      true
     ],
-    "closeMs": 833,
+    "closeMs": 821,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -523,11 +523,11 @@
      "title": "Halcyon.\nMoney, made calm."
     },
     "rapid": [
-     217,
-     133,
-     140,
-     163,
-     1006
+     192,
+     159,
+     186,
+     134,
+     186
     ],
     "trigger": {
      "x": 720,
@@ -537,7 +537,7 @@
     }
    },
    "field-notes": {
-    "openMs": 1064,
+    "openMs": 1034,
     "open": {
      "open": true,
      "state": "open",
@@ -571,7 +571,7 @@
      true,
      true
     ],
-    "closeMs": 838,
+    "closeMs": 828,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -585,11 +585,11 @@
      "title": "Field Notes Press.\nA shelf with one voice."
     },
     "rapid": [
-     189,
-     240,
-     217,
-     219,
-     222
+     160,
+     171,
+     186,
+     186,
+     187
     ],
     "trigger": {
      "x": 357,
@@ -599,7 +599,7 @@
     }
    },
    "tidewater": {
-    "openMs": 1069,
+    "openMs": 1075,
     "open": {
      "open": true,
      "state": "open",
@@ -633,7 +633,7 @@
      true,
      true
     ],
-    "closeMs": 829,
+    "closeMs": 820,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -647,11 +647,11 @@
      "title": "Tidewater.\nThe sea, made legible."
     },
     "rapid": [
-     194,
-     212,
-     218,
-     191,
-     240
+     185,
+     185,
+     190,
+     188,
+     135
     ],
     "trigger": {
      "x": 1083,
@@ -661,7 +661,7 @@
     }
    },
    "northline": {
-    "openMs": 1011,
+    "openMs": 1032,
     "open": {
      "open": true,
      "state": "open",
@@ -695,7 +695,7 @@
      true,
      true
     ],
-    "closeMs": 825,
+    "closeMs": 817,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -709,11 +709,11 @@
      "title": "Northline.\nFind your way, first time."
     },
     "rapid": [
+     162,
      187,
-     112,
-     213,
-     193,
-     212
+     162,
+     187,
+     184
     ],
     "trigger": {
      "x": 720,
@@ -725,7 +725,7 @@
   },
   "390x844": {
    "halcyon": {
-    "openMs": 1047,
+    "openMs": 1049,
     "open": {
      "open": true,
      "state": "open",
@@ -747,7 +747,7 @@
      "csb--pair"
     ],
     "afterScrollGesture": {
-     "dialogScrollTop": 501,
+     "dialogScrollTop": 502,
      "pageY": 2784
     },
     "imagesLoaded": [
@@ -759,7 +759,7 @@
      true,
      true
     ],
-    "closeMs": 828,
+    "closeMs": 821,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -773,11 +773,11 @@
      "title": "Halcyon.\nMoney, made calm."
     },
     "rapid": [
+     133,
      160,
-     134,
-     159,
-     143,
-     163
+     160,
+     158,
+     160
     ],
     "trigger": {
      "x": 195,
@@ -787,7 +787,7 @@
     }
    },
    "field-notes": {
-    "openMs": 1006,
+    "openMs": 1009,
     "open": {
      "open": true,
      "state": "open",
@@ -821,7 +821,7 @@
      true,
      true
     ],
-    "closeMs": 827,
+    "closeMs": 825,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -835,11 +835,11 @@
      "title": "Field Notes Press.\nA shelf with one voice."
     },
     "rapid": [
+     133,
+     159,
      160,
-     160,
-     158,
-     160,
-     162
+     142,
+     159
     ],
     "trigger": {
      "x": 195,
@@ -849,7 +849,7 @@
     }
    },
    "tidewater": {
-    "openMs": 1030,
+    "openMs": 1013,
     "open": {
      "open": true,
      "state": "open",
@@ -883,7 +883,7 @@
      true,
      true
     ],
-    "closeMs": 819,
+    "closeMs": 821,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -897,11 +897,11 @@
      "title": "Tidewater.\nThe sea, made legible."
     },
     "rapid": [
-     159,
-     158,
-     159,
-     133,
-     160
+     138,
+     160,
+     144,
+     160,
+     142
     ],
     "trigger": {
      "x": 195,
@@ -911,7 +911,7 @@
     }
    },
    "northline": {
-    "openMs": 1004,
+    "openMs": 1012,
     "open": {
      "open": true,
      "state": "open",
@@ -933,7 +933,7 @@
      "csb--pair"
     ],
     "afterScrollGesture": {
-     "dialogScrollTop": 501,
+     "dialogScrollTop": 502,
      "pageY": 4603
     },
     "imagesLoaded": [
@@ -945,7 +945,7 @@
      true,
      true
     ],
-    "closeMs": 819,
+    "closeMs": 828,
     "closedFromEnd": {
      "open": false,
      "state": "closed",
@@ -959,11 +959,11 @@
      "title": "Northline.\nFind your way, first time."
     },
     "rapid": [
-     159,
+     174,
+     162,
      161,
-     161,
-     140,
-     143
+     141,
+     161
     ],
     "trigger": {
      "x": 195,
@@ -992,24 +992,24 @@
    },
    {
     "t": 86,
-    "panelY": 326,
-    "op": 0.76,
-    "scrim": 0.11,
-    "closeW": 201
+    "panelY": 303,
+    "op": 0.94,
+    "scrim": 0.14,
+    "closeW": 182
    },
    {
-    "t": 129,
+    "t": 128,
     "panelY": 261,
     "op": 1,
     "scrim": 0.19,
     "closeW": 149
    },
    {
-    "t": 171,
-    "panelY": 224,
+    "t": 170,
+    "panelY": 207,
     "op": 1,
-    "scrim": 0.25,
-    "closeW": 124
+    "scrim": 0.28,
+    "closeW": 114
    },
    {
     "t": 213,
@@ -1020,17 +1020,17 @@
    },
    {
     "t": 256,
-    "panelY": 156,
+    "panelY": 146,
     "op": 1,
-    "scrim": 0.39,
-    "closeW": 87
+    "scrim": 0.42,
+    "closeW": 83
    },
    {
-    "t": 298,
-    "panelY": 129,
+    "t": 299,
+    "panelY": 122,
     "op": 1,
-    "scrim": 0.47,
-    "closeW": 76
+    "scrim": 0.5,
+    "closeW": 73
    },
    {
     "t": 341,
@@ -1040,147 +1040,147 @@
     "closeW": 68
    },
    {
-    "t": 383,
-    "panelY": 101,
+    "t": 384,
+    "panelY": 97,
     "op": 1,
-    "scrim": 0.61,
-    "closeW": 65
+    "scrim": 0.64,
+    "closeW": 64
    },
    {
-    "t": 425,
+    "t": 427,
     "panelY": 90,
     "op": 1,
     "scrim": 0.69,
     "closeW": 61
    },
    {
-    "t": 467,
-    "panelY": 85,
+    "t": 469,
+    "panelY": 83,
     "op": 1,
-    "scrim": 0.75,
-    "closeW": 60
+    "scrim": 0.78,
+    "closeW": 59
    },
    {
-    "t": 509,
+    "t": 512,
     "panelY": 78,
     "op": 1,
     "scrim": 0.83,
     "closeW": 58
    },
    {
-    "t": 552,
-    "panelY": 75,
+    "t": 555,
+    "panelY": 74,
     "op": 1,
-    "scrim": 0.89,
+    "scrim": 0.92,
     "closeW": 57
    },
    {
-    "t": 595,
-    "panelY": 71,
-    "op": 1,
-    "scrim": 0.97,
-    "closeW": 57
-   },
-   {
-    "t": 637,
-    "panelY": 69,
+    "t": 599,
+    "panelY": 70,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 679,
-    "panelY": 67,
+    "t": 641,
+    "panelY": 68,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 722,
+    "t": 683,
     "panelY": 66,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 764,
+    "t": 726,
+    "panelY": 65,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 768,
     "panelY": 64,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 806,
-    "panelY": 64,
-    "op": 1,
-    "scrim": 1,
-    "closeW": 56
-   },
-   {
-    "t": 848,
+    "t": 811,
     "panelY": 63,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 890,
+    "t": 852,
+    "panelY": 63,
+    "op": 1,
+    "scrim": 1,
+    "closeW": 56
+   },
+   {
+    "t": 894,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 932,
+    "t": 937,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 974,
+    "t": 979,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1016,
+    "t": 1021,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1058,
+    "t": 1064,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1100,
+    "t": 1107,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1142,
+    "t": 1149,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1184,
+    "t": 1191,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
     "closeW": 56
    },
    {
-    "t": 1226,
+    "t": 1233,
     "panelY": 62,
     "op": 1,
     "scrim": 1,
@@ -1192,7 +1192,7 @@
     "t": 0,
     "panelY": 62,
     "op": 1,
-    "scrim": 1,
+    "scrim": 0.97,
     "closeW": 56
    },
    {
@@ -1203,74 +1203,74 @@
     "closeW": 57
    },
    {
-    "t": 87,
+    "t": 88,
     "panelY": 64,
     "op": 1,
     "scrim": 0.79,
     "closeW": 59
    },
    {
-    "t": 131,
-    "panelY": 67,
+    "t": 133,
+    "panelY": 68,
     "op": 1,
-    "scrim": 0.72,
-    "closeW": 62
+    "scrim": 0.69,
+    "closeW": 64
    },
    {
-    "t": 174,
+    "t": 176,
     "panelY": 71,
     "op": 1,
     "scrim": 0.62,
     "closeW": 69
    },
    {
-    "t": 217,
-    "panelY": 78,
+    "t": 220,
+    "panelY": 77,
     "op": 1,
     "scrim": 0.51,
     "closeW": 79
    },
    {
-    "t": 261,
-    "panelY": 83,
+    "t": 264,
+    "panelY": 86,
     "op": 1,
-    "scrim": 0.44,
-    "closeW": 87
+    "scrim": 0.41,
+    "closeW": 93
    },
    {
-    "t": 303,
+    "t": 308,
     "panelY": 93,
     "op": 1,
     "scrim": 0.34,
     "closeW": 104
    },
    {
-    "t": 348,
-    "panelY": 102,
+    "t": 351,
+    "panelY": 107,
     "op": 1,
-    "scrim": 0.27,
-    "closeW": 119
+    "scrim": 0.24,
+    "closeW": 127
    },
    {
-    "t": 391,
+    "t": 394,
     "panelY": 117,
     "op": 1,
     "scrim": 0.17,
     "closeW": 146
    },
    {
-    "t": 435,
+    "t": 438,
     "panelY": 136,
     "op": 1,
     "scrim": 0.06,
-    "closeW": 181
+    "closeW": 180
    },
    {
-    "t": 479,
-    "panelY": 151,
+    "t": 481,
+    "panelY": 160,
     "op": 1,
     "scrim": 0,
-    "closeW": 208
+    "closeW": 224
    },
    {
     "t": 524,
@@ -1280,54 +1280,54 @@
     "closeW": 257
    },
    {
-    "t": 566,
-    "panelY": 199,
+    "t": 567,
+    "panelY": 210,
     "op": 1,
     "scrim": 0,
     "closeW": 287
    },
    {
-    "t": 609,
+    "t": 610,
     "panelY": 235,
     "op": 1,
     "scrim": 0,
     "closeW": 287
    },
    {
-    "t": 652,
+    "t": 653,
     "panelY": 277,
     "op": 1,
     "scrim": 0,
     "closeW": 287
    },
    {
-    "t": 695,
-    "panelY": 309,
-    "op": 0.9,
+    "t": 696,
+    "panelY": 326,
+    "op": 0.76,
     "scrim": 0,
     "closeW": 287
    },
    {
-    "t": 738,
+    "t": 739,
     "panelY": 362,
     "op": 0.48,
     "scrim": 0,
     "closeW": 287
    },
    {
-    "t": 781,
-    "panelY": 401,
-    "op": 0.16,
+    "t": 782,
+    "panelY": 422,
+    "op": 0,
     "scrim": 0,
     "closeW": 287
    },
    {
     "closed": true,
-    "t": 824
+    "t": 825
    }
   ],
-  "openSettleMs": 890,
-  "closeMs": 824
+  "openSettleMs": 894,
+  "closeMs": 825
  },
  "lazy": {
   "1440x900": {
@@ -1341,7 +1341,7 @@
  },
  "reducedMotion": {
   "transformDuringOpen": "none",
-  "openMs": 135,
+  "openMs": 186,
   "barsStatic": true
  },
  "checks": [
@@ -1541,11 +1541,11 @@
    "pass": true,
    "value": {
     "rapid": [
-     217,
-     133,
-     140,
-     163,
-     1006
+     192,
+     159,
+     186,
+     134,
+     186
     ],
     "y": 4301
    }
@@ -1716,11 +1716,11 @@
    "pass": true,
    "value": {
     "rapid": [
-     189,
-     240,
-     217,
-     219,
-     222
+     160,
+     171,
+     186,
+     186,
+     187
     ],
     "y": 5213
    }
@@ -1891,11 +1891,11 @@
    "pass": true,
    "value": {
     "rapid": [
-     194,
-     212,
-     218,
-     191,
-     240
+     185,
+     185,
+     190,
+     188,
+     135
     ],
     "y": 5213
    }
@@ -2066,11 +2066,11 @@
    "pass": true,
    "value": {
     "rapid": [
+     162,
      187,
-     112,
-     213,
-     193,
-     212
+     162,
+     187,
+     184
     ],
     "y": 6125
    }
@@ -2128,7 +2128,7 @@
    "name": "390x844 halcyon touch scrolls the dialog only",
    "pass": true,
    "value": {
-    "dialogScrollTop": 501,
+    "dialogScrollTop": 502,
     "pageY": 2784
    }
   },
@@ -2246,11 +2246,11 @@
    "pass": true,
    "value": {
     "rapid": [
+     133,
      160,
-     134,
-     159,
-     143,
-     163
+     160,
+     158,
+     160
     ],
     "y": 2784
    }
@@ -2421,11 +2421,11 @@
    "pass": true,
    "value": {
     "rapid": [
+     133,
+     159,
      160,
-     160,
-     158,
-     160,
-     162
+     142,
+     159
     ],
     "y": 3612
    }
@@ -2596,11 +2596,11 @@
    "pass": true,
    "value": {
     "rapid": [
-     159,
-     158,
-     159,
-     133,
-     160
+     138,
+     160,
+     144,
+     160,
+     142
     ],
     "y": 4108
    }
@@ -2653,7 +2653,7 @@
    "name": "390x844 northline touch scrolls the dialog only",
    "pass": true,
    "value": {
-    "dialogScrollTop": 501,
+    "dialogScrollTop": 502,
     "pageY": 4603
    }
   },
@@ -2771,11 +2771,11 @@
    "pass": true,
    "value": {
     "rapid": [
-     159,
+     174,
+     162,
      161,
-     161,
-     140,
-     143
+     141,
+     161
     ],
     "y": 4603
    }
@@ -2783,19 +2783,19 @@
   {
    "name": "open settles ≈1 s (reference 0.9–1.1 s)",
    "pass": true,
-   "value": 890
+   "value": 894
   },
   {
    "name": "close ≈0.8 s",
    "pass": true,
-   "value": 824
+   "value": 825
   },
   {
    "name": "reduced motion: fade only (no rise), fast",
    "pass": true,
    "value": {
     "transformDuringOpen": "none",
-    "openMs": 135,
+    "openMs": 186,
     "barsStatic": true
    }
   },

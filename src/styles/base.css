@@ -14,13 +14,21 @@ ul, ol { padding: 0; list-style: none; }
 img, video, svg { display: block; max-width: 100%; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 a { color: inherit; }
+/* Section-header entrance (apple.com/ipad-pro section headers, D-034): JS adds .reveal-up, then .is-revealed when the
+   element's top passes 85 % of the viewport; it re-arms once the element is entirely below the viewport again, so a
+   reader scrolling back up never sees it hide. opacity/transform only (never visibility: headings stay in the a11y tree). */
+.reveal-up { opacity: 0; transform: translateY(var(--reveal-distance));
+  transition: opacity var(--dur-reveal) var(--ease-reveal) var(--reveal-delay, 0s), transform var(--dur-reveal) var(--ease-reveal) var(--reveal-delay, 0s); }
+.reveal-up.is-revealed { opacity: 1; transform: none; }
+.reveal-up.no-transition { transition: none; }
+@media (prefers-reduced-motion: reduce) { .reveal-up { opacity: 1; transform: none; transition: none; } }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
 .content { width: var(--content-width); margin-inline: auto; }
 :focus-visible { outline: 2px solid #0071e3; outline-offset: 3px; }
 
 /* Shared circular media toggle with playback-progress ring (reference: Apple inline-media PlayProgress). */
 .media-toggle { position: absolute; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
-  color: #fff; transition: opacity .1s linear, transform .2s; z-index: 3; }
+  color: #fff; transition: opacity .1s linear, transform .2s, background-color var(--dur-control) linear, color var(--dur-control) linear; z-index: 3; }
 .media-toggle svg { width: 100%; height: 100%; }
 .media-toggle .ring-track { stroke: rgba(255, 255, 255, .36); }
 .media-toggle .ring-progress { stroke: currentColor; transition: none; }
@@ -29,3 +37,5 @@ a { color: inherit; }
 .media-toggle[data-state='paused'] .glyph-play, .media-toggle[data-state='ended'] .glyph-play { display: inline; }
 .media-toggle[hidden] { display: none; }
 .media-toggle:active { transform: scale(.94); }
+/* Hover fill: Apple's play-pause changes background-color over 0.1 s linear (D-034, measured); the tint value is provisional. */
+.media-toggle:not(.media-toggle--light):hover { background-color: rgba(255, 255, 255, .14); }

@@ -72,3 +72,5 @@ recording; keyboard walkthrough; reduced motion.
 
 ## 12. Unresolved assumptions
 Reference mobile chapters 3–7 inferred from 1–2; transition easing unmeasured; chapter content and media (user).
+
+**Motion (D-034):** the section header uses the shared entrance (`reveal()`: 25 px, 0.5 s `cubic-bezier(0,0,.5,1)`, trigger 0.85 vh). Chevron, close and paddle hovers use `background-color .1s linear`.

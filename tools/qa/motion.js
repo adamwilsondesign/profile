@@ -137,10 +137,10 @@ const scrollToEl = (page, sel, offset = 0) => page.evaluate(([s, o]) => { const 
   if (want('modal')) for (const vpn of ['1440x900', '390x844']) {
     const { ctx, page } = await open(b, vpn); await prep(page);
     const trig = await page.evaluate(() => { const c = document.querySelector('#projects [data-project], #projects button, #projects a'); return !!c; });
-    await scrollToEl(page, '#projects', 400); await page.waitForTimeout(800);
+    await scrollToEl(page, '#projects', 400); await page.waitForTimeout(1800);   // let the CTA pass finish its ≈ 1.5 s entrance (D-034) before clicking
     const y0 = await page.evaluate(() => scrollY);
-    const btn = await page.evaluate(() => { const b = [...document.querySelectorAll('#projects button')].find(b => b.getBoundingClientRect().top > 0 && b.getBoundingClientRect().bottom < innerHeight); if (b) b.dataset.mtest = '1'; return !!b; });
-    const probe = `(() => { const d = document.querySelector('dialog'); const a = document.getAnimations(); return { open: !!(d && d.open), anims: a.filter(x => x.playState === 'running').length, y: scrollY, w: document.querySelector('main').getBoundingClientRect().width, left: Math.round(document.querySelector('#projects').getBoundingClientRect().left*10)/10 }; })`;
+    const btn = await page.evaluate(() => { const b = [...document.querySelectorAll('#projects button:not([data-collapsed="true"])')].find(b => b.getBoundingClientRect().top > 0 && b.getBoundingClientRect().bottom < innerHeight); if (b) b.dataset.mtest = '1'; return !!b; });
+    const probe = `(() => { const d = document.querySelector('dialog'); const a = document.getAnimations(); return { open: !!(d && d.open), anims: a.filter(x => x.playState === 'running' && x.effect && x.effect.target && x.effect.target.closest && x.effect.target.closest('dialog')).length, y: scrollY, w: document.querySelector('main').getBoundingClientRect().width, left: Math.round(document.querySelector('#projects').getBoundingClientRect().left*10)/10 }; })`;
     const o = page.evaluate(`__sample(${probe}, 1600)`); await page.click('[data-mtest]'); const os = await o;
     const lastRun = [...os].reverse().find(s => s.anims > 0);
     const openMs = lastRun ? lastRun.t : null;

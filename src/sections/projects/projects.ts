@@ -49,10 +49,14 @@ export function mountProjects(root: HTMLElement) {
     };
     new ResizeObserver(fit).observe(tile); document.fonts?.ready.then(fit);
     // expand while the tile meaningfully occupies the viewport (reference: 56 → 375 morph as the tile enters)
+    // Outside that range the pass is hidden entirely (D-034, Apple choreography); keyboard focus always brings it in.
+    let inView = false, focused = false;
+    const sync = () => { cta.dataset.collapsed = String(!(inView || focused)); };
     new IntersectionObserver(([e]) => {
       const vis = e.intersectionRect.height / Math.min(innerHeight, e.boundingClientRect.height || 1);
-      cta.dataset.collapsed = String(!(e.isIntersecting && vis > .35));
+      inView = e.isIntersecting && vis > .35; sync();
     }, { threshold: Array.from({ length: 21 }, (_, k) => k / 20) }).observe(tile);
+    cta.addEventListener('focus', () => { focused = true; sync(); }); cta.addEventListener('blur', () => { focused = false; sync(); });
 
     const v = p.home.visual; const host = tile.querySelector<HTMLElement>('.ptile__visual')!;
     if (v.kind === 'video') {

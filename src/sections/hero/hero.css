@@ -49,3 +49,8 @@
 @media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
   .hero__sticky { aspect-ratio: 768 / 495; } /* measured 768×495 at 768×1024 touch */
 }
+
+/* Load intro (D-034, measured on apple.com/ipad-pro: eyebrow appears with the film; headline opacity 1.8 s ease-in, 0.25 s delay). */
+.hero--intro .hero__logo, .hero--intro .hero__headline { opacity: 0; }
+.hero--intro-in .hero__logo { opacity: 1; }
+.hero--intro-in .hero__headline { opacity: 1; transition: opacity 1.8s ease-in .25s; }

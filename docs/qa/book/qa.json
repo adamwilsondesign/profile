@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-08T18:16:31.182Z",
+ "generated": "2026-12-08T19:32:30.188Z",
  "geometry": {
   "1920x1080": {
    "eyebrow": [
     0,
-    127.9,
+    128.2,
     1920,
     21
    ],
    "headline": [
     330,
-    168.9,
+    169.2,
     1260,
     168
    ],
@@ -49,13 +49,13 @@
   "1440x900": {
    "eyebrow": [
     0,
-    127.6,
+    127.9,
     1440,
     21
    ],
    "headline": [
     90,
-    168.6,
+    168.9,
     1260,
     168
    ],
@@ -94,13 +94,13 @@
   "1024x768": {
    "eyebrow": [
     0,
-    96.4,
+    96.9,
     1024,
     21
    ],
    "headline": [
     64,
-    135.4,
+    135.9,
     896,
     136
    ],
@@ -139,13 +139,13 @@
   "768x1024": {
    "eyebrow": [
     0,
-    96.4,
+    97,
     768,
     21
    ],
    "headline": [
     48,
-    135.4,
+    136,
     672,
     136
    ],
@@ -184,13 +184,13 @@
   "390x844": {
    "eyebrow": [
     0,
-    80.3,
+    80.6,
     390,
     23
    ],
    "headline": [
     24.4,
-    113.3,
+    113.6,
     341.3,
     88
    ],
@@ -229,13 +229,13 @@
   "375x667": {
    "eyebrow": [
     0,
-    80.4,
+    80.7,
     375,
     23
    ],
    "headline": [
     23.4,
-    113.4,
+    113.7,
     328.1,
     88
    ],
@@ -1465,8 +1465,8 @@
     "ink": true,
     "poster": true,
     "lqip": true,
-    "frame": 0,
-    "loaded": 2
+    "frame": 16,
+    "loaded": 5
    },
    {
     "canvas": true,
@@ -1482,11 +1482,11 @@
     "poster": true,
     "lqip": true,
     "frame": 40,
-    "loaded": 16
+    "loaded": 14
    },
    {
     "frame": 42,
-    "loaded": 55,
+    "loaded": 49,
     "p": 0.40033509341998375
    }
   ],
@@ -1494,7 +1494,7 @@
    {
     "canvas": false,
     "ink": false,
-    "poster": true,
+    "poster": false,
     "lqip": true,
     "frame": -1,
     "loaded": 0
@@ -1504,8 +1504,8 @@
     "ink": true,
     "poster": true,
     "lqip": true,
-    "frame": 16,
-    "loaded": 16
+    "frame": 0,
+    "loaded": 2
    },
    {
     "canvas": true,
@@ -1513,15 +1513,15 @@
     "poster": true,
     "lqip": true,
     "frame": 111,
-    "loaded": 20
+    "loaded": 10
    },
    {
     "canvas": true,
     "ink": true,
     "poster": true,
     "lqip": true,
-    "frame": 44,
-    "loaded": 27
+    "frame": 40,
+    "loaded": 19
    },
    {
     "frame": 43,
@@ -1612,7 +1612,7 @@
    "name": "1920x1080 eyebrow top",
    "pass": true,
    "value": [
-    127.9,
+    128.2,
     128.4
    ]
   },
@@ -1647,7 +1647,7 @@
    "pass": true,
    "value": [
     336.9,
-    336.9
+    337.2
    ]
   },
   {
@@ -1675,7 +1675,7 @@
    "name": "1440x900 eyebrow top",
    "pass": true,
    "value": [
-    127.6,
+    127.9,
     128.4
    ]
   },
@@ -1710,7 +1710,7 @@
    "pass": true,
    "value": [
     336.6,
-    336.6
+    336.9
    ]
   },
   {
@@ -1738,7 +1738,7 @@
    "name": "1024x768 eyebrow top",
    "pass": true,
    "value": [
-    96.4,
+    96.9,
     95.8
    ]
   },
@@ -1773,7 +1773,7 @@
    "pass": true,
    "value": [
     271.4,
-    271.4
+    271.9
    ]
   },
   {
@@ -1801,7 +1801,7 @@
    "name": "768x1024 eyebrow top",
    "pass": true,
    "value": [
-    96.4,
+    97,
     96
    ]
   },
@@ -1836,7 +1836,7 @@
    "pass": true,
    "value": [
     271.4,
-    271.4
+    272
    ]
   },
   {
@@ -1864,7 +1864,7 @@
    "name": "390x844 eyebrow top",
    "pass": true,
    "value": [
-    80.3,
+    80.6,
     80.4
    ]
   },
@@ -1899,7 +1899,7 @@
    "pass": true,
    "value": [
     201.3,
-    201.3
+    201.6
    ]
   },
   {
@@ -1927,7 +1927,7 @@
    "name": "375x667 eyebrow top",
    "pass": true,
    "value": [
-    80.4,
+    80.7,
     80
    ]
   },
@@ -1962,7 +1962,7 @@
    "pass": true,
    "value": [
     201.4,
-    201.4
+    201.7
    ]
   },
   {
@@ -2085,8 +2085,8 @@
      "ink": true,
      "poster": true,
      "lqip": true,
-     "frame": 0,
-     "loaded": 2
+     "frame": 16,
+     "loaded": 5
     },
     {
      "canvas": true,
@@ -2102,11 +2102,11 @@
      "poster": true,
      "lqip": true,
      "frame": 40,
-     "loaded": 16
+     "loaded": 14
     },
     {
      "frame": 42,
-     "loaded": 55,
+     "loaded": 49,
      "p": 0.40033509341998375
     }
    ]
@@ -2118,7 +2118,7 @@
     {
      "canvas": false,
      "ink": false,
-     "poster": true,
+     "poster": false,
      "lqip": true,
      "frame": -1,
      "loaded": 0
@@ -2128,8 +2128,8 @@
      "ink": true,
      "poster": true,
      "lqip": true,
-     "frame": 16,
-     "loaded": 16
+     "frame": 0,
+     "loaded": 2
     },
     {
      "canvas": true,
@@ -2137,15 +2137,15 @@
      "poster": true,
      "lqip": true,
      "frame": 111,
-     "loaded": 20
+     "loaded": 10
     },
     {
      "canvas": true,
      "ink": true,
      "poster": true,
      "lqip": true,
-     "frame": 44,
-     "loaded": 27
+     "frame": 40,
+     "loaded": 19
     },
     {
      "frame": 43,

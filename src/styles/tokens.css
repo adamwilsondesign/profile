@@ -17,4 +17,20 @@
 
   --radius-tile: 28px;
   --ease-standard: cubic-bezier(.25, .1, .25, 1); /* provisional */
+
+  /* Motion language — measured on apple.com/ipad-pro (D-034, docs/references/ipad-pro/MOTION.md). */
+  --ease-reveal: cubic-bezier(0, 0, .5, 1);      /* section-header entrance: 0.5 s, +25 px → 0 */
+  --dur-reveal: .5s;
+  --reveal-distance: 25px;
+  --ease-dotnav: cubic-bezier(.33, 0, .67, 1);   /* dot nav width: 0.4 s; colour 0.25 s linear */
+  --dur-control: .1s;                            /* paddles / play-pause / controls: colour + background, linear */
+  --dur-pass-bg: .25s;                           /* floating pass background colour, linear */
+  /* Floating "pass" choreography (sampled frame by frame; two sections identical). linear() reproduces the springs. */
+  --ease-pass-rise: linear(0, .24 6.25%, .47 12.5%, .67 18.75%, .82 25%, .93 31.25%, .987 37.5%, 1.017 43.75%, 1.028 50%,
+    1.027 56.25%, 1.022 62.5%, 1.016 68.75%, 1.01 75%, 1.005 81.25%, 1.002 87.5%, 1);                 /* 0.8 s: rise 86 px + circle 0.01 → 1 */
+  --ease-pass-pop: linear(0, .26 14%, .79 31%, 1.003 48%, 1.027 66%, 1.009 83%, 1);                   /* 0.29 s: icon 0 → 1 */
+  --ease-pass-width: linear(0, .12 5%, .36 14%, .63 22%, .83 31%, .945 40%, .99 48%, 1.028 57%, 1.025 66%,
+    1.016 74%, 1.006 83%, 1.003 91%, 1);                                                              /* 0.58 s: circle → pill */
+  --ease-pass-collapse: linear(0, .7 33%, .97 67%, 1);                                                /* 0.15 s: pill → circle */
+  --ease-pass-out: linear(0, .01 10%, .036 20%, .087 30%, .18 40%, .365 50%, .678 60%, .874 70%, .955 80%, .985 90%, 1); /* 0.45 s: circle → 0 */
 }

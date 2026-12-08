@@ -14,3 +14,5 @@ Status: **Provisional — implemented, awaiting approval** (`docs/qa/homepage/RE
 10. **Acceptance criteria** — present, clearly marked provisional in IMPLEMENTATION-STATUS; no invented contact data.
 11. **QA evidence** — screenshots at 1440/390.
 12. **Unresolved** — everything creative: message, destination (email, booking link), visual treatment.
+
+**Motion (D-034):** the statement, body and actions use the shared header entrance (`reveal()`). Blue buttons change instantly on hover, as Apple's do.

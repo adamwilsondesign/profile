@@ -1,5 +1,6 @@
 import './leadership.css';
 import { leadership as content } from '../../content/site';
+import { reveal } from '../../lib/reveal';
 
 /**
  * 08 Leadership — reference: iPhone Duo "Whatever shape your day takes." (docs/sections/08-leadership.md).
@@ -34,6 +35,9 @@ export function mountLeadership(root: HTMLElement) {
       </div>
     </div>`;
   root.append(el);
+  reveal([el.querySelector<HTMLElement>('.lead__header')]);   // D-034 header entrance
+  // Leadership dossier §3: "cards fade/translate in on first reveal". Same entrance, cards staggered 80 ms (stagger provisional).
+  reveal([...el.querySelectorAll<HTMLElement>('.lead__card > figure')], { stagger: 80 });
 
   const track = el.querySelector<HTMLElement>('.lead__track')!;
   const cards = [...el.querySelectorAll<HTMLElement>('.lead__card')];
