@@ -39,7 +39,10 @@ async function geometry(b, vpn) {
   out.geometry[vpn] = g; const r = REF[vpn];
   check(`${vpn} eyebrow top`, near(g.eyebrow[1], r.eyebrow), [g.eyebrow[1], r.eyebrow]);
   check(`${vpn} type sizes (eyebrow/headline/copy)`, g.sizes.join() === r.size.join(), g.sizes);
-  check(`${vpn} media frame x/w/h`, near(g.media[0], r.media[0]) && near(g.media[2], r.media[1]) && near(g.media[3], r.media[2]), [g.media, r.media]);
+  // D-037: on phones the render bleeds to min(118vw, 520px), centred on the viewport (the reference frame is narrower).
+  const innerW = +vpn.split("x")[0];
+  if (innerW <= 734) { const w = Math.min(innerW * 1.18, 520); check(`${vpn} media frame bleeds (D-037) x/w`, near(g.media[2], w) && near(g.media[0] + g.media[2] / 2, innerW / 2), [g.media, w]); }
+  else check(`${vpn} media frame x/w/h`, near(g.media[0], r.media[0]) && near(g.media[2], r.media[1]) && near(g.media[3], r.media[2]), [g.media, r.media]);
   check(`${vpn} media directly below the headline`, near(g.media[1], g.headline[1] + g.headline[3], 1), [g.media[1], g.headline[1] + g.headline[3]]);
   check(`${vpn} copy x/w, directly below the media`, near(g.copy[0], r.copy[0]) && near(g.copy[2], r.copy[1]) && near(g.copy[1], g.media[1] + g.media[3], 1), [g.copy, r.copy]);
   check(`${vpn} no page horizontal overflow`, g.overflow <= 0, g.overflow);

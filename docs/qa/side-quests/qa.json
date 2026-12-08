@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T20:51:54.183Z",
+ "generated": "2026-12-08T22:48:25.084Z",
  "geometry": {
   "1920x1080": {
    "header": [
@@ -115,19 +115,19 @@
   "768x1024": {
    "header": [
     48,
-    120.4,
+    120,
     672,
     44
    ],
    "card": [
     48,
-    202.4,
+    202,
     672,
     628
    ],
    "caption": [
     106.5,
-    246.4,
+    246,
     555,
     28
    ],
@@ -152,19 +152,19 @@
   "390x844": {
    "header": [
     24.4,
-    112.3,
+    112.5,
     341.3,
     36
    ],
    "card": [
     24.4,
-    178.3,
+    178.5,
     321.3,
     480
    ],
    "caption": [
     56.4,
-    210.3,
+    210.5,
     257.3,
     42
    ],
@@ -189,19 +189,19 @@
   "375x667": {
    "header": [
     23.4,
-    112.4,
+    111.8,
     328.1,
     36
    ],
    "card": [
     23.4,
-    178.4,
+    177.8,
     308.1,
     480
    ],
    "caption": [
     55.4,
-    210.4,
+    209.8,
     244.1,
     42
    ],
@@ -226,23 +226,23 @@
  },
  "timeline": {
   "changes": [
-   6692,
-   13228,
-   19872,
-   26518
+   6635,
+   13333,
+   19936,
+   26531
   ],
   "dwellBetweenChanges": [
-   6536,
-   6644,
-   6646
+   6698,
+   6603,
+   6595
   ],
   "transitionsMs": [
-   1125,
-   1127,
-   1125,
-   1125
+   1117,
+   1116,
+   1116,
+   1117
   ],
-  "endedAt": 33071,
+  "endedAt": 33134,
   "samples": [
    {
     "t": 1,
@@ -261,10 +261,10 @@
     "sel": 0
    },
    {
-    "t": 516,
+    "t": 511,
     "state": "playing",
     "index": 0,
-    "elapsed": 494,
+    "elapsed": 496,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -277,10 +277,10 @@
     "sel": 0
    },
    {
-    "t": 1063,
+    "t": 1033,
     "state": "playing",
     "index": 0,
-    "elapsed": 1044,
+    "elapsed": 1012,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -293,10 +293,10 @@
     "sel": 0
    },
    {
-    "t": 1576,
+    "t": 1543,
     "state": "playing",
     "index": 0,
-    "elapsed": 1561,
+    "elapsed": 1512,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -309,10 +309,10 @@
     "sel": 0
    },
    {
-    "t": 2087,
+    "t": 2052,
     "state": "playing",
     "index": 0,
-    "elapsed": 2061,
+    "elapsed": 2029,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -325,10 +325,10 @@
     "sel": 0
    },
    {
-    "t": 2599,
+    "t": 2560,
     "state": "playing",
     "index": 0,
-    "elapsed": 2578,
+    "elapsed": 2546,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -341,10 +341,10 @@
     "sel": 0
    },
    {
-    "t": 3114,
+    "t": 3069,
     "state": "playing",
     "index": 0,
-    "elapsed": 3094,
+    "elapsed": 3046,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -357,10 +357,10 @@
     "sel": 0
    },
    {
-    "t": 3627,
+    "t": 3578,
     "state": "playing",
     "index": 0,
-    "elapsed": 3611,
+    "elapsed": 3562,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -373,10 +373,10 @@
     "sel": 0
    },
    {
-    "t": 4137,
+    "t": 4090,
     "state": "playing",
     "index": 0,
-    "elapsed": 4111,
+    "elapsed": 4062,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -389,10 +389,10 @@
     "sel": 0
    },
    {
-    "t": 4649,
+    "t": 4601,
     "state": "playing",
     "index": 0,
-    "elapsed": 4627,
+    "elapsed": 4579,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -405,10 +405,10 @@
     "sel": 0
    },
    {
-    "t": 5160,
+    "t": 5110,
     "state": "playing",
     "index": 0,
-    "elapsed": 5144,
+    "elapsed": 5096,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -421,10 +421,10 @@
     "sel": 0
    },
    {
-    "t": 5670,
+    "t": 5619,
     "state": "playing",
     "index": 0,
-    "elapsed": 5644,
+    "elapsed": 5596,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -437,10 +437,10 @@
     "sel": 0
    },
    {
-    "t": 6181,
+    "t": 6127,
     "state": "playing",
     "index": 0,
-    "elapsed": 6161,
+    "elapsed": 6112,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -453,12 +453,12 @@
     "sel": 0
    },
    {
-    "t": 6692,
+    "t": 6635,
     "state": "playing",
     "index": 1,
-    "elapsed": 83,
+    "elapsed": 0,
     "manual": false,
-    "sl": 289,
+    "sl": 0,
     "playing": [
      false,
      false,
@@ -469,12 +469,12 @@
     "sel": 1
    },
    {
-    "t": 7203,
+    "t": 7143,
     "state": "playing",
     "index": 1,
-    "elapsed": 583,
+    "elapsed": 517,
     "manual": false,
-    "sl": 1186,
+    "sl": 1134,
     "playing": [
      false,
      false,
@@ -485,10 +485,10 @@
     "sel": 1
    },
    {
-    "t": 7714,
+    "t": 7650,
     "state": "playing",
     "index": 1,
-    "elapsed": 1100,
+    "elapsed": 1017,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -501,10 +501,10 @@
     "sel": 1
    },
    {
-    "t": 8226,
+    "t": 8157,
     "state": "playing",
     "index": 1,
-    "elapsed": 1617,
+    "elapsed": 1517,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -517,10 +517,10 @@
     "sel": 1
    },
    {
-    "t": 8735,
+    "t": 8666,
     "state": "playing",
     "index": 1,
-    "elapsed": 2117,
+    "elapsed": 2033,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -533,10 +533,10 @@
     "sel": 1
    },
    {
-    "t": 9246,
+    "t": 9173,
     "state": "playing",
     "index": 1,
-    "elapsed": 2633,
+    "elapsed": 2533,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -549,10 +549,10 @@
     "sel": 1
    },
    {
-    "t": 9755,
+    "t": 9681,
     "state": "playing",
     "index": 1,
-    "elapsed": 3133,
+    "elapsed": 3050,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -565,10 +565,10 @@
     "sel": 1
    },
    {
-    "t": 10267,
+    "t": 10189,
     "state": "playing",
     "index": 1,
-    "elapsed": 3650,
+    "elapsed": 3550,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -581,10 +581,10 @@
     "sel": 1
    },
    {
-    "t": 10777,
+    "t": 10696,
     "state": "playing",
     "index": 1,
-    "elapsed": 4167,
+    "elapsed": 4067,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -597,10 +597,10 @@
     "sel": 1
    },
    {
-    "t": 11287,
+    "t": 11203,
     "state": "playing",
     "index": 1,
-    "elapsed": 4667,
+    "elapsed": 4567,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -613,10 +613,10 @@
     "sel": 1
    },
    {
-    "t": 11797,
+    "t": 11711,
     "state": "playing",
     "index": 1,
-    "elapsed": 5183,
+    "elapsed": 5083,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -629,10 +629,10 @@
     "sel": 1
    },
    {
-    "t": 12308,
+    "t": 12218,
     "state": "playing",
     "index": 1,
-    "elapsed": 5700,
+    "elapsed": 5583,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -645,10 +645,10 @@
     "sel": 1
    },
    {
-    "t": 12819,
+    "t": 12724,
     "state": "playing",
     "index": 1,
-    "elapsed": 6200,
+    "elapsed": 6083,
     "manual": false,
     "sl": 1280,
     "playing": [
@@ -661,12 +661,28 @@
     "sel": 1
    },
    {
-    "t": 13329,
+    "t": 13232,
+    "state": "playing",
+    "index": 1,
+    "elapsed": 6600,
+    "manual": false,
+    "sl": 1280,
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 1
+   },
+   {
+    "t": 13739,
     "state": "playing",
     "index": 2,
-    "elapsed": 100,
+    "elapsed": 483,
     "manual": false,
-    "sl": 1626,
+    "sl": 2383,
     "playing": [
      false,
      false,
@@ -677,26 +693,10 @@
     "sel": 2
    },
    {
-    "t": 13845,
+    "t": 14247,
     "state": "playing",
     "index": 2,
-    "elapsed": 617,
-    "manual": false,
-    "sl": 2488,
-    "playing": [
-     false,
-     false,
-     true,
-     false,
-     false
-    ],
-    "sel": 2
-   },
-   {
-    "t": 14355,
-    "state": "playing",
-    "index": 2,
-    "elapsed": 1117,
+    "elapsed": 1000,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -709,10 +709,10 @@
     "sel": 2
    },
    {
-    "t": 14866,
+    "t": 14754,
     "state": "playing",
     "index": 2,
-    "elapsed": 1633,
+    "elapsed": 1500,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -725,10 +725,10 @@
     "sel": 2
    },
    {
-    "t": 15378,
+    "t": 15262,
     "state": "playing",
     "index": 2,
-    "elapsed": 2150,
+    "elapsed": 2017,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -741,10 +741,10 @@
     "sel": 2
    },
    {
-    "t": 15887,
+    "t": 15769,
     "state": "playing",
     "index": 2,
-    "elapsed": 2650,
+    "elapsed": 2517,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -757,10 +757,10 @@
     "sel": 2
    },
    {
-    "t": 16398,
+    "t": 16279,
     "state": "playing",
     "index": 2,
-    "elapsed": 3167,
+    "elapsed": 3033,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -773,10 +773,10 @@
     "sel": 2
    },
    {
-    "t": 16909,
+    "t": 16787,
     "state": "playing",
     "index": 2,
-    "elapsed": 3683,
+    "elapsed": 3533,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -789,10 +789,10 @@
     "sel": 2
    },
    {
-    "t": 17419,
+    "t": 17295,
     "state": "playing",
     "index": 2,
-    "elapsed": 4183,
+    "elapsed": 4050,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -805,10 +805,10 @@
     "sel": 2
    },
    {
-    "t": 17930,
+    "t": 17802,
     "state": "playing",
     "index": 2,
-    "elapsed": 4700,
+    "elapsed": 4550,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -821,10 +821,10 @@
     "sel": 2
    },
    {
-    "t": 18442,
+    "t": 18310,
     "state": "playing",
     "index": 2,
-    "elapsed": 5216,
+    "elapsed": 5067,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -837,10 +837,10 @@
     "sel": 2
    },
    {
-    "t": 18953,
+    "t": 18819,
     "state": "playing",
     "index": 2,
-    "elapsed": 5716,
+    "elapsed": 5567,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -853,10 +853,10 @@
     "sel": 2
    },
    {
-    "t": 19464,
+    "t": 19327,
     "state": "playing",
     "index": 2,
-    "elapsed": 6233,
+    "elapsed": 6083,
     "manual": false,
     "sl": 2560,
     "playing": [
@@ -869,12 +869,28 @@
     "sel": 2
    },
    {
-    "t": 19975,
+    "t": 19834,
+    "state": "playing",
+    "index": 2,
+    "elapsed": 6583,
+    "manual": false,
+    "sl": 2560,
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 2
+   },
+   {
+    "t": 20342,
     "state": "playing",
     "index": 3,
-    "elapsed": 150,
+    "elapsed": 500,
     "manual": false,
-    "sl": 3051,
+    "sl": 3679,
     "playing": [
      false,
      false,
@@ -885,26 +901,10 @@
     "sel": 3
    },
    {
-    "t": 20485,
+    "t": 20848,
     "state": "playing",
     "index": 3,
-    "elapsed": 650,
-    "manual": false,
-    "sl": 3785,
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     false
-    ],
-    "sel": 3
-   },
-   {
-    "t": 20997,
-    "state": "playing",
-    "index": 3,
-    "elapsed": 1167,
+    "elapsed": 1000,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -917,10 +917,10 @@
     "sel": 3
    },
    {
-    "t": 21508,
+    "t": 21357,
     "state": "playing",
     "index": 3,
-    "elapsed": 1683,
+    "elapsed": 1500,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -933,10 +933,10 @@
     "sel": 3
    },
    {
-    "t": 22019,
+    "t": 21864,
     "state": "playing",
     "index": 3,
-    "elapsed": 2183,
+    "elapsed": 2017,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -949,10 +949,10 @@
     "sel": 3
    },
    {
-    "t": 22531,
+    "t": 22371,
     "state": "playing",
     "index": 3,
-    "elapsed": 2700,
+    "elapsed": 2517,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -965,10 +965,10 @@
     "sel": 3
    },
    {
-    "t": 23043,
+    "t": 22880,
     "state": "playing",
     "index": 3,
-    "elapsed": 3217,
+    "elapsed": 3033,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -981,10 +981,10 @@
     "sel": 3
    },
    {
-    "t": 23553,
+    "t": 23387,
     "state": "playing",
     "index": 3,
-    "elapsed": 3717,
+    "elapsed": 3533,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -997,10 +997,10 @@
     "sel": 3
    },
    {
-    "t": 24064,
+    "t": 23894,
     "state": "playing",
     "index": 3,
-    "elapsed": 4233,
+    "elapsed": 4050,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -1013,10 +1013,10 @@
     "sel": 3
    },
    {
-    "t": 24574,
+    "t": 24401,
     "state": "playing",
     "index": 3,
-    "elapsed": 4750,
+    "elapsed": 4550,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -1029,10 +1029,10 @@
     "sel": 3
    },
    {
-    "t": 25084,
+    "t": 24910,
     "state": "playing",
     "index": 3,
-    "elapsed": 5250,
+    "elapsed": 5066,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -1045,10 +1045,10 @@
     "sel": 3
    },
    {
-    "t": 25596,
+    "t": 25417,
     "state": "playing",
     "index": 3,
-    "elapsed": 5766,
+    "elapsed": 5566,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -1061,10 +1061,10 @@
     "sel": 3
    },
    {
-    "t": 26109,
+    "t": 25923,
     "state": "playing",
     "index": 3,
-    "elapsed": 6283,
+    "elapsed": 6066,
     "manual": false,
     "sl": 3840,
     "playing": [
@@ -1077,12 +1077,28 @@
     "sel": 3
    },
    {
-    "t": 26620,
+    "t": 26430,
+    "state": "playing",
+    "index": 3,
+    "elapsed": 6583,
+    "manual": false,
+    "sl": 3840,
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
+    ],
+    "sel": 3
+   },
+   {
+    "t": 26937,
     "state": "playing",
     "index": 4,
-    "elapsed": 167,
+    "elapsed": 467,
     "manual": false,
-    "sl": 4378,
+    "sl": 4925,
     "playing": [
      false,
      false,
@@ -1093,26 +1109,10 @@
     "sel": 4
    },
    {
-    "t": 27131,
+    "t": 27445,
     "state": "playing",
     "index": 4,
-    "elapsed": 683,
-    "manual": false,
-    "sl": 5079,
-    "playing": [
-     false,
-     false,
-     false,
-     false,
-     true
-    ],
-    "sel": 4
-   },
-   {
-    "t": 27643,
-    "state": "playing",
-    "index": 4,
-    "elapsed": 1200,
+    "elapsed": 983,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1125,10 +1125,10 @@
     "sel": 4
    },
    {
-    "t": 28154,
+    "t": 27953,
     "state": "playing",
     "index": 4,
-    "elapsed": 1700,
+    "elapsed": 1483,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1141,10 +1141,10 @@
     "sel": 4
    },
    {
-    "t": 28671,
+    "t": 28461,
     "state": "playing",
     "index": 4,
-    "elapsed": 2217,
+    "elapsed": 2000,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1157,10 +1157,10 @@
     "sel": 4
    },
    {
-    "t": 29185,
+    "t": 28970,
     "state": "playing",
     "index": 4,
-    "elapsed": 2733,
+    "elapsed": 2500,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1173,10 +1173,10 @@
     "sel": 4
    },
    {
-    "t": 29701,
+    "t": 29478,
     "state": "playing",
     "index": 4,
-    "elapsed": 3250,
+    "elapsed": 3017,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1189,10 +1189,10 @@
     "sel": 4
    },
    {
-    "t": 30211,
+    "t": 29986,
     "state": "playing",
     "index": 4,
-    "elapsed": 3767,
+    "elapsed": 3517,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1205,10 +1205,10 @@
     "sel": 4
    },
    {
-    "t": 30723,
+    "t": 30494,
     "state": "playing",
     "index": 4,
-    "elapsed": 4267,
+    "elapsed": 4033,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1221,10 +1221,10 @@
     "sel": 4
    },
    {
-    "t": 31233,
+    "t": 31001,
     "state": "playing",
     "index": 4,
-    "elapsed": 4783,
+    "elapsed": 4533,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1237,10 +1237,10 @@
     "sel": 4
    },
    {
-    "t": 31743,
+    "t": 31508,
     "state": "playing",
     "index": 4,
-    "elapsed": 5300,
+    "elapsed": 5050,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1253,10 +1253,10 @@
     "sel": 4
    },
    {
-    "t": 32253,
+    "t": 32016,
     "state": "playing",
     "index": 4,
-    "elapsed": 5800,
+    "elapsed": 5550,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1269,10 +1269,10 @@
     "sel": 4
    },
    {
-    "t": 32765,
+    "t": 32523,
     "state": "playing",
     "index": 4,
-    "elapsed": 6317,
+    "elapsed": 6050,
     "manual": false,
     "sl": 5120,
     "playing": [
@@ -1281,6 +1281,22 @@
      false,
      false,
      true
+    ],
+    "sel": 4
+   },
+   {
+    "t": 33032,
+    "state": "playing",
+    "index": 4,
+    "elapsed": 6566,
+    "manual": false,
+    "sl": 5120,
+    "playing": [
+     false,
+     false,
+     false,
+     false,
+     false
     ],
     "sel": 4
    }
@@ -1589,7 +1605,7 @@
    "value": {
     "ours": [
      48,
-     120.4
+     120
     ],
     "ref": [
      48,
@@ -1603,7 +1619,7 @@
    "value": {
     "ours": [
      48,
-     202.4,
+     202,
      672,
      628
     ],
@@ -1621,7 +1637,7 @@
    "value": {
     "ours": [
      106.5,
-     246.4,
+     246,
      555
     ],
     "ref": [
@@ -1685,7 +1701,7 @@
    "value": {
     "ours": [
      24.4,
-     112.3
+     112.5
     ],
     "ref": [
      24.4,
@@ -1699,7 +1715,7 @@
    "value": {
     "ours": [
      24.4,
-     178.3,
+     178.5,
      321.3,
      480
     ],
@@ -1717,7 +1733,7 @@
    "value": {
     "ours": [
      56.4,
-     210.3,
+     210.5,
      257.3
     ],
     "ref": [
@@ -1781,7 +1797,7 @@
    "value": {
     "ours": [
      23.4,
-     112.4
+     111.8
     ],
     "ref": [
      23.4,
@@ -1795,7 +1811,7 @@
    "value": {
     "ours": [
      23.4,
-     178.4,
+     177.8,
      308.1,
      480
     ],
@@ -1813,7 +1829,7 @@
    "value": {
     "ours": [
      55.4,
-     210.4,
+     209.8,
      244.1
     ],
     "ref": [
@@ -1867,34 +1883,34 @@
    "name": "autoplay starts in view, advances through all five",
    "pass": true,
    "value": [
-    6692,
-    13228,
-    19872,
-    26518
+    6635,
+    13333,
+    19936,
+    26531
    ]
   },
   {
    "name": "dwell 6.6 s ± 10 %",
    "pass": true,
    "value": [
-    6536,
-    6644,
-    6646
+    6698,
+    6603,
+    6595
    ]
   },
   {
    "name": "first card dwell ≈ 6.6 s",
    "pass": true,
-   "value": 6692
+   "value": 6635
   },
   {
    "name": "transition ≈ 1 s",
    "pass": true,
    "value": [
-    1125,
-    1127,
-    1125,
-    1125
+    1117,
+    1116,
+    1116,
+    1117
    ]
   },
   {
@@ -1945,7 +1961,7 @@
    "value": {
     "state": "playing",
     "index": 0,
-    "elapsed": 1291,
+    "elapsed": 1289,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -1962,8 +1978,8 @@
    "name": "leaving auto-pauses (progress frozen, videos paused)",
    "pass": true,
    "value": {
-    "a1": 2524,
-    "a2": 2524
+    "a1": 2522,
+    "a2": 2522
    }
   },
   {
@@ -1972,7 +1988,7 @@
    "value": {
     "state": "playing",
     "index": 0,
-    "elapsed": 4003,
+    "elapsed": 4001,
     "manual": false,
     "sl": 0,
     "playing": [
@@ -2026,7 +2042,7 @@
     "d3": {
      "state": "playing",
      "index": 2,
-     "elapsed": 1093,
+     "elapsed": 1092,
      "manual": false,
      "sl": 2560,
      "playing": [
@@ -2066,7 +2082,7 @@
     "s0": {
      "state": "playing",
      "index": 0,
-     "elapsed": 1178,
+     "elapsed": 1197,
      "manual": false,
      "sl": 0,
      "playing": [
@@ -2098,7 +2114,7 @@
   {
    "name": "390 swipe did not scroll the page vertically",
    "pass": true,
-   "value": 7127
+   "value": 7313
   },
   {
    "name": "reduced motion: starts paused, no auto-advance in 8 s, no video playing",

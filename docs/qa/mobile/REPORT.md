@@ -89,7 +89,7 @@ Found in the before-audit (`<vp>/page-before.jpg`), corrected, and shown in `com
 - The pass rides over the copy text while scrolling, as on Apple's product pages.
 - The 768 portrait hero upscales the 540 px wide portrait cut, so it is soft at DPR 2.
 - The small My Book frames (682 px) are upscaled about 1.5× at 390 with DPR 3.
-- My Book scroll distance at 390 is 395 px (0.47 of the viewport), already proportionate (measured by `book.js`).
+- My Book scroll distance at 390 is 439 px (0.52 of the viewport) against 615 px (0.68) at 1440, so it is proportionate to a phone gesture (measured by `book.js`).
 
 ## 4. Unresolved media production requirements
 1. **Hero:** a native portrait master (at least 1080 × 1920) of the final film. The current portrait cut is a crop
@@ -109,3 +109,9 @@ Found in the before-audit (`<vp>/page-before.jpg`), corrected, and shown in `com
 - Measurements: `audit.json` (headlines, touch targets, media shown, overflow), `tech.json` (touch checks).
 - Recordings (390 × 844, CDP touch): `../recordings/mobile-hero-to-information.mp4`, `mobile-history.mp4`,
   `mobile-project-modal.mp4`, `mobile-side-quests.mp4`, `mobile-book-leadership.mp4`.
+
+## 6. Regression re-run (after the changes)
+homepage 90/90 · case-study modal 171/171 · Side Quests 68/68 · Leadership 75/75 · My Book 60/60 (the phone media
+expectation was updated to the D-037 bleed) · motion polish 22/22 · mobile technical checks 18/18 · overflow clean at
+every viewport. Hero, logo strip, Information, History and Projects are measurement suites; they ran without errors
+and their measurement files were refreshed.
