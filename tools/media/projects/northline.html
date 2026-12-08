@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* P4 · Northline — fictional transit wayfinding system. Static composition. */
+@import url('/node_modules/@fontsource-variable/inter/index.css');
+html,body{margin:0;height:100%;overflow:hidden;font-family:'Inter Variable',sans-serif;background:#f4f1ea}
+svg.map{position:absolute;inset:0;width:100%;height:100%}
+.sign{position:absolute;left:7%;top:50%;translate:0 -50%;width:34%;background:#111418;color:#fff;border-radius:1.6vw;padding:2.6vw 2.8vw;box-shadow:0 40px 80px #11141833}
+.sign .top{display:flex;align-items:center;gap:1vw;font-weight:700;font-size:1.25vw;letter-spacing:.02em;opacity:.8}
+.badge{display:inline-grid;place-items:center;width:3.2vw;height:3.2vw;border-radius:50%;font-weight:800;font-size:1.5vw;color:#111418}
+.station{font-size:4.6vw;font-weight:800;letter-spacing:-.04em;line-height:1;margin:1.4vw 0 .6vw}
+.next{font-size:1.35vw;opacity:.7;font-weight:500}
+.rows{margin-top:2vw;border-top:1px solid #ffffff22}
+.r{display:flex;align-items:center;gap:1vw;padding:1.05vw 0;border-bottom:1px solid #ffffff22;font-size:1.45vw;font-weight:600}
+.r em{font-style:normal;margin-left:auto;font-variant-numeric:tabular-nums;color:#ffd23f}
+.arrow{font-size:1.8vw}
+.wm{position:absolute;right:5%;bottom:6%;font-weight:800;letter-spacing:-.03em;font-size:2.2vw;color:#111418}
+.wm small{display:block;font-weight:500;font-size:.42em;letter-spacing:.04em;opacity:.6;margin-top:.3em}
+@media (orientation:portrait){.sign{left:6%;right:6%;width:auto;top:auto;bottom:23%;translate:none;border-radius:5vw;padding:7vw}.sign .top{font-size:3.6vw;gap:2.4vw}.badge{width:8vw;height:8vw;font-size:4vw}.station{font-size:13vw;margin:4vw 0 2vw}.next{font-size:3.8vw}.rows{margin-top:5vw}.r{font-size:4.2vw;padding:3vw 0;gap:2.6vw}.arrow{font-size:5vw}.wm{font-size:6.4vw;left:6%;right:auto;bottom:13%}}
+</style></head><body>
+<svg class="map" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" style="--x:0" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="26">
+  <path d="M520 -40 V250 Q520 330 600 330 H1080 Q1160 330 1160 410 V940" stroke="#e4572e"/>
+  <path d="M-40 560 H760 Q840 560 880 520 L1120 280 Q1160 240 1240 240 H1640" stroke="#2e86ab"/>
+  <path d="M700 -40 V140 Q700 200 760 230 L1010 360 Q1060 390 1060 450 V940" stroke="#17bebb"/>
+  <path d="M1640 700 H1300 Q1240 700 1200 660 L980 440 Q940 400 880 400 H620" stroke="#ffd23f"/>
+  <path d="M900 940 V760 Q900 690 960 660 L1640 330" stroke="#76b041"/>
+ </g>
+ <g fill="#fff" stroke="#111418" stroke-width="7">
+  <circle cx="600" cy="330" r="17"/><circle cx="880" cy="330" r="24"/><circle cx="1160" cy="430" r="17"/><circle cx="760" cy="560" r="17"/><circle cx="1010" cy="380" r="24"/><circle cx="1240" cy="240" r="17"/><circle cx="1060" cy="520" r="17"/><circle cx="1260" cy="700" r="17"/><circle cx="960" cy="660" r="17"/><circle cx="1400" cy="445" r="17"/><circle cx="700" cy="120" r="17"/><circle cx="520" cy="180" r="17"/>
+ </g>
+ <g font-family="Inter Variable, sans-serif" font-weight="700" font-size="22" fill="#111418" stroke="none">
+  <text x="1035" y="300">Harbour</text><text x="1180" y="452">Mill Street</text><text x="1290" y="226">Northgate</text><text x="1080" y="540">Old Quay</text><text x="1285" y="690">Riverside</text><text x="985" y="690">Foundry</text><text x="1425" y="440">Fairfield</text>
+ </g>
+</svg>
+<div class="sign"><div class="top"><span class="badge" style="background:#e4572e">N</span><span class="badge" style="background:#17bebb">2</span> Platform 2 · Northbound</div>
+ <div class="station">Harbour</div><div class="next">Interchange for lines N, 2 and the Coast Loop</div>
+ <div class="rows"><div class="r"><span class="arrow">↗</span> Northgate <em>2 min</em></div><div class="r"><span class="arrow">↗</span> Fairfield <em>6 min</em></div><div class="r"><span class="arrow">↘</span> Old Quay <em>9 min</em></div></div></div>
+<div class="wm">Northline<small>Wayfinding system · temporary demo project</small></div>
+</body></html>

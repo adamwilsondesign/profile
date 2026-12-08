@@ -12,7 +12,7 @@ _Last updated: 2026-12-08._
 | 02 | Logo strip | **Interaction QA passed — awaiting approval** | passed (`docs/qa/logo-strip/REPORT.md`) | Temporary fictional wordmarks | Company list + approved SVG marks |
 | 03 | Information | **Interaction QA passed — awaiting approval** | passed (`docs/qa/information/REPORT.md`) | Temporary: Blender render of three crafted objects (INFO-VID-01) | Subject matter / copy |
 | 04 | History | **Interaction QA passed — awaiting approval** | passed (`docs/qa/history/REPORT.md`) | Temporary: NASA ISS Earth stills + loops (HIST-MEDIA-01); placeholder chapter copy | Seven chapter contents |
-| 05 | Projects (gallery) | Specification ready | — | Not started | Half-tile design approval; four projects |
+| 05 | Projects (gallery) | **Interaction QA passed — awaiting approval** | passed (`docs/qa/projects/REPORT.md`) | Temporary: four fictional demo projects (PROJ-01…04) | D-026 tile design approval; four real projects |
 | 05b | Case-study modal | Specification ready | — | Not started | Case-study content |
 | 06 | Side Quests | Specification ready | — | Not started | Five projects |
 | 07 | My Book | Specification ready | — | Not started | Title / cover; scroll-mapping verification |
@@ -33,3 +33,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 07 — Logo strip | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 08 — Information (Blender render, full-bleed media, playback controller) | Interaction QA passed; awaiting approval |
 | 2026-12-08 | Stage 09 — History (7 chapters, desktop expanding pills, mobile row → carousel) | Interaction QA passed; awaiting approval |
+| 2026-12-08 | Stage 10 — Projects gallery (full/half/half/full, sticky CTA pills, play-once video, canvas animation) | Interaction QA passed; awaiting approval |

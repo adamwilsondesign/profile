@@ -116,6 +116,14 @@ same source as the Hero film, different shots) provides five stills and three se
 so both the image and the video paths are exercised. Chapter titles and copy are explicitly labelled placeholders.
 The mobile sticky row was fitted to the reference trace (pins at y540 for 320 px); its CSS unit is unverified.
 
+## D-026 · Projects tiles are full-bleed visual + CTA only (proposed by the Stage 10 brief, needs approval)
+The Stage 10 brief asks for showcase tiles carried by the visual and a floating CTA. Spec 05 §3 (from the reference)
+also has a headline, lead and stats per tile; those are left to the case study. Tiles are full-bleed on black with
+12 px seams (8 px small) and no radius. Half tiles sit side by side at ≥ 1069 px and take 4:5 below (supersedes the
+D-011 proposal of 620 px contained cards with an in-tile headline). The CTA pill keeps the reference mechanics:
+sticky 30 px above the viewport bottom, 56 px circle → label, blue ⊕. It is contained by its own tile, so two
+half-tile pills never collide. Four fictional demo projects (PROJ-01…04) imply no client or result.
+
 ---
 
 ## Conflict-resolution summary (consolidation, 2026-12-08)

@@ -1,0 +1,72 @@
+import './projects.css';
+import { projects, type Project } from '../../content/projects';
+import { openCaseStudy } from '../../lib/case-study-bus';
+import { createInlineVideo, ICON } from '../../lib/inline-video';
+import { createTidewater } from './tidewater';
+
+/**
+ * 05 Projects gallery — four tiles: full / half + half / full (user adaptation; reference: iPad Pro theme tiles).
+ * Each tile = one art-directed visual + one floating CTA pill (Apple "Learn how … ⊕" pattern) that is sticky
+ * 30 px above the viewport bottom but contained by its own tile, expanding from a 56 px circle while the tile is
+ * in view. CTAs only emit `openCaseStudy(id, trigger)`; the modal is a separate component (05b).
+ */
+const PLUS = '<span class="pcta__icon" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18"/><path d="M18 11v14M11 18h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>';
+// Tidewater identity card (part of the temporary demo visual; decorative, the canvas carries the alt text).
+const TW_CARD = `<div class="tw-card" aria-hidden="true"><b>Tidewater</b><span>Surface currents · live</span>
+  <i class="tw-card__bar"></i><span class="tw-card__scale"><em>0</em><em>0.8 m/s</em></span></div>`;
+const reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function visual(p: Project) {
+  const v = p.home.visual;
+  if (v.kind === 'image') return `<picture>${v.sources.slice(0, -1).map(s => `<source media="${s.query}" srcset="${s.src}">`).join('')}<img src="${v.sources.at(-1)!.src}" alt="${v.alt}" loading="lazy" decoding="async"></picture>`;
+  if (v.kind === 'video') return `<video muted playsinline preload="metadata" aria-label="${v.alt}"></video>`;
+  return `<canvas role="img" aria-label="${v.alt}"></canvas>${TW_CARD}<button class="media-toggle ptile__toggle" type="button">${ICON}</button>`;
+}
+
+export function mountProjects(root: HTMLElement) {
+  const el = document.createElement('section');
+  el.id = 'projects'; el.className = 'projects'; el.setAttribute('aria-label', 'Projects');
+  el.innerHTML = `<h2 class="visually-hidden">Projects</h2>
+    <div class="projects__grid">${projects.map(p => `
+      <article class="ptile ptile--${p.layout} ptile--${p.home.tone}" id="project-${p.id}" aria-label="${p.name}">
+        <div class="ptile__visual">${visual(p)}</div>
+        <div class="ptile__rail"><button class="pcta" type="button" aria-haspopup="dialog" data-project="${p.id}" data-collapsed="true">
+          <span class="pcta__bg" aria-hidden="true"></span><span class="pcta__label">${p.home.cta}</span>${PLUS}</button></div>
+      </article>`).join('')}</div>`;
+  root.append(el);
+
+  el.querySelectorAll<HTMLElement>('.ptile').forEach((tile, i) => {
+    const p = projects[i];
+    const cta = tile.querySelector<HTMLButtonElement>('.pcta')!;
+    cta.addEventListener('click', () => openCaseStudy(p.id, cta));
+    // container-aware pill geometry: label width + icon, capped by the tile; collapse offset for the 56 px circle
+    const fit = () => {
+      const lab = cta.querySelector<HTMLElement>('.pcta__label')!;
+      // left pad 20 + label + gap 16 + icon 36 + right pad 10; on narrow tiles the gap collapses before the label truncates
+      const wnt = Math.min(Math.ceil(lab.scrollWidth) + 20 + 16 + 46, tile.clientWidth - 32);
+      cta.style.setProperty('--pw', `${wnt}px`); cta.style.setProperty('--half', `${wnt / 2 - 28}px`);
+    };
+    new ResizeObserver(fit).observe(tile); document.fonts?.ready.then(fit);
+    // expand while the tile meaningfully occupies the viewport (reference: 56 → 375 morph as the tile enters)
+    new IntersectionObserver(([e]) => {
+      const vis = e.intersectionRect.height / Math.min(innerHeight, e.boundingClientRect.height || 1);
+      cta.dataset.collapsed = String(!(e.isIntersecting && vis > .35));
+    }, { threshold: Array.from({ length: 21 }, (_, k) => k / 20) }).observe(tile);
+
+    const v = p.home.visual; const host = tile.querySelector<HTMLElement>('.ptile__visual')!;
+    if (v.kind === 'video') {
+      const video = host.querySelector('video')!; video.loop = !v.playOnce;
+      createInlineVideo({ video, observe: host, sources: v.sources, playRatio: .4 });
+    } else if (v.kind === 'animation') {
+      const canvas = host.querySelector('canvas')!; const anim = createTidewater(canvas, { reduced: reduce() });
+      const toggle = host.querySelector<HTMLButtonElement>('.ptile__toggle')!; let manual = false, visible = false;
+      const ring = toggle.querySelector<SVGCircleElement>('.ring-progress')!;
+      const sync = () => { toggle.dataset.state = anim.paused ? 'paused' : 'playing'; toggle.setAttribute('aria-label', `${anim.paused ? 'Play' : 'Pause'} ${p.name} animation`); };
+      const tick = () => { ring.style.strokeDashoffset = String(100 - anim.progress * 100); if (!anim.paused) requestAnimationFrame(tick); };
+      const evaluate = () => { if (visible && !manual && !reduce()) { if (anim.paused) { anim.play(); requestAnimationFrame(tick); } } else anim.pause(); sync(); };
+      toggle.addEventListener('click', () => { if (anim.paused) { manual = false; anim.play(); requestAnimationFrame(tick); } else { manual = true; anim.pause(); } sync(); });
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting && e.intersectionRatio > .25; evaluate(); }, { threshold: [0, .25, .5] }).observe(host);
+      sync();
+    }
+  });
+}
