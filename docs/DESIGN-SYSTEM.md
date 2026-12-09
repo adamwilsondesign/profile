@@ -47,10 +47,21 @@ Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by
 | text-primary | `#1d1d1f` | `#f5f5f7` |
 | text-secondary | `#6e6e73` | `#86868b` |
 | caption-on-light-media | `rgba(0,0,0,.88)` | — |
-| surface | `#ffffff`; light band `#f5f5f7` (visual estimate, Hero small) | `#000000`; dark band `#161617` (`--surface-dark-band`, History + Projects, D-037) |
+| surface | **Paper** (D-039): `--paper` `#e8e7e4` + `paper-light.webp` tile, edge to edge on the page; sections are transparent | **Charcoal paper** (D-039): `--paper-charcoal` `#2e2e2e` + `paper-charcoal.webp` (History + Projects); stages and media stay `#000` |
 | control-fill-light | `rgba(210,210,215,.64)` | — |
 | control-fill-dark | — | `rgba(42,42,45,.72)`; touch close `rgba(73,73,76,.725)` |
 | accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted** as a decision; site accent is a design decision. **In use (provisional):** `#0071e3` for every action (Projects ⊕, Book CTA, focus ring) — open question for the user (D-032) |
+
+### Paper and bleed-through (D-039, user direction)
+- The page is pulp paper; the dark band is charcoal construction paper. Both are seamless 1024 px tiles shown at
+  512 CSS px, with no creases, stains, staples or gradients.
+- Behind the light sections runs a ghost of the reverse page (`src/lib/paper.ts`): two mirrored, justified serif
+  columns on `--tile-width` with a `3 × --tile-gap` gutter and 72 px (small: 44 px, one column) page margins. Ghost
+  photographs sit in the columns at 4:3. Strength matches the user's reference: darkest ghost pixels ≈ 214 on a
+  232 paper (reference 206 on 228). Two sheets: hero copy → Information, Side Quests → closing. Never on charcoal.
+- White-backed renders (Information film, My Book) use `mix-blend-mode: multiply` so they print onto the sheet.
+- Text greys were darkened for the paper: `--text-secondary` `#5e5e63` (5.2:1), `--text-secondary-dark` `#a1a1a6`
+  (5.3:1 on charcoal).
 
 ## 5. Shape (measured)
 Radius 28 px for media tiles, pills and floating control groups; circular controls at 36 (paddles, media buttons),

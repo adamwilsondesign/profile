@@ -1,0 +1,27 @@
+/* D-039 · Pulp-paper bleed-through (see src/lib/paper.ts). The paper texture itself is the body background. */
+#app { position: relative; }
+.ghost { position: absolute; left: 0; right: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none;
+  -webkit-user-select: none; contain: layout paint style; }
+/* The reverse side of the sheet: the content column and margins, mirrored, two columns with a book gutter. */
+.ghost__sheet { width: var(--tile-width); height: 100%; margin-inline: auto; padding-block: 72px; transform: scaleX(-1);
+  display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--tile-gap) * 3); align-items: start; overflow: hidden; }
+.ghost__col { overflow: hidden; height: 100%; }
+/* Pulp body type seen through the sheet: soft, low-contrast serif, justified with indents; blur per glyph. */
+.ghost__col p { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  font-size: 19px; line-height: 30px; font-weight: 400; letter-spacing: 0; text-align: justify; hyphens: auto;
+  -webkit-hyphens: auto; text-indent: 1.4em; color: transparent; text-shadow: 0 0 1.1px rgba(28, 26, 24, .085); text-wrap: wrap; }
+.ghost__col p::before { content: attr(data-t); }
+.ghost__fig { margin: 30px 0 32px; aspect-ratio: 4 / 3; overflow: hidden; }
+.ghost__fig img { display: block; width: 100%; height: 100%; object-fit: cover; opacity: .075; mix-blend-mode: multiply; }
+
+@media (max-width: 1068px) {
+  .ghost__col p { font-size: 17px; line-height: 27px; }
+}
+@media (max-width: 734px) {
+  .ghost__sheet { grid-template-columns: 1fr; padding-block: 44px; }
+  .ghost__col + .ghost__col { display: none; }
+  .ghost__col p { font-size: 16px; line-height: 25px; }
+}
+
+/* White-backed renders sit on the paper: white multiplies away, shadows print onto the sheet. */
+.information__video, .book__media { mix-blend-mode: multiply; }   /* on the outermost box: .book__media is a stacking context on phones (translate) */

@@ -1,5 +1,5 @@
 /* 10 Footer — PROVISIONAL, designed (no reference). Small secondary type on the band surface (DESIGN-SYSTEM). */
-.site-footer { background: var(--surface-band); color: var(--text-secondary); font-size: 12px; line-height: 16px; letter-spacing: -.01em; }
+.site-footer { background: transparent; border-top: 1px solid rgba(0, 0, 0, .08); color: var(--text-secondary); font-size: 12px; line-height: 16px; letter-spacing: -.01em; }
 .site-footer__inner { width: var(--content-width); margin-inline: auto; padding: 22px 0 28px; display: flex; flex-wrap: wrap;
   align-items: baseline; justify-content: space-between; gap: 8px 24px; }
 .site-footer__name { color: var(--text-primary); font-weight: 600; }

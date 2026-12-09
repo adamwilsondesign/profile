@@ -379,3 +379,23 @@ choreography and pause / play / replay glyphs. The gallery autoplays when it com
 and the pause holds across leaving and re-entering the section until the visitor presses play. A dot jumps to its card
 and keeps the current play/pause choice; after the last card a dot or the replay button restarts playback. Reduced
 motion still starts paused. This resolves the WCAG 2.2.2 (Pause, Stop, Hide) risk recorded under D-035.
+
+## D-039 · Pulp paper and charcoal paper surfaces with bleed-through (user-directed, awaiting approval)
+Source: the user, 2026-12-09, with two reference swatches: "create a background paper texture that includes the
+ghosting of text, similar to what you could see in a pulp paperback book. Also include photos and adhere to the same
+layout standards (margins, padding, etc.) … no heavy creases, or stains, or gradients, or staples … for the sections
+with dark backgrounds use a charcoal construction paper texture … with no bleed through." Authority: §4 item 1.
+- **Paper:** own procedural, seamless textures (PAPER-01 light, PAPER-02 charcoal), colour and grain matched to the
+  references; low spatial frequencies removed, so there are no blotches or gradients. The light paper is the page
+  background edge to edge; every light section is transparent. History and Projects use the charcoal paper.
+- **Bleed-through:** two "sheets" (hero copy → Information, Side Quests → closing) carry a mirrored ghost of other
+  pages of the same book. The text is the site's own copy in justified serif columns on the content column, and
+  ghost photographs (GHOST-01…06) are derived from existing site photography. It is decorative only:
+  `aria-hidden`, generated content (not selectable, not found by find-in-page), no pointer events. Strength
+  matches the reference (darkest ≈ 214 on 232; reference 206 on 228).
+- **Media on paper:** the Information film and My Book render multiply onto the sheet, so white disappears and
+  shadows print. The ghost shows faintly through them, as bleed-through does through printed images.
+- **Accessibility:** `--text-secondary` #6e6e73 → #5e5e63 (5.2:1 on paper); `--text-secondary-dark` #86868b →
+  #a1a1a6 (5.3:1 on charcoal; the Projects lead uses it). The logo-strip marks go from #86868b to #77777c. The
+  footer band becomes paper with a hairline rule.
+- **Not changed:** the case-study modal (black panel), the media tiles and History stage (#000), the Side Quests cards.

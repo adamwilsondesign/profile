@@ -1,5 +1,5 @@
 /* 05 Projects gallery. Full tiles ≈ viewport height; half row shares one height; 12 px seams; no card framing (D-026). */
-.projects { background: var(--surface-dark-band); padding: 0 0 12px; }
+.projects { background: var(--surface-dark-band) var(--paper-charcoal-texture) 0 0 / var(--paper-tile) repeat; padding: 0 0 12px; }
 /* D-036: tiles sit on the content column with 28 px corners (style references), not full-bleed. */
 .projects__grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--tile-gap); width: var(--tile-width); margin-inline: auto; }
 .projects__header { padding: 0 var(--content-inset) 48px; }   /* continuous band with History: its 144 px bottom padding is the gap */
@@ -13,7 +13,7 @@
 .ptile--half .ptile__media { height: max(600px, min(100vh - 2 * var(--tile-gap), 900px)); }
 .ptile__copy { padding: 80px 16px 152px; text-align: center; }
 .ptile__headline { margin: 0 auto; max-width: 980px; font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -0.015em; color: #f5f5f7; }
-.ptile__lead { margin: 32px auto 0; max-width: 735px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: #86868b; }   /* (m) reference lead colour */
+.ptile__lead { margin: 32px auto 0; max-width: 735px; font-size: 21px; line-height: 29px; font-weight: 600; letter-spacing: .011em; color: var(--text-secondary-dark); }   /* (m) reference #86868b, lifted for charcoal (D-039) */
 .ptile__lead strong { color: #f5f5f7; font-weight: 600; }
 .ptile--half .ptile__headline { font-size: 48px; line-height: 52px; letter-spacing: -0.003em; }
 .ptile--half .ptile__lead { max-width: 520px; font-size: 19px; line-height: 27px; }

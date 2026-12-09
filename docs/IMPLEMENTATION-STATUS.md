@@ -4,9 +4,13 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-08 (Stage 21)._
+_Last updated: 2026-12-09 (Stage 22)._
 
-**Current gate: mobile approval** (Stage 21, D-037, `docs/qa/mobile/REPORT.md`). The site was art-directed for
+**Current gate: paper surface approval** (Stage 22, D-039). The page is now pulp paper with a faint, mirrored
+bleed-through of other pages (text and photographs) behind the light sections; History and Projects are charcoal
+construction paper with no bleed-through. Text greys were darkened to keep 4.5:1. Section geometry is unchanged.
+
+Previous gate, still awaiting approval: **mobile approval** (Stage 21, D-037, `docs/qa/mobile/REPORT.md`). The site was art-directed for
 375, 390, 430, 768 and 1024 touch viewports: a pinned portrait hero film, a square Information render, portrait art on
 portrait tablets, Projects headline and pass fixes, 44 px touch targets, safe areas, and a larger logo strip and book.
 History and Projects share one dark band. Results: 0 overflow and 0 small touch targets at all five viewports;
@@ -78,3 +82,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 19 — Cleanup (History 1440 stage + masks, Projects titles/glass pass/hysteresis/modal veils + morph, hero paragraph, copy cleanup, SQ pause removed; D-035) | Regression re-run; **Stage 19 cleanup approval gate** |
 | 2026-12-08 | Stage 20 — Rounded-tile system from the user's DESIGN.md style references (hero film, History stage, Projects media as 28 px tiles on the content column; inset rounded case-study images; 600-weight display type; D-036) | Regression re-run; **Stage 20 rounded-tile approval gate** |
 | 2026-12-08 | Stage 21 — Independent mobile and tablet art direction (5 viewports; portrait hero film HERO-VID-02, square Information render INFO-VID-02, portrait tablet art, Projects small headlines + pass rail, touch targets, safe areas, shared History/Projects dark band; D-037; emulation only) | Regression re-run; **mobile approval gate** |
+| 2026-12-09 | Stage 22 — Paper surfaces (pulp paper + bleed-through text and photos behind light sections, charcoal paper for the dark band; own procedural textures PAPER-01/02, ghost photos GHOST-01…06; text greys darkened; D-039). Also D-038 Side Quests play/pause restored | Regression re-run; **paper surface approval gate** |

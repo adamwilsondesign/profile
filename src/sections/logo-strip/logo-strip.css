@@ -1,5 +1,5 @@
 /* 02 Logo strip — provisional geometry (no reference; spec 02 §4). */
-.logo-strip { --gap: 88px; --cap: 26px; background: var(--surface); padding: 96px 0 64px; /* Stage 16: top 64 → 96 */ color: #86868b; }
+.logo-strip { --gap: 88px; --cap: 26px; background: var(--surface); padding: 96px 0 64px; /* Stage 16: top 64 → 96 */ color: #77777c; }
 .logo-strip__viewport { overflow: hidden;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
           mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
