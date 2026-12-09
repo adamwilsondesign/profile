@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:13:45.641Z",
+ "generated": "2026-12-09T21:05:42.555Z",
  "method": "Chromium device emulation + CDP touch events (no physical device)",
  "checks": [
   {
@@ -44,7 +44,7 @@
    "pass": true,
    "value": {
     "before": 7371,
-    "after": 7664
+    "after": 7656
    }
   },
   {
@@ -118,7 +118,7 @@
       758,
       167
      ],
-     "scrollTop": 1211,
+     "scrollTop": 1087,
      "vis": "1"
     }
    }

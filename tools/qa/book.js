@@ -26,7 +26,7 @@ const want = p => { for (let k = 1; k < PACE.length; k++) { const [p1, f1] = PAC
 const st = page => page.evaluate(() => ({ y: Math.round(scrollY), p: window.__book.p, f: window.__book.frame }));
 
 async function geometry(b, vpn) {
-  const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(500);
+  const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(1200);   // at-rest geometry: past the D-034 header reveal (≈0.5 s + trigger)
   const g = await page.evaluate(() => {
     const q = s => document.querySelector(s), R = e => { const r = e.getBoundingClientRect(); return [+r.x.toFixed(1), +r.y.toFixed(1), +r.width.toFixed(1), +r.height.toFixed(1)]; };
     const fs = e => parseFloat(getComputedStyle(e).fontSize);

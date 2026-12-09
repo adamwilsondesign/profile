@@ -399,3 +399,8 @@ with dark backgrounds use a charcoal construction paper texture … with no blee
   #a1a1a6 (5.3:1 on charcoal; the Projects lead uses it). The logo-strip marks go from #86868b to #77777c. The
   footer band becomes paper with a hairline rule.
 - **Not changed:** the case-study modal (black panel), the media tiles and History stage (#000), the Side Quests cards.
+- **Verification (Stage 22):** homepage 90/90, case-study modal 171/171, Side Quests 71/71, Leadership 75/75,
+  My Book 60/60 (its geometry check now waits 1.2 s for the header reveal to settle), motion polish 22/22, mobile
+  touch checks 18/18, mobile audit 0 overflow and 0 small targets at 5 viewports. The bleed-through layers live
+  outside `<main>`, so the document structure is unchanged. Chromium only; Safari and real-device rendering of the
+  multiply blends and per-glyph text-shadow is untested.
