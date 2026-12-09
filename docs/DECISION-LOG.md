@@ -456,3 +456,15 @@ Source: the user, 2026-12-09. Authority: §4 item 1. Supersedes D-036's 28 px ro
     now targets `#contact`. *Open decision:* no form endpoint exists, so the form validates and says nothing was sent.
   - **Footer:** the existing provisional footer, now repeating the nav links.
 - **Ghost bleed-through:** the lower sheet now ends at Leadership, so Speaking and the form sit on clean paper.
+- **Verification (D-041):**
+  - Logo grid 30/30: 18 marks, 3 × 6 (6 × 3 on phones), no animations, no hover change, marks fit their cells at 6
+    viewports. Tablet type drops to 14 px because "FENWICK LABS" overflowed its cell at 768.
+  - Homepage 100/100: new order ending `#speaking → #contact`, footer links = the nav, form fields required, no
+    external action.
+  - Modal 171/171, Side Quests 71/71, Leadership 75/75 (tile radius now 0), My Book 60/60, motion polish 22/22,
+    mobile touch 18/18, overflow clean.
+  - Mobile audit: 0 overflow and 0 small targets at 5 viewports. The footer links first measured 15 px high and are
+    now 44 px boxes.
+  - A whole-page scan found 0 elements with a non-zero border radius at 1440 and 390. The form, with no endpoint,
+    reports the validation error, then "not connected yet".
+  - Chromium only.

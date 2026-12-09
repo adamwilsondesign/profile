@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:32:05.104Z",
+ "generated": "2026-12-09T22:34:19.040Z",
  "method": "Chromium device emulation + CDP touch events (no physical device)",
  "checks": [
   {
@@ -37,17 +37,17 @@
     "g0": 0,
     "g1": {
      "sl": 341,
-     "y": 7323
+     "y": 7703
     },
-    "y": 7323
+    "y": 7703
    }
   },
   {
    "name": "390 vertical swipe over the gallery scrolls the page",
    "pass": true,
    "value": {
-    "before": 7323,
-    "after": 7617
+    "before": 7703,
+    "after": 7997
    }
   },
   {
@@ -57,9 +57,9 @@
     "l0": 0,
     "l1": {
      "sl": 331,
-     "y": 8934
+     "y": 9314
     },
-    "y": 8934
+    "y": 9314
    }
   },
   {
@@ -72,9 +72,9 @@
     },
     "h1": {
      "sl": 245,
-     "y": 2711
+     "y": 3091
     },
-    "y": 2711
+    "y": 3091
    }
   },
   {
@@ -121,7 +121,7 @@
       758,
       167
      ],
-     "scrollTop": 1189,
+     "scrollTop": 1184,
      "vis": "1"
     }
    }
