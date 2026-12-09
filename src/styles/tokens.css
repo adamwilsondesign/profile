@@ -1,7 +1,7 @@
 /* Design tokens — values traced in docs/DESIGN-SYSTEM.md. (measured) unless noted. */
 :root {
   --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* D-004 substitute */
-  --nav-height: 0px;                 /* D-006: menu deferred */
+  --nav-height: 52px;                /* D-040: user-specified nav bar (D-006 offset variable) */
   --content-width: min(87.5vw, 1260px);
   --content-inset: calc((100vw - var(--scrollbar, 0px) - var(--content-width)) / 2);
 
@@ -10,9 +10,9 @@
   --text-primary-dark: #f5f5f7;
   --text-secondary-dark: #a1a1a6;  /* D-039: 5.3:1 on charcoal paper (was #86868b on black) */
   --surface: transparent;          /* D-039: sections are see-through onto the page's paper */
-  --paper: #e8e7e4;                 /* light pulp paper (own procedural texture, tools/media/paper/make.py) */
+  --paper: #f0efec;                 /* light pulp paper (own procedural texture, tools/media/paper/make.py) */
   --paper-texture: url('/media/paper/paper-light.webp');
-  --paper-charcoal: #2e2e2e;        /* charcoal construction paper, dark sections, no bleed-through */
+  --paper-charcoal: #1d1d1e;        /* charcoal construction paper, dark sections, no bleed-through */
   --paper-charcoal-texture: url('/media/paper/paper-charcoal.webp');
   --paper-tile: 512px;              /* 1024 px tiles at 2× density */
   --surface-band: #f5f5f7;

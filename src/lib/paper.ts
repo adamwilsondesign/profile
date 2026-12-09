@@ -9,6 +9,9 @@ import * as site from '../content/site';
 // Light sheets: [first element, last element]. Each sheet is one continuous "page" behind those sections.
 const SHEETS: [string, string][] = [['.hero__copy', '#information'], ['#side-quests', '#closing']];
 const PHOTOS = [1, 2, 3, 4, 5, 6].map(i => `/media/paper/ghost-${i}.jpg`);
+// D-040: no bleed-through behind the animated renders. The ghost fades out (FEATHER px) across each one's full band.
+const CLEAR = ['.information__stage', '.book__media'];
+const FEATHER = 56;
 
 /** Every sentence-length string in the site's content: the ghost pages are other pages of the same book. */
 function pool(): string[] {
@@ -55,6 +58,16 @@ export function mountPaper(app: HTMLElement) {
       if (!ea || !eb) { el.hidden = true; continue; }
       const t = ea.getBoundingClientRect().top - top0, bt = eb.getBoundingClientRect().bottom - top0;
       el.style.top = `${Math.round(t)}px`; el.style.height = `${Math.max(0, Math.round(bt - t))}px`;
+      // Vertical mask: opaque, with a feathered gap over each animated render inside this sheet.
+      const stops: string[] = [];
+      for (const c of CLEAR) for (const m of document.querySelectorAll<HTMLElement>(c)) {
+        const r = m.getBoundingClientRect(), y0 = r.top - top0 - t, y1 = r.bottom - top0 - t;
+        if (y1 < 0 || y0 > bt - t) continue;
+        stops.push(`#000 ${Math.round(y0 - FEATHER)}px`, `transparent ${Math.round(y0 + FEATHER * .4)}px`,
+          `transparent ${Math.round(y1 - FEATHER * .4)}px`, `#000 ${Math.round(y1 + FEATHER)}px`);
+      }
+      const mask = stops.length ? `linear-gradient(#000 0, ${stops.join(', ')})` : '';
+      el.style.maskImage = mask; el.style.setProperty('-webkit-mask-image', mask);
     }
   };
   const schedule = () => { if (!queued) queued = requestAnimationFrame(place); };

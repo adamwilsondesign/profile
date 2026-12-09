@@ -1,0 +1,42 @@
+/* D-040 · Nav bar: Intro, History, Projects | LOGO | Writing, Leadership, Contact. 52 px, the D-006 offset variable.
+   Opaque paper so the page scrolls beneath a still bar; charcoal over the dark band. */
+.nav { position: fixed; z-index: 50; top: 0; left: 0; right: 0; height: var(--nav-height);
+  background: var(--paper) var(--paper-texture) 0 0 / var(--paper-tile) repeat; color: var(--text-primary);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .07); transition: background-color .25s linear, color .25s linear, box-shadow .25s linear; }
+.nav[data-tone='dark'] { background: var(--paper-charcoal) var(--paper-charcoal-texture) 0 0 / var(--paper-tile) repeat;
+  color: var(--text-primary-dark); box-shadow: 0 1px 0 rgba(255, 255, 255, .07); }
+.nav__inner { width: var(--tile-width); height: 100%; margin: 0 auto; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.nav__links { display: flex; gap: 32px; margin: 0; padding: 0; list-style: none; }
+.nav__links--right { justify-content: flex-end; }
+.nav__links a, .nav__panel a { color: inherit; text-decoration: none; font-size: 14px; line-height: 20px; letter-spacing: -.016em; opacity: .72;
+  transition: opacity var(--dur-control, .2s) linear; }
+.nav__links a { display: inline-block; padding: 12px 10px; margin: 0 -10px; }   /* 44 px hit box; negative margin keeps the visual spacing */
+.nav__links a:hover, .nav__links a[aria-current] { opacity: 1; }
+.nav__links a[aria-current] { font-weight: 600; }
+.nav a:focus-visible, .nav button:focus-visible { outline: 2px solid #0071e3; outline-offset: 4px; border-radius: 4px; }
+
+/* Centre logo: hidden until the hero logo reaches the top of the film, then rises in (Apple pass timing). */
+.nav__logo { grid-column: 2; display: flex; align-items: center; gap: 7px; padding: 0 16px; height: 44px; color: inherit; text-decoration: none;
+  font-size: 17px; line-height: 21px; font-weight: 600; letter-spacing: -.01em; opacity: 0; translate: 0 8px; visibility: hidden;
+  transition: opacity .3s linear, translate .45s cubic-bezier(.25, .1, .25, 1), visibility 0s .45s; }
+.nav__logo img { width: 24px; height: 20px; }
+.nav[data-tone='dark'] .nav__logo img { filter: invert(1); }
+.nav[data-docked='true'] .nav__logo { opacity: 1; translate: 0 0; visibility: visible; transition: opacity .3s linear, translate .45s cubic-bezier(.25, .1, .25, 1), visibility 0s; }
+/* The hero's own logo hands over at the same moment. */
+html[data-hero-logo='docked'] .hero .hero__logo { opacity: 0; transition: opacity .2s linear; }
+html[data-hero-logo='hero'] .hero .hero__logo { transition: opacity .3s linear; }   /* only after a first docking: the load intro stays instant (D-034) */
+
+.nav__menu { display: none; }
+.nav__panel { position: absolute; top: 100%; left: 0; right: 0; background: inherit; box-shadow: inherit; padding: 8px 0 20px; }
+.nav__panel ul { width: var(--tile-width); margin: 0 auto; padding: 0; list-style: none; }
+.nav__panel a { display: block; padding: 12px 0; font-size: 21px; line-height: 25px; font-weight: 600; opacity: 1; }
+.nav__panel a[aria-current] { color: #0071e3; }
+
+@media (max-width: 1068px) { .nav__links { gap: 22px; } .nav__links a { font-size: 13px; } }
+@media (max-width: 734px) {
+  :root { --nav-height: 48px; }
+  .nav__links { display: none; }
+  .nav__menu { display: block; grid-column: 3; justify-self: end; height: 44px; padding: 0 2px 0 14px; font-size: 14px; line-height: 20px; font-weight: 500; }
+}
+@media (min-width: 735px) { .nav__panel { display: none; } }
+@media (prefers-reduced-motion: reduce) { .nav, .nav__logo, .hero .hero__logo { transition: none !important; } .nav__logo { translate: none; } }

@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: var(--nav-height); }   /* D-040: anchors land under the nav bar */
 body {
   margin: 0; background: var(--paper) var(--paper-texture) 0 0 / var(--paper-tile) repeat; color: var(--text-primary);
   font-family: var(--font-sans); font-size: 17px; line-height: 25px; letter-spacing: -0.022em;

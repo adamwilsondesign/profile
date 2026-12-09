@@ -49,10 +49,10 @@ def fibres(count, length, width_px, amp, light):
     return img
 
 
-def save(name, lum, tint):
+def save(name, lum, tint, q=82):   # low-amplitude grain needs a high quality, or WebP flattens it into blocks
     rgb = np.clip(np.stack([lum + t for t in tint], -1), 0, 255).astype(np.uint8)
     OUT.mkdir(parents=True, exist_ok=True)
-    Image.fromarray(rgb).save(OUT / f'{name}.webp', quality=82, method=6)
+    Image.fromarray(rgb).save(OUT / f'{name}.webp', quality=q, method=6)
     print(name, rgb.reshape(-1, 3).mean(0).round(1), rgb.reshape(-1, 3).std(0).round(1), (OUT / f'{name}.webp').stat().st_size // 1024, 'KB')
 
 
@@ -61,15 +61,16 @@ tooth = shade(band(2.5, 28, 0.6), 4.6)            # raking-light tooth, as in th
 grain = band(1.2, 6, 0.0) * 1.6                    # fine pulp grain
 mottle = band(24, 96, 0.8) * 0.9                   # very slight cloud, kept below 1 level
 fl = fibres(260, (6, 22), 1, 3.0, light=False) * (rng.random((N, N)) > .3)
-light = 232.0 + tooth + grain + mottle + fl
-save('paper-light', light, (0.4, -0.2, -2.0))      # warm neutral: ≈ #e8e7e4 (reference 228/227/225 with ghosting)
+light = 240.0 + tooth + grain + mottle + fl      # D-040: +8 levels lighter (user: 'a little too dark')
+save('paper-light', light, (0.4, -0.2, -1.6))      # warm neutral ≈ #f0efec
 
-# ── Charcoal construction paper: felted mottle, coarse fibre, sparse light specks, no bleed-through.
-felt = band(5, 90, 1.0) * 2.9
-fine = band(1.2, 4, 0.0) * 3.0
-tooth_d = shade(band(2, 16, 0.4), 1.6)
-fib = fibres(900, (8, 40), 1, 2.6, light=True) + fibres(600, (6, 30), 1, 2.4, light=False)
-specks = np.zeros((N, N)); idx = rng.integers(0, N, (int(N * N / 26000), 2)); specks[idx[:, 0], idx[:, 1]] = 55
-specks = np.maximum(specks, .6 * (np.roll(specks, 1, 0) + np.roll(specks, 1, 1)) / 2)
-dark = 46.0 + felt + fine + tooth_d + fib + specks
-save('paper-charcoal', dark, (0, 0, 0.6))         # ≈ #2e2e2e (reference 46/46/46)
+# ── Charcoal construction paper: fine felt, short fibres, a few soft specks, no bleed-through.
+# D-040 (user: 'too light, too textured, texture too large'): darker base, about half the amplitude, features about
+# a third of the size.
+felt = band(2, 22, 0.8) * 1.3
+fine = band(1.2, 3, 0.0) * 1.5
+tooth_d = shade(band(1.5, 6, 0.3), 0.8)
+fib = fibres(700, (4, 14), 1, 1.3, light=True) + fibres(500, (3, 12), 1, 1.2, light=False)
+specks = np.zeros((N, N)); idx = rng.integers(0, N, (int(N * N / 60000), 2)); specks[idx[:, 0], idx[:, 1]] = 18
+dark = 29.0 + felt + fine + tooth_d + fib + specks
+save('paper-charcoal', dark, (0, 0, 0.5), q=95)         # ≈ #1d1d1e

@@ -12,6 +12,14 @@ export const BP = {
   heroStacked: '(max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse)',
 } as const;
 
+// D-040 · Nav bar, as specified by the user: "Intro, History, Projects, LOGO, Writing, Leadership, Contact".
+// The logo docks in the centre when the hero logo reaches the top of the hero film. Targets are section ids.
+export const nav = {
+  label: 'Sections',
+  left: [{ label: 'Intro', href: '#information' }, { label: 'History', href: '#history' }, { label: 'Projects', href: '#projects' }],
+  right: [{ label: 'Writing', href: '#my-book' }, { label: 'Leadership', href: '#leadership' }, { label: 'Contact', href: '#closing' }],
+};
+
 export const hero = {
   logo: { src: '/brand/logo-temporary.svg', label: 'Adam Wilson', temporary: true },
   headline: ['Designing what', 'comes next.'],

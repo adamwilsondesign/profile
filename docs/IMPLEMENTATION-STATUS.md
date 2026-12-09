@@ -6,7 +6,11 @@ separately.
 
 _Last updated: 2026-12-09 (Stage 22)._
 
-**Current gate: paper surface approval** (Stage 22, D-039). The page is now pulp paper with a faint, mirrored
+**Current gate: paper surface + nav approval** (Stage 22, D-039 + D-040). There is now a nav bar (Intro, History,
+Projects, logo, Writing, Leadership, Contact) with the logo docking from the hero. The hero paper holds still during
+the pin, the light paper is lighter, the charcoal is darker and finer, and there is no ghost behind the animated renders.
+
+D-039: The page is now pulp paper with a faint, mirrored
 bleed-through of other pages (text and photographs) behind the light sections; History and Projects are charcoal
 construction paper with no bleed-through. Text greys were darkened to keep 4.5:1. Section geometry is unchanged.
 
@@ -56,7 +60,7 @@ creative-direction gate (`docs/qa/creative/REPORT.md`) is still awaiting approva
 | 08 | Leadership | **Interaction QA passed — awaiting approval** | passed (`docs/qa/leadership/REPORT.md`, 75/75 checks) | Temporary: 4 NASA public-domain documentary photographs (LEAD-01…04; LEAD-02 replaced, D-032), placeholder partner names | D-030 approval; partner list, descriptions, photography |
 | 09 | Final CTA | **Provisional — implemented, awaiting approval** | passed (`docs/qa/homepage/REPORT.md`, 90/90 homepage checks) | None (typographic); placeholder statement, no action configured | Creative direction: message, action + destination |
 | 10 | Footer | **Provisional — implemented, awaiting approval** | passed (same report) | None; name + copyright + "Private working draft." | Content, links, legal wording |
-| — | Menu | Deferred | — | — | Separate design (no header/nav rendered; anchors in place) |
+| — | Nav bar | **Implemented — awaiting approval** (D-040) | checked (docking, tone, anchors, phone menu) | Temporary logo | Confirm targets for Intro / Writing / Contact; phone Menu adaptation |
 
 Reference verification: complete for all seven referenced sections (see REFERENCE-REGISTRY, incl. known gaps).
 

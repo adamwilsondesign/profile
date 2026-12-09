@@ -34,7 +34,8 @@ const to = (page, sel, off = 0) => page.evaluate(([s, o]) => { const y = documen
     check('390 hero tile is portrait and pinned (sticky)', hero.h > hero.w * 1.8 && hero.sticky === 'sticky', hero);
     await page.evaluate(() => scrollTo(0, 300)); await sleep(300);
     const pinned = await page.evaluate(() => Math.round(document.querySelector('.hero__media').getBoundingClientRect().top));
-    check('390 hero film stays pinned while the lockup scrolls', pinned === 12, pinned);
+    const navH = await page.evaluate(() => document.querySelector('.nav').offsetHeight);   // D-040: pinned under the nav bar
+    check('390 hero film stays pinned while the lockup scrolls', pinned === navH + 12, { pinned, navH });
     // Side Quests: horizontal swipe moves the gallery, not the page
     let y = await to(page, '.sq__gallery', -120); await sleep(900);
     const g0 = await page.evaluate(() => document.querySelector('.sq__gallery').scrollLeft);

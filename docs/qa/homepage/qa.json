@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:06:26.391Z",
+ "generated": "2026-12-09T21:33:58.621Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -21,13 +21,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12833,
-   "footBottom": 12833,
+   "docH": 12781,
+   "footBottom": 12781,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -52,13 +69,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12212,
-   "footBottom": 12212,
+   "docH": 12160,
+   "footBottom": 12160,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -83,13 +117,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11537,
-   "footBottom": 11537,
+   "docH": 11485,
+   "footBottom": 11485,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -114,13 +165,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10739,
-   "footBottom": 10739,
+   "docH": 10687,
+   "footBottom": 10687,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -145,13 +213,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11055,
-   "footBottom": 11055,
+   "docH": 11003,
+   "footBottom": 11003,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -176,13 +261,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10324,
-   "footBottom": 10324,
+   "docH": 10276,
+   "footBottom": 10276,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -207,13 +309,30 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10150,
-   "footBottom": 10150,
+   "docH": 10102,
+   "footBottom": 10102,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -238,20 +357,37 @@
    "closingHeading": "More to come.",
    "closingInteractive": 0,
    "closingAlign": "center",
-   "banners": 0,
+   "banners": 2,
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLogo": true,
+   "navFixed": true,
    "fixedTop": 0,
-   "links": [],
+   "links": [
+    "#information",
+    "#history",
+    "#projects",
+    "#hero",
+    "#my-book",
+    "#leadership",
+    "#closing",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#closing"
+   ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 9845,
-   "footBottom": 9845,
+   "docH": 9797,
+   "footBottom": 9797,
    "h1": 1,
    "h2": 7,
    "year": 2026
   }
  },
  "anchors": {
-  "1440x900 #hero": 0,
+  "1440x900 #hero": -52,
   "1440x900 #logos": 0,
   "1440x900 #information": 0,
   "1440x900 #history": 0,
@@ -259,8 +395,8 @@
   "1440x900 #side-quests": 0,
   "1440x900 #my-book": 0,
   "1440x900 #leadership": 0,
-  "1440x900 #closing": 452,
-  "390x844 #hero": 0,
+  "1440x900 #closing": 400,
+  "390x844 #hero": -48,
   "390x844 #logos": 0,
   "390x844 #information": 0,
   "390x844 #history": 0,
@@ -268,7 +404,7 @@
   "390x844 #side-quests": 0,
   "390x844 #my-book": 0,
   "390x844 #leadership": 0,
-  "390x844 #closing": 499
+  "390x844 #closing": 451
  },
  "transition": {
   "1440x900": {
@@ -303,7 +439,7 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "12833 / 12833"
+   "detail": "12781 / 12781"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
@@ -318,9 +454,9 @@
    "ok": true
   },
   {
-   "name": "1920x1080: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "1920x1080: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "1920x1080: no mailto/tel links anywhere",
@@ -342,7 +478,7 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "12212 / 12212"
+   "detail": "12160 / 12160"
   },
   {
    "name": "1440x900: footer identity + copyright year",
@@ -357,9 +493,9 @@
    "ok": true
   },
   {
-   "name": "1440x900: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "1440x900: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "1440x900: no mailto/tel links anywhere",
@@ -381,7 +517,7 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "11537 / 11537"
+   "detail": "11485 / 11485"
   },
   {
    "name": "1280x800: footer identity + copyright year",
@@ -396,9 +532,9 @@
    "ok": true
   },
   {
-   "name": "1280x800: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "1280x800: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "1280x800: no mailto/tel links anywhere",
@@ -420,7 +556,7 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "10739 / 10739"
+   "detail": "10687 / 10687"
   },
   {
    "name": "1024x768: footer identity + copyright year",
@@ -435,9 +571,9 @@
    "ok": true
   },
   {
-   "name": "1024x768: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "1024x768: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "1024x768: no mailto/tel links anywhere",
@@ -459,7 +595,7 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "11055 / 11055"
+   "detail": "11003 / 11003"
   },
   {
    "name": "768x1024: footer identity + copyright year",
@@ -474,9 +610,9 @@
    "ok": true
   },
   {
-   "name": "768x1024: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "768x1024: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "768x1024: no mailto/tel links anywhere",
@@ -498,7 +634,7 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "10324 / 10324"
+   "detail": "10276 / 10276"
   },
   {
    "name": "430x932: footer identity + copyright year",
@@ -513,9 +649,9 @@
    "ok": true
   },
   {
-   "name": "430x932: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "430x932: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "430x932: no mailto/tel links anywhere",
@@ -537,7 +673,7 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "10150 / 10150"
+   "detail": "10102 / 10102"
   },
   {
    "name": "390x844: footer identity + copyright year",
@@ -552,9 +688,9 @@
    "ok": true
   },
   {
-   "name": "390x844: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "390x844: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "390x844: no mailto/tel links anywhere",
@@ -576,7 +712,7 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "9845 / 9845"
+   "detail": "9797 / 9797"
   },
   {
    "name": "375x667: footer identity + copyright year",
@@ -591,9 +727,9 @@
    "ok": true
   },
   {
-   "name": "375x667: menu deferred (no header/nav/banner, nothing fixed at top)",
+   "name": "375x667: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "0 / 0"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
   },
   {
    "name": "375x667: no mailto/tel links anywhere",
@@ -602,7 +738,7 @@
   {
    "name": "1440x900: anchor #hero lands on its section",
    "ok": true,
-   "detail": "top 0"
+   "detail": "top -52"
   },
   {
    "name": "1440x900: anchor #logos lands on its section",
@@ -642,12 +778,12 @@
   {
    "name": "1440x900: anchor #closing lands on its section",
    "ok": true,
-   "detail": "top 452"
+   "detail": "top 400"
   },
   {
    "name": "390x844: anchor #hero lands on its section",
    "ok": true,
-   "detail": "top 0"
+   "detail": "top -48"
   },
   {
    "name": "390x844: anchor #logos lands on its section",
@@ -687,7 +823,7 @@
   {
    "name": "390x844: anchor #closing lands on its section",
    "ok": true,
-   "detail": "top 499"
+   "detail": "top 451"
   }
  ],
  "summary": {

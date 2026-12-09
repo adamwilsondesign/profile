@@ -47,7 +47,7 @@ Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by
 | text-primary | `#1d1d1f` | `#f5f5f7` |
 | text-secondary | `#6e6e73` | `#86868b` |
 | caption-on-light-media | `rgba(0,0,0,.88)` | — |
-| surface | **Paper** (D-039): `--paper` `#e8e7e4` + `paper-light.webp` tile, edge to edge on the page; sections are transparent | **Charcoal paper** (D-039): `--paper-charcoal` `#2e2e2e` + `paper-charcoal.webp` (History + Projects); stages and media stay `#000` |
+| surface | **Paper** (D-039/D-040): `--paper` `#f0efec` + `paper-light.webp` tile, edge to edge on the page; sections are transparent | **Charcoal paper** (D-039/D-040): `--paper-charcoal` `#1d1d1e` + `paper-charcoal.webp` (History + Projects); stages and media stay `#000` |
 | control-fill-light | `rgba(210,210,215,.64)` | — |
 | control-fill-dark | — | `rgba(42,42,45,.72)`; touch close `rgba(73,73,76,.725)` |
 | accent | Apple uses blue (`#0071e3`-like) on the Projects ⊕ icon — **not adopted** as a decision; site accent is a design decision. **In use (provisional):** `#0071e3` for every action (Projects ⊕, Book CTA, focus ring) — open question for the user (D-032) |
@@ -59,7 +59,14 @@ Typeface: **open decision** — SF Pro cannot be used. Candidates to evaluate by
   columns on `--tile-width` with a `3 × --tile-gap` gutter and 72 px (small: 44 px, one column) page margins. Ghost
   photographs sit in the columns at 4:3. Strength matches the user's reference: darkest ghost pixels ≈ 214 on a
   232 paper (reference 206 on 228). Two sheets: hero copy → Information, Side Quests → closing. Never on charcoal.
-- White-backed renders (Information film, My Book) use `mix-blend-mode: multiply` so they print onto the sheet.
+- White-backed renders (Information film, My Book) use `mix-blend-mode: multiply` so they print onto the sheet; the
+  ghost is masked out across their band (D-040).
+- Pinned layers carry their own paper (`.hero__sticky`), so the paper never slides past still content (D-040).
+
+### Nav bar (D-040)
+Fixed, 52 px (48 phones), on the content column: links 14/20 (13 at medium) at 72 % opacity, current 100 % w600;
+32 px gaps (22 medium); centre logo 17/21 w600 with a 24×20 mark, docks from the hero. Paper, or charcoal over the dark
+band, with a 1 px hairline. Phones: centre logo + Menu (panel links 21/25 w600).
 - Text greys were darkened for the paper: `--text-secondary` `#5e5e63` (5.2:1), `--text-secondary-dark` `#a1a1a6`
   (5.3:1 on charcoal).
 

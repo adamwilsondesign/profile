@@ -21,6 +21,9 @@ async function structure(b, vpn) {
       closingHeading: closing?.querySelector('h2')?.innerText, closingInteractive: closing ? closing.querySelectorAll('a, button, input, form').length : -1,
       closingAlign: closing && getComputedStyle(closing.querySelector('h2')).textAlign,
       banners: document.querySelectorAll('header, [role=banner], [role=navigation], nav').length,
+      navLinks: [...document.querySelectorAll('.nav__links a')].map(a => a.textContent + a.getAttribute('href')).join(','),
+      navLogo: !!document.querySelector('.nav__inner > .nav__logo'),
+      navFixed: (n => !!n && getComputedStyle(n).position === 'fixed' && n.getBoundingClientRect().top === 0)(document.querySelector('header.nav')),
       fixedTop: [...document.querySelectorAll('body *')].filter(e => { const c = getComputedStyle(e); return c.position === 'fixed' && e.offsetParent !== null && e.getBoundingClientRect().top < 80 && e.tagName !== 'DIALOG'; }).length,
       links, mailOrTel: links.filter(h => /^(mailto|tel):/i.test(h)).length,
       ariaHiddenRunout: [...main.children].filter(e => e.getAttribute('aria-hidden') === 'true' && !e.id).length,
@@ -37,7 +40,9 @@ async function structure(b, vpn) {
   check(`${vpn}: footer identity + copyright year`, /Adam Wilson/.test(s.footerText) && s.footerText.includes(`© ${s.year}`));
   check(`${vpn}: footer has no invented links`, s.footerLinks === 0);
   check(`${vpn}: closing statement present, centred, no action while unconfigured`, !!s.closingHeading && s.closingAlign === 'center' && s.closingInteractive === 0);
-  check(`${vpn}: menu deferred (no header/nav/banner, nothing fixed at top)`, s.banners === 0 && s.fixedTop === 0, `${s.banners} / ${s.fixedTop}`);
+  // D-040: the user-specified nav bar (supersedes the deferred-menu check): one header + nav, the only fixed element at the top
+  check(`${vpn}: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)`, s.banners === 2 && s.navFixed && s.navLogo &&
+    s.navLinks === 'Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing', `${s.banners} / ${s.fixedTop} / ${s.navLinks}`);
   check(`${vpn}: no mailto/tel links anywhere`, s.mailOrTel === 0);
   await ctx.close();
 }
@@ -46,11 +51,13 @@ async function anchors(b, vpn) {
   for (const id of ORDER) {
     const { ctx, page } = await open(b, vpn, { query: '#' + id });
     await page.waitForTimeout(400);
-    const top = await page.evaluate(id => Math.round(document.getElementById(id).getBoundingClientRect().top), id);
+    // D-040: anchors land just under the fixed nav bar (scroll-padding-top = --nav-height)
+    const top = await page.evaluate(id => Math.round(document.getElementById(id).getBoundingClientRect().top - document.querySelector('.nav').offsetHeight), id);
     const max = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight - scrollY);
     out.anchors[`${vpn} #${id}`] = top;
     // at the page end the browser cannot scroll further: the section is then fully below the top, with no scroll left
-    check(`${vpn}: anchor #${id} lands on its section`, Math.abs(top) <= 1 || (top > 0 && max <= 1), `top ${top}`);
+    const atPageTop = await page.evaluate(id => scrollY === 0 && document.getElementById(id).getBoundingClientRect().top + scrollY < 1, id);   // #hero: nothing above to scroll
+    check(`${vpn}: anchor #${id} lands on its section`, Math.abs(top) <= 1 || (top > 0 && max <= 1) || atPageTop, `top ${top}`);
     await ctx.close();
   }
 }

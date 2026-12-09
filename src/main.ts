@@ -14,6 +14,8 @@ import { mountLeadership } from './sections/leadership/leadership';
 import { mountClosing } from './sections/closing/closing';
 import { mountFooter } from './sections/footer/footer';
 import { mountPaper } from './lib/paper';
+import { mountNav } from './sections/nav/nav';
+import './sections/nav/nav.css';
 
 const app = document.getElementById('app')!;
 mountHero(app);
@@ -27,4 +29,5 @@ mountLeadership(app);
 mountClosing(app);       // 09 provisional
 mountFooter();           // 10 provisional (after <main>)
 mountCaseStudy();
+mountNav();            // D-040 user-specified nav bar (after the hero, which it docks against)
 mountPaper(app);       // D-039 bleed-through behind the light sections

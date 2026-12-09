@@ -404,3 +404,34 @@ with dark backgrounds use a charcoal construction paper texture … with no blee
   touch checks 18/18, mobile audit 0 overflow and 0 small targets at 5 viewports. The bleed-through layers live
   outside `<main>`, so the document structure is unchanged. Chromium only; Safari and real-device rendering of the
   multiply blends and per-glyph text-shadow is untested.
+
+## D-040 · Nav bar, still hero paper, lighter paper, finer charcoal, no ghost over renders (user-directed, awaiting approval)
+Source: the user, 2026-12-09. Authority: §4 item 1. Supersedes D-006's deferral of the menu (the offset variable is kept).
+- **Nav bar** (user-specified, not invented): "Intro, History, Projects, LOGO, Writing, Leadership, Contact". The bar is
+  fixed and 52 px tall (48 on phones), with opaque paper, so the page scrolls beneath a still bar. It turns charcoal
+  while History or Projects is under it. Links go to Intro `#information`, History `#history`, Projects `#projects`,
+  Writing `#my-book`, Leadership `#leadership`, Contact `#closing`; the logo goes back to the top. The current
+  section is shown (`aria-current`). Anchor scrolling is smooth unless reduced motion is set, and lands under the
+  bar. Labels and targets are in `content/site.ts → nav`.
+  *Assumptions to confirm:* "Intro" → Information section; "Writing" → My Book; "Contact" → the closing section.
+- **Logo docking:** when the hero logo's top reaches the top of the hero film (bar height + tile gap), the centre
+  logo rises in (0.3 s fade, 0.45 s rise) and the hero logo fades out; scrolling back reverses it.
+  IntersectionObserver only.
+- **Phones (provisional adaptation):** the six links don't fit at 375–430 px, so the bar shows the centre logo and a
+  Menu button that opens the same six links (Escape, outside tap and link choice close it).
+- **Hero:** the paper around the pinned film belongs to the pinned layer (opaque paper on `.hero__sticky`), so it
+  holds still while the lockup scrolls over the film. Verified: identical pixels in the gutter between two scroll
+  positions during the pin, where the previous transparent version moved. The hero is now `100vh − bar`
+  (`100svh − bar` on phones).
+- **Paper:** light paper +8 levels (≈ #f0efec). Charcoal is darker (≈ #1d1d1e) with about half the grain
+  amplitude, and features about a third of the size. It is encoded at WebP q95, because q82 flattened the
+  low-amplitude grain into blocks.
+- **Ghost:** no bleed-through behind the animated renders. Each sheet's mask clears the full band of
+  `.information__stage` and `.book__media` with a 56 px feather.
+- **Verification (D-040):**
+  - Homepage 90/90 (the deferred-menu check is replaced by a nav check; anchors land under the bar).
+  - Case-study modal 171/171, Side Quests 71/71, Leadership 75/75, My Book 60/60, motion polish 22/22 (the load
+    intro is untouched: the hero-logo fade applies only after a first docking).
+  - Mobile touch checks 18/18 (the hero pins at bar + 12 px). Mobile audit: 0 overflow and 0 targets under 44 px at
+    5 viewports (nav links are 44 px padded boxes).
+  - Chromium only.

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:05:42.555Z",
+ "generated": "2026-12-09T21:32:05.104Z",
  "method": "Chromium device emulation + CDP touch events (no physical device)",
  "checks": [
   {
@@ -8,7 +8,7 @@
    "value": {
     "src": "aurora-portrait.mp4",
     "w": 341,
-    "h": 820,
+    "h": 772,
     "sticky": "sticky"
    }
   },
@@ -18,14 +18,17 @@
    "value": {
     "src": "aurora-portrait.mp4",
     "w": 341,
-    "h": 820,
+    "h": 772,
     "sticky": "sticky"
    }
   },
   {
    "name": "390 hero film stays pinned while the lockup scrolls",
    "pass": true,
-   "value": 12
+   "value": {
+    "pinned": 60,
+    "navH": 48
+   }
   },
   {
    "name": "390 Side Quests horizontal swipe moves the gallery only",
@@ -34,17 +37,17 @@
     "g0": 0,
     "g1": {
      "sl": 341,
-     "y": 7371
+     "y": 7323
     },
-    "y": 7371
+    "y": 7323
    }
   },
   {
    "name": "390 vertical swipe over the gallery scrolls the page",
    "pass": true,
    "value": {
-    "before": 7371,
-    "after": 7656
+    "before": 7323,
+    "after": 7617
    }
   },
   {
@@ -54,9 +57,9 @@
     "l0": 0,
     "l1": {
      "sl": 331,
-     "y": 8982
+     "y": 8934
     },
-    "y": 8982
+    "y": 8934
    }
   },
   {
@@ -69,9 +72,9 @@
     },
     "h1": {
      "sl": 245,
-     "y": 2759
+     "y": 2711
     },
-    "y": 2759
+    "y": 2711
    }
   },
   {
@@ -118,7 +121,7 @@
       758,
       167
      ],
-     "scrollTop": 1087,
+     "scrollTop": 1189,
      "vis": "1"
     }
    }
@@ -170,8 +173,8 @@
   }
  ],
  "chromeResize": {
-  "at844": 820,
-  "at764": 740,
+  "at844": 772,
+  "at764": 692,
   "note": "Chromium has no dynamic toolbar, so svh tracks the resized viewport here; on iOS/Android svh is fixed to the toolbar-expanded height and does not change when chrome hides."
  }
 }
