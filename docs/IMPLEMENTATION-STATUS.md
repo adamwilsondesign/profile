@@ -26,7 +26,7 @@ button. Open items:
 - Text baked into rendered images still says "temporary demo" etc. (`tools/media/projects/{fieldnotes,northline}.html`,
   `tools/media/sidequests/quests.html`, `tools/media/case/{tidewater,northline,fieldnotes}.html`,
   `tools/media/book/art.html`). Re-rendering is waiting on the user.
-- WCAG 2.2.2 risk from removing the Side Quests pause (D-035).
+- ~~WCAG 2.2.2 risk from removing the Side Quests pause (D-035).~~ Resolved: the play/pause button is restored, default playing (D-038).
 
 Previous gate, still awaiting approval: **motion-polish approval** (`docs/references/ipad-pro/MOTION.md`, D-034). Stage 18 measured
 Apple's iPad Pro page motion and adopted its language: header entrances, the floating-pass choreography (project CTA

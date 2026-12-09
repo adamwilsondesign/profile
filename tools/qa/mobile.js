@@ -33,8 +33,9 @@ const want = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(
       const lines = e => Math.round(e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight));
       const heads = [...document.querySelectorAll('h1, h2:not(.visually-hidden), h3, .information__headline, .closing__statement')].filter(vis).map(e => ({ sel: (e.className || e.tagName).toString().split(' ')[0], text: e.textContent.trim().slice(0, 40), size: parseFloat(getComputedStyle(e).fontSize), lines: lines(e), ...R(e) }));
       // touch targets: visible interactive elements; hit area includes ::before insets when present
-      const targets = [...document.querySelectorAll('button, a[href], [role=tab], input, summary')].filter(vis).map(e => {
-        const r = e.getBoundingClientRect(); const b = getComputedStyle(e, '::before'); let w = r.width, h = r.height;
+      const targets = [...document.querySelectorAll('button, a[href], [role=tab], input, summary')].filter(vis).filter(e => getComputedStyle(e).pointerEvents !== 'none').map(e => {
+        // layout size, not the transformed box: floating controls scale to 0.01 while out of view (D-034 pass)
+        const r = e.getBoundingClientRect(); const b = getComputedStyle(e, '::before'); let w = e.offsetWidth || r.width, h = e.offsetHeight || r.height;
         if (b.content !== 'none' && b.position === 'absolute') { const i = parseFloat(b.top) || 0; if (i < 0) { w -= 2 * i; h -= 2 * i; } }
         return { sel: (e.className || e.tagName).toString().split(' ')[0], label: (e.getAttribute('aria-label') || e.textContent).trim().slice(0, 30), w: Math.round(w), h: Math.round(h), x: Math.round(r.x), y: Math.round(r.y + scrollY) };
       });

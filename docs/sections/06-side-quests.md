@@ -82,3 +82,7 @@ behaviour.
 
 ## Stage 21 amendment (D-037, user-directed)
 The controls bottom offset adds `env(safe-area-inset-bottom)`. Portrait art reviewed at all five viewports; no change.
+
+
+## Stage 21 follow-up (D-038, user-directed)
+The play/pause button is back (56 px, right of the dot pill, pause / play / replay glyphs). Playback is the default when the gallery enters view; a manual pause holds across leave and return; dots keep the current play/pause choice and replay after the end. Reduced motion starts paused.

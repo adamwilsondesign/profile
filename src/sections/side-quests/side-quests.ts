@@ -12,6 +12,10 @@ const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;
 const SIZES: [string, string][] = [['(max-width: 734px)', 'small'], ['(max-width: 1068px)', 'medium'], ['all', 'large']];
 const ADVANCE_MS = 1000, JUMP_MS = 750;   // reference: ≈1.0 s advance, ≈0.75 s dot jump (m)
 const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
+const ICONS = `<svg viewBox="0 0 24 24" aria-hidden="true">
+  <g data-g="pause" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.3"/><rect x="13.5" y="5" width="4" height="14" rx="1.3"/></g>
+  <path data-g="play" fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10.2-6.4c.6-.4.6-1.3 0-1.7L9.6 4.8C8.9 4.3 8 4.8 8 5.6z"/>
+  <path data-g="replay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12a7 7 0 1 0 2.1-5M5 4v4h4"/></svg>`;
 
 function media(q: SideQuest, i: number) {
   const m = q.media;
@@ -40,6 +44,7 @@ export function mountSideQuests(root: HTMLElement) {
       <div class="sq__dots" role="tablist" aria-label="Choose a side quest">
         ${Q.map((q, i) => `<button class="sq__dot" type="button" role="tab" aria-controls="sq-card-${q.id}" aria-selected="${i === 0}" tabindex="${i ? -1 : 0}" aria-label="${esc(q.name)}"><i></i></button>`).join('')}
       </div>
+      <button class="sq__play" type="button" aria-label="Pause ${content.label}">${ICONS}</button>
     </div></div>`;
   root.append(el);
   reveal([el.querySelector<HTMLElement>('.sq__title')]);   // D-034 header entrance
@@ -47,6 +52,7 @@ export function mountSideQuests(root: HTMLElement) {
   const gallery = el.querySelector<HTMLElement>('.sq__gallery')!;
   const cards = [...el.querySelectorAll<HTMLElement>('.sq__card')];
   const dots = [...el.querySelectorAll<HTMLButtonElement>('.sq__dot')];
+  const btn = el.querySelector<HTMLButtonElement>('.sq__play')!;
   const videos = cards.map(c => c.querySelector<HTMLVideoElement>('video'));
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -77,6 +83,7 @@ export function mountSideQuests(root: HTMLElement) {
   // ── rendering of state
   const paint = () => {
     el.dataset.state = state;
+    btn.setAttribute('aria-label', `${state === 'playing' ? 'Pause' : state === 'ended' ? 'Replay' : 'Play'} ${content.label}`);
     dots.forEach((d, i) => { d.setAttribute('aria-selected', String(i === index)); d.tabIndex = i === index ? 0 : -1; });
     dots[index].style.setProperty('--p', String(progress(index)));
   };
@@ -116,10 +123,17 @@ export function mountSideQuests(root: HTMLElement) {
   };
   const evaluate = () => { syncVideos(); paint(); if (running() && !raf) { last = performance.now(); raf = requestAnimationFrame(tick); } };
 
-  // No play/pause control (user decision D-035). Choosing a dot always resumes playback from that card (and replays
-  // after the end); a swipe pauses until a dot is chosen or the section is left and re-entered.
+  // Play/pause control restored (D-038, user direction): autoplay is the default; a pause is kept until the visitor
+  // plays again, including across leaving and re-entering the section (MASTER-SPEC §11).
+  btn.addEventListener('click', () => {
+    if (state === 'playing') { manual = true; state = 'paused'; }
+    else if (state === 'ended') { manual = false; state = 'playing'; go(0, ADVANCE_MS); }
+    else { manual = false; state = 'playing'; }
+    evaluate();
+  });
+  // A dot jumps to its card. It replays after the end, otherwise it keeps the current play/pause choice.
   dots.forEach((d, i) => d.addEventListener('click', () => {
-    state = reduce.matches ? 'paused' : 'playing'; manual = false;
+    if (state === 'ended') { state = reduce.matches ? 'paused' : 'playing'; manual = false; }
     go(i, JUMP_MS); evaluate();
   }));
   // roving tabindex for the tablist
@@ -147,7 +161,6 @@ export function mountSideQuests(root: HTMLElement) {
   // ── visibility: auto-pause on leave, resume on return unless manually paused (MASTER-SPEC §11)
   new IntersectionObserver(([e]) => {
     const was = visible; visible = e.isIntersecting && e.intersectionRatio >= .5;
-    if (!e.isIntersecting) manual = false;   // a swipe pause lasts until the section is left
     passIn();
     if (visible && !was && state === 'paused' && !manual && !reduce.matches) state = 'playing';
     evaluate();

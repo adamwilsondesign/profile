@@ -371,3 +371,11 @@ emulation; no physical-device testing.
 - **Touch and safe areas:** `viewport-fit=cover`; bottom-pinned controls add `env(safe-area-inset-bottom)`;
   44 px minimum hit areas via `::before` (media toggles 56, Leadership paddles 44).
 - **Logo strip** on phones: 24 px cap, 56 px gap. **My Book** on phones: the render bleeds to `min(118vw, 520px)`.
+
+## D-038 · Side Quests play/pause control restored (user-directed)
+Source: the user, 2026-12-09: "add the play / pause button back to the side quests section with default to play".
+Supersedes the D-035 removal. The 56 px round button sits 16 px to the right of the dot pill, with the D-034 pass
+choreography and pause / play / replay glyphs. The gallery autoplays when it comes into view; the button pauses it,
+and the pause holds across leaving and re-entering the section until the visitor presses play. A dot jumps to its card
+and keeps the current play/pause choice; after the last card a dot or the replay button restarts playback. Reduced
+motion still starts paused. This resolves the WCAG 2.2.2 (Pause, Stop, Hide) risk recorded under D-035.

@@ -112,6 +112,6 @@ Found in the before-audit (`<vp>/page-before.jpg`), corrected, and shown in `com
 
 ## 6. Regression re-run (after the changes)
 homepage 90/90 · case-study modal 171/171 · Side Quests 68/68 · Leadership 75/75 · My Book 60/60 (the phone media
-expectation was updated to the D-037 bleed) · motion polish 22/22 · mobile technical checks 18/18 · overflow clean at
+expectation was updated to the D-037 bleed) · motion polish 22/22 · mobile technical checks 18/18 · after D-038 (play/pause restored): Side Quests 71/71, motion polish 22/22, mobile technical checks 18/18, audit 0 overflow / 0 small targets (the audit now measures layout size and skips controls with `pointer-events: none` while scaled out of view) · overflow clean at
 every viewport. Hero, logo strip, Information, History and Projects are measurement suites; they ran without errors
 and their measurement files were refreshed.
