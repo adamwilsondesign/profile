@@ -36,7 +36,7 @@ async function geometry(b, vpn) {
   check(`${vpn} header x / size`, near(g.header[0], r.headerX) && g.font === r.font, [g.header[0], g.font]);
   check(`${vpn} header → first card`, near(c0[1] - (g.header[1] + g.header[3]), r.cardGap), c0[1] - (g.header[1] + g.header[3]));
   check(`${vpn} card x = content column, widths, 20 px gaps`, near(c0[0], r.headerX) && g.cards.every((c, i) => near(c[2], r.widths[i])) && g.cards.slice(1).every((c, i) => near(c[0] - (g.cards[i][0] + g.cards[i][2]), 20)), g.cards.map(c => c[2]));
-  check(`${vpn} tile height + radius 28`, g.tiles.every(t => near(t[3], r.tile)) && g.radius === '28px', [g.tiles[0][3], g.radius]);
+  check(`${vpn} tile height + square corners (D-041)`, g.tiles.every(t => near(t[3], r.tile)) && g.radius === '0px', [g.tiles[0][3], g.radius]);
   check(`${vpn} caption width, 32/29 top, 16 inset, size`, g.caps.every((c, i) => near(c[2], Math.min(r.capW, g.cards[i][2])) && c[5] === 16 && c[6] === r.capFont) && near(g.caps[0][4], r.capFont === 14 ? 29 : 32, .1), g.caps.map(c => [c[2], c[4], c[5], c[6]]));
   const cardsBottom = Math.max(...g.cards.map(c => c[1] + c[3]));
   check(`${vpn} paddles 36 px at reference x, 22 px below the cards`, near(g.paddles[0][0], r.prev) && near(g.paddles[1][0], r.next) && g.paddles.every(p => p[2] === 36 && near(p[1], cardsBottom + 22)), g.paddles);

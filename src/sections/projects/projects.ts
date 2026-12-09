@@ -12,7 +12,7 @@ import { reveal } from '../../lib/reveal';
  * 30 px above the viewport bottom but contained by its own tile, expanding from a 56 px circle while the tile is
  * in view. CTAs only emit `openCaseStudy(id, trigger)`; the modal is a separate component (05b).
  */
-const PLUS = '<span class="pcta__icon" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="18"/><path d="M18 11v14M11 18h14" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></span>';
+const PLUS = '<span class="pcta__icon" aria-hidden="true"><svg viewBox="0 0 36 36"><rect width="36" height="36"/><path d="M18 11v14M11 18h14" stroke="#1d1d1f" stroke-width="2.4"/></svg></span>';
 // Tidewater identity card (part of the temporary demo visual; decorative, the canvas carries the alt text).
 const TW_CARD = `<div class="tw-card" aria-hidden="true"><b>Tidewater</b><span>Surface currents · live</span>
   <i class="tw-card__bar"></i><span class="tw-card__scale"><em>0</em><em>0.8 m/s</em></span></div>`;

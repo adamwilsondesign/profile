@@ -23,7 +23,7 @@ const at = (tr, t, k) => { let best = tr[0]; for (const r of tr) if (Math.abs(r[
   const { ctx, page } = await open(b, '1440x900');
   // ── header reveals
   R.reveals = {};
-  for (const sel of ['.history__title', '.sq__title', '.book__eyebrow', '.lead__header', '.lead__card:nth-child(3) > figure', '.closing__statement']) {
+  for (const sel of ['.history__title', '.sq__title', '.book__eyebrow', '.lead__header', '.lead__card:nth-child(3) > figure', '.contact__header']) {
     const top = await page.evaluate(s => document.querySelector(s).getBoundingClientRect().top + scrollY, sel);
     await page.evaluate(y => scrollTo(0, y), top - 900 * 1.2); await page.waitForTimeout(500);
     // step down until it triggers, then sample by time
@@ -85,7 +85,7 @@ const at = (tr, t, k) => { let best = tr[0]; for (const r of tr) if (Math.abs(r[
 
   // ── reduced motion: everything visible immediately
   { const { ctx, page } = await open(b, '1440x900', { reducedMotion: 'reduce' });
-    const rm = await page.evaluate(async () => { const out = {}; for (const s of ['.hero__headline', '.history__title', '.lead__header', '.closing__statement']) { document.querySelector(s).scrollIntoView(); await new Promise(r => setTimeout(r, 50)); out[s] = +getComputedStyle(document.querySelector(s)).opacity; }
+    const rm = await page.evaluate(async () => { const out = {}; for (const s of ['.hero__headline', '.history__title', '.lead__header', '.contact__header']) { document.querySelector(s).scrollIntoView(); await new Promise(r => setTimeout(r, 50)); out[s] = +getComputedStyle(document.querySelector(s)).opacity; }
       const p = document.querySelector('.pcta'); out.pcta = { scale: getComputedStyle(p.querySelector('.pcta__bg')).scale, translate: getComputedStyle(p).translate }; return out; });
     R.reduced = rm; check('reduced motion: headers fully visible, no pass motion', Object.entries(rm).every(([k, v]) => k === 'pcta' || v === 1) && rm.pcta.translate === 'none', rm);
     await ctx.close(); }

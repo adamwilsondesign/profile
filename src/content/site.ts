@@ -17,7 +17,7 @@ export const BP = {
 export const nav = {
   label: 'Sections',
   left: [{ label: 'Intro', href: '#information' }, { label: 'History', href: '#history' }, { label: 'Projects', href: '#projects' }],
-  right: [{ label: 'Writing', href: '#my-book' }, { label: 'Leadership', href: '#leadership' }, { label: 'Contact', href: '#closing' }],
+  right: [{ label: 'Writing', href: '#my-book' }, { label: 'Leadership', href: '#leadership' }, { label: 'Contact', href: '#contact' }],
 };
 
 export const hero = {
@@ -45,7 +45,7 @@ export const hero = {
 export type LogoMark = { name: string; style: 'sans-bold' | 'sans-light-caps' | 'sans-tight' | 'mono-caps' | 'italic'; glyph?: 'dot' | 'ring' | 'bars' | 'leaf' | 'tri'; scale?: number; svg?: string };
 export const logoStrip = {
   label: 'Companies I have worked with',
-  speed: { desktop: 34, small: 26 },  // px per second
+  // D-041: a static grid of 18 marks (3 rows of 6 on large screens), no animation, no hover. Temporary fictional names.
   logos: [
     { name: 'Northfold', style: 'sans-bold', glyph: 'tri' },
     { name: 'LUMARIS', style: 'sans-light-caps', scale: 0.92 },
@@ -57,6 +57,14 @@ export const logoStrip = {
     { name: 'merrow', style: 'sans-tight', glyph: 'dot' },
     { name: 'Quarrystone', style: 'italic' },
     { name: 'FENWICK LABS', style: 'mono-caps', scale: 0.86 },
+    { name: 'Corvane', style: 'sans-bold', glyph: 'dot' },
+    { name: 'ALDERWICK', style: 'sans-light-caps', scale: 0.88 },
+    { name: 'pellwyn', style: 'sans-tight', glyph: 'ring' },
+    { name: 'MARROD', style: 'mono-caps', scale: 0.92 },
+    { name: 'Vesterly', style: 'italic', glyph: 'leaf' },
+    { name: 'Hollin & Co', style: 'sans-bold', scale: 0.94 },
+    { name: 'SOLENNE', style: 'sans-light-caps', glyph: 'tri', scale: 0.9 },
+    { name: 'quillmark', style: 'sans-tight', glyph: 'bars' },
   ] as LogoMark[],
 };
 
@@ -167,17 +175,34 @@ export const leadership = {
   ] as Partner[],
 };
 
-/** 09 Final CTA — PROVISIONAL (spec 09). Typography-led closing; the action renders only when `href` is set. */
 export type Link = { label: string; href: string };
-export const closing = {
-  statement: 'More to come.',
-  body: 'New work, writing and projects are on the way.',
-  action: { label: '', href: '' } as Link,          // optional; empty → no action rendered (destination not yet decided)
+
+/** 08b Speaking — PLACEHOLDER (D-041). Part of the Leadership anchor. Design and real engagements come later; the rows
+ *  below are labelled placeholders, not invented events. */
+export type Talk = { date: string; event: string; title: string; place: string };
+export const speaking = {
+  header: 'Speaking.',
+  lead: 'Talks, panels and keynotes. Real engagements will be listed here.',
+  talks: [
+    { date: 'Date', event: 'Event one', title: 'Talk title', place: 'City' },
+    { date: 'Date', event: 'Event two', title: 'Talk title', place: 'City' },
+    { date: 'Date', event: 'Event three', title: 'Talk title', place: 'City' },
+  ] as Talk[],
+};
+
+/** 09 Contact — PROVISIONAL (D-041, replaces the "More to come." close). The form has no endpoint yet: submitting
+ *  validates and reports that nothing was sent. Set `endpoint` once a form service is chosen. */
+export const contact = {
+  header: 'Get in touch.',
+  body: 'For projects, speaking and the book, send a note.',
+  endpoint: '',
+  submit: 'Send message',
+  pending: 'The form isn\u2019t connected yet, so nothing was sent.',
 };
 
 /** 10 Footer — PROVISIONAL (spec 10). Links render only when configured; no social profiles or contacts are invented. */
 export const footer = {
   name: 'Adam Wilson',
   note: '',
-  links: [] as Link[],
+  links: [] as Link[],          // filled from the nav (D-040) in footer.ts; no social profiles are invented
 };

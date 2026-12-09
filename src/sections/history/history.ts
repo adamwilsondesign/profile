@@ -9,7 +9,7 @@ import { reveal } from '../../lib/reveal';
  * card carousel (≤ 734). Latest selection always wins: every transition is a CSS transition towards the current state.
  */
 const SMALL = '(max-width: 734px)';
-const PLUS = '<svg viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 6.5v9M6.5 11h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+const PLUS = '<svg viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 6.5v9M6.5 11h9" stroke="currentColor" stroke-width="1.6"/></svg>';
 const CHEV = (d: 'up' | 'down' | 'left' | 'right') => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${{ up: 'M7 14l5-5 5 5', down: 'M7 10l5 5 5-5', left: 'M14 7l-5 5 5 5', right: 'M10 7l5 5-5 5' }[d]}" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const CLOSE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
 // Stage 21: portrait tablets take the portrait cut (the landscape medium cut showed ≈36 % of its frame at 768×1024).

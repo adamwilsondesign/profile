@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:33:58.621Z",
+ "generated": "2026-12-09T22:26:10.590Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -11,18 +11,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -33,20 +38,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12781,
-   "footBottom": 12781,
+   "docH": 13878,
+   "footBottom": 13878,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "1440x900": {
@@ -59,18 +70,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -81,20 +97,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12160,
-   "footBottom": 12160,
+   "docH": 13257,
+   "footBottom": 13257,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "1280x800": {
@@ -107,18 +129,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -129,20 +156,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11485,
-   "footBottom": 11485,
+   "docH": 12582,
+   "footBottom": 12582,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "1024x768": {
@@ -155,18 +188,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -177,20 +215,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10687,
-   "footBottom": 10687,
+   "docH": 11720,
+   "footBottom": 11720,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "768x1024": {
@@ -203,18 +247,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -225,20 +274,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11003,
-   "footBottom": 11003,
+   "docH": 12060,
+   "footBottom": 12060,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "430x932": {
@@ -251,18 +306,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -273,20 +333,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10276,
-   "footBottom": 10276,
+   "docH": 11664,
+   "footBottom": 11664,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "390x844": {
@@ -299,18 +365,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -321,20 +392,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10102,
-   "footBottom": 10102,
+   "docH": 11510,
+   "footBottom": 11510,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   },
   "375x667": {
@@ -347,18 +424,23 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "speaking",
+    "contact"
    ],
-   "mainLast": "closing",
+   "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
-   "footerLinks": 0,
-   "closingHeading": "More to come.",
-   "closingInteractive": 0,
-   "closingAlign": "center",
+   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerLinks": 6,
+   "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
+   "contactHeading": "Get in touch.",
+   "contactFields": "name*,email*,message*",
+   "contactSubmit": true,
+   "contactAction": null,
+   "speakingHeading": "Speaking.",
+   "speakingRows": 3,
    "banners": 2,
-   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing",
+   "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
    "navFixed": true,
    "fixedTop": 0,
@@ -369,20 +451,26 @@
     "#hero",
     "#my-book",
     "#leadership",
-    "#closing",
+    "#contact",
     "#information",
     "#history",
     "#projects",
     "#my-book",
     "#leadership",
-    "#closing"
+    "#contact",
+    "#information",
+    "#history",
+    "#projects",
+    "#my-book",
+    "#leadership",
+    "#contact"
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 9797,
-   "footBottom": 9797,
+   "docH": 11205,
+   "footBottom": 11205,
    "h1": 1,
-   "h2": 7,
+   "h2": 8,
    "year": 2026
   }
  },
@@ -395,7 +483,8 @@
   "1440x900 #side-quests": 0,
   "1440x900 #my-book": 0,
   "1440x900 #leadership": 0,
-  "1440x900 #closing": 400,
+  "1440x900 #speaking": 0,
+  "1440x900 #contact": 28,
   "390x844 #hero": -48,
   "390x844 #logos": 0,
   "390x844 #information": 0,
@@ -404,32 +493,33 @@
   "390x844 #side-quests": 0,
   "390x844 #my-book": 0,
   "390x844 #leadership": 0,
-  "390x844 #closing": 451
+  "390x844 #speaking": 0,
+  "390x844 #contact": 0
  },
  "transition": {
   "1440x900": {
-   "paddlesToStatement": 197,
-   "bodyToFooter": 175,
-   "statementFont": 80,
-   "statementW": 840,
+   "paddlesToSpeaking": 157,
+   "speakingToContact": 160,
+   "formToFooter": 175,
+   "contactFont": 80,
    "footerH": 67
   },
   "390x844": {
-   "paddlesToStatement": 181,
-   "bodyToFooter": 95,
-   "statementFont": 40,
-   "statementW": 341,
-   "footerH": 83
+   "paddlesToSpeaking": 157,
+   "speakingToContact": 96,
+   "formToFooter": 95,
+   "contactFont": 40,
+   "footerH": 127
   }
  },
  "checks": [
   {
    "name": "1920x1080: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "1920x1080: no dev run-out (main ends with #closing)",
+   "name": "1920x1080: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -439,24 +529,30 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "12781 / 12781"
+   "detail": "13878 / 13878"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "1920x1080: footer has no invented links",
+   "name": "1920x1080: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "1920x1080: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "1920x1080: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "1920x1080: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "1920x1080: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "1920x1080: no mailto/tel links anywhere",
@@ -465,10 +561,10 @@
   {
    "name": "1440x900: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "1440x900: no dev run-out (main ends with #closing)",
+   "name": "1440x900: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -478,24 +574,30 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "12160 / 12160"
+   "detail": "13257 / 13257"
   },
   {
    "name": "1440x900: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "1440x900: footer has no invented links",
+   "name": "1440x900: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "1440x900: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "1440x900: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "1440x900: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "1440x900: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "1440x900: no mailto/tel links anywhere",
@@ -504,10 +606,10 @@
   {
    "name": "1280x800: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "1280x800: no dev run-out (main ends with #closing)",
+   "name": "1280x800: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -517,24 +619,30 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "11485 / 11485"
+   "detail": "12582 / 12582"
   },
   {
    "name": "1280x800: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "1280x800: footer has no invented links",
+   "name": "1280x800: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "1280x800: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "1280x800: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "1280x800: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "1280x800: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "1280x800: no mailto/tel links anywhere",
@@ -543,10 +651,10 @@
   {
    "name": "1024x768: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "1024x768: no dev run-out (main ends with #closing)",
+   "name": "1024x768: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -556,24 +664,30 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "10687 / 10687"
+   "detail": "11720 / 11720"
   },
   {
    "name": "1024x768: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "1024x768: footer has no invented links",
+   "name": "1024x768: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "1024x768: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "1024x768: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "1024x768: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "1024x768: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "1024x768: no mailto/tel links anywhere",
@@ -582,10 +696,10 @@
   {
    "name": "768x1024: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "768x1024: no dev run-out (main ends with #closing)",
+   "name": "768x1024: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -595,24 +709,30 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "11003 / 11003"
+   "detail": "12060 / 12060"
   },
   {
    "name": "768x1024: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "768x1024: footer has no invented links",
+   "name": "768x1024: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "768x1024: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "768x1024: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "768x1024: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "768x1024: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "768x1024: no mailto/tel links anywhere",
@@ -621,10 +741,10 @@
   {
    "name": "430x932: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "430x932: no dev run-out (main ends with #closing)",
+   "name": "430x932: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -634,24 +754,30 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "10276 / 10276"
+   "detail": "11664 / 11664"
   },
   {
    "name": "430x932: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "430x932: footer has no invented links",
+   "name": "430x932: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "430x932: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "430x932: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "430x932: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "430x932: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "430x932: no mailto/tel links anywhere",
@@ -660,10 +786,10 @@
   {
    "name": "390x844: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "390x844: no dev run-out (main ends with #closing)",
+   "name": "390x844: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -673,24 +799,30 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "10102 / 10102"
+   "detail": "11510 / 11510"
   },
   {
    "name": "390x844: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "390x844: footer has no invented links",
+   "name": "390x844: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "390x844: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "390x844: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "390x844: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "390x844: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "390x844: no mailto/tel links anywhere",
@@ -699,10 +831,10 @@
   {
    "name": "375x667: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
   },
   {
-   "name": "375x667: no dev run-out (main ends with #closing)",
+   "name": "375x667: no dev run-out (main ends with #contact)",
    "ok": true
   },
   {
@@ -712,24 +844,30 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "9797 / 9797"
+   "detail": "11205 / 11205"
   },
   {
    "name": "375x667: footer identity + copyright year",
    "ok": true
   },
   {
-   "name": "375x667: footer has no invented links",
+   "name": "375x667: footer links are the user's nav, nothing invented",
+   "ok": true,
+   "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
+  },
+  {
+   "name": "375x667: speaking placeholder under Leadership",
    "ok": true
   },
   {
-   "name": "375x667: closing statement present, centred, no action while unconfigured",
-   "ok": true
+   "name": "375x667: contact form (name, email, message required; submit; no external action)",
+   "ok": true,
+   "detail": "name*,email*,message*"
   },
   {
    "name": "375x667: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)",
    "ok": true,
-   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#closing"
+   "detail": "2 / 0 / Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
    "name": "375x667: no mailto/tel links anywhere",
@@ -776,9 +914,14 @@
    "detail": "top 0"
   },
   {
-   "name": "1440x900: anchor #closing lands on its section",
+   "name": "1440x900: anchor #speaking lands on its section",
    "ok": true,
-   "detail": "top 400"
+   "detail": "top 0"
+  },
+  {
+   "name": "1440x900: anchor #contact lands on its section",
+   "ok": true,
+   "detail": "top 28"
   },
   {
    "name": "390x844: anchor #hero lands on its section",
@@ -821,13 +964,18 @@
    "detail": "top 0"
   },
   {
-   "name": "390x844: anchor #closing lands on its section",
+   "name": "390x844: anchor #speaking lands on its section",
    "ok": true,
-   "detail": "top 451"
+   "detail": "top 0"
+  },
+  {
+   "name": "390x844: anchor #contact lands on its section",
+   "ok": true,
+   "detail": "top 0"
   }
  ],
  "summary": {
-  "passed": 90,
+  "passed": 100,
   "failed": 0
  }
 }

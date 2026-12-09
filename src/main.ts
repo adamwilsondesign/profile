@@ -11,7 +11,8 @@ import { mountCaseStudy } from './sections/case-study/case-study';
 import { mountSideQuests } from './sections/side-quests/side-quests';
 import { mountBook } from './sections/book/book';
 import { mountLeadership } from './sections/leadership/leadership';
-import { mountClosing } from './sections/closing/closing';
+import { mountSpeaking } from './sections/speaking/speaking';
+import { mountContact } from './sections/contact/contact';
 import { mountFooter } from './sections/footer/footer';
 import { mountPaper } from './lib/paper';
 import { mountNav } from './sections/nav/nav';
@@ -26,7 +27,8 @@ mountProjects(app);
 mountSideQuests(app);
 mountBook(app);
 mountLeadership(app);
-mountClosing(app);       // 09 provisional
+mountSpeaking(app);      // 08b placeholder, part of the Leadership anchor (D-041)
+mountContact(app);       // 09 provisional contact form (D-041)
 mountFooter();           // 10 provisional (after <main>)
 mountCaseStudy();
 mountNav();            // D-040 user-specified nav bar (after the hero, which it docks against)

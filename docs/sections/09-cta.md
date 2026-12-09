@@ -1,18 +1,23 @@
-# 09 — Final CTA · canonical specification
+# 09 — Contact · canonical specification
 
-Status: **Provisional — implemented, awaiting approval** (`docs/qa/homepage/REPORT.md`, D-031) — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
+Status: **Provisional — implemented, awaiting approval** (D-041). Replaces the "More to come." Final CTA (D-031).
+Design to be supplied by the user. No reference.
 
-1. **Objective** — close the homepage with a single, confident invitation to get in touch.
-2. **User-approved adaptations** — none yet. Section exists in the permanent order.
+1. **Objective** — a call to action to contact Adam, with a contact form.
+2. **User-approved adaptations** — D-041: "below that, there needs to be a call to action to contact me in a contact
+   form". The nav "Contact" link targets `#contact`.
 3. **Verified reference composition** — none.
-4. **Measured responsive geometry** — none; uses DESIGN-SYSTEM defaults only.
-5. **Content architecture** — `cta: { headline, body?, primary: { label, href }, secondary? }`.
-6. **Media requirements** — none for v1 (typographic). Any media requires user direction.
-7. **Observable interaction behaviour** — static; standard link/button states.
-8. **Technical implementation approach** — plain semantic section; no engine.
-9. **Accessibility** — descriptive link text; AA contrast.
-10. **Acceptance criteria** — present, clearly marked provisional in IMPLEMENTATION-STATUS; no invented contact data.
-11. **QA evidence** — screenshots at 1440/390.
-12. **Unresolved** — everything creative: message, destination (email, booking link), visual treatment.
-
-**Motion (D-034):** the statement, body and actions use the shared header entrance (`reveal()`). Blue buttons change instantly on hover, as Apple's do.
+4. **Geometry (provisional, designed)** — 840 px column (content width on small screens); headline 80 / 64 / 40;
+   body 21 / 19; name + email side by side above the message (stacked on phones); 48 px square fields; charcoal
+   rectangular submit (full width on phones); 200 / 160 / 120 px bottom padding.
+5. **Content architecture** — `content/site.ts → contact: { header, body, endpoint, submit, pending }`.
+6. **Media** — none.
+7. **Behaviour** — native validation (`required`, `type=email`) checked on submit with a live-region message and
+   focus on the first invalid field. **No endpoint is configured:** with `endpoint` empty the form sends nothing and
+   says "The form isn't connected yet, so nothing was sent." With an endpoint it POSTs `FormData` and reports success
+   or failure. *Open decision:* which form service or backend receives messages.
+8. **Implementation** — `src/sections/contact/`; no engine; no ghost bleed-through behind it (paper sheet B ends at
+   Leadership).
+9. **Accessibility** — visible labels wrap inputs; `role=status` live region; 48 px targets; AA contrast.
+10. **Acceptance** — form present with name, email, message required and a submit button; no external action
+    attribute; nothing invented (no address, phone or email shown).

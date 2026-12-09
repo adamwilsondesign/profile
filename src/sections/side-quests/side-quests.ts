@@ -13,7 +13,7 @@ const SIZES: [string, string][] = [['(max-width: 734px)', 'small'], ['(max-width
 const ADVANCE_MS = 1000, JUMP_MS = 750;   // reference: ≈1.0 s advance, ≈0.75 s dot jump (m)
 const easeOut = (x: number) => 1 - Math.pow(1 - x, 3);
 const ICONS = `<svg viewBox="0 0 24 24" aria-hidden="true">
-  <g data-g="pause" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.3"/><rect x="13.5" y="5" width="4" height="14" rx="1.3"/></g>
+  <g data-g="pause" fill="currentColor"><rect x="6.5" y="5" width="4" height="14"/><rect x="13.5" y="5" width="4" height="14"/></g>
   <path data-g="play" fill="currentColor" d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10.2-6.4c.6-.4.6-1.3 0-1.7L9.6 4.8C8.9 4.3 8 4.8 8 5.6z"/>
   <path data-g="replay" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12a7 7 0 1 0 2.1-5M5 4v4h4"/></svg>`;
 

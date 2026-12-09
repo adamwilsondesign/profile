@@ -435,3 +435,24 @@ Source: the user, 2026-12-09. Authority: §4 item 1. Supersedes D-006's deferral
   - Mobile touch checks 18/18 (the hero pins at bar + 12 px). Mobile audit: 0 overflow and 0 targets under 44 px at
     5 viewports (nav links are 44 px padded boxes).
   - Chromium only.
+
+## D-041 · Square corners, static logo grid, charcoal buttons, Speaking + Contact sections (user-directed, awaiting approval)
+Source: the user, 2026-12-09. Authority: §4 item 1. Supersedes D-036's 28 px rounded-tile rule and D-031's closing.
+- **Logo strip → static grid:** "2 rows of three rows of 6 logos. 18 total, not animated, no hover state". This was
+  read as 3 rows of 6. Eight more fictional wordmarks were added to the existing ten. On phones the grid is 6 rows of 3,
+  because six marks don't fit across 375–430 px. The marquee code is removed.
+- **No rounded corners anywhere:** images, tiles, buttons, pills, paddles, floating controls, the media toggle (its
+  progress ring is now a square path) and the case-study modal (panel, images, close button). `--radius-tile: 0` plus
+  a global `border-radius: 0 !important` rule, so nothing is missed. Logo glyphs keep their geometry.
+- **Colours:**
+  - "Request book proposal" and the contact submit are charcoal rectangles, not blue.
+  - The Projects "+" is a light paper square with a black plus. The case-study close morph matches it: light square,
+    black plus, turning into a light ×.
+  - The Side Quests progress pill and play/pause are inverted: charcoal with light dots, progress and icon.
+- **New sections (design later):**
+  - **Speaking** (`#speaking`) under Leadership is part of the Leadership anchor, so the nav marks Leadership while it
+    is under the bar. Placeholder rows only.
+  - **Contact** (`#contact`) has a form with name, email and message. It replaces "More to come." The nav "Contact"
+    now targets `#contact`. *Open decision:* no form endpoint exists, so the form validates and says nothing was sent.
+  - **Footer:** the existing provisional footer, now repeating the nav links.
+- **Ghost bleed-through:** the lower sheet now ends at Leadership, so Speaking and the form sit on clean paper.

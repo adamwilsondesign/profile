@@ -1,5 +1,5 @@
 import './footer.css';
-import { footer as content } from '../../content/site';
+import { footer as content, nav } from '../../content/site';
 
 /**
  * 10 Footer — PROVISIONAL (docs/sections/10-footer.md). Identity, copyright and configurable links only.
@@ -10,7 +10,7 @@ const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;
 export function mountFooter() {
   const el = document.createElement('footer');
   el.className = 'site-footer';
-  const links = content.links.filter(l => l.label && l.href);
+  const links = (content.links.length ? content.links : [...nav.left, ...nav.right]).filter(l => l.label && l.href);
   el.innerHTML = `
     <div class="site-footer__inner">
       <p class="site-footer__name">${esc(content.name)}</p>

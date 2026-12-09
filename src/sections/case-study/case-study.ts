@@ -102,6 +102,7 @@ export function mountCaseStudy() {
         a(close, [{ width: `${t.width}px`, translate: `${dx}px ${dy}px` }, { width: '56px', translate: '0 0' }], 90 * S, 380 * S, 'cubic-bezier(.3, 0, .15, 1)'),
         a(closeLabel, [{ opacity: 1 }, { opacity: 0 }], 0, 110 * S),
         a(closeDisc, [{ opacity: 1 }, { opacity: 0 }], 260 * S, 260 * S),
+        a(closeX, [{ color: '#1d1d1f' }, { color: '#f5f5f7' }], 260 * S, 260 * S),   // D-041: black plus on the light square
         a(closeX, [{ rotate: '45deg' }, { rotate: '0deg' }], 230 * S, 420 * S, 'cubic-bezier(.3, 0, .15, 1)'));
     } else list.push(a(close, [{ opacity: 0 }, { opacity: 1 }], 0, 200));
     return list;

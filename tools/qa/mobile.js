@@ -13,7 +13,7 @@ const VPS = {
   '375x667': { width: 375, height: 667, ua: IOS }, '390x844': { width: 390, height: 844, ua: IOS }, '430x932': { width: 430, height: 932, ua: IOS },
   '768x1024': { width: 768, height: 1024, ua: IPAD }, '1024x768': { width: 1024, height: 768, ua: IPAD },
 };
-const SECTIONS = ['#hero', '#logos', '#information', '#history', '#projects', '#side-quests', '#my-book', '#leadership', '#closing'];
+const SECTIONS = ['#hero', '#logos', '#information', '#history', '#projects', '#side-quests', '#my-book', '#leadership', '#speaking', '#contact'];
 const want = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(VPS);
 
 (async () => {
@@ -31,7 +31,7 @@ const want = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(
       const R = e => { const r = e.getBoundingClientRect(); return { x: Math.round(r.x), y: Math.round(r.y + scrollY), w: Math.round(r.width), h: Math.round(r.height) }; };
       const vis = e => { const s = getComputedStyle(e); const r = e.getBoundingClientRect(); return s.visibility !== 'hidden' && s.display !== 'none' && +s.opacity > 0 && r.width > 0 && r.height > 0; };
       const lines = e => Math.round(e.getBoundingClientRect().height / parseFloat(getComputedStyle(e).lineHeight));
-      const heads = [...document.querySelectorAll('h1, h2:not(.visually-hidden), h3, .information__headline, .closing__statement')].filter(vis).map(e => ({ sel: (e.className || e.tagName).toString().split(' ')[0], text: e.textContent.trim().slice(0, 40), size: parseFloat(getComputedStyle(e).fontSize), lines: lines(e), ...R(e) }));
+      const heads = [...document.querySelectorAll('h1, h2:not(.visually-hidden), h3, .information__headline, .contact__header')].filter(vis).map(e => ({ sel: (e.className || e.tagName).toString().split(' ')[0], text: e.textContent.trim().slice(0, 40), size: parseFloat(getComputedStyle(e).fontSize), lines: lines(e), ...R(e) }));
       // touch targets: visible interactive elements; hit area includes ::before insets when present
       const targets = [...document.querySelectorAll('button, a[href], [role=tab], input, summary')].filter(vis).filter(e => getComputedStyle(e).pointerEvents !== 'none').map(e => {
         // layout size, not the transformed box: floating controls scale to 0.01 while out of view (D-034 pass)

@@ -60,7 +60,7 @@ export function mountNav() {
   };
 
   // Tone and current section: whichever section sits under the bar.
-  const ids = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'closing'];
+  const ids = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'speaking', 'contact'];
   const dark = new Set(['history', 'projects']);
   const under = new Set<string>();
   const anchors = [...el.querySelectorAll<HTMLAnchorElement>('.nav__links a, .nav__panel a')];
@@ -69,7 +69,8 @@ export function mountNav() {
     toneIO?.disconnect(); under.clear();
     toneIO = new IntersectionObserver(es => {
       for (const e of es) e.isIntersecting ? under.add(e.target.id) : under.delete(e.target.id);
-      const cur = ids.find(id => under.has(id));
+      const found = ids.find(id => under.has(id));
+      const cur = found === 'speaking' ? 'leadership' : found;   // D-041: Speaking belongs to the Leadership link
       el.dataset.tone = cur && dark.has(cur) ? 'dark' : 'light';
       anchors.forEach(a => a.getAttribute('href') === `#${cur}` ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
     }, { rootMargin: `0px 0px -${Math.max(0, innerHeight - navH() - 1)}px 0px` });

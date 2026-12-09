@@ -40,3 +40,7 @@ a { color: inherit; }
 .media-toggle:active { transform: scale(.94); }
 /* Hover fill: Apple's play-pause changes background-color over 0.1 s linear (D-034, measured); the tint value is provisional. */
 .media-toggle:not(.media-toggle--light):hover { background-color: rgba(255, 255, 255, .14); }
+
+/* D-041 (user, 2026-12-09): remove the rounded corners everywhere — media, buttons, controls, modal, cards.
+   One rule so no surface is missed; brand marks in the logo grid are SVG geometry and unaffected. */
+*, *::before, *::after { border-radius: 0 !important; }

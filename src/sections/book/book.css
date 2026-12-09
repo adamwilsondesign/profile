@@ -10,9 +10,9 @@
   color: var(--text-secondary); }                                                                                  /* (m) 840, 21/29 w400 */
 .book__copy strong { color: var(--text-primary); font-weight: 600; }
 .book__actions { width: var(--copy-w); margin: 36px auto 0; display: flex; flex-direction: column; align-items: center; gap: 12px; }        /* (p) */
-.book__cta { display: inline-flex; align-items: center; min-height: 44px; padding: 11px 22px; border-radius: 980px;
-  background: #0071e3; color: #fff; font-size: 17px; line-height: 22px; font-weight: 500; letter-spacing: -.022em; text-decoration: none; } /* (p) design-system pill */
-a.book__cta:hover { background: #0077ed; }
+.book__cta { display: inline-flex; align-items: center; min-height: 44px; padding: 11px 22px; 
+  background: var(--paper-charcoal); color: #f5f5f7; font-size: 17px; line-height: 22px; font-weight: 500; letter-spacing: -.022em; text-decoration: none; } /* (p) design-system pill */
+a.book__cta:hover { background: #343436; }   /* D-041: charcoal rectangle */
 .book__cta[aria-disabled='true'] { cursor: default; }
 .book__cta-note { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
 

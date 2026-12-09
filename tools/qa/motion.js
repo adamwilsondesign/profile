@@ -44,36 +44,11 @@ const scrollToEl = (page, sel, offset = 0) => page.evaluate(([s, o]) => { const 
     await ctx.close();
   }
 
-  // ───────────────────────── Logo strip: velocity, wrap continuity, re-layout jump, offscreen suspension
+  // ───────────────────────── Logo grid (D-041): static, nothing animates
   if (want('logos')) for (const vpn of ['1440x900', '390x844']) {
     const { ctx, page } = await open(b, vpn); await prep(page);
     await scrollToEl(page, '#logos', -300); await page.waitForTimeout(400);
-    const pos = `(() => { const t = document.querySelector('.logo-strip__track'); return { x: new DOMMatrix(getComputedStyle(t).transform).m41, loop: parseFloat(t.style.getPropertyValue('--loop')) }; })`;
-    const s = await page.evaluate(`__sample(${pos}, 4000)`);
-    const analyse = s => { const loop = Math.abs(s[0].loop); const v = [], jumps = [];
-      for (let i = 1; i < s.length; i++) { let dx = s[i].x - s[i - 1].x; const dt = (s[i].t - s[i - 1].t) / 1000; if (!dt) continue;
-        let wrapped = false; if (dx > loop / 2) { dx -= loop; wrapped = true; } const vel = -dx / dt; v.push(vel);
-        if (wrapped) jumps.push({ t: s[i].t, wrapResidualPx: r2(Math.abs(dx) - 0) }); }
-      const mean = v.reduce((a, b) => a + b, 0) / v.length; const dev = Math.max(...v.map(x => Math.abs(x - mean)));
-      return { loopPx: r2(loop), meanSpeedPxS: r2(mean), maxFrameSpeedDeviationPxS: r2(dev), wraps: jumps.length }; };
-    // Wrap continuity: unwrapped speed at the wrap frame must equal the mean (no visible reset).
-    const a = analyse(s);
-    // Loop boundary: seek the marquee to 0.4 s before its wrap and trace through it; the set pitch must equal the loop.
-    const pitch = await page.evaluate(() => { const s = document.querySelectorAll('.logo-strip__set'); return s[1].getBoundingClientRect().left - s[0].getBoundingClientRect().left; });
-    await page.evaluate(() => { const an = document.querySelector('.logo-strip__track').getAnimations()[0]; const d = an.effect.getComputedTiming().duration; an.currentTime = d - 400; });
-    const ws = analyse(await page.evaluate(`__sample(${pos}, 900)`));
-    a.loopBoundary = { setPitchPx: r2(pitch), pitchMinusLoopPx: r2(pitch - a.loopPx), wrapsObserved: ws.wraps, speedDeviationAcrossWrapPxS: ws.maxFrameSpeedDeviationPxS };
-    // Re-layout while running (same width → no change expected; then a forced re-layout via resize of the viewport).
-    const before = await page.evaluate(pos);
-    const relayout = page.evaluate(`__sample(${pos}, 1500)`);
-    await page.waitForTimeout(500); await page.setViewportSize({ width: page.viewportSize().width - 40, height: page.viewportSize().height });
-    const rs = await relayout; let maxJump = 0;
-    for (let i = 1; i < rs.length; i++) { const dt = (rs[i].t - rs[i - 1].t) / 1000; const expect = a.meanSpeedPxS * dt; let dx = rs[i - 1].x - rs[i].x; if (dx < -Math.abs(rs[i].loop) / 2) dx += Math.abs(rs[i].loop); maxJump = Math.max(maxJump, Math.abs(dx - expect)); }
-    // Offscreen suspension
-    await page.evaluate(() => scrollTo(0, document.querySelector('#history').offsetTop)); await page.waitForTimeout(400);
-    const off = await page.evaluate(() => { const t = document.querySelector('.logo-strip__track'); return { state: getComputedStyle(t).animationPlayState, x1: new DOMMatrix(getComputedStyle(t).transform).m41 }; });
-    await page.waitForTimeout(600); off.x2 = await page.evaluate(() => new DOMMatrix(getComputedStyle(document.querySelector('.logo-strip__track')).transform).m41);
-    R[`logos-${vpn}`] = { ...a, resizeMaxJumpPx: r2(maxJump), offscreen: { playState: off.state, movedPx: r2(Math.abs(off.x2 - off.x1)) } };
+    R[`logos-${vpn}`] = await page.evaluate(() => ({ static: true, animations: document.getElementById('logos').getAnimations({ subtree: true }).length, marks: document.querySelectorAll('#logos li').length }));
     await ctx.close();
   }
 
@@ -273,7 +248,7 @@ const scrollToEl = (page, sel, offset = 0) => page.evaluate(([s, o]) => { const 
     const { ctx, page } = await open(b, '1440x900', { reducedMotion: 'reduce' });
     await page.waitForTimeout(800);
     const rm = await page.evaluate(async () => {
-      const out = {}; out.logoStatic = document.querySelector('#logos').dataset.static === 'true';
+      const out = {}; out.logoStatic = document.getElementById('logos').getAnimations({ subtree: true }).length === 0;
       out.heroVideoPaused = document.querySelector('.hero__video').paused;
       document.querySelector('.sq__gallery').scrollIntoView(); await new Promise(r => setTimeout(r, 900)); out.sqState = __sq.state;
       document.querySelector('#my-book').scrollIntoView(); await new Promise(r => setTimeout(r, 400)); out.bookMode = __book.mode;

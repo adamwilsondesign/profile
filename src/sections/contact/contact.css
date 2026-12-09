@@ -1,0 +1,31 @@
+/* 09 Contact — PROVISIONAL (D-041), designed (no reference). Square fields, charcoal rectangular submit. */
+.contact { background: var(--surface); color: var(--text-primary); padding: 0 0 200px; }
+.contact__inner { width: min(var(--content-width), 840px); margin-inline: auto; }
+.contact__header { font-size: 80px; line-height: 84px; font-weight: 600; letter-spacing: -.015em; }
+.contact__body { margin-top: 20px; font-size: 21px; line-height: 29px; letter-spacing: .011em; color: var(--text-secondary); }
+.contact__form { margin-top: 48px; display: grid; gap: 20px; }
+.contact__row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.contact__field { display: grid; gap: 8px; font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: -.016em; }
+.contact__field input, .contact__field textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid rgba(0, 0, 0, .28);
+  background: rgba(255, 255, 255, .55); color: var(--text-primary); font: inherit; font-size: 17px; line-height: 24px; font-weight: 400; letter-spacing: -.022em; }
+.contact__field textarea { resize: vertical; min-height: 160px; }
+.contact__field input:focus-visible, .contact__field textarea:focus-visible { outline: 2px solid #0071e3; outline-offset: 0; border-color: transparent; }
+.contact__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 8px; }
+.contact__submit { min-height: 48px; padding: 12px 28px; background: var(--paper-charcoal); color: #f5f5f7; font-size: 17px; line-height: 24px;
+  font-weight: 500; letter-spacing: -.022em; transition: background-color var(--dur-control, .2s) linear; }
+.contact__submit:hover { background: #343436; }
+.contact__submit:disabled { opacity: .6; }
+.contact__status { font-size: 14px; line-height: 20px; color: var(--text-secondary); }
+.contact__status[data-tone='error'] { color: #b3261e; }
+@media (max-width: 1068px) {
+  .contact { padding-bottom: 160px; }
+  .contact__header { font-size: 64px; line-height: 68px; }
+}
+@media (max-width: 734px) {
+  .contact { padding-bottom: 120px; }
+  .contact__header { font-size: 40px; line-height: 44px; }
+  .contact__body { font-size: 19px; line-height: 27px; letter-spacing: .012em; }
+  .contact__form { margin-top: 32px; }
+  .contact__row { grid-template-columns: 1fr; }
+  .contact__submit { width: 100%; }
+}

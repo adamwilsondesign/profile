@@ -21,7 +21,7 @@
   --control-fill-light: rgba(210, 210, 215, .64);
   --control-fill-dark: rgba(42, 42, 45, .72);
 
-  --radius-tile: 28px;
+  --radius-tile: 0;   /* D-041: every corner square, site-wide */
   /* D-036: every framed surface is a rounded tile on the content column (style references: Apple Duo / iPad Pro /
      Watch Ultra DESIGN.md — 28 px media tiles, no shadows). Width = the measured Side Quests card (1260 @ 1440). */
   --tile-width: var(--content-width);

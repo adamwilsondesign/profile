@@ -1,7 +1,7 @@
 # 10 — Footer · canonical specification
 
 Status: **Provisional — implemented, awaiting approval** (`docs/qa/homepage/REPORT.md`, D-031) — creative direction to be supplied by the user (MASTER-SPEC §2). No reference.
-The navigation **menu is deferred** and is not part of this footer.
+> **Amended by D-041:** the footer repeats the user-specified nav links (D-040). Design to follow from the user.
 
 1. **Objective** — quiet end of page: identity, essential links, legal line.
 2. **User-approved adaptations** — none yet.

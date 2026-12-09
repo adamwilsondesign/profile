@@ -71,7 +71,16 @@ band, with a 1 px hairline. Phones: centre logo + Menu (panel links 21/25 w600).
   (5.3:1 on charcoal).
 
 ## 5. Shape (measured)
-Radius 28 px for media tiles, pills and floating control groups; circular controls at 36 (paddles, media buttons),
+**D-041 (user, 2026-12-09) overrides everything below: no rounded corners anywhere.** Media, tiles, buttons, pills,
+floating control groups, paddles, the media toggle and its progress ring, the case-study panel, its images and its
+close button are all square (`--radius-tile: 0` and a global `border-radius: 0` rule in `base.css`). Brand glyphs in
+the logo grid are SVG geometry and keep their shapes. Control colours under D-041:
+- Primary buttons (book proposal, contact submit): charcoal `--paper-charcoal` rectangles, `#f5f5f7` text, hover `#343436`.
+- Project "+" and the case-study close morph: a light square in `--paper` with a black (`#1d1d1f`) plus.
+- Side Quests progress pill + play/pause: inverted, charcoal `rgba(29,29,30,.92)` with light dots, progress and icon.
+- Focus rings stay `#0071e3` (accessibility, not decoration).
+
+*Historical (pre-D-041):* Radius 28 px for media tiles, pills and floating control groups; circular controls at 36 (paddles, media buttons),
 38 (Hero media button), 44 (tablet chevrons/close), 56 px (floating play, modal close). Panel radius (modal):
 unmeasured.
 

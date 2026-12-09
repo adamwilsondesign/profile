@@ -23,9 +23,9 @@ export interface InlineVideoOptions {
 
 import { isSuspended, onSuspendChange } from './page-suspend';
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-export const ICON = `<svg viewBox="0 0 38 38" aria-hidden="true"><circle class="ring-track" cx="19" cy="19" r="17.5" fill="none" stroke-width="2"/>
-<circle class="ring-progress" cx="19" cy="19" r="17.5" fill="none" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 19 19)"/>
-<g class="glyph-pause" fill="currentColor"><rect x="13.5" y="12.5" width="4" height="13" rx="1.2"/><rect x="20.5" y="12.5" width="4" height="13" rx="1.2"/></g>
+export const ICON = `<svg viewBox="0 0 38 38" aria-hidden="true"><rect class="ring-track" x="1" y="1" width="36" height="36" fill="none" stroke-width="2"/>
+<path class="ring-progress" d="M19 1H37V37H1V1Z" fill="none" stroke-width="2" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+<g class="glyph-pause" fill="currentColor"><rect x="13.5" y="12.5" width="4" height="13" /><rect x="20.5" y="12.5" width="4" height="13"/></g>
 <path class="glyph-play" fill="currentColor" d="M15.5 12.2v13.6c0 .8.9 1.3 1.6.9l11-6.8c.6-.4.6-1.3 0-1.7l-11-6.8c-.7-.4-1.6.1-1.6.8z"/></svg>`;
 
 export function createInlineVideo(o: InlineVideoOptions) {
@@ -33,7 +33,7 @@ export function createInlineVideo(o: InlineVideoOptions) {
   const host = o.observe ?? video;
   const ratio = o.playRatio ?? 0.3;
   let manualPaused = false, visible = false, failed = false, raf = 0, currentSrc = '';
-  const ring = toggle?.querySelector<SVGCircleElement>('.ring-progress');
+  const ring = toggle?.querySelector<SVGGeometryElement>('.ring-progress');
 
   video.muted = true; video.playsInline = true; video.setAttribute('muted', ''); video.setAttribute('playsinline', '');
 

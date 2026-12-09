@@ -1,16 +1,8 @@
-/* 02 Logo strip — provisional geometry (no reference; spec 02 §4). */
-.logo-strip { --gap: 88px; --cap: 26px; background: var(--surface); padding: 96px 0 64px; /* Stage 16: top 64 → 96 */ color: #77777c; }
-.logo-strip__viewport { overflow: hidden;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent);
-          mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
-.logo-strip__track { display: flex; width: max-content; will-change: transform;
-  animation: logo-strip-loop var(--dur, 60s) linear infinite; }
-.logo-strip[data-offscreen='true'] .logo-strip__track,
-.is-suspended .logo-strip__track,
-.logo-strip:hover .logo-strip__track { animation-play-state: paused; }
-@keyframes logo-strip-loop { to { transform: translate3d(var(--loop, 0px), 0, 0); } }
-.logo-strip__set { display: flex; align-items: center; gap: var(--gap); padding-right: var(--gap); flex: none; }
-.logo-strip__set li { flex: none; display: flex; align-items: center; height: 48px; }
+/* 02 Logo strip — D-041: static grid, 3 rows of 6 on large and medium screens, 6 rows of 3 on phones. No motion, no hover. */
+.logo-strip { --cap: 26px; background: var(--surface); padding: 96px 0 64px; color: #77777c; }
+.logo-strip__grid { width: var(--tile-width); margin: 0 auto; padding: 0; list-style: none;
+  display: grid; grid-template-columns: repeat(6, 1fr); row-gap: 48px; column-gap: var(--tile-gap); }
+.logo-strip__grid li { display: flex; align-items: center; justify-content: center; height: 48px; min-width: 0; }
 
 .logo-mark { display: inline-flex; align-items: center; gap: .32em; white-space: nowrap; line-height: 1;
   font-size: calc(var(--cap) * var(--s, 1)); }
@@ -21,10 +13,6 @@
 .logo-mark--mono-caps { font-family: ui-monospace, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; font-weight: 600; letter-spacing: .04em; font-size: calc(var(--cap) * .78 * var(--s, 1)); }
 .logo-mark--italic { font-style: italic; font-weight: 500; letter-spacing: -0.02em; font-family: Georgia, 'Times New Roman', 'DejaVu Serif', serif; }
 
-@media (max-width: 734px) { .logo-strip { --gap: 56px; --cap: 24px; padding: 64px 0 44px; } } /* Stage 16: top 44 → 64; Stage 21: marks 21 → 24 px cap so they hold their own on phones */
-
-/* Reduced motion: stationary, manually scrollable. */
-.logo-strip[data-static] .logo-strip__track { animation: none; }
-.logo-strip[data-static] .logo-strip__viewport { overflow-x: auto; scrollbar-width: none; padding-inline: var(--content-inset);
-  -webkit-mask-image: none; mask-image: none; }
-.logo-strip[data-static] .logo-strip__viewport::-webkit-scrollbar { display: none; }
+@media (max-width: 1068px) { .logo-strip { --cap: 17px; } .logo-strip__grid { row-gap: 36px; } }
+@media (max-width: 900px) { .logo-strip { --cap: 14px; } .logo-strip__grid { column-gap: 12px; } }
+@media (max-width: 734px) { .logo-strip { --cap: 15px; padding: 64px 0 44px; } .logo-strip__grid { grid-template-columns: repeat(3, 1fr); row-gap: 28px; } }

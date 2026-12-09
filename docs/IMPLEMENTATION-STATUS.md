@@ -4,9 +4,14 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-09 (Stage 22)._
+_Last updated: 2026-12-09 (Stage 23)._
 
-**Current gate: paper surface + nav approval** (Stage 22, D-039 + D-040). There is now a nav bar (Intro, History,
+**Current gate: square-corner + new-sections approval** (Stage 23, D-041). Every corner on the site is now square.
+The logo strip is a static 3 × 6 grid of 18 marks. The book CTA and contact submit are charcoal. The Projects "+" is a
+light square with a black plus, and the Side Quests controls are inverted. Speaking (part of the Leadership anchor),
+a Contact form and the footer follow Leadership; their designs come later. Open: no form endpoint yet.
+
+Previous gate, still awaiting approval: **paper surface + nav approval** (Stage 22, D-039 + D-040). There is now a nav bar (Intro, History,
 Projects, logo, Writing, Leadership, Contact) with the logo docking from the hero. The hero paper holds still during
 the pin, the light paper is lighter, the charcoal is darker and finer, and there is no ghost behind the animated renders.
 
@@ -50,7 +55,7 @@ creative-direction gate (`docs/qa/creative/REPORT.md`) is still awaiting approva
 | # | Section | Status | Interaction | Media (temporary) | Blocking items |
 |---|---|---|---|---|---|
 | 01 | Hero | **Interaction QA passed — awaiting approval** | passed (`docs/qa/hero/REPORT.md`) | Temporary: NASA aurora loop, temporary logo | Decisions H-1 (small-viewport pin), H-2 (logo); final film + logo |
-| 02 | Logo strip | **Interaction QA passed — awaiting approval** | passed (`docs/qa/logo-strip/REPORT.md`; re-run Stage 16) | Temporary fictional wordmarks; top padding 96/64 (D-032) | Company list + approved SVG marks |
+| 02 | Logo strip | **Implemented — awaiting approval** (D-041 static grid) | static, no motion (`tools/qa/logo-strip.js`, 30/30 checks) | Temporary fictional wordmarks (18) | Company logos; approval |
 | 03 | Information | **Interaction QA passed — awaiting approval** | passed (`docs/qa/information/REPORT.md`) | Temporary: Blender render of three crafted objects — v2 lamp/vase/mill (INFO-VID-01, D-032) | Subject matter / copy |
 | 04 | History | **Interaction QA passed — awaiting approval** | passed (`docs/qa/history/REPORT.md`) | Temporary: NASA ISS Earth stills + loops (HIST-MEDIA-01); placeholder chapter copy | Seven chapter contents |
 | 05 | Projects (gallery) | **Interaction QA passed — awaiting approval** | passed (`docs/qa/projects/REPORT.md`) | Temporary: four fictional demo projects (PROJ-01…04; PROJ-04 v2 map, D-032) | D-026 tile design approval; four real projects |
@@ -58,9 +63,10 @@ creative-direction gate (`docs/qa/creative/REPORT.md`) is still awaiting approva
 | 06 | Side Quests | **Interaction QA passed — awaiting approval** | passed (`docs/qa/side-quests/REPORT.md`, 71/71 checks) | Temporary: five fictional rendered compositions, 3 videos + 2 stills (SQ-01…05; SQ-01 small + SQ-02 v2, D-032) | D-028 approval; five real side projects |
 | 07 | My Book | **Interaction QA passed — awaiting approval** | passed (`docs/qa/book/REPORT.md`, 60/60 checks) | Temporary: rendered hardback page-turn sequence, 112 frames (BOOK-01), "Working Title" artwork | D-029 approval; title, cover, description, CTA destination; no recording supplied (D-002) |
 | 08 | Leadership | **Interaction QA passed — awaiting approval** | passed (`docs/qa/leadership/REPORT.md`, 75/75 checks) | Temporary: 4 NASA public-domain documentary photographs (LEAD-01…04; LEAD-02 replaced, D-032), placeholder partner names | D-030 approval; partner list, descriptions, photography |
-| 09 | Final CTA | **Provisional — implemented, awaiting approval** | passed (`docs/qa/homepage/REPORT.md`, 90/90 homepage checks) | None (typographic); placeholder statement, no action configured | Creative direction: message, action + destination |
-| 10 | Footer | **Provisional — implemented, awaiting approval** | passed (same report) | None; name + copyright + "Private working draft." | Content, links, legal wording |
-| — | Nav bar | **Implemented — awaiting approval** (D-040) | checked (docking, tone, anchors, phone menu) | Temporary logo | Confirm targets for Intro / Writing / Contact; phone Menu adaptation |
+| 08b | Speaking | **Provisional — placeholder implemented, awaiting design** (D-041) | static (homepage checks) | None; labelled placeholder rows | Design; real engagements |
+| 09 | Contact | **Provisional — implemented, awaiting approval** (D-041; replaces Final CTA) | validation + live status checked (homepage checks) | None | Design; form endpoint/service decision |
+| 10 | Footer | **Provisional — implemented, awaiting approval** | passed (homepage checks) | None; name, nav links, copyright | Design, legal wording |
+| — | Nav bar | **Implemented — awaiting approval** (D-040) | checked (docking, tone, anchors, phone menu) | Temporary logo | Confirm targets for Intro / Writing (Contact → `#contact`, D-041); phone Menu adaptation |
 
 Reference verification: complete for all seven referenced sections (see REFERENCE-REGISTRY, incl. known gaps).
 
@@ -87,3 +93,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-08 | Stage 20 — Rounded-tile system from the user's DESIGN.md style references (hero film, History stage, Projects media as 28 px tiles on the content column; inset rounded case-study images; 600-weight display type; D-036) | Regression re-run; **Stage 20 rounded-tile approval gate** |
 | 2026-12-08 | Stage 21 — Independent mobile and tablet art direction (5 viewports; portrait hero film HERO-VID-02, square Information render INFO-VID-02, portrait tablet art, Projects small headlines + pass rail, touch targets, safe areas, shared History/Projects dark band; D-037; emulation only) | Regression re-run; **mobile approval gate** |
 | 2026-12-09 | Stage 22 — Paper surfaces (pulp paper + bleed-through text and photos behind light sections, charcoal paper for the dark band; own procedural textures PAPER-01/02, ghost photos GHOST-01…06; text greys darkened; D-039). Also D-038 Side Quests play/pause restored | Regression re-run; **paper surface approval gate** |
+| 2026-12-09 | Stage 23 — Square corners site-wide, static 18-mark logo grid, charcoal buttons, inverted Side Quests controls, light Projects "+", Speaking + Contact form + footer (D-041) | Regression re-run; **square-corner + new-sections approval gate** |

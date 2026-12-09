@@ -1,5 +1,8 @@
 # 02 — Logo strip · canonical specification
 
+> **Amended by D-041 (user, 2026-12-09):** the marquee is replaced by a static grid of 18 marks, 3 rows of 6
+> (6 rows of 3 on phones), not animated, with no hover state. Motion requirements below are superseded.
+
 Status: **Specification ready** (content required) · Reference: none (custom) · `references/logo-strip/DOSSIER.md`
 
 ## 1. Objective
