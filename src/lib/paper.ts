@@ -38,15 +38,18 @@ export function mountPaper(app: HTMLElement) {
     }
     return `<div class="ghost__col">${html}</div>`;
   };
+  // Outside <main> (the document structure stays section-only), positioned in document coordinates.
+  const host = document.createElement('div'); host.className = 'paper-ghosts'; host.setAttribute('aria-hidden', 'true');
+  document.body.insertBefore(host, document.body.firstChild);
   const layers = SHEETS.map(([a, b], i) => {
-    const el = document.createElement('div'); el.className = 'ghost'; el.setAttribute('aria-hidden', 'true');
+    const el = document.createElement('div'); el.className = 'ghost';
     el.innerHTML = `<div class="ghost__sheet">${column(i * 2)}${column(i * 2 + 1)}</div>`;
-    app.append(el); return { el, a, b };
+    host.append(el); return { el, a, b };
   });
-  // Position each sheet over its sections (document coordinates inside #app); re-measured on any layout change.
+  // Position each sheet over its sections (document coordinates); re-measured on any layout change.
   let queued = 0;
   const place = () => {
-    queued = 0; const top0 = app.getBoundingClientRect().top;
+    queued = 0; const top0 = -scrollY;
     for (const { el, a, b } of layers) {
       const ea = document.querySelector<HTMLElement>(a), eb = document.querySelector<HTMLElement>(b);
       if (!ea || !eb) { el.hidden = true; continue; }

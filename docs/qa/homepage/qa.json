@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T22:31:14.343Z",
+ "generated": "2026-12-09T20:55:41.818Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -11,9 +11,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -25,9 +27,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 12832,
-   "footBottom": 12832,
+   "ariaHiddenRunout": 2,
+   "docH": 12833,
+   "footBottom": 12833,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -42,9 +44,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -56,9 +60,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 12211,
-   "footBottom": 12211,
+   "ariaHiddenRunout": 2,
+   "docH": 12212,
+   "footBottom": 12212,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -73,9 +77,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -87,9 +93,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 11536,
-   "footBottom": 11536,
+   "ariaHiddenRunout": 2,
+   "docH": 11537,
+   "footBottom": 11537,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -104,9 +110,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -118,9 +126,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 10738,
-   "footBottom": 10738,
+   "ariaHiddenRunout": 2,
+   "docH": 10739,
+   "footBottom": 10739,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -135,9 +143,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -149,9 +159,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 11054,
-   "footBottom": 11054,
+   "ariaHiddenRunout": 2,
+   "docH": 11055,
+   "footBottom": 11055,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -166,9 +176,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -180,9 +192,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 10323,
-   "footBottom": 10323,
+   "ariaHiddenRunout": 2,
+   "docH": 10324,
+   "footBottom": 10324,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -197,9 +209,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -211,9 +225,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 10149,
-   "footBottom": 10149,
+   "ariaHiddenRunout": 2,
+   "docH": 10150,
+   "footBottom": 10150,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -228,9 +242,11 @@
     "side-quests",
     "my-book",
     "leadership",
-    "closing"
+    "closing",
+    "div",
+    "div"
    ],
-   "mainLast": "closing",
+   "mainLast": "",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
    "footerText": "Adam Wilson\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
@@ -242,9 +258,9 @@
    "fixedTop": 0,
    "links": [],
    "mailOrTel": 0,
-   "ariaHiddenRunout": 0,
-   "docH": 9844,
-   "footBottom": 9844,
+   "ariaHiddenRunout": 2,
+   "docH": 9845,
+   "footBottom": 9845,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -259,7 +275,7 @@
   "1440x900 #side-quests": 0,
   "1440x900 #my-book": 0,
   "1440x900 #leadership": 0,
-  "1440x900 #closing": 453,
+  "1440x900 #closing": 452,
   "390x844 #hero": 0,
   "390x844 #logos": 0,
   "390x844 #information": 0,
@@ -268,7 +284,7 @@
   "390x844 #side-quests": 0,
   "390x844 #my-book": 0,
   "390x844 #leadership": 0,
-  "390x844 #closing": 500
+  "390x844 #closing": 499
  },
  "transition": {
   "1440x900": {
@@ -276,25 +292,25 @@
    "bodyToFooter": 175,
    "statementFont": 80,
    "statementW": 840,
-   "footerH": 66
+   "footerH": 67
   },
   "390x844": {
    "paddlesToStatement": 181,
    "bodyToFooter": 95,
    "statementFont": 40,
    "statementW": 341,
-   "footerH": 82
+   "footerH": 83
   }
  },
  "checks": [
   {
    "name": "1920x1080: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "1920x1080: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "1920x1080: footer follows <main> as contentinfo",
@@ -303,7 +319,7 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "12832 / 12832"
+   "detail": "12833 / 12833"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
@@ -328,12 +344,12 @@
   },
   {
    "name": "1440x900: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "1440x900: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "1440x900: footer follows <main> as contentinfo",
@@ -342,7 +358,7 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "12211 / 12211"
+   "detail": "12212 / 12212"
   },
   {
    "name": "1440x900: footer identity + copyright year",
@@ -367,12 +383,12 @@
   },
   {
    "name": "1280x800: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "1280x800: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "1280x800: footer follows <main> as contentinfo",
@@ -381,7 +397,7 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "11536 / 11536"
+   "detail": "11537 / 11537"
   },
   {
    "name": "1280x800: footer identity + copyright year",
@@ -406,12 +422,12 @@
   },
   {
    "name": "1024x768: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "1024x768: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "1024x768: footer follows <main> as contentinfo",
@@ -420,7 +436,7 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "10738 / 10738"
+   "detail": "10739 / 10739"
   },
   {
    "name": "1024x768: footer identity + copyright year",
@@ -445,12 +461,12 @@
   },
   {
    "name": "768x1024: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "768x1024: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "768x1024: footer follows <main> as contentinfo",
@@ -459,7 +475,7 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "11054 / 11054"
+   "detail": "11055 / 11055"
   },
   {
    "name": "768x1024: footer identity + copyright year",
@@ -484,12 +500,12 @@
   },
   {
    "name": "430x932: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "430x932: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "430x932: footer follows <main> as contentinfo",
@@ -498,7 +514,7 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "10323 / 10323"
+   "detail": "10324 / 10324"
   },
   {
    "name": "430x932: footer identity + copyright year",
@@ -523,12 +539,12 @@
   },
   {
    "name": "390x844: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "390x844: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "390x844: footer follows <main> as contentinfo",
@@ -537,7 +553,7 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "10149 / 10149"
+   "detail": "10150 / 10150"
   },
   {
    "name": "390x844: footer identity + copyright year",
@@ -562,12 +578,12 @@
   },
   {
    "name": "375x667: homepage order",
-   "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing"
+   "ok": false,
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → closing → div → div"
   },
   {
    "name": "375x667: no dev run-out (main ends with #closing)",
-   "ok": true
+   "ok": false
   },
   {
    "name": "375x667: footer follows <main> as contentinfo",
@@ -576,7 +592,7 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "9844 / 9844"
+   "detail": "9845 / 9845"
   },
   {
    "name": "375x667: footer identity + copyright year",
@@ -642,7 +658,7 @@
   {
    "name": "1440x900: anchor #closing lands on its section",
    "ok": true,
-   "detail": "top 453"
+   "detail": "top 452"
   },
   {
    "name": "390x844: anchor #hero lands on its section",
@@ -687,11 +703,11 @@
   {
    "name": "390x844: anchor #closing lands on its section",
    "ok": true,
-   "detail": "top 500"
+   "detail": "top 499"
   }
  ],
  "summary": {
-  "passed": 90,
-  "failed": 0
+  "passed": 74,
+  "failed": 16
  }
 }

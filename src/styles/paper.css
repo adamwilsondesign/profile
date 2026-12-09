@@ -1,5 +1,4 @@
 /* D-039 · Pulp-paper bleed-through (see src/lib/paper.ts). The paper texture itself is the body background. */
-#app { position: relative; }
 .ghost { position: absolute; left: 0; right: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none;
   -webkit-user-select: none; contain: layout paint style; }
 /* The reverse side of the sheet: the content column and margins, mirrored, two columns with a book gutter. */
