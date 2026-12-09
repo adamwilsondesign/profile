@@ -21,7 +21,7 @@ export const nav = {
 };
 
 export const hero = {
-  logo: { src: '/brand/logo-temporary.svg', label: 'Adam Wilson', temporary: true },
+  logo: { label: 'Adam Wilson' },   // D-042: the user's brush signature (src/assets/signature.svg, BRAND-SIG-01)
   headline: ['Designing what', 'comes next.'],
   // Rich paragraph, same treatment as Information's copy: **emphasis** runs render in the primary text colour.
   body: '**I design products, brands and the teams that make them.** From the first sketch to the thing people use every day — and the habits that keep the work good as it grows.',
@@ -69,10 +69,18 @@ export const logoStrip = {
 };
 
 /** 03 Information. TEMPORARY copy and composition (three crafted objects; subject matter TBD by Adam). */
+export type Award = { mark: string[]; sub: string; title: string; note: string };
 export const information = {
   headline: 'Made with care. Built to last.',
   // Rich paragraph: **emphasis** runs render in the primary text colour.
   paragraph: '**I like things that are made well.** Products, teams and companies alike — the quiet details people feel before they can name them. **Care shows in the details** long after the launch.',
+  // D-042: three award call-outs beside the paragraph (user-supplied). Rendered as imperfect embossed stamps; the
+  // award names are set as type, no third-party logos are used.
+  awards: [
+    { mark: ['Emmy'], sub: 'Award', title: 'Emmy Award', note: 'Digital Innovation' },
+    { mark: ['Google', 'Play'], sub: 'Award', title: 'Google Play Award', note: 'Social Impact' },
+    { mark: ['Cannes', 'Lions'], sub: 'Titanium', title: 'Cannes Lions', note: 'Titanium Grand Prix' },
+  ] as Award[],
   video: {
     label: 'three objects animation',
     alt: 'A green linen table lamp, a glazed terracotta vase and a walnut pepper mill rotate places on a white table.',
@@ -177,21 +185,19 @@ export const leadership = {
 
 export type Link = { label: string; href: string };
 
-/** 08b Speaking — PLACEHOLDER (D-041). Part of the Leadership anchor. Design and real engagements come later; the rows
- *  below are labelled placeholders, not invented events. */
-export type Talk = { date: string; event: string; title: string; place: string };
-export const speaking = {
-  header: 'Speaking.',
-  lead: 'Talks, panels and keynotes. Real engagements will be listed here.',
-  talks: [
-    { date: 'Date', event: 'Event one', title: 'Talk title', place: 'City' },
-    { date: 'Date', event: 'Event two', title: 'Talk title', place: 'City' },
-    { date: 'Date', event: 'Event three', title: 'Talk title', place: 'City' },
-  ] as Talk[],
-};
-
 /** 09 Contact — PROVISIONAL (D-041, replaces the "More to come." close). The form has no endpoint yet: submitting
  *  validates and reports that nothing was sent. Set `endpoint` once a form service is chosen. */
+/** D-042 folios: an editorial running line at the top of each section (typewriter metadata, as in the moodboard). */
+export const folios: Record<string, [string, string]> = {
+  information: ['Intro', 'Made with care'],
+  history: ['History', 'The story so far'],
+  projects: ['Projects', 'Selected work'],
+  'side-quests': ['Side quests', 'Made for fun'],
+  'my-book': ['Writing', 'In the works'],
+  leadership: ['Leadership', 'Partners'],
+  contact: ['Contact', 'Say hello'],
+};
+
 export const contact = {
   header: 'Get in touch.',
   body: 'For projects, speaking and the book, send a note.',

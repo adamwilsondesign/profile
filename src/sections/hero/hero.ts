@@ -1,6 +1,7 @@
 import './hero.css';
 import { hero as content, BP } from '../../content/site';
 import { createInlineVideo, ICON } from '../../lib/inline-video';
+import signature from '../../assets/signature.svg?raw';
 
 /**
  * 01 Hero — reference: Apple Vision Pro "Entertainment" (docs/sections/01-hero.md).
@@ -26,7 +27,7 @@ export function mountHero(root: HTMLElement) {
         </div>
       </div>
       <div class="hero__lockup">
-        <p class="hero__logo"><img src="${content.logo.src}" alt="" width="34" height="28"><span>${content.logo.label}</span></p>
+        <p class="hero__logo"><span class="hero__sig" aria-hidden="true">${signature}</span><span class="visually-hidden">${content.logo.label}</span></p>
         <h1 class="hero__headline" id="hero-title">${content.headline.map(l => `<span>${l}</span>`).join(' ')}</h1>
       </div>
     </div>

@@ -13,7 +13,7 @@ const VPS = {
   '375x667': { width: 375, height: 667, ua: IOS }, '390x844': { width: 390, height: 844, ua: IOS }, '430x932': { width: 430, height: 932, ua: IOS },
   '768x1024': { width: 768, height: 1024, ua: IPAD }, '1024x768': { width: 1024, height: 768, ua: IPAD },
 };
-const SECTIONS = ['#hero', '#logos', '#information', '#history', '#projects', '#side-quests', '#my-book', '#leadership', '#speaking', '#contact'];
+const SECTIONS = ['#hero', '#logos', '#information', '#history', '#projects', '#side-quests', '#my-book', '#leadership', '#contact'];
 const want = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(VPS);
 
 (async () => {

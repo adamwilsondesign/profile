@@ -468,3 +468,43 @@ Source: the user, 2026-12-09. Authority: §4 item 1. Supersedes D-036's 28 px ro
   - A whole-page scan found 0 elements with a non-zero border radius at 1440 and 390. The form, with no endpoint,
     reports the validation error, then "not connected yet".
   - Chromium only.
+
+## D-042 · Editorial art direction, brand orange, signature logo, award stamps; Speaking removed (user-directed, awaiting approval)
+Source: the user, 2026-12-09, with a 41-page PDF moodboard (`docs/references/art-direction/README.md`; the PDF is not
+committed). Authority: §4 item 1. "Add a specific art direction layer … to get away from what we've inherited from
+Apple … retain the layout we have, but push the typography, layout, and style to match the more editorial style."
+- **Layer, not a rebuild:** `src/styles/editorial.css` is imported last. It re-sets type and accents on top of the
+  section styles. Sizes, columns, spacing, the paper background and every interaction engine are unchanged.
+- **Type (all OFL, self-hosted via Fontsource):**
+  - Display: Inter Tight 760, −0.045em, leading about 0.98.
+  - Reading: Newsreader 400/500, with Information and hero paragraphs at 24/32.
+  - Metadata, nav, buttons, labels, footer: Courier Prime caps, +0.06em.
+- **Brand colour #df5e27:** full stops in display headlines (an orange "."), the nav current-section underline, media
+  progress ring and Side Quests progress, folio squares, button hover fill (charcoal type, 5.6:1), selection, focus
+  ring. It is not used for small text on paper (3.2:1 fails AA).
+- **Logo:** the user's brush signature, vectorised (`tools/media/brand/signature.py` → `src/assets/signature.svg`,
+  `currentColor`). It is brand white (#f7f5f0) over the hero film at 300/240/200 px wide and brand charcoal in the nav
+  at 104 px (92 on phones). It turns brand white when the nav is over the dark band. It replaces the temporary monogram.
+- **Folios:** a hairline with "No. 0n · Section · Note" in typewriter caps at the top of each section, placed in its
+  top padding so nothing moves. Contact gained 72 px of top padding to keep its folio off the bleed-through.
+- **Information:** the title and animation are unchanged. Below them, a 50:50 split has the paragraph on the left and
+  three award call-outs on the right: Emmy Award (Digital Innovation), Google Play Award (Social Impact), and Cannes
+  Lions (Titanium Grand Prix).
+  - Each is an imperfect embossed stamp: a generated laurel wreath with the award name set in the middle, edge warp,
+    speckle knock-out and top-left relief lighting (SVG filter), and a slight tilt.
+  - The names are set in our own type; no third-party logos are used. Below 1069 px the split stacks.
+  - The bleed-through now stops at the Information film, so the awards sit on clean paper.
+- **Speaking removed:** the user said the placeholder "totally missed the point". The section, its content, its spec
+  and its nav mapping are gone. Any future speaking content waits for the user's direction.
+- **Verification (D-042):**
+  - Homepage 106/106: adds awards beside the copy, signature in hero and nav, and 7 folios; footer text is now
+    matched case-insensitively.
+  - Modal 171/171, Side Quests 71/71, Leadership 75/75, My Book 60/60. The eyebrow check now expects 15 px in the
+    unchanged 21/23 px line box.
+  - Motion polish 22/22, mobile touch 18/18, logo grid 30/30, overflow clean at 8 viewports.
+  - Mobile audit: 0 overflow and 0 small targets at 5 viewports.
+  - A first pass shortened the display line-height to 0.98, which moved Side Quests geometry by 5 px and failed the
+    parity checks. It was reverted: display type keeps every original line box, and only the face and tracking change.
+  - Side Quests failed once at 1920 because the control's spring was still settling when it was measured
+    (56.1 vs 56); it passed on the rerun.
+  - Chromium only.

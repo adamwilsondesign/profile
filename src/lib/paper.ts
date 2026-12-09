@@ -7,7 +7,7 @@ import { projects } from '../content/projects';
 import * as site from '../content/site';
 
 // Light sheets: [first element, last element]. Each sheet is one continuous "page" behind those sections.
-const SHEETS: [string, string][] = [['.hero__copy', '#information'], ['#side-quests', '#leadership']];
+const SHEETS: [string, string][] = [['.hero__copy', '.information__stage'], ['#side-quests', '#leadership']];
 const PHOTOS = [1, 2, 3, 4, 5, 6].map(i => `/media/paper/ghost-${i}.jpg`);
 // D-040: no bleed-through behind the animated renders. The ghost fades out (FEATHER px) across each one's full band.
 const CLEAR = ['.information__stage', '.book__media'];

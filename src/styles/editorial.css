@@ -1,0 +1,117 @@
+/* D-042 · Editorial art-direction layer (user, 2026-12-09). Imported last, so it re-sets type and accents on top of
+   the section styles without moving section geometry (sizes, columns and spacing are kept; the layout stays).
+   Moodboard: docs/references/art-direction/README.md. Three voices, as in the printed pieces:
+   - Display: Inter Tight, heavy, tracked tight, tall-and-close leading ("Skills can be taught.", "be willing to try…").
+   - Reading: Newsreader, a newspaper serif (the COSE / Contributions invitation, the '90s quote page).
+   - Metadata: Courier Prime, typewriter caps ("MILAN DESIGN WEEK 24", "COLLECTION 01 … 2023", "RAMEN / 01").
+   Brand orange #df5e27 is an accent, never body text on paper (3.2:1): full stops, rules, markers, hover fills. */
+
+::selection { background: var(--brand-orange); color: var(--brand-charcoal); }
+:focus-visible { outline-color: var(--brand-orange); }
+
+/* ── Display ─────────────────────────────────────────────────────────────────────────────────────────────── */
+.hero__headline, .information__headline, .history__title, .projects__title, .ptile__headline, .sq__title,
+.book__headline, .lead__header, .contact__header, .cs__title, .cs h3, .cs h4, .cmp__stat b {
+  font-family: var(--font-display); font-weight: 760; letter-spacing: -.045em; }   /* line boxes unchanged: geometry holds */
+/* the closing full stop of a display line carries the brand colour (large text: 3:1 is enough) */
+.ed-stop { color: var(--brand-orange); }
+.hero__headline .ed-stop { display: inline; }
+
+/* ── Reading ─────────────────────────────────────────────────────────────────────────────────────────────── */
+.hero__body, .information__copy, .book__copy, .ptile__lead, .sq__caption, .lead__caption, .cs p, .pair__item p,
+.contact__body, .history__card, .history__slide {
+  font-family: var(--font-serif); font-weight: 400; letter-spacing: -.003em; font-optical-sizing: auto; }
+.hero__body, .information__copy { font-size: 24px; line-height: 32px; }
+.hero__body strong, .information__copy strong, .ptile__lead strong, .history__card strong, .history__slide strong,
+.lead__lead, .sq__caption strong { font-weight: 500; }
+
+/* ── Metadata (typewriter caps) ──────────────────────────────────────────────────────────────────────────── */
+.book__eyebrow, .nav__links a, .nav__menu, .nav__panel a, .pcta__label, .book__cta, .contact__submit, .contact__field > span,
+.site-footer, .sq__note, .sq__cta, .cs__close-label, .cmp__label, .cmp__note, .lead__legal, .book__cta-note, .contact__status,
+.hero__attribution a, .history__pill span, .history__row-pill span, .folio, .award__caption {
+  font-family: var(--font-mono); text-transform: uppercase; letter-spacing: .06em; font-weight: 400; }
+.book__eyebrow { font-size: 15px; }   /* line box unchanged (21 / 23) */
+.nav__links a, .nav__menu { font-size: 13px; }
+.nav__panel a { font-size: 17px; }
+.pcta__label, .book__cta, .contact__submit { font-size: 14px; font-weight: 700; letter-spacing: .08em; }
+.contact__field > span { font-size: 12px; }
+.history__pill span, .history__row-pill span { font-size: 13px; font-weight: 700; }
+.site-footer { font-size: 11px; }
+.site-footer__name { font-family: var(--font-mono); }
+
+/* Buttons: charcoal rectangles; hover fills with brand orange and charcoal type (5.6:1). */
+a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); color: var(--brand-charcoal); }
+
+/* ── Nav: typewriter links, orange marker on the current section, the signature in the middle ─────────────── */
+.nav__links a[aria-current] { color: inherit; box-shadow: inset 0 -2px 0 -0px var(--brand-orange); }
+.nav__links a { padding-bottom: 12px; }
+.nav__logo { gap: 0; padding: 0 12px; }
+.nav__sig { display: block; width: 104px; color: var(--brand-charcoal); }
+.nav__sig svg { width: 100%; height: auto; }
+.nav[data-tone='dark'] .nav__sig { color: var(--brand-white); }
+@media (max-width: 734px) { .nav__sig { width: 92px; } }
+
+/* ── Hero: the signature in brand white over the film ─────────────────────────────────────────────────────── */
+.hero__logo { height: auto; display: flex; justify-content: center; }
+.hero__sig { display: block; width: 300px; color: var(--brand-white); }
+.hero__sig svg { width: 100%; height: auto; }
+.hero__headline { margin-top: 22px; }
+@media (min-width: 735px) and (max-width: 1068px) { .hero__logo { height: auto; } .hero__sig { width: 240px; } }
+@media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) { .hero__logo { height: auto; } .hero__sig { width: 200px; } .hero__headline { margin-top: 16px; } }
+
+/* ── Controls: progress in brand orange ──────────────────────────────────────────────────────────────────── */
+.media-toggle .ring-progress { stroke: var(--brand-orange); }
+.sq__dot i { background: var(--brand-orange); }
+
+/* ── Folio lines (lib/folio.ts): hairline + No. / section / note, in each section's top padding ──────────── */
+#information, #history, #projects, #side-quests, #my-book, #leadership, #contact { position: relative; }
+.folio { position: absolute; z-index: 1; left: var(--content-inset); right: var(--content-inset); top: var(--folio-top, 48px);
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline; padding-top: 10px; border-top: 1px solid currentColor;
+  font-size: 12px; line-height: 16px; color: var(--text-secondary); pointer-events: none; }
+.folio > * { opacity: 1; }
+.folio__no { font-weight: 700; color: var(--text-primary); text-align: left; }
+.folio__no::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 8px; background: var(--brand-orange); vertical-align: 0; }
+.folio__label { text-align: center; }
+.folio__note { text-align: right; }
+#information { --folio-top: 28px; }
+#history { --folio-top: 64px; }
+#projects { --folio-top: -84px; }        /* in History's 144 px bottom padding: the dark band is continuous */
+#side-quests { --folio-top: 64px; }
+#my-book { --folio-top: 48px; }
+#leadership { --folio-top: 64px; }
+#contact { --folio-top: 0px; padding-top: 72px; }   /* clear of the bleed-through, which ends with Leadership */
+#history .folio, #projects .folio { color: var(--text-secondary-dark); }
+#history .folio .folio__no, #projects .folio .folio__no { color: var(--text-primary-dark); }
+@media (max-width: 1068px) {
+  #information { --folio-top: 24px; } #history, #side-quests, #leadership { --folio-top: 40px; } #my-book { --folio-top: 32px; }
+}
+@media (max-width: 734px) {
+  .folio { grid-template-columns: auto 1fr; font-size: 11px; }
+  .folio__label { display: none; }
+  #information { --folio-top: 20px; } #history, #side-quests, #leadership, #my-book { --folio-top: 28px; }
+  #projects { --folio-top: -68px; } #contact { padding-top: 56px; }
+}
+
+/* ── Information: copy left, three award stamps right (50:50) ─────────────────────────────────────────────── */
+.information__split { width: var(--content-width); margin: 32px auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+  align-items: start; text-align: left; }
+.information__split .information__copy { width: auto; margin: 0; max-width: 560px; }
+.awards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.award { display: grid; justify-items: center; text-align: center; }
+.award__stamp { width: 100%; max-width: 170px; height: auto; color: #4a4741; rotate: var(--tilt, 0deg);
+  filter: drop-shadow(-.7px -.7px 0 rgba(255, 255, 255, .85)) drop-shadow(.9px 1.1px .5px rgba(0, 0, 0, .22)); }
+.award__mark { font-family: var(--font-display); font-size: 15px; font-weight: 850; letter-spacing: .02em; text-anchor: middle; }
+.award__sub { font-family: var(--font-mono); font-size: 7.5px; font-weight: 700; letter-spacing: .22em; text-anchor: middle; }
+.award__caption { display: grid; gap: 2px; margin-top: 10px; font-size: 11px; line-height: 15px; color: var(--text-secondary); }
+.award__title { color: var(--text-primary); font-weight: 700; }
+.information--pre .awards { transition-delay: .3s; }
+@media (max-width: 1068px) {
+  .information__split { grid-template-columns: 1fr; gap: 40px; width: min(597px, var(--content-width)); }
+  .information__split .information__copy { max-width: none; }
+}
+@media (max-width: 734px) {
+  .information__split { margin-top: 14px; width: var(--content-width); }
+  .hero__body, .information__copy { font-size: 21px; line-height: 28px; }
+  .awards { gap: 8px; }
+  .award__caption { font-size: 10px; line-height: 14px; letter-spacing: .03em; }
+}

@@ -24,6 +24,17 @@ Touch tablets may take small-style layouts in specific sections (Hero, measured 
 - Full-bleed media allowed to exceed the content column; oversized bleed (Projects) clipped by the viewport.
 
 ## 3. Typography (metrics measured; face to be substituted — D-004)
+**D-042 (user, 2026-12-09) re-voices the type editorially; sizes and line boxes below still set the geometry.**
+| Voice | Face | Use | Setting |
+|---|---|---|---|
+| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 760, −0.045em, leading ≈ 0.98 |
+| Reading | Newsreader Variable (opsz) | Hero + Information paragraphs (24/32; 21/28 phones), tile leads, captions, history cards, case-study body | 400, emphasis 500 |
+| Metadata | Courier Prime 400/700 | Nav, buttons (700, +0.08em), eyebrows, folios, labels, footer, award captions | caps, +0.06em |
+Brand colours: orange `#df5e27` (accent only, never small text on paper), charcoal `#1d1d1e`, white `#f7f5f0`.
+Folio line: 1 px rule in `currentColor`, 10 px, then "No. 0n · Section · Note" at 12/16 (11 phones), with an 8 px
+orange square before the number. Display full stops render in orange (`.ed-stop`).
+
+*Pre-D-042 metrics:*
 | Role | large | medium | small | Weight / tracking (large) |
 |---|---|---|---|---|
 | Display headline | 80/84 | 64/68 | 40/44 or 48/52 (per section) | 600 (Hero eyebrow-lockup 700) / −1.2 px |

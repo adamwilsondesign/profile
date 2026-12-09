@@ -1,5 +1,8 @@
 # 01 — Hero · canonical specification
 
+> **Amended by D-042:** the logo is the user's brush signature in brand white (300 / 240 / 200 px wide); it docks
+> into the nav in brand charcoal (104 / 92 px). Headline in Inter Tight 760 with an orange full stop.
+
 Status: **Specification ready** · Reference: Apple Vision Pro "Entertainment" (`references/hero/DOSSIER.md`)
 
 ## 1. Objective

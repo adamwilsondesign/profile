@@ -1,9 +1,65 @@
 import './information.css';
-import { information as content } from '../../content/site';
+import { information as content, type Award } from '../../content/site';
 import { createInlineVideo, ICON } from '../../lib/inline-video';
 
 /** 03 Information — reference: Apple HomeView "Delights up the house." (docs/sections/03-information.md). */
 const rich = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+
+/**
+ * D-042 · Award stamp: a laurel wreath with the award name set in the middle, drawn as an imperfect embossed stamp.
+ * Geometry is generated (seeded, so each stamp is slightly different but stable between visits); the filter warps the
+ * edges, knocks speckles out of the ink and lights the relief from the top left. Decorative: the caption carries the text.
+ */
+const rng = (seed: number) => () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+function stamp(a: Award, i: number) {
+  const r = rng(97 + i * 131), cx = 80, cy = 64, R = 50, D = Math.PI / 180;
+  const f = (n: number) => n.toFixed(1);
+  const parts: string[] = [];
+  // Two branches climb from the knot at the bottom (90°) round to the crown, leaving a gap at the top.
+  for (const side of [1, -1]) {                       // 1 = left branch (θ increasing), -1 = right branch
+    const from = 90 + side * 16, to = 90 + side * 148, N = 10;
+    const pt = (t: number) => { const th = (from + (to - from) * t) * D; return { th, x: cx + Math.cos(th) * R, y: cy + Math.sin(th) * R }; };
+    const p0 = pt(0), p1 = pt(1);
+    parts.push(`<path d="M${f(p0.x)} ${f(p0.y)} A${R} ${R} 0 0 ${side > 0 ? 1 : 0} ${f(p1.x)} ${f(p1.y)}" fill="none" stroke="currentColor" stroke-width="1.5"/>`);
+    for (let k = 0; k < N; k++) {
+      const t = (k + .5) / N, { th, x, y } = pt(t);
+      const dx = -Math.sin(th) * side, dy = Math.cos(th) * side;          // growth direction along the stem
+      const nx = Math.cos(th), ny = Math.sin(th);                         // outward normal
+      const L = (13 - t * 5) * (1 + (r() - .5) * .12), W = L * .42;
+      for (const out of [1, -1]) {
+        const sp = (out > 0 ? 42 : 36) * D, ux = dx * Math.cos(sp) + nx * out * Math.sin(sp), uy = dy * Math.cos(sp) + ny * out * Math.sin(sp);
+        const rot = Math.atan2(uy, ux) / D + (r() - .5) * 6;
+        parts.push(`<path d="M0 0Q${f(L * .5)} ${f(-W)} ${f(L)} 0Q${f(L * .5)} ${f(W)} 0 0Z" transform="translate(${f(x)} ${f(y)}) rotate(${f(rot)})"/>`);
+      }
+    }
+    const tip = pt(1.04);                                                  // a closing bud at each crown end
+    parts.push(`<ellipse cx="${f(tip.x)}" cy="${f(tip.y)}" rx="3.2" ry="2" transform="rotate(${f(tip.th / D + 90)} ${f(tip.x)} ${f(tip.y)})"/>`);
+  }
+  // Knot and ribbon tails under the wreath.
+  parts.push(`<path d="M${cx - 8} ${cy + R - 2}L${cx + 8} ${cy + R + 6}M${cx + 8} ${cy + R - 2}L${cx - 8} ${cy + R + 6}" fill="none" stroke="currentColor" stroke-width="2"/>`);
+  const leaves = parts;
+  const lines = a.mark.length;
+  const name = a.mark.map((m, n) => `<text x="${cx}" y="${cy - 2 - (lines - 1) * 7.5 + n * 15}" class="award__mark">${m.toUpperCase()}</text>`).join('');
+  const tilt = ((r() - .5) * 5).toFixed(1);
+  return `<svg class="award__stamp" viewBox="0 0 160 132" aria-hidden="true" style="--tilt:${tilt}deg">
+    <defs><filter id="stamp-${i}" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="2" seed="${3 + i * 5}" result="warp"/>
+      <feDisplacementMap in="SourceGraphic" in2="warp" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="shape"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="${11 + i * 7}" result="grain"/>
+      <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.65" result="holes"/>
+      <feComposite in="shape" in2="holes" operator="in" result="ink"/>
+      <feGaussianBlur in="shape" stdDeviation="1.1" result="relief"/>
+      <feSpecularLighting in="relief" surfaceScale="2.4" specularConstant=".75" specularExponent="16" lighting-color="#fff" result="shine">
+        <feDistantLight azimuth="225" elevation="42"/></feSpecularLighting>
+      <feComposite in="shine" in2="shape" operator="in" result="lit"/>
+      <feMerge><feMergeNode in="ink"/><feMergeNode in="lit"/></feMerge>
+    </filter></defs>
+    <g filter="url(#stamp-${i})" fill="currentColor">
+      ${leaves.join('')}
+      ${name}
+      <text x="${cx}" y="${cy + 2 + (lines - 1) * 7.5 + 13}" class="award__sub">${a.sub.toUpperCase()}</text>
+    </g></svg>`;
+}
 
 export function mountInformation(root: HTMLElement) {
   const el = document.createElement('section');
@@ -18,7 +74,13 @@ export function mountInformation(root: HTMLElement) {
         <button class="media-toggle media-toggle--light information__toggle" type="button">${ICON}</button>
       </div>
     </div>
-    <p class="information__copy reveal">${rich(content.paragraph)}</p>`;
+    <div class="information__split">
+      <p class="information__copy reveal">${rich(content.paragraph)}</p>
+      <ul class="awards reveal" role="list" aria-label="Awards">
+        ${content.awards.map((a, i) => `<li class="award">${stamp(a, i)}
+          <p class="award__caption"><span class="award__title">${a.title}</span><span class="award__note">${a.note}</span></p></li>`).join('')}
+      </ul>
+    </div>`;
   root.append(el);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Plays once ≈ 100 px of the section is in view (reference rel −100); pauses offscreen; manual pause persists.

@@ -5,6 +5,7 @@
 // - Phones: the centre logo, and a Menu button that opens the same six links.
 // No scroll handlers: IntersectionObserver only (MASTER-SPEC §10). Anchor clicks scroll smoothly unless reduced motion.
 import { nav as content, hero } from '../../content/site';
+import signature from '../../assets/signature.svg?raw';
 
 const esc = (s: string) => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
 const links = (l: { label: string; href: string }[]) => l.map(i => `<li><a href="${i.href}">${esc(i.label)}</a></li>`).join('');
@@ -16,7 +17,7 @@ export function mountNav() {
     <nav class="nav__inner" aria-label="${esc(content.label)}">
       <ul class="nav__links nav__links--left">${links(content.left)}</ul>
       <a class="nav__logo" href="#hero" aria-label="${esc(hero.logo.label)}, back to the top">
-        <img src="${hero.logo.src}" alt="" width="24" height="20"><span>${esc(hero.logo.label)}</span></a>
+        <span class="nav__sig" aria-hidden="true">${signature}</span></a>
       <ul class="nav__links nav__links--right">${links(content.right)}</ul>
       <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-panel">Menu</button>
     </nav>
@@ -60,7 +61,7 @@ export function mountNav() {
   };
 
   // Tone and current section: whichever section sits under the bar.
-  const ids = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'speaking', 'contact'];
+  const ids = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'contact'];
   const dark = new Set(['history', 'projects']);
   const under = new Set<string>();
   const anchors = [...el.querySelectorAll<HTMLAnchorElement>('.nav__links a, .nav__panel a')];
@@ -69,8 +70,7 @@ export function mountNav() {
     toneIO?.disconnect(); under.clear();
     toneIO = new IntersectionObserver(es => {
       for (const e of es) e.isIntersecting ? under.add(e.target.id) : under.delete(e.target.id);
-      const found = ids.find(id => under.has(id));
-      const cur = found === 'speaking' ? 'leadership' : found;   // D-041: Speaking belongs to the Leadership link
+      const cur = ids.find(id => under.has(id));
       el.dataset.tone = cur && dark.has(cur) ? 'dark' : 'light';
       anchors.forEach(a => a.getAttribute('href') === `#${cur}` ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
     }, { rootMargin: `0px 0px -${Math.max(0, innerHeight - navH() - 1)}px 0px` });

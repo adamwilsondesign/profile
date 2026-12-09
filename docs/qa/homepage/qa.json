@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:42:01.905Z",
+ "generated": "2026-12-09T23:16:38.503Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -11,21 +11,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -54,10 +55,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 13878,
-   "footBottom": 13878,
+   "docH": 13439,
+   "footBottom": 13439,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "1440x900": {
@@ -70,21 +71,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -113,10 +115,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 13257,
-   "footBottom": 13257,
+   "docH": 12818,
+   "footBottom": 12818,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "1280x800": {
@@ -129,21 +131,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -172,10 +175,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12582,
-   "footBottom": 12582,
+   "docH": 12143,
+   "footBottom": 12143,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "1024x768": {
@@ -188,21 +191,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -231,10 +235,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11720,
-   "footBottom": 11720,
+   "docH": 11515,
+   "footBottom": 11515,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "768x1024": {
@@ -247,21 +251,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -290,10 +295,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12060,
-   "footBottom": 12060,
+   "docH": 11839,
+   "footBottom": 11839,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "430x932": {
@@ -306,21 +311,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -349,10 +355,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11664,
-   "footBottom": 11664,
+   "docH": 11320,
+   "footBottom": 11320,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "390x844": {
@@ -365,21 +371,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -408,10 +415,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11534,
-   "footBottom": 11534,
+   "docH": 11141,
+   "footBottom": 11141,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   },
   "375x667": {
@@ -424,21 +431,22 @@
     "side-quests",
     "my-book",
     "leadership",
-    "speaking",
     "contact"
    ],
    "mainLast": "contact",
    "footerAfterMain": true,
    "footerRole": "contentinfo",
-   "footerText": "Adam Wilson\n\nIntro\nHistory\nProjects\nWriting\nLeadership\nContact\n\nCopyright © 2026 Adam Wilson. All rights reserved.",
+   "footerText": "ADAM WILSON\n\nINTRO\nHISTORY\nPROJECTS\nWRITING\nLEADERSHIP\nCONTACT\n\nCOPYRIGHT © 2026 ADAM WILSON. ALL RIGHTS RESERVED.",
    "footerLinks": 6,
    "footerLinkList": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "contactHeading": "Get in touch.",
    "contactFields": "name*,email*,message*",
    "contactSubmit": true,
    "contactAction": null,
-   "speakingHeading": "Speaking.",
-   "speakingRows": 3,
+   "awards": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX",
+   "awardsSplit": true,
+   "sig": true,
+   "folios": 7,
    "banners": 2,
    "navLinks": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact",
    "navLogo": true,
@@ -467,10 +475,10 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11229,
-   "footBottom": 11229,
+   "docH": 10817,
+   "footBottom": 10817,
    "h1": 1,
-   "h2": 8,
+   "h2": 7,
    "year": 2026
   }
  },
@@ -483,8 +491,7 @@
   "1440x900 #side-quests": 0,
   "1440x900 #my-book": 0,
   "1440x900 #leadership": 0,
-  "1440x900 #speaking": 0,
-  "1440x900 #contact": 28,
+  "1440x900 #contact": 0,
   "390x844 #hero": -48,
   "390x844 #logos": 0,
   "390x844 #information": 0,
@@ -493,30 +500,27 @@
   "390x844 #side-quests": 0,
   "390x844 #my-book": 0,
   "390x844 #leadership": 0,
-  "390x844 #speaking": 0,
   "390x844 #contact": 0
  },
  "transition": {
   "1440x900": {
-   "paddlesToSpeaking": 157,
-   "speakingToContact": 160,
+   "paddlesToContact": 229,
    "formToFooter": 175,
    "contactFont": 80,
    "footerH": 67
   },
   "390x844": {
-   "paddlesToSpeaking": 157,
-   "speakingToContact": 96,
+   "paddlesToContact": 213,
    "formToFooter": 95,
    "contactFont": 40,
-   "footerH": 151
+   "footerH": 167
   }
  },
  "checks": [
   {
    "name": "1920x1080: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "1920x1080: no dev run-out (main ends with #contact)",
@@ -529,7 +533,7 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "13878 / 13878"
+   "detail": "13439 / 13439"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
@@ -541,8 +545,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "1920x1080: speaking placeholder under Leadership",
-   "ok": true
+   "name": "1920x1080: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "1920x1080: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "1920x1080: contact form (name, email, message required; submit; no external action)",
@@ -561,7 +571,7 @@
   {
    "name": "1440x900: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "1440x900: no dev run-out (main ends with #contact)",
@@ -574,7 +584,7 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "13257 / 13257"
+   "detail": "12818 / 12818"
   },
   {
    "name": "1440x900: footer identity + copyright year",
@@ -586,8 +596,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "1440x900: speaking placeholder under Leadership",
-   "ok": true
+   "name": "1440x900: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "1440x900: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "1440x900: contact form (name, email, message required; submit; no external action)",
@@ -606,7 +622,7 @@
   {
    "name": "1280x800: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "1280x800: no dev run-out (main ends with #contact)",
@@ -619,7 +635,7 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "12582 / 12582"
+   "detail": "12143 / 12143"
   },
   {
    "name": "1280x800: footer identity + copyright year",
@@ -631,8 +647,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "1280x800: speaking placeholder under Leadership",
-   "ok": true
+   "name": "1280x800: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "1280x800: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "1280x800: contact form (name, email, message required; submit; no external action)",
@@ -651,7 +673,7 @@
   {
    "name": "1024x768: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "1024x768: no dev run-out (main ends with #contact)",
@@ -664,7 +686,7 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "11720 / 11720"
+   "detail": "11515 / 11515"
   },
   {
    "name": "1024x768: footer identity + copyright year",
@@ -676,8 +698,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "1024x768: speaking placeholder under Leadership",
-   "ok": true
+   "name": "1024x768: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "1024x768: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "1024x768: contact form (name, email, message required; submit; no external action)",
@@ -696,7 +724,7 @@
   {
    "name": "768x1024: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "768x1024: no dev run-out (main ends with #contact)",
@@ -709,7 +737,7 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "12060 / 12060"
+   "detail": "11839 / 11839"
   },
   {
    "name": "768x1024: footer identity + copyright year",
@@ -721,8 +749,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "768x1024: speaking placeholder under Leadership",
-   "ok": true
+   "name": "768x1024: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "768x1024: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "768x1024: contact form (name, email, message required; submit; no external action)",
@@ -741,7 +775,7 @@
   {
    "name": "430x932: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "430x932: no dev run-out (main ends with #contact)",
@@ -754,7 +788,7 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "11664 / 11664"
+   "detail": "11320 / 11320"
   },
   {
    "name": "430x932: footer identity + copyright year",
@@ -766,8 +800,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "430x932: speaking placeholder under Leadership",
-   "ok": true
+   "name": "430x932: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "430x932: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "430x932: contact form (name, email, message required; submit; no external action)",
@@ -786,7 +826,7 @@
   {
    "name": "390x844: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "390x844: no dev run-out (main ends with #contact)",
@@ -799,7 +839,7 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "11534 / 11534"
+   "detail": "11141 / 11141"
   },
   {
    "name": "390x844: footer identity + copyright year",
@@ -811,8 +851,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "390x844: speaking placeholder under Leadership",
-   "ok": true
+   "name": "390x844: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "390x844: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "390x844: contact form (name, email, message required; submit; no external action)",
@@ -831,7 +877,7 @@
   {
    "name": "375x667: homepage order",
    "ok": true,
-   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → speaking → contact"
+   "detail": "hero → logos → information → history → projects → side-quests → my-book → leadership → contact"
   },
   {
    "name": "375x667: no dev run-out (main ends with #contact)",
@@ -844,7 +890,7 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "11229 / 11229"
+   "detail": "10817 / 10817"
   },
   {
    "name": "375x667: footer identity + copyright year",
@@ -856,8 +902,14 @@
    "detail": "Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact"
   },
   {
-   "name": "375x667: speaking placeholder under Leadership",
-   "ok": true
+   "name": "375x667: three awards beside/below the Information copy (D-042)",
+   "ok": true,
+   "detail": "EMMY AWARD DIGITAL INNOVATION | GOOGLE PLAY AWARD SOCIAL IMPACT | CANNES LIONS TITANIUM GRAND PRIX"
+  },
+  {
+   "name": "375x667: signature logo in hero and nav; 7 folios",
+   "ok": true,
+   "detail": "true / 7"
   },
   {
    "name": "375x667: contact form (name, email, message required; submit; no external action)",
@@ -914,14 +966,9 @@
    "detail": "top 0"
   },
   {
-   "name": "1440x900: anchor #speaking lands on its section",
-   "ok": true,
-   "detail": "top 0"
-  },
-  {
    "name": "1440x900: anchor #contact lands on its section",
    "ok": true,
-   "detail": "top 28"
+   "detail": "top 0"
   },
   {
    "name": "390x844: anchor #hero lands on its section",
@@ -964,18 +1011,13 @@
    "detail": "top 0"
   },
   {
-   "name": "390x844: anchor #speaking lands on its section",
-   "ok": true,
-   "detail": "top 0"
-  },
-  {
    "name": "390x844: anchor #contact lands on its section",
    "ok": true,
    "detail": "top 0"
   }
  ],
  "summary": {
-  "passed": 100,
+  "passed": 106,
   "failed": 0
  }
 }

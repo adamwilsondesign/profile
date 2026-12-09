@@ -1,6 +1,14 @@
 /* Design tokens — values traced in docs/DESIGN-SYSTEM.md. (measured) unless noted. */
 :root {
   --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; /* D-004 substitute */
+  /* D-042 editorial art direction (user moodboard, docs/references/art-direction/): a tight grotesque for display, a
+     newspaper serif for reading, a typewriter for labels and metadata. All OFL, self-hosted via Fontsource. */
+  --font-display: 'Inter Tight Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-serif: 'Newsreader Variable', 'Iowan Old Style', Georgia, serif;
+  --font-mono: 'Courier Prime', 'Courier New', ui-monospace, monospace;
+  --brand-orange: #df5e27;          /* D-042 brand colour (user) */
+  --brand-charcoal: #1d1d1e;
+  --brand-white: #f7f5f0;
   --nav-height: 52px;                /* D-040: user-specified nav bar (D-006 offset variable) */
   --content-width: min(87.5vw, 1260px);
   --content-inset: calc((100vw - var(--scrollbar, 0px) - var(--content-width)) / 2);

@@ -1,4 +1,9 @@
 import '@fontsource-variable/inter/opsz.css';
+import '@fontsource-variable/inter-tight/wght.css';
+import '@fontsource-variable/newsreader/opsz.css';
+import '@fontsource-variable/newsreader/opsz-italic.css';
+import '@fontsource/courier-prime/400.css';
+import '@fontsource/courier-prime/700.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/paper.css';
@@ -11,12 +16,13 @@ import { mountCaseStudy } from './sections/case-study/case-study';
 import { mountSideQuests } from './sections/side-quests/side-quests';
 import { mountBook } from './sections/book/book';
 import { mountLeadership } from './sections/leadership/leadership';
-import { mountSpeaking } from './sections/speaking/speaking';
 import { mountContact } from './sections/contact/contact';
 import { mountFooter } from './sections/footer/footer';
 import { mountPaper } from './lib/paper';
+import { mountFolios, markStops } from './lib/folio';
 import { mountNav } from './sections/nav/nav';
 import './sections/nav/nav.css';
+import './styles/editorial.css';   // D-042 art-direction layer: imported last, overrides type and accents
 
 const app = document.getElementById('app')!;
 mountHero(app);
@@ -27,9 +33,10 @@ mountProjects(app);
 mountSideQuests(app);
 mountBook(app);
 mountLeadership(app);
-mountSpeaking(app);      // 08b placeholder, part of the Leadership anchor (D-041)
 mountContact(app);       // 09 provisional contact form (D-041)
 mountFooter();           // 10 provisional (after <main>)
 mountCaseStudy();
 mountNav();            // D-040 user-specified nav bar (after the hero, which it docks against)
 mountPaper(app);       // D-039 bleed-through behind the light sections
+mountFolios();         // D-042 editorial folio lines
+markStops();           // D-042 orange full stops in display headlines

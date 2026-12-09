@@ -2,7 +2,7 @@
 // Usage: NODE_PATH=$(npm root -g) node tools/qa/homepage.js   → docs/qa/homepage/{qa.json, screenshots}
 const { chromium, open, save, shotPath, VIEWPORTS } = require('./lib');
 const { execFileSync } = require('child_process');
-const ORDER = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'speaking', 'contact'];
+const ORDER = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'contact'];
 const out = { generated: new Date().toISOString(), pages: {}, anchors: {}, transition: {}, checks: [] };
 const check = (name, ok, detail) => { out.checks.push({ name, ok: !!ok, detail }); if (!ok) console.log('FAIL', name, detail ?? ''); };
 
@@ -13,7 +13,7 @@ async function structure(b, vpn) {
     const ids = [...main.children].map(e => e.id || e.tagName.toLowerCase());
     const foot = document.querySelector('body > footer');
     const links = [...document.querySelectorAll('a[href]')].map(a => a.getAttribute('href'));
-    const contact = document.getElementById('contact'), speaking = document.getElementById('speaking');
+    const contact = document.getElementById('contact');
     return {
       ids, mainLast: main.lastElementChild?.id, footerAfterMain: !!foot && foot.previousElementSibling === main,
       footerRole: foot ? (foot.closest('main, article, section') ? 'nested' : 'contentinfo') : null,
@@ -21,7 +21,10 @@ async function structure(b, vpn) {
       footerLinkList: foot ? [...foot.querySelectorAll('a')].map(a => a.textContent + a.getAttribute('href')).join(',') : '',
       contactHeading: contact?.querySelector('h2')?.innerText, contactFields: contact ? [...contact.querySelectorAll('input, textarea')].map(e => e.name + (e.required ? '*' : '')).join(',') : '',
       contactSubmit: !!contact?.querySelector('button[type=submit]'), contactAction: contact?.querySelector('form')?.getAttribute('action'),
-      speakingHeading: speaking?.querySelector('h2')?.innerText, speakingRows: speaking ? speaking.querySelectorAll('.speaking__row').length : -1,
+      awards: [...document.querySelectorAll('#information .award__caption')].map(c => c.innerText.replace(/\s+/g, ' ')).join(' | '),
+      awardsSplit: (() => { const c = document.querySelector('.information__split .information__copy')?.getBoundingClientRect(), a = document.querySelector('.information__split .awards')?.getBoundingClientRect(); return !!c && !!a && (a.left >= c.right - 1 || a.top >= c.bottom - 1); })(),
+      sig: !!document.querySelector('.hero__logo svg path') && !!document.querySelector('.nav__logo svg path'),
+      folios: document.querySelectorAll('.folio').length,
       banners: [...document.querySelectorAll('header, [role=banner], [role=navigation], nav')].filter(e => !e.closest('footer')).length,
       navLinks: [...document.querySelectorAll('.nav__links a')].map(a => a.textContent + a.getAttribute('href')).join(','),
       navLogo: !!document.querySelector('.nav__inner > .nav__logo'),
@@ -39,9 +42,10 @@ async function structure(b, vpn) {
   check(`${vpn}: no dev run-out (main ends with #contact)`, s.mainLast === 'contact' && s.ariaHiddenRunout === 0);
   check(`${vpn}: footer follows <main> as contentinfo`, s.footerAfterMain && s.footerRole === 'contentinfo');
   check(`${vpn}: footer bottom is the page end`, Math.abs(s.docH - s.footBottom) <= 1, `${s.footBottom} / ${s.docH}`);
-  check(`${vpn}: footer identity + copyright year`, /Adam Wilson/.test(s.footerText) && s.footerText.includes(`© ${s.year}`));
+  check(`${vpn}: footer identity + copyright year`, /Adam Wilson/i.test(s.footerText) && s.footerText.includes(`© ${s.year}`));
   check(`${vpn}: footer links are the user's nav, nothing invented`, s.footerLinkList === 'Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact', s.footerLinkList);
-  check(`${vpn}: speaking placeholder under Leadership`, s.speakingHeading === 'Speaking.' && s.speakingRows === 3);
+  check(`${vpn}: three awards beside/below the Information copy (D-042)`, /EMMY AWARD DIGITAL INNOVATION \| GOOGLE PLAY AWARD SOCIAL IMPACT \| CANNES LIONS TITANIUM GRAND PRIX/i.test(s.awards) && s.awardsSplit, s.awards);
+  check(`${vpn}: signature logo in hero and nav; 7 folios`, s.sig && s.folios === 7, `${s.sig} / ${s.folios}`);
   check(`${vpn}: contact form (name, email, message required; submit; no external action)`, !!s.contactHeading && s.contactFields === 'name*,email*,message*' && s.contactSubmit && !s.contactAction, s.contactFields);
   // D-040: the user-specified nav bar (supersedes the deferred-menu check): one header + nav, the only fixed element at the top
   check(`${vpn}: nav bar is Intro, History, Projects | logo | Writing, Leadership, Contact (D-040)`, s.banners === 2 && s.navFixed && s.navLogo &&
@@ -69,15 +73,14 @@ async function shots(b, vpn) {
   const { ctx, page } = await open(b, vpn);
   // transition: Leadership paddles → Speaking → Contact → footer
   const t = await page.evaluate(() => {
-    const pad = document.querySelector('.lead__paddles').getBoundingClientRect(), sp = document.querySelector('.speaking__header').getBoundingClientRect();
-    const list = document.querySelector('.speaking__list').getBoundingClientRect(), ch = document.querySelector('.contact__header').getBoundingClientRect();
+    const pad = document.querySelector('.lead__paddles').getBoundingClientRect(), ch = document.querySelector('.contact__header').getBoundingClientRect();
     const form = document.querySelector('.contact__form').getBoundingClientRect(), f = document.querySelector('body > footer').getBoundingClientRect();
-    return { paddlesToSpeaking: Math.round(sp.top - pad.bottom), speakingToContact: Math.round(ch.top - list.bottom), formToFooter: Math.round(f.top - form.bottom),
+    return { paddlesToContact: Math.round(ch.top - pad.bottom), formToFooter: Math.round(f.top - form.bottom),
       contactFont: parseFloat(getComputedStyle(document.querySelector('.contact__header')).fontSize), footerH: Math.round(f.height) };
   });
   out.transition[vpn] = t;
   const w = vpn.split('x')[0];
-  await page.evaluate(() => scrollTo(0, document.getElementById('speaking').offsetTop - innerHeight * .55)); await page.waitForTimeout(700);
+  await page.evaluate(() => scrollTo(0, document.getElementById('contact').offsetTop - innerHeight * .55)); await page.waitForTimeout(700);
   await page.screenshot({ path: shotPath(`homepage/${vpn}-transition.jpg`), type: 'jpeg', quality: 80 });
   await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight)); await page.waitForTimeout(700);
   await page.screenshot({ path: shotPath(`homepage/${vpn}-closing.jpg`), type: 'jpeg', quality: 80 });
