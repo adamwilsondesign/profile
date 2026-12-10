@@ -44,7 +44,7 @@ Read again, page by page, every piece is built the same way:
 D-044 applies this:
 - **Hero.** A strictly centred lockup; the signature at poster scale (600 px) crossing the headline's first line, brush
   over type; a running line on a hairline along the film's foot.
-- **Projects.** "Projects." as a masthead fitted to the content column.
+- **Projects.** "Projects." as a masthead fitted to the content column. *Removed in D-046: the user did not want a header size used nowhere else.*
 - **Statements.** Two-line headlines set solid (0.9) and larger.
 - **Awards.** The label is set in the reading serif inside the wreath, readable at every size; no repeated caption.
 

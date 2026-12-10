@@ -20,7 +20,7 @@ import { mountLeadership } from './sections/leadership/leadership';
 import { mountContact } from './sections/contact/contact';
 import { mountFooter } from './sections/footer/footer';
 import { mountPaper } from './lib/paper';
-import { mountFolios, markStops, fitMastheads } from './lib/folio';
+import { mountFolios, markStops } from './lib/folio';
 import { mountNav } from './sections/nav/nav';
 import './sections/nav/nav.css';
 import './styles/editorial.css';   // D-042 art-direction layer: imported last, overrides type and accents
@@ -41,4 +41,3 @@ mountNav();            // D-040 user-specified nav bar (after the hero, which it
 mountPaper(app);       // D-039 bleed-through behind the light sections
 mountFolios();         // D-042 editorial folio lines
 markStops();           // D-042 orange full stops in display headlines
-fitMastheads();        // D-044 Projects masthead fitted to the column

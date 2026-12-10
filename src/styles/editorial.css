@@ -144,7 +144,7 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
    deliberate break per page, made at full scale, never a sprinkle of ornament:
    - Hero: the "Passaggi" move. A strictly centred lockup, and the brush signature at poster scale crossing the
      headline. A typewriter running line sits in the frame of the film.
-   - Projects: the "Tapas" move. The word set as a masthead, fitted exactly to the column (lib/folio.ts fitMastheads).
+   - (Projects masthead removed in D-046: every section header is one statement size.)
    Display leading is set solid (0.9) wherever a statement runs to two lines.
    ════════════════════════════════════════════════════════════════════════════════════════════════════════════ */
 
@@ -174,10 +174,6 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
 @media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
   .hero__running { left: 16px; right: 80px; bottom: 30px; } .hero__running span + span { display: none; } }
 
-/* Projects masthead: fitted to the column by script; leading closed up; the descender of the j hangs into the gap. */
-.projects__title.is-masthead { line-height: .8; letter-spacing: -.055em; white-space: nowrap; margin-left: -.04em; }
-.projects__header:has(.is-masthead) { padding-bottom: 104px; }
-@media (max-width: 734px) { .projects__header:has(.is-masthead) { padding-bottom: 56px; } }
 
 /* ════════════════════════════════════════════════════════════════════════════════════════════════════════════
    D-045 · Taste applied (taste/akw-2027-moodboard, extracted with the extract-taste skill). The canvas's values and
@@ -190,11 +186,10 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
    ════════════════════════════════════════════════════════════════════════════════════════════════════════════ */
 .hero__headline, .information__headline, .history__title, .projects__title, .ptile__headline, .sq__title,
 .book__headline, .lead__header, .contact__header, .cs__title, .cs h3, .cs h4, .cmp__stat b { font-weight: 700; letter-spacing: -.05em; }
-.projects__title.is-masthead { letter-spacing: -.055em; }
 
-.history__title, .sq__title, .lead__header, .contact__header { font-size: 88px; line-height: 80px; }
-@media (max-width: 1068px) { .history__title, .sq__title, .lead__header, .contact__header { font-size: 64px; line-height: 58px; } }
-@media (max-width: 734px) { .history__title, .sq__title, .lead__header, .contact__header { font-size: 44px; line-height: 40px; } }
+.history__title, .projects__title, .sq__title, .lead__header, .contact__header { font-size: 88px; line-height: 80px; }
+@media (max-width: 1068px) { .history__title, .projects__title, .sq__title, .lead__header, .contact__header { font-size: 64px; line-height: 58px; } }
+@media (max-width: 734px) { .history__title, .projects__title, .sq__title, .lead__header, .contact__header { font-size: 44px; line-height: 40px; } }
 
 .nav__links a, .nav__menu, .nav__panel a, .pcta__label, .book__cta, .contact__submit, .contact__field > span, .site-footer,
 .sq__note, .sq__cta, .cs__close-label, .cmp__label, .cmp__note, .lead__legal, .book__cta-note, .contact__status,

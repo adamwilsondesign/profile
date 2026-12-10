@@ -1,8 +1,9 @@
 # 05 — Projects (gallery) · canonical specification
 
-> **Amended by D-044:** the section title "Projects." is a masthead, Inter Tight 800, set by script
-> (`fitMastheads`, lib/folio.ts) so the word's ink spans exactly the content column; line-height .8, header padding
-> 104 px below (56 phones).
+> **Amended by D-046 (supersedes the D-044 masthead):** the section title "Projects." is set at the shared statement
+> size like every other section header: Inter Tight 700, −0.05em, 88/80 (64/58 tablet, 44/40 phone). Header padding
+> returns to 48 px below (32 phones). In the nav, Side Quests belongs to Projects: the Projects link stays current
+> through both sections.
 
 
 Status: **Specification ready** · Reference: iPad Pro "M5. Creator. Accelerator." (`references/projects/DOSSIER.md` §A)

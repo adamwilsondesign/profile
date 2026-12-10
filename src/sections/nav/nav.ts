@@ -2,6 +2,7 @@
 // - Fixed, opaque paper (charcoal over the dark band), so the page scrolls beneath a still bar.
 // - The centre logo appears when the hero logo reaches the top of the hero film ("docks"), and the hero logo fades
 //   out at the same moment. Scrolling back up reverses it.
+// - Side Quests belongs to Projects: the Projects link stays current through it.
 // - Phones: the centre logo, and a Menu button that opens the same six links.
 // No scroll handlers: IntersectionObserver only (MASTER-SPEC §10). Anchor clicks scroll smoothly unless reduced motion.
 import { nav as content, hero } from '../../content/site';
@@ -63,6 +64,7 @@ export function mountNav() {
   // Tone and current section: whichever section sits under the bar.
   const ids = ['hero', 'logos', 'information', 'history', 'projects', 'side-quests', 'my-book', 'leadership', 'contact'];
   const dark = new Set(['history', 'projects']);
+  const navFor: Record<string, string> = { 'side-quests': 'projects' };   // Side Quests sits under Projects in the nav
   const under = new Set<string>();
   const anchors = [...el.querySelectorAll<HTMLAnchorElement>('.nav__links a, .nav__panel a')];
   let toneIO: IntersectionObserver | undefined;
@@ -72,7 +74,7 @@ export function mountNav() {
       for (const e of es) e.isIntersecting ? under.add(e.target.id) : under.delete(e.target.id);
       const cur = ids.find(id => under.has(id));
       el.dataset.tone = cur && dark.has(cur) ? 'dark' : 'light';
-      anchors.forEach(a => a.getAttribute('href') === `#${cur}` ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
+      anchors.forEach(a => cur && a.getAttribute('href') === `#${navFor[cur] ?? cur}` ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current'));
     }, { rootMargin: `0px 0px -${Math.max(0, innerHeight - navH() - 1)}px 0px` });
     ids.forEach(id => { const s = document.getElementById(id); if (s) toneIO!.observe(s); });
   };

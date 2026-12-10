@@ -27,7 +27,7 @@ Touch tablets may take small-style layouts in specific sections (Hero, measured 
 **D-042 (user, 2026-12-09) re-voices the type editorially; sizes and line boxes below still set the geometry.**
 | Voice | Face | Use | Setting |
 |---|---|---|---|
-| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 700, −0.05em (D-045 taste; was 800 in D-044). Two-line statements set solid: hero 120/108 (84/76 tablet, 40/37 phone). Every section header (Information, History, Side Quests, Book, Leadership, Contact) is one statement size, 88/80 (64/58, 44/40); there are no sizes between statement and metadata. Projects is a masthead fitted to the column (line-height .8, −0.055em). No filters or effects on type, ever. |
+| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 700, −0.05em (D-045 taste; was 800 in D-044). Two-line statements set solid: hero 120/108 (84/76 tablet, 40/37 phone). Every section header (Information, History, Projects, Side Quests, Book, Leadership, Contact) is one statement size, 88/80 (64/58, 44/40); there are no sizes between statement and metadata, and no one-off header sizes (D-046 removed the Projects masthead). No filters or effects on type, ever. |
 | Reading | Newsreader Variable (opsz) | Hero + Information paragraphs (24/32; 21/28 phones), tile leads, captions, history cards, case-study body | 400, emphasis 500 |
 | Labels (D-045) | Martian Mono Variable, wdth 75 | Nav, menu panel, buttons and pills (13, 500), form labels, notes, footer, running line | 400, caps, +0.06em, 12 px in the nav |
 | Metadata | Courier Prime 700 | Folios and the Book eyebrow (the typewriter voice) | caps, +0.06em |

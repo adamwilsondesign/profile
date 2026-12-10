@@ -35,18 +35,3 @@ export function markStops() {
 }
 
 
-/**
- * D-044 · Masthead: set a one-word title at exactly the width of its column (the moodboard's "Tapas" cover), measured
- * from the rendered glyphs, so the word's ink runs edge to edge of the content column at every width.
- */
-export function fitMastheads(sel = '.projects__title') {
-  const els = [...document.querySelectorAll<HTMLElement>(sel)]; if (!els.length) return;
-  const fit = () => els.forEach(el => {
-    el.classList.add('is-masthead'); el.style.fontSize = '100px';
-    const box = el.parentElement!, cs = getComputedStyle(box);
-    const avail = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-    const r = document.createRange(); r.selectNodeContents(el); const w = r.getBoundingClientRect().width;
-    if (w > 0) el.style.fontSize = `${(100 * avail / w).toFixed(2)}px`;
-  });
-  fit(); document.fonts?.ready.then(fit); addEventListener('resize', fit);
-}

@@ -661,3 +661,27 @@ Verification (Chromium emulation):
 Expectation changes, all caused by the larger header:
 - sidequests: vertical positions below the header shift by its extra line height.
 - leadership: the header size maps 48→88, 40→64 and 32→44.
+
+## D-046 · Side Quests under Projects in the nav; one header size; self-contained taste canvas (user-directed)
+- **Nav.** Side Quests is part of Projects: while Side Quests is under the bar, the Projects link (and its entry in the
+  phone menu) is marked current. The nav still has six links. The nav content is unchanged, so nothing is invented.
+- **Projects header.** The D-044 fitted masthead is removed (`fitMastheads` deleted). "Projects." uses the shared
+  statement size 88/80 (64/58, 44/40), like every other section header. The user did not want a size used nowhere else.
+- **Taste canvas.** The file failed when previewed on its own ("taste is not defined"), because the sibling `canvas.js`
+  and the fonts under `node_modules` were not loaded. `index.html` is now self-contained: the skill's runtime is inlined
+  (MIT, `canvas.LICENSE`) and the Latin subsets of the five OFL fonts are embedded. The missing `source.jpg` removes
+  itself. Verified by opening a lone copy of the file over file://: no page errors, five families loaded. The skill's
+  `check` reports no problems.
+
+Verification (Chromium emulation):
+
+| Suite | Result |
+|---|---|
+| homepage | 106/106 |
+| modal | 171/171 |
+| projects | no failures |
+| sidequests | 71/71 |
+| leadership | 75/75 |
+| motion-polish | 22/22 |
+| history | no failures |
+| mobile audit | 0 overflow / 0 small targets at 5 viewports |
