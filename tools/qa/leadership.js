@@ -35,7 +35,7 @@ async function geometry(b, vpn) {
       overflow: document.documentElement.scrollWidth - innerWidth, radius: getComputedStyle(q('.lead__tile')).borderRadius };
   });
   out.geometry[vpn] = g; const r = REF[vpn]; const c0 = g.cards[0];
-  check(`${vpn} header x / size`, near(g.header[0], r.headerX) && g.font === r.font, [g.header[0], g.font]);
+  check(`${vpn} header x / size`, near(g.header[0], r.headerX) && g.font === ({ 48: 88, 40: 64, 32: 44 })[r.font], [g.header[0], g.font]);   // D-045: section headers set at 88/80, 64/58, 44/40
   check(`${vpn} header → first card`, near(c0[1] - (g.header[1] + g.header[3]), r.cardGap), c0[1] - (g.header[1] + g.header[3]));
   check(`${vpn} card x = content column, widths, 20 px gaps`, near(c0[0], r.headerX) && g.cards.every((c, i) => near(c[2], r.widths[i])) && g.cards.slice(1).every((c, i) => near(c[0] - (g.cards[i][0] + g.cards[i][2]), 20)), g.cards.map(c => c[2]));
   check(`${vpn} tile height + square corners (D-041)`, g.tiles.every(t => near(t[3], r.tile)) && g.radius === '0px', [g.tiles[0][3], g.radius]);

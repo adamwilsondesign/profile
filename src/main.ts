@@ -4,6 +4,7 @@ import '@fontsource-variable/newsreader/opsz.css';
 import '@fontsource-variable/newsreader/opsz-italic.css';
 import '@fontsource/courier-prime/400.css';
 import '@fontsource/courier-prime/700.css';
+import '@fontsource-variable/martian-mono/wdth.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/paper.css';

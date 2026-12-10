@@ -6,6 +6,7 @@
   --font-display: 'Inter Tight Variable', 'Inter Variable', system-ui, sans-serif;
   --font-serif: 'Newsreader Variable', 'Iowan Old Style', Georgia, serif;
   --font-mono: 'Courier Prime', 'Courier New', ui-monospace, monospace;
+  --font-label: 'Martian Mono Variable', ui-monospace, monospace;   /* D-045 taste: narrow monoline mono for labels and lists */
   --brand-orange: #df5e27;          /* D-042 brand colour (user) */
   --brand-charcoal: #1d1d1e;
   --brand-white: #f7f5f0;

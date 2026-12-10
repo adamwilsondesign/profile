@@ -4,9 +4,10 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-10 (Stage 26)._
+_Last updated: 2026-12-10 (Stage 27)._
 
-**Current gate: editorial art-direction approval** (Stages 24–26, D-042 to D-044). An editorial layer replaces the Apple voice:
+**Current gate: editorial art-direction approval** (Stages 24–27, D-042 to D-045). D-045 extracts a taste canvas
+from the moodboard (`taste/akw-2027-moodboard/`) and applies it: statements at 700, one header size, Martian Mono labels. An editorial layer replaces the Apple voice:
 - Type is Inter Tight display, a Newsreader reading serif and Courier Prime metadata.
 - Brand orange #df5e27 is the accent.
 - The user's brush signature is the logo (white over the hero film, charcoal in the nav).
@@ -109,3 +110,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-09 | Stage 24 — Editorial art-direction layer (Inter Tight / Newsreader / Courier Prime, brand orange, signature logo, folios, Information awards as embossed stamps; Speaking removed; D-042) | Regression re-run; **editorial art-direction approval gate** |
 | 2026-12-10 | Stage 25 — Imperfection pass (D-043): debossed award stamps, hero headline fades at the film edge with the logo, bleed-through at 75%, ink filter on display type (820, −0.055em), orange hand marks + hot type, handwritten folio notes (Reenie Beanie), media grain + print grade, flat controls, printed nav rule | Regression re-run; **editorial art-direction approval gate** |
 | 2026-12-10 | Stage 26 — Composition pass (D-044): D-043 type filter + hand marks removed; signature at poster scale crossing the hero headline, running line in the film frame, Projects masthead fitted to the column, solid-set statements, serif award labels inside the wreaths (captions removed) | Regression re-run; **editorial art-direction approval gate** |
+| 2026-12-10 | Stage 27 — Taste extraction (D-045): moodboard run through extract-taste into `taste/akw-2027-moodboard/`; statements 700 −0.05em, every section header 88/80, Martian Mono wdth 75 label voice, reading leading 30 | Regression re-run; **editorial art-direction approval gate** |

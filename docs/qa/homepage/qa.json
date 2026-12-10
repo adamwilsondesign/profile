@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:24:51.231Z",
+ "generated": "2026-12-10T17:45:42.736Z",
  "pages": {
   "1920x1080": {
    "ids": [
@@ -55,8 +55,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 13684,
-   "footBottom": 13684,
+   "docH": 13769,
+   "footBottom": 13769,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -115,8 +115,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 13063,
-   "footBottom": 13063,
+   "docH": 13148,
+   "footBottom": 13148,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -175,8 +175,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 12339,
-   "footBottom": 12339,
+   "docH": 12423,
+   "footBottom": 12423,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -235,8 +235,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11657,
-   "footBottom": 11657,
+   "docH": 11682,
+   "footBottom": 11682,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -295,8 +295,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11923,
-   "footBottom": 11923,
+   "docH": 11876,
+   "footBottom": 11876,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -355,8 +355,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11479,
-   "footBottom": 11479,
+   "docH": 11472,
+   "footBottom": 11472,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -415,8 +415,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 11286,
-   "footBottom": 11286,
+   "docH": 11316,
+   "footBottom": 11316,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -475,8 +475,8 @@
    ],
    "mailOrTel": 0,
    "ariaHiddenRunout": 0,
-   "docH": 10953,
-   "footBottom": 10953,
+   "docH": 10948,
+   "footBottom": 10948,
    "h1": 1,
    "h2": 7,
    "year": 2026
@@ -506,13 +506,13 @@
   "1440x900": {
    "paddlesToContact": 229,
    "formToFooter": 175,
-   "contactFont": 80,
+   "contactFont": 88,
    "footerH": 67
   },
   "390x844": {
    "paddlesToContact": 213,
    "formToFooter": 95,
-   "contactFont": 40,
+   "contactFont": 44,
    "footerH": 167
   }
  },
@@ -533,7 +533,7 @@
   {
    "name": "1920x1080: footer bottom is the page end",
    "ok": true,
-   "detail": "13684 / 13684"
+   "detail": "13769 / 13769"
   },
   {
    "name": "1920x1080: footer identity + copyright year",
@@ -584,7 +584,7 @@
   {
    "name": "1440x900: footer bottom is the page end",
    "ok": true,
-   "detail": "13063 / 13063"
+   "detail": "13148 / 13148"
   },
   {
    "name": "1440x900: footer identity + copyright year",
@@ -635,7 +635,7 @@
   {
    "name": "1280x800: footer bottom is the page end",
    "ok": true,
-   "detail": "12339 / 12339"
+   "detail": "12423 / 12423"
   },
   {
    "name": "1280x800: footer identity + copyright year",
@@ -686,7 +686,7 @@
   {
    "name": "1024x768: footer bottom is the page end",
    "ok": true,
-   "detail": "11657 / 11657"
+   "detail": "11682 / 11682"
   },
   {
    "name": "1024x768: footer identity + copyright year",
@@ -737,7 +737,7 @@
   {
    "name": "768x1024: footer bottom is the page end",
    "ok": true,
-   "detail": "11923 / 11923"
+   "detail": "11876 / 11876"
   },
   {
    "name": "768x1024: footer identity + copyright year",
@@ -788,7 +788,7 @@
   {
    "name": "430x932: footer bottom is the page end",
    "ok": true,
-   "detail": "11479 / 11479"
+   "detail": "11472 / 11472"
   },
   {
    "name": "430x932: footer identity + copyright year",
@@ -839,7 +839,7 @@
   {
    "name": "390x844: footer bottom is the page end",
    "ok": true,
-   "detail": "11286 / 11286"
+   "detail": "11316 / 11316"
   },
   {
    "name": "390x844: footer identity + copyright year",
@@ -890,7 +890,7 @@
   {
    "name": "375x667: footer bottom is the page end",
    "ok": true,
-   "detail": "10953 / 10953"
+   "detail": "10948 / 10948"
   },
   {
    "name": "375x667: footer identity + copyright year",

@@ -3,7 +3,7 @@
   "doc": {
    "scrollWidth": 375,
    "innerWidth": 375,
-   "scrollHeight": 10953
+   "scrollHeight": 10948
   },
   "heads": [
    {
@@ -22,29 +22,29 @@
     "size": 44,
     "lines": 3,
     "x": 48,
-    "y": 1716,
+    "y": 1706,
     "w": 280,
     "h": 120
    },
    {
     "sel": "history__title",
     "text": "The story so far.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 23,
-    "y": 2959,
+    "y": 2939,
     "w": 328,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "projects__title",
     "text": "Projects.",
-    "size": 88.24,
+    "size": 91.38,
     "lines": 1,
     "x": 20,
-    "y": 3763,
+    "y": 3747,
     "w": 332,
-    "h": 71
+    "h": 73
    },
    {
     "sel": "ptile__headline",
@@ -52,7 +52,7 @@
     "size": 36,
     "lines": 2,
     "x": 31,
-    "y": 4561,
+    "y": 4547,
     "w": 312,
     "h": 80
    },
@@ -62,7 +62,7 @@
     "size": 36,
     "lines": 3,
     "x": 31,
-    "y": 5335,
+    "y": 5321,
     "w": 312,
     "h": 120
    },
@@ -72,7 +72,7 @@
     "size": 36,
     "lines": 3,
     "x": 31,
-    "y": 6149,
+    "y": 6136,
     "w": 312,
     "h": 120
    },
@@ -82,19 +82,19 @@
     "size": 36,
     "lines": 3,
     "x": 31,
-    "y": 7155,
+    "y": 7142,
     "w": 312,
     "h": 120
    },
    {
     "sel": "sq__title",
     "text": "Side quests.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 23,
-    "y": 7635,
+    "y": 7622,
     "w": 328,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "book__headline",
@@ -102,29 +102,29 @@
     "size": 44,
     "lines": 2,
     "x": 23,
-    "y": 8520,
+    "y": 8511,
     "w": 328,
     "h": 80
    },
    {
     "sel": "lead__header",
     "text": "Leadership and partners.",
-    "size": 32,
+    "size": 44,
     "lines": 2,
     "x": 0,
-    "y": 9226,
+    "y": 9217,
     "w": 375,
-    "h": 72
+    "h": 80
    },
    {
     "sel": "contact__header",
     "text": "Get in touch.",
-    "size": 40,
+    "size": 44,
     "lines": 1,
     "x": 23,
-    "y": 10034,
+    "y": 10033,
     "w": 328,
-    "h": 44
+    "h": 40
    }
   ],
   "small": [],
@@ -864,55 +864,55 @@
     "x": 0,
     "y": 0,
     "w": 375,
-    "h": 1108
+    "h": 1098
    },
    "#logos": {
     "x": 0,
-    "y": 1108,
+    "y": 1098,
     "w": 375,
     "h": 536
    },
    "#information": {
     "x": 0,
-    "y": 1644,
+    "y": 1634,
     "w": 375,
-    "h": 1219
+    "h": 1209
    },
    "#history": {
     "x": 0,
-    "y": 2863,
+    "y": 2843,
     "w": 375,
-    "h": 900
+    "h": 904
    },
    "#projects": {
     "x": 0,
-    "y": 3763,
+    "y": 3747,
     "w": 375,
-    "h": 3760
+    "h": 3762
    },
    "#side-quests": {
     "x": 0,
-    "y": 7523,
+    "y": 7510,
     "w": 375,
-    "h": 884
+    "h": 888
    },
    "#my-book": {
     "x": 0,
-    "y": 8407,
+    "y": 8398,
     "w": 375,
     "h": 707
    },
    "#leadership": {
     "x": 0,
-    "y": 9114,
+    "y": 9105,
     "w": 375,
-    "h": 864
+    "h": 872
    },
    "#contact": {
     "x": 0,
-    "y": 9978,
+    "y": 9977,
     "w": 375,
-    "h": 808
+    "h": 804
    }
   },
   "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
@@ -922,7 +922,7 @@
   "doc": {
    "scrollWidth": 390,
    "innerWidth": 390,
-   "scrollHeight": 11286
+   "scrollHeight": 11316
   },
   "heads": [
    {
@@ -941,29 +941,29 @@
     "size": 44,
     "lines": 3,
     "x": 55,
-    "y": 1971,
+    "y": 1961,
     "w": 280,
     "h": 120
    },
    {
     "sel": "history__title",
     "text": "The story so far.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 24,
-    "y": 3238,
+    "y": 3218,
     "w": 341,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "projects__title",
     "text": "Projects.",
-    "size": 91.77,
+    "size": 95.04,
     "lines": 1,
     "x": 21,
-    "y": 4042,
+    "y": 4026,
     "w": 345,
-    "h": 73
+    "h": 76
    },
    {
     "sel": "ptile__headline",
@@ -971,7 +971,7 @@
     "size": 36,
     "lines": 2,
     "x": 32,
-    "y": 4855,
+    "y": 4842,
     "w": 325,
     "h": 80
    },
@@ -981,7 +981,7 @@
     "size": 36,
     "lines": 3,
     "x": 32,
-    "y": 5646,
+    "y": 5632,
     "w": 325,
     "h": 120
    },
@@ -991,7 +991,7 @@
     "size": 36,
     "lines": 3,
     "x": 32,
-    "y": 6476,
+    "y": 6463,
     "w": 325,
     "h": 120
    },
@@ -1001,19 +1001,19 @@
     "size": 36,
     "lines": 3,
     "x": 32,
-    "y": 7495,
+    "y": 7482,
     "w": 325,
     "h": 120
    },
    {
     "sel": "sq__title",
     "text": "Side quests.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 24,
-    "y": 7975,
+    "y": 7962,
     "w": 341,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "book__headline",
@@ -1021,29 +1021,29 @@
     "size": 44,
     "lines": 2,
     "x": 24,
-    "y": 8860,
+    "y": 8851,
     "w": 341,
     "h": 80
    },
    {
     "sel": "lead__header",
     "text": "Leadership and partners.",
-    "size": 32,
-    "lines": 1,
+    "size": 44,
+    "lines": 2,
     "x": 0,
-    "y": 9580,
+    "y": 9570,
     "w": 390,
-    "h": 36
+    "h": 80
    },
    {
     "sel": "contact__header",
     "text": "Get in touch.",
-    "size": 40,
+    "size": 44,
     "lines": 1,
     "x": 24,
-    "y": 10367,
+    "y": 10401,
     "w": 341,
-    "h": 44
+    "h": 40
    }
   ],
   "small": [],
@@ -1783,55 +1783,55 @@
     "x": 0,
     "y": 0,
     "w": 390,
-    "h": 1363
+    "h": 1353
    },
    "#logos": {
     "x": 0,
-    "y": 1363,
+    "y": 1353,
     "w": 390,
     "h": 536
    },
    "#information": {
     "x": 0,
-    "y": 1899,
+    "y": 1889,
     "w": 390,
-    "h": 1242
+    "h": 1232
    },
    "#history": {
     "x": 0,
-    "y": 3142,
+    "y": 3122,
     "w": 390,
-    "h": 900
+    "h": 904
    },
    "#projects": {
     "x": 0,
-    "y": 4042,
+    "y": 4026,
     "w": 390,
-    "h": 3822
+    "h": 3824
    },
    "#side-quests": {
     "x": 0,
-    "y": 7863,
+    "y": 7850,
     "w": 390,
-    "h": 884
+    "h": 888
    },
    "#my-book": {
     "x": 0,
-    "y": 8747,
+    "y": 8738,
     "w": 390,
     "h": 720
    },
    "#leadership": {
     "x": 0,
-    "y": 9468,
+    "y": 9458,
     "w": 390,
-    "h": 843
+    "h": 887
    },
    "#contact": {
     "x": 0,
-    "y": 10311,
+    "y": 10345,
     "w": 390,
-    "h": 808
+    "h": 804
    }
   },
   "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
@@ -1841,7 +1841,7 @@
   "doc": {
    "scrollWidth": 430,
    "innerWidth": 430,
-   "scrollHeight": 11479
+   "scrollHeight": 11472
   },
   "heads": [
    {
@@ -1860,29 +1860,29 @@
     "size": 44,
     "lines": 3,
     "x": 75,
-    "y": 2070,
+    "y": 2062,
     "w": 280,
     "h": 120
    },
    {
     "sel": "history__title",
     "text": "The story so far.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 27,
-    "y": 3379,
+    "y": 3361,
     "w": 376,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "projects__title",
     "text": "Projects.",
-    "size": 101.18,
+    "size": 104.78,
     "lines": 1,
     "x": 23,
-    "y": 4183,
+    "y": 4169,
     "w": 380,
-    "h": 81
+    "h": 84
    },
    {
     "sel": "ptile__headline",
@@ -1890,7 +1890,7 @@
     "size": 36,
     "lines": 2,
     "x": 35,
-    "y": 5004,
+    "y": 4993,
     "w": 360,
     "h": 80
    },
@@ -1900,7 +1900,7 @@
     "size": 36,
     "lines": 3,
     "x": 35,
-    "y": 5814,
+    "y": 5802,
     "w": 360,
     "h": 120
    },
@@ -1910,7 +1910,7 @@
     "size": 36,
     "lines": 3,
     "x": 35,
-    "y": 6663,
+    "y": 6652,
     "w": 360,
     "h": 120
    },
@@ -1918,21 +1918,21 @@
     "sel": "ptile__headline",
     "text": "Northline.Find your way, first time.",
     "size": 36,
-    "lines": 3,
+    "lines": 2,
     "x": 35,
-    "y": 7682,
+    "y": 7671,
     "w": 360,
-    "h": 120
+    "h": 80
    },
    {
     "sel": "sq__title",
     "text": "Side quests.",
-    "size": 32,
+    "size": 44,
     "lines": 1,
     "x": 27,
-    "y": 8137,
+    "y": 8086,
     "w": 376,
-    "h": 36
+    "h": 40
    },
    {
     "sel": "book__headline",
@@ -1940,19 +1940,19 @@
     "size": 44,
     "lines": 2,
     "x": 27,
-    "y": 9022,
+    "y": 8975,
     "w": 376,
     "h": 80
    },
    {
     "sel": "lead__header",
     "text": "Leadership and partners.",
-    "size": 32,
-    "lines": 1,
+    "size": 44,
+    "lines": 2,
     "x": 0,
-    "y": 9776,
+    "y": 9729,
     "w": 430,
-    "h": 36
+    "h": 80
    }
   ],
   "small": [],
@@ -2692,55 +2692,55 @@
     "x": 0,
     "y": 0,
     "w": 430,
-    "h": 1462
+    "h": 1454
    },
    "#logos": {
     "x": 0,
-    "y": 1462,
+    "y": 1454,
     "w": 430,
     "h": 536
    },
    "#information": {
     "x": 0,
-    "y": 1998,
+    "y": 1990,
     "w": 430,
-    "h": 1285
+    "h": 1275
    },
    "#history": {
     "x": 0,
-    "y": 3283,
+    "y": 3265,
     "w": 430,
-    "h": 900
+    "h": 904
    },
    "#projects": {
     "x": 0,
-    "y": 4183,
+    "y": 4169,
     "w": 430,
-    "h": 3842
+    "h": 3804
    },
    "#side-quests": {
     "x": 0,
-    "y": 8025,
+    "y": 7974,
     "w": 430,
-    "h": 884
+    "h": 888
    },
    "#my-book": {
     "x": 0,
-    "y": 8909,
+    "y": 8862,
     "w": 430,
     "h": 755
    },
    "#leadership": {
     "x": 0,
-    "y": 9664,
+    "y": 9617,
     "w": 430,
-    "h": 883
+    "h": 927
    },
    "#contact": {
     "x": 0,
-    "y": 10547,
+    "y": 10544,
     "w": 430,
-    "h": 781
+    "h": 777
    }
   },
   "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
@@ -2750,7 +2750,7 @@
   "doc": {
    "scrollWidth": 768,
    "innerWidth": 768,
-   "scrollHeight": 11923
+   "scrollHeight": 11876
   },
   "heads": [
    {
@@ -2769,29 +2769,29 @@
     "size": 64,
     "lines": 2,
     "x": 0,
-    "y": 2079,
+    "y": 2071,
     "w": 768,
     "h": 116
    },
    {
     "sel": "history__title",
     "text": "The story so far.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 48,
-    "y": 3265,
+    "y": 3249,
     "w": 672,
-    "h": 44
+    "h": 58
    },
    {
     "sel": "projects__title",
     "text": "Projects.",
-    "size": 180.71,
+    "size": 187.15,
     "lines": 1,
     "x": 41,
-    "y": 4221,
+    "y": 4219,
     "w": 679,
-    "h": 145
+    "h": 150
    },
    {
     "sel": "ptile__headline",
@@ -2799,7 +2799,7 @@
     "size": 64,
     "lines": 2,
     "x": 64,
-    "y": 5446,
+    "y": 5449,
     "w": 640,
     "h": 136
    },
@@ -2809,7 +2809,7 @@
     "size": 40,
     "lines": 4,
     "x": 64,
-    "y": 6340,
+    "y": 6343,
     "w": 294,
     "h": 176
    },
@@ -2819,7 +2819,7 @@
     "size": 40,
     "lines": 3,
     "x": 410,
-    "y": 6340,
+    "y": 6343,
     "w": 294,
     "h": 132
    },
@@ -2827,21 +2827,21 @@
     "sel": "ptile__headline",
     "text": "Northline.Find your way, first time.",
     "size": 64,
-    "lines": 3,
+    "lines": 2,
     "x": 64,
-    "y": 7776,
+    "y": 7779,
     "w": 640,
-    "h": 204
+    "h": 136
    },
    {
     "sel": "sq__title",
     "text": "Side quests.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 48,
-    "y": 8383,
+    "y": 8318,
     "w": 672,
-    "h": 44
+    "h": 58
    },
    {
     "sel": "book__headline",
@@ -2849,19 +2849,19 @@
     "size": 64,
     "lines": 2,
     "x": 48,
-    "y": 9464,
+    "y": 9413,
     "w": 672,
     "h": 116
    },
    {
     "sel": "lead__header",
     "text": "Leadership and partners.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 0,
-    "y": 10330,
+    "y": 10279,
     "w": 768,
-    "h": 44
+    "h": 58
    }
   ],
   "small": [],
@@ -4030,55 +4030,55 @@
     "x": 0,
     "y": 0,
     "w": 768,
-    "h": 1607
+    "h": 1599
    },
    "#logos": {
     "x": 0,
-    "y": 1607,
+    "y": 1599,
     "w": 768,
     "h": 376
    },
    "#information": {
     "x": 0,
-    "y": 1983,
+    "y": 1975,
     "w": 768,
-    "h": 1138
+    "h": 1130
    },
    "#history": {
     "x": 0,
-    "y": 3121,
+    "y": 3105,
     "w": 768,
-    "h": 1100
+    "h": 1114
    },
    "#projects": {
     "x": 0,
-    "y": 4221,
+    "y": 4219,
     "w": 768,
-    "h": 4042
+    "h": 3979
    },
    "#side-quests": {
     "x": 0,
-    "y": 8263,
+    "y": 8198,
     "w": 768,
-    "h": 1066
+    "h": 1080
    },
    "#my-book": {
     "x": 0,
-    "y": 9329,
+    "y": 9278,
     "w": 768,
     "h": 881
    },
    "#leadership": {
     "x": 0,
-    "y": 10210,
+    "y": 10159,
     "w": 768,
-    "h": 853
+    "h": 867
    },
    "#contact": {
     "x": 0,
-    "y": 11063,
+    "y": 11026,
     "w": 768,
-    "h": 769
+    "h": 759
    }
   },
   "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",
@@ -4088,7 +4088,7 @@
   "doc": {
    "scrollWidth": 1024,
    "innerWidth": 1024,
-   "scrollHeight": 11453
+   "scrollHeight": 11478
   },
   "heads": [
    {
@@ -4107,29 +4107,29 @@
     "size": 64,
     "lines": 1,
     "x": 0,
-    "y": 1678,
+    "y": 1672,
     "w": 1024,
     "h": 58
    },
    {
     "sel": "history__title",
     "text": "The story so far.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 64,
-    "y": 2913,
+    "y": 2899,
     "w": 896,
-    "h": 44
+    "h": 58
    },
    {
     "sel": "projects__title",
     "text": "Projects.",
-    "size": 240.95,
+    "size": 249.53,
     "lines": 1,
     "x": 54,
     "y": 3869,
     "w": 906,
-    "h": 193
+    "h": 200
    },
    {
     "sel": "ptile__headline",
@@ -4137,7 +4137,7 @@
     "size": 64,
     "lines": 2,
     "x": 80,
-    "y": 4973,
+    "y": 4980,
     "w": 864,
     "h": 136
    },
@@ -4147,7 +4147,7 @@
     "size": 40,
     "lines": 3,
     "x": 80,
-    "y": 5979,
+    "y": 5986,
     "w": 406,
     "h": 132
    },
@@ -4157,7 +4157,7 @@
     "size": 40,
     "lines": 3,
     "x": 538,
-    "y": 5979,
+    "y": 5986,
     "w": 406,
     "h": 132
    },
@@ -4167,19 +4167,19 @@
     "size": 64,
     "lines": 2,
     "x": 80,
-    "y": 7178,
+    "y": 7185,
     "w": 864,
     "h": 136
    },
    {
     "sel": "sq__title",
     "text": "Side quests.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 64,
-    "y": 7688,
+    "y": 7695,
     "w": 896,
-    "h": 44
+    "h": 58
    },
    {
     "sel": "book__headline",
@@ -4187,19 +4187,19 @@
     "size": 64,
     "lines": 2,
     "x": 64,
-    "y": 8769,
+    "y": 8790,
     "w": 896,
     "h": 116
    },
    {
     "sel": "lead__header",
     "text": "Leadership and partners.",
-    "size": 40,
+    "size": 64,
     "lines": 1,
     "x": 0,
-    "y": 9760,
+    "y": 9781,
     "w": 1024,
-    "h": 44
+    "h": 58
    }
   ],
   "small": [],
@@ -5368,55 +5368,55 @@
     "x": 0,
     "y": 0,
     "w": 1024,
-    "h": 1206
+    "h": 1200
    },
    "#logos": {
     "x": 0,
-    "y": 1206,
+    "y": 1200,
     "w": 1024,
     "h": 376
    },
    "#information": {
     "x": 0,
-    "y": 1582,
+    "y": 1576,
     "w": 1024,
-    "h": 1187
+    "h": 1179
    },
    "#history": {
     "x": 0,
-    "y": 2769,
+    "y": 2755,
     "w": 1024,
-    "h": 1100
+    "h": 1114
    },
    "#projects": {
     "x": 0,
     "y": 3869,
     "w": 1024,
-    "h": 3699
+    "h": 3706
    },
    "#side-quests": {
     "x": 0,
-    "y": 7568,
+    "y": 7575,
     "w": 1024,
-    "h": 1066
+    "h": 1080
    },
    "#my-book": {
     "x": 0,
-    "y": 8634,
+    "y": 8655,
     "w": 1024,
     "h": 1006
    },
    "#leadership": {
     "x": 0,
-    "y": 9640,
+    "y": 9661,
     "w": 1024,
-    "h": 953
+    "h": 967
    },
    "#contact": {
     "x": 0,
-    "y": 10593,
+    "y": 10628,
     "w": 1024,
-    "h": 769
+    "h": 759
    }
   },
   "viewportMeta": "width=device-width, initial-scale=1, viewport-fit=cover",

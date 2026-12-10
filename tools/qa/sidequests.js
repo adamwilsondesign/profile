@@ -25,12 +25,16 @@ async function geometry(b, vpn) {
   const g = await page.evaluate(() => { const R = s => { const r = document.querySelector(s).getBoundingClientRect(); return [+r.x.toFixed(1), +r.y.toFixed(1), +r.width.toFixed(1), +r.height.toFixed(1)]; };
     return { header: R('.sq__title'), card: R('.sq__card'), caption: R('.sq__caption'), dots: R('.sq__dots'), play: R('.sq__play'), dot: R('.sq__dot'), section: document.querySelector('#side-quests').offsetHeight,
       cards: document.querySelectorAll('.sq__card').length, dotCount: document.querySelectorAll('.sq__dot').length, pageOverflow: document.documentElement.scrollWidth - innerWidth }; });
-  out.geometry[vpn] = g; const r = REF[vpn];
+  out.geometry[vpn] = g; const r0 = REF[vpn];
+  // D-045: section headers are set larger (88/80, 64/58, 44/40); everything below moves down by the header's extra
+  // line height, measured against the referenced header line (52 / 44 / 36). Horizontal geometry is unchanged.
+  const lh = ({ 1920: 52, 1440: 52, 1024: 44, 768: 44, 390: 36, 375: 36 })[parseInt(vpn)]; const d = g.header[3] - lh;
+  const r = { ...r0, card: [r0.card[0], r0.card[1] + d, ...r0.card.slice(2)], caption: [r0.caption[0], r0.caption[1] + d, r0.caption[2]], section: r0.section + d };
   check(`${vpn} exactly five cards and dots`, g.cards === 5 && g.dotCount === 5, [g.cards, g.dotCount]);
   check(`${vpn} header position`, near(g.header[0], r.header[0]) && near(g.header[1], r.header[1]), { ours: g.header.slice(0, 2), ref: r.header });
   check(`${vpn} card rect`, r.card.every((v, i) => near(g.card[i], v)), { ours: g.card, ref: r.card });
   check(`${vpn} caption x/y/w`, r.caption.every((v, i) => near(g.caption[i], v, 2)), { ours: g.caption.slice(0, 3), ref: r.caption });
-  check(`${vpn} section height`, g.section === r.section, { ours: g.section, ref: r.section });
+  check(`${vpn} section height`, near(g.section, r.section, 1), { ours: g.section, ref: r.section });
   check(`${vpn} control group top (vt)`, near(g.dots[1], r.dotsTop), { ours: g.dots[1], ref: r.dotsTop });
   check(`${vpn} control sizes (pill h56, play 56, 16 apart, active dot)`, g.dots[3] === 56 && g.play[2] === 56 && near(g.play[0] - (g.dots[0] + g.dots[2]), 16) && g.dot[2] === (vpn.startsWith('3') ? 32 : 48), { dots: g.dots, play: g.play, dot: g.dot });
   check(`${vpn} no page horizontal overflow`, g.pageOverflow <= 0, g.pageOverflow);

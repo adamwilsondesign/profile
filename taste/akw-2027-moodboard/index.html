@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taste · AKW 2027 moodboard</title>
+<!-- Open-licence swaps, loaded from the repo's own packages (no remote files). -->
+<link rel="stylesheet" href="../../node_modules/@fontsource-variable/inter-tight/index.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource-variable/newsreader/index.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource-variable/newsreader/opsz-italic.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/courier-prime/400.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/courier-prime/700.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource-variable/martian-mono/wdth.css">
+<link rel="stylesheet" href="../../node_modules/@fontsource/mr-dafoe/400.css">
+<style>
+  :root { --canvas: #e4e2dd; --canvas-ink: #6d6a64; }
+  /* The taste's values, named by role. */
+  :root {
+    --taste-ground: #efebe3;
+    --taste-ground-cool: #e7e7e1;
+    --taste-ink: #1b1a18;
+    --taste-ink-soft: #565553;
+    --taste-line: #1b1a18;
+    --taste-night: #0c0f0d;
+    --taste-tungsten: #a28d72;
+    --taste-hot: #f26112;
+    --taste-red: #d21521;
+    --taste-cobalt: #4553f1;
+    --taste-sans: 'Inter Tight Variable', 'Helvetica Neue', Arial, sans-serif;
+    --taste-serif: 'Newsreader Variable', Georgia, serif;
+    --taste-type: 'Courier Prime', 'Courier New', monospace;
+    --taste-mono: 'Martian Mono Variable', ui-monospace, monospace;
+    --taste-brush: 'Mr Dafoe', cursive;
+  }
+</style>
+<script src="canvas.js"></script>
+</head>
+<body>
+<!--
+TASTE · AKW 2027 moodboard
+Source:   AKW_2027_pinterest_2026-12-09.pdf, 41 pages (supplied by the user) · captured 2026-12-10
+Feels:    printed matter made by hand: warm paper, flash photographs, heavy type set solid, one loud gesture per page
+Rules:    - Ink #1b1a18 on paper #efebe3 (cool sheets #e7e7e1); one hot colour a page: #f26112, #d21521 or #4553f1, never two
+          - Statements: grotesque 700, tracking -0.05em, leading 0.90, ≈12% of the frame width; opening quote hangs outside
+          - Metadata: mono caps at ≈1/7 of the statement size, +0.06em, leading 1.0, on a 1px rule or in the frame's corners
+          - Serif titles set solid (0.92) on a centred axis; serif reading text 1.08–1.3, ragged, never justified in titles
+          - One gesture a page at full scale: a brush mark ≥35% of the frame width that crosses the type or leaves the edge
+          - Photographs: flash or tungsten, warm grain, inset ≈4% of the width in the sheet; slips laid on them tilt ≤2°
+Swaps:    Neue Haas Grotesk Display (≈) → Inter Tight; sharp bookface serif (≈) → Newsreader;
+          typewriter (Courier family) → Courier Prime; narrow monoline mono (≈) → Martian Mono at wdth 75;
+          hand-made brush lettering → Mr Dafoe (open face) for drawn pieces only; a real brand uses its own brush mark
+Avoid:    gradients as style, drop shadows, rounded corners, glass, sizes between statement and metadata, two accents on
+          a page, marks laid on top of type that are not the content, filters or distortion on type
+Notes:    Pages rendered at 100 dpi (frame ≈750 px wide); sizes are shares of the frame. Faces named by eye (≈).
+          Pieces are scaled to a 600 px frame unless they say otherwise. Colours picked with measure.mjs.
+          source.jpg is the reference: not committed, remove it before sharing.
+-->
+
+<template id="source" data-name="Source · AKW 2027 moodboard, 41 pages" data-w="720">
+  <style>
+    :host { display: block; background: #fff; color: #555; font: 12px/16px var(--taste-mono); }
+    img { display: block; width: 100%; height: auto; }
+    p { margin: 0; padding: 10px 14px 12px; }
+  </style>
+  <img src="source.jpg" alt="Contact sheet of the 41 moodboard pages">
+  <p>AKW_2027_pinterest_2026-12-09.pdf · 41 pages · contact sheet at 30 dpi · reference only, not committed</p>
+</template>
+
+<template id="palette" data-name="Palette · warm paper, warm black, one hot colour a page" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); font: 12px/16px var(--taste-mono); font-stretch: 87.5%; }
+    .wrap { padding: 28px; }
+    .strip { display: flex; height: 132px; }
+    .keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 20px; margin-top: 22px; }
+    .keys i { display: block; width: 100%; height: 22px; margin-bottom: 8px; }
+    .role { color: var(--taste-ink-soft); }
+  </style>
+  <div class="wrap">
+    <div class="strip">
+      <div style="flex:34;background:#efebe3"></div><div style="flex:6;background:#e7e7e1"></div><div style="flex:14;background:#1b1a18"></div>
+      <div style="flex:16;background:#0c0f0d"></div><div style="flex:12;background:#a28d72"></div><div style="flex:8;background:#565553"></div>
+      <div style="flex:4;background:#d21521"></div><div style="flex:3;background:#f26112"></div><div style="flex:3;background:#4553f1"></div>
+    </div>
+    <div class="keys">
+      <div><i style="background:#efebe3"></i>#EFEBE3<div class="role">paper · grounds, ≈34%</div></div>
+      <div><i style="background:#e7e7e1"></i>#E7E7E1<div class="role">cool sheet · invitations, ≈6%</div></div>
+      <div><i style="background:#1b1a18"></i>#1B1A18<div class="role">ink · type and brush, ≈14%</div></div>
+      <div><i style="background:#0c0f0d"></i>#0C0F0D<div class="role">night · flash backgrounds, ≈16%</div></div>
+      <div><i style="background:#a28d72"></i>#A28D72<div class="role">tungsten · skin, wood, light, ≈12%</div></div>
+      <div><i style="background:#565553"></i>#565553<div class="role">soft ink · secondary lines, ≈8%</div></div>
+      <div><i style="background:#d21521"></i>#D21521<div class="role">red · cards, frames, mastheads, ≈4%</div></div>
+      <div><i style="background:#f26112"></i>#F26112<div class="role">hot orange · statements, ≈3%</div></div>
+      <div><i style="background:#4553f1"></i>#4553F1<div class="role">cobalt · one full field, ≈3%</div></div>
+    </div>
+  </div>
+</template>
+
+<template id="fonts" data-name="Fonts · grotesque, serif, typewriter, narrow mono" data-w="680">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); }
+    .fam { display: grid; grid-template-columns: 150px 1fr; gap: 4px 24px; padding: 22px 28px; border-top: 1px solid var(--taste-line); align-items: end; }
+    .fam:first-child { border-top: 0; }
+    .aa { font-size: 104px; line-height: .8; grid-row: span 2; }
+    .set { font-size: 15px; line-height: 21px; word-break: break-all; }
+    .use { font: 11px/15px var(--taste-mono); font-stretch: 87.5%; color: var(--taste-ink-soft); text-transform: uppercase; letter-spacing: .06em; }
+  </style>
+  <div class="fam" style="font-family: var(--taste-sans)">
+    <div class="aa" style="font-weight:700; letter-spacing:-.05em">Aa</div>
+    <div class="set" style="font-weight:700">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</div>
+    <div class="use">700 · statements, set solid · Neue Haas Grotesk Display (≈) → Inter Tight</div>
+  </div>
+  <div class="fam" style="font-family: var(--taste-serif)">
+    <div class="aa" style="font-weight:500">Aa</div>
+    <div class="set">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 <i>italic for asides</i></div>
+    <div class="use">500 titles · 400 reading · sharp bookface serif (≈) → Newsreader</div>
+  </div>
+  <div class="fam" style="font-family: var(--taste-type)">
+    <div class="aa" style="font-weight:700">Aa</div>
+    <div class="set">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</div>
+    <div class="use">700 caps · invitations, running heads · Courier family → Courier Prime</div>
+  </div>
+  <div class="fam" style="font-family: var(--taste-mono); font-stretch: 75%">
+    <div class="aa" style="font-weight:400">Aa</div>
+    <div class="set">ABCDEFGHIJKLMNOPQRSTUVWXYZ / 0123456789 — 18:00</div>
+    <div class="use">400 caps · labels, menus, lists · narrow monoline mono (≈) → Martian Mono wdth 75</div>
+  </div>
+</template>
+
+<template id="type-scale" data-name="Type scale · statement to running head (600 px frame)" data-w="720">
+  <style>
+    :host { display: block; background: var(--taste-ground); color: var(--taste-ink); }
+    .row { display: grid; grid-template-columns: 1fr 200px; align-items: baseline; gap: 20px; padding: 16px 28px; border-top: 1px solid var(--taste-line); }
+    .row:first-child { border-top: 0; padding-top: 28px; }
+    .row:last-child { padding-bottom: 28px; }
+    .label { font: 11px/15px var(--taste-mono); font-stretch: 87.5%; color: var(--taste-ink-soft); text-transform: uppercase; letter-spacing: .04em; }
+  </style>
+  <div class="row"><span style="font: 700 72px/65px var(--taste-sans); letter-spacing: -.05em">Make it count.</span><span class="label">statement · 700 · 72/65 · −0.05em · 12% of frame</span></div>
+  <div class="row"><span style="font: 500 30px/28px var(--taste-serif); letter-spacing: -.01em">The Spring Readings</span><span class="label">serif title · 500 · 30/28 · 5% of frame</span></div>
+  <div class="row"><span style="font: 400 19px/21px var(--taste-serif)">Thursday 9 April, 7–10 pm</span><span class="label">serif reading · 400 · 19/21 · 3% of frame</span></div>
+  <div class="row"><span style="font: 700 11px/11px var(--taste-type); letter-spacing: .06em; text-transform: uppercase">With the participation of</span><span class="label">typewriter · 700 · 11/11 · +0.06em · ≈1/7</span></div>
+  <div class="row"><span style="font: 400 12px/14px var(--taste-mono); font-stretch: 75%; letter-spacing: .02em; text-transform: uppercase">/ Hot broth &nbsp; / Open daily &nbsp; 18:00–00:00</span><span class="label">narrow mono · 400 · 12/14 · +0.02em · wdth 75</span></div>
+</template>
+
+<template id="signature" data-name="Signature · hot statement set solid over a night flash photograph" data-w="900" data-h="820">
+  <style>
+    :host { display: block; position: relative; height: 100%; background: var(--taste-night); overflow: hidden; }
+    canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .q { position: absolute; left: 60px; right: 40px; bottom: 30px; margin: 0; color: var(--taste-hot);
+         font: 700 118px/106px var(--taste-sans); letter-spacing: -.05em; }
+    .q p { margin: 0; }
+    .q p + p { margin-top: 106px; }
+    .hang { margin-left: -.42em; }
+    .credit { position: absolute; right: 18px; top: 22px; writing-mode: vertical-rl; color: rgba(247,245,240,.7);
+              font: 400 11px/11px var(--taste-mono); font-stretch: 75%; letter-spacing: .06em; text-transform: uppercase; }
+  </style>
+  <canvas role="img" aria-label="A night street in flash light: a warm-lit wall on the left, an out-of-focus shop sign, street lights and headlamps"></canvas>
+  <div class="credit">Night shift / 03</div>
+  <div class="q"><p><span class="hang">“</span>Good work<br>takes time.</p><p>Great work<br>takes nerve.”</p></div>
+</template>
+<script>
+  taste.setup('signature', (root) => {
+    const cv = root.querySelector('canvas'), cx = cv.getContext('2d')
+    const draw = () => {
+      const w = cv.clientWidth, h = cv.clientHeight, d = devicePixelRatio || 1
+      cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0)
+      cx.fillStyle = '#0c0f0d'; cx.fillRect(0, 0, w, h)
+      let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647
+      // city behind: soft lights, tungsten and sodium, out of focus
+      for (let i = 0; i < 70; i++) {
+        const x = w * (.35 + r() * .65), y = h * (.05 + r() * .5), rad = 6 + r() * 34
+        const c = r() < .55 ? [255, 196, 120] : r() < .5 ? [245, 240, 220] : [230, 80, 60]
+        const g = cx.createRadialGradient(x, y, 0, x, y, rad)
+        g.addColorStop(0, `rgba(${c},${.25 + r() * .45})`); g.addColorStop(1, `rgba(${c},0)`)
+        cx.fillStyle = g; cx.beginPath(); cx.arc(x, y, rad, 0, 7); cx.fill()
+      }
+      // a lit shop sign and a wall catching the flash, soft as a photograph out of focus
+      const sign = cx.createLinearGradient(0, h * .12, 0, h * .3)
+      sign.addColorStop(0, 'rgba(255,214,140,0)'); sign.addColorStop(.5, 'rgba(255,214,140,.55)'); sign.addColorStop(1, 'rgba(255,214,140,0)')
+      cx.fillStyle = sign; cx.filter = 'blur(10px)'; cx.fillRect(w * .58, h * .12, w * .26, h * .18); cx.filter = 'none'
+      const wall = cx.createRadialGradient(w * .12, h * .25, 10, w * .12, h * .3, w * .5)
+      wall.addColorStop(0, 'rgba(176,112,84,.85)'); wall.addColorStop(.5, 'rgba(92,52,40,.55)'); wall.addColorStop(1, 'rgba(12,15,13,0)')
+      cx.fillStyle = wall; cx.fillRect(0, 0, w, h)
+      for (const [x, y] of [[.7, .62], [.79, .6]]) {   // headlamps
+        const hl = cx.createRadialGradient(w * x, h * y, 0, w * x, h * y, 46)
+        hl.addColorStop(0, 'rgba(255,250,235,.95)'); hl.addColorStop(1, 'rgba(255,250,235,0)'); cx.fillStyle = hl; cx.fillRect(0, 0, w, h)
+      }
+      // flash fall-off and grain
+      const v = cx.createRadialGradient(w * .3, h * .3, h * .2, w * .5, h * .5, w * .8)
+      v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.55)'); cx.fillStyle = v; cx.fillRect(0, 0, w, h)
+      const img = cx.getImageData(0, 0, w * d, h * d), px = img.data
+      for (let i = 0; i < px.length; i += 4) { const n = (r() - .5) * 34; px[i] += n; px[i + 1] += n; px[i + 2] += n }
+      cx.putImageData(img, 0, 0)
+    }
+    const ro = new ResizeObserver(draw); ro.observe(cv); draw()
+    return () => ro.disconnect()
+  })
+</script>
+
+<template id="brush-title" data-name="Mark · brush gesture across a centred serif title" data-w="560" data-h="720">
+  <style>
+    :host { display: block; position: relative; height: 100%; background: var(--taste-ground-cool); color: var(--taste-ink); text-align: center; overflow: hidden; }
+    .meta { font: 700 11px/11px var(--taste-type); letter-spacing: .06em; text-transform: uppercase; }
+    .top { position: absolute; top: 44px; left: 0; right: 0; }
+    .title { position: absolute; top: 150px; left: 0; right: 0; font: 500 34px/31px var(--taste-serif); letter-spacing: -.01em; margin: 0; }
+    .title small { display: block; margin-top: 4px; font: 400 13px/16px var(--taste-serif); }
+    .brush { position: absolute; left: 0; right: 0; top: 214px; font: 400 168px/1 var(--taste-brush); letter-spacing: -.02em; rotate: -8deg; pointer-events: none; }
+    .with { position: absolute; top: 440px; left: 0; right: 0; }
+    .dates { position: absolute; top: 500px; left: 84px; right: 84px; display: grid; grid-template-columns: 1fr 1fr; font: 400 19px/21px var(--taste-serif); }
+    .foot { position: absolute; bottom: 44px; left: 0; right: 0; }
+  </style>
+  <div class="meta top">Spring readings<br>27</div>
+  <h3 class="title">The Long Table<small>presents</small><br>Field Notes &amp; Friends</h3>
+  <div class="brush" aria-hidden="true">Serata</div>
+  <div class="meta with">With the participation of<br>the night kitchen</div>
+  <div class="dates"><span>Thursday 9 April<br>Friday 10 April</span><span>7 pm–11 pm<br>6 pm–10 pm</span></div>
+  <div class="meta foot">Via del Forno, 12 · 20135</div>
+</template>
+
+<template id="slip" data-name="Mark · paper slip and red card laid on a photograph" data-w="560" data-h="640">
+  <style>
+    :host { display: block; position: relative; height: 100%; overflow: hidden; background: #1a120c; }
+    canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .card { position: absolute; left: 70px; top: 130px; width: 330px; height: 176px; background: var(--taste-red); rotate: -1.6deg;
+            display: grid; place-items: center; color: #140b0a; font: 800 58px/1 var(--taste-sans); letter-spacing: -.04em; }
+    .slip { position: absolute; left: 78px; top: 342px; width: 330px; height: 200px; background: #eeeeec; color: var(--taste-ink); rotate: .4deg;
+            padding: 22px 24px; display: grid; grid-template-columns: 1fr auto; align-content: space-between;
+            font: 400 12px/15px var(--taste-mono); font-stretch: 75%; letter-spacing: .02em; text-transform: uppercase; }
+    .slip b { font-weight: 500; font-size: 17px; line-height: 20px; }
+    .r { text-align: right; }
+  </style>
+  <canvas role="img" aria-label="A steel bowl of broth under warm overhead light, a hand above it"></canvas>
+  <div class="card">BROTH</div>
+  <div class="slip">
+    <div><b>Noodles / 02</b><br>Night kitchen</div><div class="r">Lisbon — 21<br>02 / supper</div>
+    <div>/ Bone broth<br>/ Hand-cut noodles<br>/ Chilli oil</div><div class="r"><b>Open late</b><br><br>Supper / 19:00–01:00</div>
+  </div>
+</template>
+<script>
+  taste.setup('slip', (root) => {
+    const cv = root.querySelector('canvas'), cx = cv.getContext('2d')
+    const draw = () => {
+      const w = cv.clientWidth, h = cv.clientHeight, d = devicePixelRatio || 1
+      cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0)
+      cx.fillStyle = '#1a120c'; cx.fillRect(0, 0, w, h)
+      // the bowl: steel rim catching light, broth in tungsten orange
+      const g = cx.createRadialGradient(w * .5, h * 1.02, 20, w * .5, h * 1.02, w * .75)
+      g.addColorStop(0, '#d98a3c'); g.addColorStop(.45, '#a65a24'); g.addColorStop(.62, '#cfc9bf'); g.addColorStop(.68, '#5d5850'); g.addColorStop(1, 'rgba(26,18,12,0)')
+      cx.fillStyle = g; cx.fillRect(0, 0, w, h)
+      // a hand above, warm and soft
+      const hd = cx.createRadialGradient(w * .45, h * .05, 10, w * .45, h * .05, 150)
+      hd.addColorStop(0, 'rgba(214,170,140,.95)'); hd.addColorStop(1, 'rgba(26,18,12,0)')
+      cx.fillStyle = hd; cx.fillRect(0, 0, w, h)
+      let s = 3; const r = () => (s = (s * 16807) % 2147483647) / 2147483647
+      for (let i = 0; i < 90; i++) { cx.fillStyle = r() < .5 ? 'rgba(120,170,60,.8)' : 'rgba(245,240,225,.75)'; cx.fillRect(w * (.2 + r() * .6), h * (.02 + r() * .3), 2 + r() * 4, 2 + r() * 3) }
+      const img = cx.getImageData(0, 0, w * d, h * d), px = img.data
+      for (let i = 0; i < px.length; i += 4) { const n = (r() - .5) * 28; px[i] += n; px[i + 1] += n; px[i + 2] += n }
+      cx.putImageData(img, 0, 0)
+    }
+    const ro = new ResizeObserver(draw); ro.observe(cv); draw()
+    return () => ro.disconnect()
+  })
+</script>
+
+<template id="paper" data-name="Mark · laid paper and flash grain, at material size" data-w="560" data-h="300">
+  <style>
+    :host { display: grid; grid-template-columns: 1fr 1fr; height: 100%; background: var(--taste-ground-cool); }
+    .laid { background:
+        repeating-linear-gradient(90deg, rgba(27,26,24,.035) 0 1px, transparent 1px 3px),
+        repeating-linear-gradient(90deg, rgba(27,26,24,.05) 0 1px, transparent 1px 38px), var(--taste-ground-cool); }
+    canvas { width: 100%; height: 100%; display: block; }
+  </style>
+  <div class="laid" role="img" aria-label="Cool laid paper with fine chain lines"></div>
+  <canvas role="img" aria-label="Flash-lit tungsten surface with coarse warm grain"></canvas>
+</template>
+<script>
+  taste.setup('paper', (root) => {
+    const cv = root.querySelector('canvas'), cx = cv.getContext('2d')
+    const draw = () => {
+      const w = cv.clientWidth, h = cv.clientHeight, d = devicePixelRatio || 1
+      cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0)
+      const g = cx.createRadialGradient(w * .35, h * .3, 10, w * .5, h * .5, w)
+      g.addColorStop(0, '#cda67a'); g.addColorStop(.5, '#805836'); g.addColorStop(1, '#151b11'); cx.fillStyle = g; cx.fillRect(0, 0, w, h)
+      let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647
+      const img = cx.getImageData(0, 0, w * d, h * d), px = img.data
+      for (let i = 0; i < px.length; i += 4) { const n = (r() - .5) * 46; px[i] += n; px[i + 1] += n * .9; px[i + 2] += n * .8 }
+      cx.putImageData(img, 0, 0)
+    }
+    const ro = new ResizeObserver(draw); ro.observe(cv); draw()
+    return () => ro.disconnect()
+  })
+</script>
+
+<template id="layout" data-name="Layout · photograph above, statement and stacked list below" data-w="600" data-h="800">
+  <style>
+    :host { display: block; position: relative; height: 100%; background: #fff; }
+    .sheet { position: absolute; inset: 24px; background: #f5f1f2; }
+    canvas { position: absolute; left: 0; right: 0; top: 0; width: 100%; height: 54%; }
+    .type { position: absolute; left: 4%; right: 4%; top: 58%; bottom: 4%; display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr; column-gap: 18px; color: var(--taste-ink); }
+    .line { font: 700 30px/27px var(--taste-sans); letter-spacing: -.05em; text-transform: uppercase; }
+    .big { font: 800 118px/96px var(--taste-sans); letter-spacing: -.065em; text-transform: uppercase; margin-left: -.03em; }
+    .stack { grid-column: 2; grid-row: 1; text-align: right; font: 400 17px/16px var(--taste-mono); font-stretch: 75%; letter-spacing: -.02em; text-transform: uppercase; }
+    .stack span { display: block; margin-bottom: 16px; }
+    .body { grid-column: 1 / -1; align-self: end; font: 400 12px/14px var(--taste-mono); font-stretch: 75%; text-transform: uppercase; text-align: justify; }
+  </style>
+  <div class="sheet">
+    <canvas role="img" aria-label="A man in a patterned shirt pouring a drink, flash-lit against a black room"></canvas>
+    <div class="type">
+      <div><div class="line">Records — supper</div><div class="big">Sunday</div></div>
+      <div class="stack"><span>Slow<br>cooking</span><span>Vinyl<br>only</span><span>Long<br>tables</span></div>
+      <div class="body">Come for the records, stay for supper. Friends, slow food and a full room until late. Bring someone who has not been before.</div>
+    </div>
+  </div>
+</template>
+<script>
+  taste.setup('layout', (root) => {
+    const cv = root.querySelector('canvas'), cx = cv.getContext('2d')
+    const draw = () => {
+      const w = cv.clientWidth, h = cv.clientHeight, d = devicePixelRatio || 1
+      cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0)
+      cx.fillStyle = '#090807'; cx.fillRect(0, 0, w, h)
+      cx.filter = 'blur(7px)'   // out of focus, as a flash snapshot
+      // torso in a patterned shirt: a lit trapezoid with a busy small print, falling off to the right
+      cx.save(); cx.beginPath(); cx.moveTo(w * .12, h); cx.lineTo(w * .3, h * .38); cx.lineTo(w * .62, h * .36); cx.lineTo(w * .72, h); cx.closePath(); cx.clip()
+      const shirt = cx.createLinearGradient(w * .1, 0, w * .75, 0); shirt.addColorStop(0, '#9aa77a'); shirt.addColorStop(1, '#3d4429')
+      cx.fillStyle = shirt; cx.fillRect(0, 0, w, h)
+      let q = 9; const rq = () => (q = (q * 16807) % 2147483647) / 2147483647
+      for (let i = 0; i < 900; i++) { cx.fillStyle = rq() < .5 ? 'rgba(232,226,190,.55)' : 'rgba(40,52,30,.6)'; cx.beginPath(); cx.ellipse(w * rq(), h * (.36 + rq() * .64), 2 + rq() * 5, 1 + rq() * 3, rq() * 3, 0, 7); cx.fill() }
+      cx.restore()
+      // head turned down, flash on the skin, hair dark and swept back
+      cx.save(); cx.translate(w * .5, h * .22); cx.rotate(.25)
+      const face = cx.createRadialGradient(-8, 10, 4, 0, 0, 62); face.addColorStop(0, '#f2bf98'); face.addColorStop(.7, '#b8734f'); face.addColorStop(1, '#5a3324')
+      cx.fillStyle = face; cx.beginPath(); cx.ellipse(0, 0, 44, 60, 0, 0, 7); cx.fill()
+      cx.fillStyle = '#6b4526'; cx.beginPath(); cx.ellipse(6, -34, 48, 30, .2, Math.PI, 2 * Math.PI); cx.fill()
+      cx.restore()
+      // an arm reaching out, hand open
+      const arm = cx.createLinearGradient(w * .58, h * .72, w * .92, h * .6)
+      arm.addColorStop(0, 'rgba(226,160,124,.95)'); arm.addColorStop(1, 'rgba(240,186,150,.9)')
+      cx.strokeStyle = arm; cx.lineWidth = 26; cx.lineCap = 'round'; cx.beginPath(); cx.moveTo(w * .6, h * .74); cx.quadraticCurveTo(w * .78, h * .7, w * .9, h * .6); cx.stroke()
+      cx.filter = 'none'
+      let s = 5; const r = () => (s = (s * 16807) % 2147483647) / 2147483647
+      const img = cx.getImageData(0, 0, w * d, h * d), px = img.data
+      for (let i = 0; i < px.length; i += 4) { const n = (r() - .5) * 30; px[i] += n; px[i + 1] += n; px[i + 2] += n }
+      cx.putImageData(img, 0, 0)
+    }
+    const ro = new ResizeObserver(draw); ro.observe(cv); draw()
+    return () => ro.disconnect()
+  })
+</script>
+
+<template id="application" data-name="Application · admission ticket for a studio evening" data-w="620" data-h="300">
+  <style>
+    :host { display: grid; place-items: center; height: 100%; background: var(--taste-night); }
+    .ticket { position: relative; width: 560px; height: 236px; background: var(--taste-ground); color: var(--taste-ink);
+              display: grid; grid-template-columns: 1fr 132px; }
+    .main { position: relative; padding: 18px 22px; border-right: 1px dashed rgba(27,26,24,.5); }
+    .meta { display: flex; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--taste-line);
+            font: 700 10px/10px var(--taste-type); letter-spacing: .06em; text-transform: uppercase; }
+    .say { margin: 26px 0 0; font: 700 66px/59px var(--taste-sans); letter-spacing: -.05em; }
+    .say i { font-style: normal; color: var(--taste-hot); }
+    .when { position: absolute; left: 22px; bottom: 18px; font: 400 15px/17px var(--taste-serif); }
+    .stub { padding: 18px 16px; display: grid; align-content: space-between; font: 400 11px/13px var(--taste-mono); font-stretch: 75%; text-transform: uppercase; }
+    .stub b { font: 700 40px/36px var(--taste-sans); letter-spacing: -.05em; }
+  </style>
+  <div class="ticket">
+    <div class="main">
+      <div class="meta"><span>Studio evening</span><span>No. 014</span></div>
+      <p class="say">Open late<i>.</i></p>
+      <div class="when">Friday 12 June, doors at 7 pm<br>Talks, records and supper</div>
+    </div>
+    <div class="stub"><span>Admit / one<br>Row — free</span><b>014</b><span>Keep this half</span></div>
+  </div>
+</template>
+</body>
+</html>

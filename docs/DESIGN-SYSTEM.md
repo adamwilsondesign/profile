@@ -27,15 +27,18 @@ Touch tablets may take small-style layouts in specific sections (Hero, measured 
 **D-042 (user, 2026-12-09) re-voices the type editorially; sizes and line boxes below still set the geometry.**
 | Voice | Face | Use | Setting |
 |---|---|---|---|
-| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 800, −0.05em (D-044). Two-line statements set solid: hero 120/108 (84/76 tablet, 40/37 phone), Information + Book 88/80 (64/58, 44/40). Projects is a masthead fitted to the column (line-height .8, −0.055em). No filters or effects on type, ever. |
+| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 700, −0.05em (D-045 taste; was 800 in D-044). Two-line statements set solid: hero 120/108 (84/76 tablet, 40/37 phone). Every section header (Information, History, Side Quests, Book, Leadership, Contact) is one statement size, 88/80 (64/58, 44/40); there are no sizes between statement and metadata. Projects is a masthead fitted to the column (line-height .8, −0.055em). No filters or effects on type, ever. |
 | Reading | Newsreader Variable (opsz) | Hero + Information paragraphs (24/32; 21/28 phones), tile leads, captions, history cards, case-study body | 400, emphasis 500 |
-| Metadata | Courier Prime 400/700 | Nav, buttons (700, +0.08em), eyebrows, folios, labels, footer, award captions | caps, +0.06em |
+| Labels (D-045) | Martian Mono Variable, wdth 75 | Nav, menu panel, buttons and pills (13, 500), form labels, notes, footer, running line | 400, caps, +0.06em, 12 px in the nav |
+| Metadata | Courier Prime 700 | Folios and the Book eyebrow (the typewriter voice) | caps, +0.06em |
 Brand colours: orange `#df5e27` (accent only, never small text on paper), charcoal `#1d1d1e`, white `#f7f5f0`.
 Folio line: 1 px rule in `currentColor`, 10 px, then "No. 0n · Section · Note" at 12/16 (11 phones), typewriter caps,
 no ornament. Display full stops render in orange (`.ed-stop`). Award labels: Newsreader, name 600 at 17 / category italic
 10.5 (SVG units, viewBox 160), #3f3a34, inside the wreath; no caption below.
 Surfaces: SVG film grain (overlay, .4) and a print grade on photography and films; controls are flat (no backdrop
 blur; solid charcoal or stock with a 1 px hairline); the nav has a printed 1 px rule. Bleed-through at 75% opacity.
+Reading leading (D-045): hero and Information paragraphs 24/30 (phones 26). Source of these rules: the taste canvas
+`taste/akw-2027-moodboard/index.html` (its `:root` values and header rules).
 **Rule (user, D-044): never apply filters, distortion, scribbles, hand-drawn marks or other surface ornament to type
 or layout. Character comes from the composition: rules first, then one deliberate break made at full scale.**
 

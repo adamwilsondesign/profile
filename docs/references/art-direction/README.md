@@ -47,3 +47,8 @@ D-044 applies this:
 - **Projects.** "Projects." as a masthead fitted to the content column.
 - **Statements.** Two-line headlines set solid (0.9) and larger.
 - **Awards.** The label is set in the reading serif inside the wreath, readable at every size; no repeated caption.
+
+## D-045: extracted taste
+The moodboard has been measured into a taste canvas with the extract-taste skill: `taste/akw-2027-moodboard/index.html`.
+Before UI work, read its `:root` values, its header rules and the pieces that match the work. Brand decisions
+(DESIGN-SYSTEM §3–4) override it.

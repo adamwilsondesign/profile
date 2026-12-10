@@ -622,3 +622,42 @@ Verification (Chromium emulation):
 | mobile audit | 0 overflow / 0 small targets at 5 viewports |
 
 The Book type-size expectation is updated for the new headline sizes (80 → 88, 40 → 44).
+
+## D-045 · Taste extracted from the moodboard and applied (user-directed, awaiting approval)
+The user asked for the moodboard PDF (AKW 2027 Pinterest board) to be run through the extract-taste skill
+(github.com/ibelick/skills, `skills/extract-taste`) and for the extracted system to be used on the site.
+- **Canvas:** `taste/akw-2027-moodboard/index.html`. It records the measured palette, four type roles, a type scale and
+  nine pieces drawn in the taste. Colours were picked from rendered pages with the skill's `measure.mjs`. Type sizes are
+  read by eye as shares of the frame and are marked ≈. The reference contact sheet `source.jpg` stays local and is
+  gitignored (third-party images). The skill's `check` reports no problems.
+- **Brand overrides the taste:** orange #df5e27, charcoal, brand white, the paper ground and the signature logo stay.
+  The taste's single-hot-colour rule is already met by the orange.
+- **Applied to the site:**
+  - Statements are set in grotesque 700 at −0.05em. The taste measures 0.90–0.92 leading at ≈12% of the frame.
+  - Every section header is now one statement size, 88/80 (64/58, 44/40). History, Side Quests, Leadership and Contact
+    were 48 px, a middle size the taste rules out.
+  - A narrow monoline mono (Martian Mono, wdth 75) is the label voice for the nav, buttons, pills, form labels, notes
+    and footer. This replaces Courier Prime for those uses.
+  - Courier Prime 700 stays as the typewriter voice for folios and the Book eyebrow.
+  - Reading leading on the hero and Information paragraphs is 30 px (26 px on phones).
+- **Not applied:** the brush lettering (Mr Dafoe), which stays in the canvas only, because the signature already fills
+  that role; the taste's reds and cobalt (brand orange wins); slips tilted on photographs (no place yet that is content
+  rather than ornament, per the D-044 rule).
+
+Verification (Chromium emulation):
+
+| Suite | Result |
+|---|---|
+| homepage | 106/106 |
+| modal | 171/171 |
+| sidequests | 71/71 |
+| leadership | 75/75 |
+| book | 60/60 |
+| motion-polish | 22/22 |
+| mobile-tech | 18/18 |
+| logo-strip | all passed |
+| mobile audit | 0 overflow / 0 small targets at 5 viewports |
+
+Expectation changes, all caused by the larger header:
+- sidequests: vertical positions below the header shift by its extra line height.
+- leadership: the header size maps 48→88, 40→64 and 32→44.
