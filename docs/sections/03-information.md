@@ -2,7 +2,7 @@
 
 > **Amended by D-042:** below the unchanged title and animation, a 50:50 split has the paragraph (left) and three
 > award stamps (right): Emmy Award / Digital Innovation, Google Play Award / Social Impact, Cannes Lions / Titanium
-> Grand Prix. The stamps are generated laurel wreaths with the name set in the middle, imperfect and embossed, and
+> Grand Prix. The stamps are generated laurel wreaths with the name set in the middle, imperfect and debossed (pressed into the sheet; D-043 corrected "embossed"), and
 > stack below 1069 px.
 
 Status: **Specification ready** (subject matter TBD) · Reference: Apple HomeView "Delights up the house."

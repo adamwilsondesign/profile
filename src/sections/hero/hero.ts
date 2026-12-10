@@ -72,4 +72,20 @@ export function mountHero(root: HTMLElement) {
   addEventListener('resize', measure); stacked.addEventListener('change', measure);
   new ResizeObserver(measure).observe(track);
   measure();
+
+  // D-043: the headline hands off at the same line as the logo (the film's top edge: bar height + tile gap), instead of
+  // scrolling on over the paper strip under the bar. Same IntersectionObserver rule as the nav's docking (nav.ts).
+  const headline = el.querySelector<HTMLElement>('.hero__headline')!;
+  let titleIO: IntersectionObserver | undefined;
+  const watchTitle = () => {
+    titleIO?.disconnect();
+    const edge = Math.round((parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-height')) || 0) + (parseFloat(getComputedStyle(media).marginTop) || 0));
+    titleIO = new IntersectionObserver(([e]) => {
+      const out = e.boundingClientRect.top < (e.rootBounds?.top ?? edge) + .5;
+      el.classList.toggle('hero--title-out', out); if (out) el.classList.add('hero--title-moved');
+    }, { rootMargin: `-${edge}px 0px 0px 0px`, threshold: [0, 1] });
+    titleIO.observe(headline);
+  };
+  addEventListener('resize', watchTitle); stacked.addEventListener('change', watchTitle);
+  watchTitle();
 }

@@ -23,6 +23,19 @@ a collection of third-party photographs and printed pieces. These are our own no
 - Folio lines at the top of each section (hairline + "No. 0n / Section / Note").
 - Brand orange #df5e27 for full stops in display headlines, the current-section marker, progress, folio squares,
   button hovers and selection. It is never used for small text on paper, where it reaches only 3.2:1.
-- Award call-outs drawn as imperfect embossed stamps (Information, D-042).
+- Award call-outs drawn as imperfect stamps, debossed (pressed into the sheet) since D-043.
 
 The layout, background (pulp paper and bleed-through) and interaction engines are unchanged.
+
+## D-043: deeper on personality and imperfection (2026-12-10)
+The user found D-042 "too shiny, too safe, too refined". Taken further from the moodboard:
+- **Ink, not pixels.** The heavy grotesque statements on the boards are printed: edges bleed, the odd pinhole misses.
+  Display type now runs through an SVG ink filter and sits heavier and tighter (820, −0.055em).
+- **The hand.** Marker scrawl and pencil notes over print (the annotated manuscript page, "I think a soulmate…",
+  the scribbled-out spread). An orange marker underline on the Information claim, a scrawled loop round each folio
+  number, folio notes written by hand (Reenie Beanie).
+- **Hot type.** Whole statements in the accent ("Skills can be taught.", "TONY"): History and Projects titles in
+  orange on charcoal, "Built to last." in orange.
+- **Grain everywhere.** Photographs on the boards are film and halftone, never glossy: grain over all media and a
+  pulled-back grade.
+- **No glass.** Frosted, blurred UI is the most Apple thing left; controls become flat printed blocks with hairlines.

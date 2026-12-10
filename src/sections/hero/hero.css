@@ -65,3 +65,8 @@
 .hero--intro .hero__logo, .hero--intro .hero__headline { opacity: 0; }
 .hero--intro-in .hero__logo { opacity: 1; }
 .hero--intro-in .hero__headline { opacity: 1; transition: opacity 1.8s ease-in .25s; }
+
+/* D-043: the headline fades where the logo does (hero.ts); after the first hand-off it returns on the logo's timing. */
+.hero.hero--title-moved .hero__headline { transition: opacity .3s linear; }
+.hero.hero--title-out .hero__headline { opacity: 0; transition: opacity .2s linear; }
+@media (prefers-reduced-motion: reduce) { .hero .hero__headline { transition: none !important; } }

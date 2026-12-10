@@ -2,6 +2,10 @@
 
 > **Amended by D-042:** the logo is the user's brush signature in brand white (300 / 240 / 200 px wide); it docks
 > into the nav in brand charcoal (104 / 92 px). Headline in Inter Tight 760 with an orange full stop.
+>
+> **Amended by D-043:** the headline fades out (0.2 s; back in 0.3 s) when its top crosses the film's top edge, the
+> same line and rule as the logo hand-off, so it never scrolls on over the paper strip under the nav. Headline weight
+> 820, −0.055em, with the ink filter. Grain and a print grade over the film.
 
 Status: **Specification ready** · Reference: Apple Vision Pro "Entertainment" (`references/hero/DOSSIER.md`)
 

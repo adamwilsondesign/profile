@@ -1,6 +1,7 @@
 /* D-039 · Pulp-paper bleed-through (see src/lib/paper.ts). The paper texture itself is the body background. */
 .ghost { position: absolute; left: 0; right: 0; z-index: -1; overflow: hidden; pointer-events: none; user-select: none;
-  -webkit-user-select: none; contain: layout paint style; }
+  -webkit-user-select: none; contain: layout paint style;
+  opacity: .75; }   /* D-043: the user asked for the bleed-through about 25% lighter */
 /* The reverse side of the sheet: the content column and margins, mirrored, two columns with a book gutter. */
 .ghost__sheet { width: var(--tile-width); height: 100%; margin-inline: auto; padding-block: 72px; transform: scaleX(-1);
   display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(var(--tile-gap) * 3); align-items: start; overflow: hidden; }

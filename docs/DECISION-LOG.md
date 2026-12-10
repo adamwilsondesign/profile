@@ -508,3 +508,57 @@ Apple … retain the layout we have, but push the typography, layout, and style 
   - Side Quests failed once at 1920 because the control's spring was still settling when it was measured
     (56.1 vs 56); it passed on the rerun.
   - Chromium only.
+
+## D-043 · Debossed stamps, hero headline hand-off, lighter bleed-through, imperfection pass (user-directed, awaiting approval)
+Source: the user, 2026-12-10. Authority: §4 item 1.
+1. "I told you to make the awards an 'embossed stamp', I meant to say a 'debossed stamp'."
+2. "The title in the hero section should fade out at the same spot as the logo, right now it carries up and out of the
+   container."
+3. "I don't feel like you've really brought through the essence of the art direction enough. It's too shiny, too safe,
+   too refined. Go deeper on personality and imperfection."
+4. "Reduce the opacity of the background bleedthrough text by like 25%."
+
+Decisions:
+- **Deboss.** The stamp filter loses its specular highlight. Inner shadow on the upper-left walls, a light lip on the
+  lower-right walls, uneven ink pooling in the hollow, and an outer light lip from CSS. Ink #746d63.
+- **Hero hand-off.** An IntersectionObserver in `hero.ts` uses the same edge as the nav's docking observer: bar height
+  plus the tile gap, which is the film's top edge. When the headline's top crosses that edge it fades out in 0.2 s
+  (back in 0.3 s), as the logo does. With reduced motion there is no transition.
+- **Bleed-through.** `.ghost { opacity: .75 }`.
+- **Imperfection** (`editorial.css` D-043 block, `lib/folio.ts` `mountInk()`; layout and line boxes unchanged):
+  - Display type: weight 820, −0.055em, SVG ink filter (fibre displacement 2.4 px plus sparse pinholes). Phones use
+    a lighter variant (1.3 px).
+  - Hot type in brand orange: History and Projects titles, and "Built to last."
+  - Hand marks: an orange marker underline under "I like things that are made well."; a scrawled orange loop round
+    each folio number in place of the square; folio notes handwritten in Reenie Beanie (OFL) and tilted; folio labels
+    set as "/ Section /".
+  - Photography: SVG grain overlay plus a print grade on the hero film, Projects, Side Quests, History (phones) and
+    Leadership.
+  - No glass: the backdrop blur is removed from the History pills, chevrons, paddles and slides, the Projects pass
+    bar, the Side Quests controls and the light media toggle. They are now solid charcoal or stock with a 1 px
+    hairline. The nav has a printed 1 px rule.
+- Copy is unchanged: no new words were invented for the hand marks.
+
+Verification (Chromium emulation):
+
+| Suite | Result |
+|---|---|
+| homepage | 106/106 |
+| modal | 171/171 |
+| sidequests | 71/71 |
+| leadership | 75/75 |
+| book | 60/60 |
+| motion-polish | 22/22, three runs in a row (two earlier runs failed frame-timing checks by 12 ms and 0.5 px; with grain and grade switched off it passed 2/2, and with them back on 3/3) |
+| mobile-tech | 18/18 |
+| logo-strip | all passed |
+| mobile audit | 0 overflow / 0 small targets |
+
+Hero fade measured at 1440×900: the headline is at opacity 1 with its top at 77 px and 0 at 57 px (film edge 72 px).
+The logo turns at the same edge.
+
+Test changes, each made to measure a settled state rather than to loosen an expectation:
+- `leadership.js` waits for the header's entrance transition to end before measuring. It was sampled mid-transition;
+  the settled geometry is unchanged (header 52 px, margin 38 px).
+- `sidequests.js` waits for the control spring to reach scale 1 before measuring sizes (it read 56.1 vs 56).
+- `motion-polish.js` checks reduced-motion header visibility with each header centred in view. Scrolled to the
+  viewport top, the hero headline is past the film edge and correctly faded (item 2).

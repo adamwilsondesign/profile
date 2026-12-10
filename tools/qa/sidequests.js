@@ -20,6 +20,8 @@ const near = (a, b, tol = 1.5) => Math.abs(a - b) <= tol;
 
 async function geometry(b, vpn) {
   const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(900);
+  // measure settled controls: the pass spring can still read scale 1.00x at 900 ms (D-043)
+  await page.waitForFunction(() => getComputedStyle(document.querySelector('.sq__play')).scale === '1', null, { timeout: 3000 }).catch(() => {});
   const g = await page.evaluate(() => { const R = s => { const r = document.querySelector(s).getBoundingClientRect(); return [+r.x.toFixed(1), +r.y.toFixed(1), +r.width.toFixed(1), +r.height.toFixed(1)]; };
     return { header: R('.sq__title'), card: R('.sq__card'), caption: R('.sq__caption'), dots: R('.sq__dots'), play: R('.sq__play'), dot: R('.sq__dot'), section: document.querySelector('#side-quests').offsetHeight,
       cards: document.querySelectorAll('.sq__card').length, dotCount: document.querySelectorAll('.sq__dot').length, pageOverflow: document.documentElement.scrollWidth - innerWidth }; });

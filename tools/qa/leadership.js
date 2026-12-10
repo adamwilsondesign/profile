@@ -22,6 +22,8 @@ const settle = async page => { let last = -1; for (let k = 0; k < 40; k++) { con
 
 async function geometry(b, vpn) {
   const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(500);
+  // measure the settled layout: wait for the header entrance (reveal-up) to finish, not a fixed delay (D-043)
+  await page.waitForFunction(() => { const c = getComputedStyle(document.querySelector('.lead__header')); return c.transform === 'none' && c.opacity === '1'; }, null, { timeout: 4000 }).catch(() => {});
   const g = await page.evaluate(() => {
     const q = s => document.querySelector(s), R = e => { const r = e.getBoundingClientRect(); return [+r.x.toFixed(1), +r.y.toFixed(1), +r.width.toFixed(1), +r.height.toFixed(1)]; };
     const h = q('.lead__header'), cards = [...document.querySelectorAll('.lead__card')], t = q('.lead__track');
@@ -48,6 +50,8 @@ async function geometry(b, vpn) {
 
 async function stops(b, vpn, expect) {
   const { ctx, page } = await open(b, vpn); await toSection(page); await sleep(500);
+  // measure the settled layout: wait for the header entrance (reveal-up) to finish, not a fixed delay (D-043)
+  await page.waitForFunction(() => { const c = getComputedStyle(document.querySelector('.lead__header')); return c.transform === 'none' && c.opacity === '1'; }, null, { timeout: 4000 }).catch(() => {});
   const seq = [await SL(page)], states = [await btns(page)];
   await page.screenshot({ path: shotPath(`leadership/${vpn}-stop-0.jpg`), quality: 80 });
   for (let i = 1; i <= 4; i++) {

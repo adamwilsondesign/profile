@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:12:56.612Z",
+ "generated": "2026-12-10T02:02:08.958Z",
  "geometry": {
   "1920x1080": {
    "eyebrow": [
@@ -15,8 +15,8 @@
     168
    ],
    "headlineText": [
-    743.9,
-    432.3
+    745.4,
+    429.2
    ],
    "headlineLines": 2,
    "media": [
@@ -60,8 +60,8 @@
     168
    ],
    "headlineText": [
-    503.9,
-    432.3
+    505.4,
+    429.2
    ],
    "headlineLines": 2,
    "media": [
@@ -105,8 +105,8 @@
     136
    ],
    "headlineText": [
-    339.1,
-    345.8
+    340.3,
+    343.4
    ],
    "headlineLines": 2,
    "media": [
@@ -150,8 +150,8 @@
     136
    ],
    "headlineText": [
-    211.1,
-    345.8
+    212.3,
+    343.4
    ],
    "headlineLines": 2,
    "media": [
@@ -195,8 +195,8 @@
     88
    ],
    "headlineText": [
-    86.9,
-    216.1
+    87.7,
+    214.6
    ],
    "headlineLines": 2,
    "media": [
@@ -240,8 +240,8 @@
     88
    ],
    "headlineText": [
-    79.4,
-    216.1
+    80.2,
+    214.6
    ],
    "headlineLines": 2,
    "media": [
@@ -1506,7 +1506,7 @@
     "poster": true,
     "lqip": true,
     "frame": 16,
-    "loaded": 9
+    "loaded": 5
    },
    {
     "canvas": true,
@@ -1514,7 +1514,7 @@
     "poster": true,
     "lqip": true,
     "frame": 111,
-    "loaded": 14
+    "loaded": 12
    },
    {
     "canvas": true,
@@ -1522,11 +1522,11 @@
     "poster": true,
     "lqip": true,
     "frame": 40,
-    "loaded": 16
+    "loaded": 17
    },
    {
     "frame": 42,
-    "loaded": 41,
+    "loaded": 49,
     "p": 0.3999289195775792
    }
   ],
@@ -1553,7 +1553,7 @@
     "poster": true,
     "lqip": true,
     "frame": 111,
-    "loaded": 18
+    "loaded": 17
    },
    {
     "canvas": true,
@@ -1561,7 +1561,7 @@
     "poster": true,
     "lqip": true,
     "frame": 44,
-    "loaded": 25
+    "loaded": 23
    },
    {
     "frame": 43,
@@ -2118,7 +2118,7 @@
      "poster": true,
      "lqip": true,
      "frame": 16,
-     "loaded": 9
+     "loaded": 5
     },
     {
      "canvas": true,
@@ -2126,7 +2126,7 @@
      "poster": true,
      "lqip": true,
      "frame": 111,
-     "loaded": 14
+     "loaded": 12
     },
     {
      "canvas": true,
@@ -2134,11 +2134,11 @@
      "poster": true,
      "lqip": true,
      "frame": 40,
-     "loaded": 16
+     "loaded": 17
     },
     {
      "frame": 42,
-     "loaded": 41,
+     "loaded": 49,
      "p": 0.3999289195775792
     }
    ]
@@ -2169,7 +2169,7 @@
      "poster": true,
      "lqip": true,
      "frame": 111,
-     "loaded": 18
+     "loaded": 17
     },
     {
      "canvas": true,
@@ -2177,7 +2177,7 @@
      "poster": true,
      "lqip": true,
      "frame": 44,
-     "loaded": 25
+     "loaded": 23
     },
     {
      "frame": 43,

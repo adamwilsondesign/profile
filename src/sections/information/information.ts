@@ -48,11 +48,20 @@ function stamp(a: Award, i: number) {
       <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="${11 + i * 7}" result="grain"/>
       <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3 2.65" result="holes"/>
       <feComposite in="shape" in2="holes" operator="in" result="ink"/>
-      <feGaussianBlur in="shape" stdDeviation="1.1" result="relief"/>
-      <feSpecularLighting in="relief" surfaceScale="2.4" specularConstant=".75" specularExponent="16" lighting-color="#fff" result="shine">
-        <feDistantLight azimuth="225" elevation="42"/></feSpecularLighting>
-      <feComposite in="shine" in2="shape" operator="in" result="lit"/>
-      <feMerge><feMergeNode in="ink"/><feMergeNode in="lit"/></feMerge>
+      <!-- D-043 debossed: the die presses the mark into the sheet. The upper-left inner walls fall into shadow, the
+           lower-right walls catch the light, and the ink sits unevenly in the hollow (holes, darker where it pooled). -->
+      <feOffset in="shape" dx="1.3" dy="1.5" result="downR"/>
+      <feComposite in="shape" in2="downR" operator="out" result="wallTL"/>
+      <feGaussianBlur in="wallTL" stdDeviation=".45" result="wallTLs"/>
+      <feFlood flood-color="#1d1a16" flood-opacity=".42"/><feComposite in2="wallTLs" operator="in" result="shade"/>
+      <feOffset in="shape" dx="-1" dy="-1.1" result="upL"/>
+      <feComposite in="shape" in2="upL" operator="out" result="wallBR"/>
+      <feGaussianBlur in="wallBR" stdDeviation=".4" result="wallBRs"/>
+      <feFlood flood-color="#fffdf7" flood-opacity=".65"/><feComposite in2="wallBRs" operator="in" result="lip"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="1" seed="${29 + i * 3}" result="pool"/>
+      <feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.35" result="poolA"/>
+      <feComposite in="ink" in2="poolA" operator="in" result="pooled"/>
+      <feMerge><feMergeNode in="ink"/><feMergeNode in="pooled"/><feMergeNode in="shade"/><feMergeNode in="lip"/></feMerge>
     </filter></defs>
     <g filter="url(#stamp-${i})" fill="currentColor">
       ${leaves.join('')}

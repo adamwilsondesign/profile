@@ -4,6 +4,7 @@ import '@fontsource-variable/newsreader/opsz.css';
 import '@fontsource-variable/newsreader/opsz-italic.css';
 import '@fontsource/courier-prime/400.css';
 import '@fontsource/courier-prime/700.css';
+import '@fontsource/reenie-beanie/400.css';
 import './styles/tokens.css';
 import './styles/base.css';
 import './styles/paper.css';
@@ -19,7 +20,7 @@ import { mountLeadership } from './sections/leadership/leadership';
 import { mountContact } from './sections/contact/contact';
 import { mountFooter } from './sections/footer/footer';
 import { mountPaper } from './lib/paper';
-import { mountFolios, markStops } from './lib/folio';
+import { mountFolios, markStops, mountInk } from './lib/folio';
 import { mountNav } from './sections/nav/nav';
 import './sections/nav/nav.css';
 import './styles/editorial.css';   // D-042 art-direction layer: imported last, overrides type and accents
@@ -39,4 +40,5 @@ mountCaseStudy();
 mountNav();            // D-040 user-specified nav bar (after the hero, which it docks against)
 mountPaper(app);       // D-039 bleed-through behind the light sections
 mountFolios();         // D-042 editorial folio lines
+mountInk();            // D-043 ink filter + hand marks
 markStops();           // D-042 orange full stops in display headlines
