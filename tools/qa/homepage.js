@@ -21,7 +21,7 @@ async function structure(b, vpn) {
       footerLinkList: foot ? [...foot.querySelectorAll('a')].map(a => a.textContent + a.getAttribute('href')).join(',') : '',
       contactHeading: contact?.querySelector('h2')?.innerText, contactFields: contact ? [...contact.querySelectorAll('input, textarea')].map(e => e.name + (e.required ? '*' : '')).join(',') : '',
       contactSubmit: !!contact?.querySelector('button[type=submit]'), contactAction: contact?.querySelector('form')?.getAttribute('action'),
-      awards: [...document.querySelectorAll('#information .award__caption')].map(c => c.innerText.replace(/\s+/g, ' ')).join(' | '),
+      awards: [...document.querySelectorAll('#information .award .visually-hidden')].map(c => c.innerText.replace(/\s+/g, ' ')).join(' | '),
       awardsSplit: (() => { const c = document.querySelector('.information__split .information__copy')?.getBoundingClientRect(), a = document.querySelector('.information__split .awards')?.getBoundingClientRect(); return !!c && !!a && (a.left >= c.right - 1 || a.top >= c.bottom - 1); })(),
       sig: !!document.querySelector('.hero__logo svg path') && !!document.querySelector('.nav__logo svg path'),
       folios: document.querySelectorAll('.folio').length,
@@ -44,7 +44,7 @@ async function structure(b, vpn) {
   check(`${vpn}: footer bottom is the page end`, Math.abs(s.docH - s.footBottom) <= 1, `${s.footBottom} / ${s.docH}`);
   check(`${vpn}: footer identity + copyright year`, /Adam Wilson/i.test(s.footerText) && s.footerText.includes(`© ${s.year}`));
   check(`${vpn}: footer links are the user's nav, nothing invented`, s.footerLinkList === 'Intro#information,History#history,Projects#projects,Writing#my-book,Leadership#leadership,Contact#contact', s.footerLinkList);
-  check(`${vpn}: three awards beside/below the Information copy (D-042)`, /EMMY AWARD DIGITAL INNOVATION \| GOOGLE PLAY AWARD SOCIAL IMPACT \| CANNES LIONS TITANIUM GRAND PRIX/i.test(s.awards) && s.awardsSplit, s.awards);
+  check(`${vpn}: three awards beside/below the Information copy (D-042)`, /EMMY AWARD, DIGITAL INNOVATION \| GOOGLE PLAY AWARD, SOCIAL IMPACT \| CANNES LIONS, TITANIUM GRAND PRIX/i.test(s.awards) && s.awardsSplit, s.awards);
   check(`${vpn}: signature logo in hero and nav; 7 folios`, s.sig && s.folios === 7, `${s.sig} / ${s.folios}`);
   check(`${vpn}: contact form (name, email, message required; submit; no external action)`, !!s.contactHeading && s.contactFields === 'name*,email*,message*' && s.contactSubmit && !s.contactAction, s.contactFields);
   // D-040: the user-specified nav bar (supersedes the deferred-menu check): one header + nav, the only fixed element at the top

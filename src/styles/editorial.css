@@ -12,7 +12,7 @@
 /* ── Display ─────────────────────────────────────────────────────────────────────────────────────────────── */
 .hero__headline, .information__headline, .history__title, .projects__title, .ptile__headline, .sq__title,
 .book__headline, .lead__header, .contact__header, .cs__title, .cs h3, .cs h4, .cmp__stat b {
-  font-family: var(--font-display); font-weight: 760; letter-spacing: -.045em; }   /* line boxes unchanged: geometry holds */
+  font-family: var(--font-display); font-weight: 800; letter-spacing: -.05em; }
 /* the closing full stop of a display line carries the brand colour (large text: 3:1 is enough) */
 .ed-stop { color: var(--brand-orange); }
 .hero__headline .ed-stop { display: inline; }
@@ -97,13 +97,12 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
 .information__split .information__copy { width: auto; margin: 0; max-width: 560px; }
 .awards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .award { display: grid; justify-items: center; text-align: center; }
-.award__stamp { width: 100%; max-width: 170px; height: auto; color: #746d63; rotate: var(--tilt, 0deg);
+.award__stamp { width: 100%; max-width: 200px; height: auto; color: #746d63; rotate: var(--tilt, 0deg);
   /* debossed: the sheet's outer lip catches light below-right, and the upper-left edge is pressed down into shadow */
   filter: drop-shadow(.6px .8px 0 rgba(255, 253, 247, .9)) drop-shadow(-.5px -.6px .3px rgba(0, 0, 0, .14)); }
-.award__mark { font-family: var(--font-display); font-size: 15px; font-weight: 850; letter-spacing: .02em; text-anchor: middle; }
-.award__sub { font-family: var(--font-mono); font-size: 7.5px; font-weight: 700; letter-spacing: .22em; text-anchor: middle; }
-.award__caption { display: grid; gap: 2px; margin-top: 10px; font-size: 11px; line-height: 15px; color: var(--text-secondary); }
-.award__title { color: var(--text-primary); font-weight: 700; }
+.award__label { color: #3f3a34; }                                       /* 9:1 on the paper: the label must read */
+.award__mark { font-family: var(--font-serif); font-size: 17px; font-weight: 600; letter-spacing: -.01em; text-anchor: middle; fill: currentColor; }
+.award__sub { font-family: var(--font-serif); font-size: 10.5px; font-style: italic; font-weight: 400; text-anchor: middle; fill: currentColor; }
 .information--pre .awards { transition-delay: .3s; }
 @media (max-width: 1068px) {
   .information__split { grid-template-columns: 1fr; gap: 40px; width: min(597px, var(--content-width)); }
@@ -112,45 +111,16 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
 @media (max-width: 734px) {
   .information__split { margin-top: 14px; width: var(--content-width); }
   .hero__body, .information__copy { font-size: 21px; line-height: 28px; }
-  .awards { gap: 8px; }
-  .award__caption { font-size: 10px; line-height: 14px; letter-spacing: .03em; }
+  .awards { grid-template-columns: repeat(2, minmax(0, 168px)); justify-content: center; gap: 4px 12px; }   /* stamps stay large enough to read; the third centres below */
+  .award:last-child { grid-column: 1 / -1; justify-self: center; width: min(168px, 50%); }
 }
 
-/* ════════════════════════════════════════════════════════════════════════════════════════════════════════════
-   D-043 · Personality and imperfection (user, 2026-12-10: "too shiny, too safe, too refined"). Layout still holds:
-   nothing below changes a line box, column or section height. What changes is the surface: ink that spreads and
-   misses, hand marks in brand orange, a handwritten voice for the asides, grain over every photograph, and flat
-   printed controls instead of Apple's frosted glass.
-   ════════════════════════════════════════════════════════════════════════════════════════════════════════════ */
-:root { --font-hand: 'Reenie Beanie', 'Bradley Hand', cursive;
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
-
-/* Display type: heavier and tighter, printed. The ink filter (lib/folio.ts) roughens the edges and drops pinholes. */
-.hero__headline, .information__headline, .history__title, .projects__title, .ptile__headline, .sq__title,
-.book__headline, .lead__header, .contact__header { font-weight: 820; letter-spacing: -.055em; filter: url(#ed-ink); }
-@media (max-width: 734px) { .hero__headline, .information__headline, .history__title, .projects__title, .ptile__headline, .sq__title,
-  .book__headline, .lead__header, .contact__header { filter: url(#ed-ink-sm); } }   /* smaller type: lighter spread */
-.ed-hot { color: var(--brand-orange); }                                  /* large type only: 3.2:1 on paper is above 3:1 */
-.history__title, .projects__title { color: var(--brand-orange); }        /* on charcoal: 4.9:1 */
-
-/* Marker underline, drawn by hand in brand orange, under the Information claim. Repeats per line if it wraps. */
-.ed-mark { padding-bottom: .1em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 22' preserveAspectRatio='none'%3E%3Cpath d='M4 14C48 9 96 16 150 11S246 8 296 9' stroke='%23df5e27' stroke-width='5.5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M18 18C92 13 176 18 288 13' stroke='%23df5e27' stroke-width='2.2' fill='none' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E") no-repeat 0 100% / 100% .42em; }
-
-/* Folios: "No. 03" ringed by a quick orange loop; the note in the hand, tilted, as if pencilled into the margin. */
-.folio__no { position: relative; justify-self: start; padding: 0 2px; }
-.folio__no::after { content: ''; position: absolute; inset: -9px -12px -8px -11px; pointer-events: none; rotate: -3deg;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M62 4C34 1 7 7 5 20S30 38 55 37 96 30 95 18 70 2 44 6' stroke='%23df5e27' stroke-width='1.6' fill='none' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") no-repeat center / 100% 100%; }
-.folio__note { font-family: var(--font-hand); text-transform: none; letter-spacing: 0; font-size: 25px; line-height: 16px;
-  color: var(--text-primary); rotate: -2.5deg; transform-origin: 100% 50%; }
-#history .folio .folio__note, #projects .folio .folio__note { color: var(--text-primary-dark); }
-.folio__label::before { content: '/ '; } .folio__label::after { content: ' /'; }
-@media (max-width: 734px) { .folio__note { font-size: 22px; } }
-
+/* D-043 surfaces (kept after D-044): film grain and a print grade on photography; flat printed controls. */
+:root { --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
 /* Grain over every photograph and film: the stock shows through, and the grade is pulled back from video-glossy. */
 .hero__media::after, .ptile__media::after, .sq__media::after, .history__media::after, .lead__tile::after {
   content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: var(--grain) 0 0 / 220px;
-  mix-blend-mode: overlay; opacity: .55; }
+  mix-blend-mode: overlay; opacity: .4; }
 .hero__toggle, .hero__attribution, .ptile__toggle, .media-toggle { z-index: 3; }
 .hero__video, .ptile__media video, .ptile__media img, .sq__media video, .sq__media img, .history__media video, .history__media img, .lead__tile img {
   filter: contrast(1.07) saturate(.84) sepia(.07); }
@@ -167,3 +137,44 @@ a.book__cta:hover, .contact__submit:hover { background: var(--brand-orange); col
 .nav { box-shadow: 0 1px 0 rgba(29, 29, 30, .55); }                     /* a printed rule, not a soft UI shadow */
 .nav[data-tone='dark'] { box-shadow: 0 1px 0 rgba(247, 245, 240, .35); }
 .lead__tile { position: relative; }
+
+/* ════════════════════════════════════════════════════════════════════════════════════════════════════════════
+   D-044 · Composition (user, 2026-12-10). The moodboard's pieces keep the rules first: one face per voice, strict
+   symmetry or a strict column, tight leading, extreme contrast in scale between display and metadata. Then one
+   deliberate break per page, made at full scale, never a sprinkle of ornament:
+   - Hero: the "Passaggi" move. A strictly centred lockup, and the brush signature at poster scale crossing the
+     headline. A typewriter running line sits in the frame of the film.
+   - Projects: the "Tapas" move. The word set as a masthead, fitted exactly to the column (lib/folio.ts fitMastheads).
+   Display leading is set solid (0.9) wherever a statement runs to two lines.
+   ════════════════════════════════════════════════════════════════════════════════════════════════════════════ */
+
+/* Multi-line statements, set solid */
+.information__headline, .book__headline { font-size: 88px; line-height: 80px; }
+@media (max-width: 1068px) { .information__headline, .book__headline { font-size: 64px; line-height: 58px; } }
+@media (max-width: 734px) { .information__headline, .book__headline { font-size: 44px; line-height: 40px; } }
+
+/* Hero: centred lockup; the signature at scale crosses the first line of the headline (brush over type). */
+.hero__lockup { top: calc(var(--media-h) * .29); }
+.hero__logo { position: relative; z-index: 1; }
+.hero__sig { width: min(600px, 46vw); }
+.hero__headline { position: relative; margin-top: -54px; font-size: 120px; line-height: 108px; }
+.hero__headline .ed-stop { display: inline; }
+@media (min-width: 735px) and (max-width: 1068px) {
+  .hero__sig { width: 420px; } .hero__headline { margin-top: -38px; font-size: 84px; line-height: 76px; } }
+@media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero__lockup { top: calc(var(--media-h) * .16); }
+  .hero__sig { width: min(300px, 78vw); } .hero__headline { margin-top: -20px; font-size: 40px; line-height: 37px; } }
+@media (min-width: 735px) and (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero__sig { width: 420px; } .hero__headline { margin-top: -38px; font-size: 84px; line-height: 76px; } }
+
+/* Running line in the film's frame: hairline + typewriter caps, left and right, as on the printed invitations. */
+.hero__running { position: absolute; z-index: 3; left: 28px; right: 28px; bottom: 26px; display: flex; justify-content: space-between;
+  gap: 24px; padding-top: 10px; border-top: 1px solid rgba(247, 245, 240, .45); color: var(--brand-white);
+  font-family: var(--font-mono); font-size: 11px; line-height: 14px; letter-spacing: .08em; text-transform: uppercase; pointer-events: none; }
+@media (max-width: 734px), (max-width: 1068px) and (hover: none) and (pointer: coarse) {
+  .hero__running { left: 16px; right: 80px; bottom: 30px; } .hero__running span + span { display: none; } }
+
+/* Projects masthead: fitted to the column by script; leading closed up; the descender of the j hangs into the gap. */
+.projects__title.is-masthead { line-height: .8; letter-spacing: -.055em; white-space: nowrap; margin-left: -.04em; }
+.projects__header:has(.is-masthead) { padding-bottom: 104px; }
+@media (max-width: 734px) { .projects__header:has(.is-masthead) { padding-bottom: 56px; } }

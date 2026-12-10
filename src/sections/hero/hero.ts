@@ -23,6 +23,7 @@ export function mountHero(root: HTMLElement) {
           <video class="hero__video" muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
           <div class="hero__scrim" aria-hidden="true"></div>
           <button class="media-toggle hero__toggle" type="button">${ICON}</button>
+          ${content.running ? `<p class="hero__running" aria-hidden="true">${content.running.map(t => `<span>${t}</span>`).join('')}</p>` : ''}
           ${content.attribution ? `<p class="hero__attribution"><a href="${content.attribution.href}" target="_blank" rel="noopener">${content.attribution.text}</a></p>` : ''}
         </div>
       </div>

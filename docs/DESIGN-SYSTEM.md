@@ -27,20 +27,17 @@ Touch tablets may take small-style layouts in specific sections (Hero, measured 
 **D-042 (user, 2026-12-09) re-voices the type editorially; sizes and line boxes below still set the geometry.**
 | Voice | Face | Use | Setting |
 |---|---|---|---|
-| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 820, −0.055em (D-043; case-study titles stay 760), original line boxes; `#ed-ink` filter (fibre spread + pinholes) |
+| Display | Inter Tight Variable | Section and tile headlines, hero headline, case-study titles | 800, −0.05em (D-044). Two-line statements set solid: hero 120/108 (84/76 tablet, 40/37 phone), Information + Book 88/80 (64/58, 44/40). Projects is a masthead fitted to the column (line-height .8, −0.055em). No filters or effects on type, ever. |
 | Reading | Newsreader Variable (opsz) | Hero + Information paragraphs (24/32; 21/28 phones), tile leads, captions, history cards, case-study body | 400, emphasis 500 |
 | Metadata | Courier Prime 400/700 | Nav, buttons (700, +0.08em), eyebrows, folios, labels, footer, award captions | caps, +0.06em |
-| Hand (D-043) | Reenie Beanie 400 | Folio notes only (pencilled asides) | 25px (22 phones), tilted −2.5° |
 Brand colours: orange `#df5e27` (accent only, never small text on paper), charcoal `#1d1d1e`, white `#f7f5f0`.
-Folio line: 1 px rule in `currentColor`, 10 px, then "No. 0n  / Section /  note" at 12/16 (11 phones). D-043: the
-number is ringed with a hand-drawn orange loop and the note is handwritten. Display full stops render in orange
-(`.ed-stop`); History and Projects titles are orange on charcoal (4.9:1); the second sentence of the Information
-headline is orange (`.ed-hot`, large type, 3.2:1 on paper); the Information claim carries an orange marker underline
-(`.ed-mark`).
-D-043 surfaces: SVG grain (overlay, .55) over the hero film, Projects, Side Quests, History phone media and Leadership
-photographs, with a print grade on the media (contrast 1.07, saturate .84, sepia .07). Controls are flat: no
-backdrop blur; solid charcoal/stock with a 1 px hairline. The nav has a printed 1 px rule instead of a soft shadow.
-The paper bleed-through runs at 75% opacity.
+Folio line: 1 px rule in `currentColor`, 10 px, then "No. 0n · Section · Note" at 12/16 (11 phones), typewriter caps,
+no ornament. Display full stops render in orange (`.ed-stop`). Award labels: Newsreader, name 600 at 17 / category italic
+10.5 (SVG units, viewBox 160), #3f3a34, inside the wreath; no caption below.
+Surfaces: SVG film grain (overlay, .4) and a print grade on photography and films; controls are flat (no backdrop
+blur; solid charcoal or stock with a 1 px hairline); the nav has a printed 1 px rule. Bleed-through at 75% opacity.
+**Rule (user, D-044): never apply filters, distortion, scribbles, hand-drawn marks or other surface ornament to type
+or layout. Character comes from the composition: rules first, then one deliberate break made at full scale.**
 
 *Pre-D-042 metrics:*
 | Role | large | medium | small | Weight / tracking (large) |

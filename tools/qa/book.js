@@ -38,7 +38,7 @@ async function geometry(b, vpn) {
   });
   out.geometry[vpn] = g; const r = REF[vpn];
   check(`${vpn} eyebrow top`, near(g.eyebrow[1], r.eyebrow), [g.eyebrow[1], r.eyebrow]);
-  check(`${vpn} type sizes (eyebrow/headline/copy)`, g.sizes.join() === [15, ...r.size.slice(1)].join(), g.sizes);   // D-042: typewriter eyebrow at 15 px in the same 21/23 px line box
+  check(`${vpn} type sizes (eyebrow/headline/copy)`, g.sizes.join() === [15, ({ 80: 88, 40: 44 })[r.size[1]] ?? r.size[1], ...r.size.slice(2)].join(), g.sizes);   // D-042: typewriter eyebrow at 15 px; D-044: headline set larger and solid (88/80, 64/58, 44/40)
   // D-037: on phones the render bleeds to min(118vw, 520px), centred on the viewport (the reference frame is narrower).
   const innerW = +vpn.split("x")[0];
   if (innerW <= 734) { const w = Math.min(innerW * 1.18, 520); check(`${vpn} media frame bleeds (D-037) x/w`, near(g.media[2], w) && near(g.media[0] + g.media[2] / 2, innerW / 2), [g.media, w]); }

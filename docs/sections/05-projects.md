@@ -1,5 +1,10 @@
 # 05 — Projects (gallery) · canonical specification
 
+> **Amended by D-044:** the section title "Projects." is a masthead, Inter Tight 800, set by script
+> (`fitMastheads`, lib/folio.ts) so the word's ink spans exactly the content column; line-height .8, header padding
+> 104 px below (56 phones).
+
+
 Status: **Specification ready** · Reference: iPad Pro "M5. Creator. Accelerator." (`references/projects/DOSSIER.md` §A)
 The case-study modal is a **separate component**: `05b-case-study-modal.md`.
 

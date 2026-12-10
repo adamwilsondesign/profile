@@ -562,3 +562,63 @@ Test changes, each made to measure a settled state rather than to loosen an expe
 - `sidequests.js` waits for the control spring to reach scale 1 before measuring sizes (it read 56.1 vs 56).
 - `motion-polish.js` checks reduced-motion header visibility with each header centred in view. Scrolled to the
   viewport top, the hero headline is past the film edge and correctly faded (item 2).
+
+## D-044 · D-043 treatment rejected; composition pass; legible award labels (user-directed, awaiting approval)
+Source: the user, 2026-12-10. Authority: §4 item 1.
+
+> "what the fuck is this treatment on the headlines? never ever ever do anything like that again … the examples I
+> provided were well crafted, followed the fundamental rules of typography, layout, and color theory to a T and then
+> subverted them intentionally … your work … is just adding a bunch of scribbles on top of a sterile layout … This is
+> decoration at best but certainly not design. Try again"
+
+> "The awards are illegible. The labels within the wreaths should be serif font and very legible. Shouldn't require
+> a label underneath it saying the same thing."
+
+**Standing rule (permanent):** no filters, distortion, roughening, scribbles, hand-drawn marks, underlines, circles or
+other surface ornament on type or layout. Character comes from the composition: get the fundamentals right first,
+then make one deliberate break at full scale.
+
+Removed from D-043:
+- the `#ed-ink` filter
+- the 820 weight
+- the marker underline and folio loops
+- the handwritten folio notes (Reenie Beanie uninstalled; FONTS-03 deleted)
+- the "/ label /" slashes
+- the orange titles and `.ed-hot`
+
+Kept from D-043, all requested or not objected to:
+- debossed stamps
+- the hero headline hand-off at the film edge
+- bleed-through at 75%
+- film grain, reduced to .4 opacity, and the print grade
+- flat controls and the printed nav rule
+
+D-044 (analysis in `docs/references/art-direction/README.md`):
+- **Hero (the Passaggi move).** Centred lockup. The signature is set at poster scale, min(600px, 46vw), and crosses
+  the first line of the headline, brush over type. Headline 800 −0.05em at 120/108 (84/76 tablet, 40/37 phone). A
+  typewriter running line sits on a hairline at the film's foot: "Adam Wilson" and "Products / Brands / Teams",
+  TEMPORARY wording drawn from the hero body copy. On phones only the name shows.
+- **Projects (the Tapas move).** "Projects." is a masthead fitted to the content column from its rendered width.
+- **Statements.** Information and Book headlines are set solid at 88/80 (64/58, 44/40).
+- **Folios.** Plain typewriter running heads, no ornament.
+- **Awards.**
+  - The only label is inside the wreath, in Newsreader: name 600, category italic.
+  - It is pressed in by a clean deboss with no warp or pinholes, coloured #3f3a34.
+  - The captions below are removed; each `li` carries visually hidden text for assistive technology.
+  - On phones the stamps sit two up with the third centred below, so the labels stay at a readable size.
+
+Verification (Chromium emulation):
+
+| Suite | Result |
+|---|---|
+| homepage | 106/106 (award check now reads the hidden labels) |
+| modal | 171/171 |
+| sidequests | 71/71 |
+| leadership | 75/75 |
+| book | 60/60 |
+| motion-polish | 22/22 |
+| mobile-tech | 18/18 |
+| logo-strip | all passed |
+| mobile audit | 0 overflow / 0 small targets at 5 viewports |
+
+The Book type-size expectation is updated for the new headline sizes (80 → 88, 40 → 44).

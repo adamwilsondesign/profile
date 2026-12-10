@@ -27,15 +27,23 @@ a collection of third-party photographs and printed pieces. These are our own no
 
 The layout, background (pulp paper and bleed-through) and interaction engines are unchanged.
 
-## D-043: deeper on personality and imperfection (2026-12-10)
-The user found D-042 "too shiny, too safe, too refined". Taken further from the moodboard:
-- **Ink, not pixels.** The heavy grotesque statements on the boards are printed: edges bleed, the odd pinhole misses.
-  Display type now runs through an SVG ink filter and sits heavier and tighter (820, −0.055em).
-- **The hand.** Marker scrawl and pencil notes over print (the annotated manuscript page, "I think a soulmate…",
-  the scribbled-out spread). An orange marker underline on the Information claim, a scrawled loop round each folio
-  number, folio notes written by hand (Reenie Beanie).
-- **Hot type.** Whole statements in the accent ("Skills can be taught.", "TONY"): History and Projects titles in
-  orange on charcoal, "Built to last." in orange.
-- **Grain everywhere.** Photographs on the boards are film and halftone, never glossy: grain over all media and a
-  pulled-back grade.
-- **No glass.** Frosted, blurred UI is the most Apple thing left; controls become flat printed blocks with hairlines.
+## D-043 (rejected) and D-044: what the moodboard actually does
+D-043 added an ink filter to the headlines, marker underlines, scrawled loops and handwritten notes. The user rejected
+it outright: "never ever ever do anything like that again". It was decoration on a sterile layout, not design.
+
+Read again, page by page, every piece is built the same way:
+- **Rules first, done properly.** A strict structure: centred symmetry (the Contributions invitation, WGT, Cult &
+  Culture) or a hard column grid (FRIDAY, Tapas, the '90s quote page). One face per voice. Display type tight and
+  solid. Metadata tiny, typewriter caps, set as running lines in the corners or along a hairline.
+- **Extreme contrast in scale.** Huge statements against very small metadata, with almost nothing in between.
+- **One deliberate break, at full scale.** The *Passaggi* brush signature crashing across a centred serif title.
+  The *Tapas* masthead filling the width and cropped by the page edge. *FRIDAY* filling its column. The handwriting
+  on the Herman Düne spread is the headline itself, not a note in the margin.
+- **The human mark is the content or the composition, never an ornament on top of it.**
+
+D-044 applies this:
+- **Hero.** A strictly centred lockup; the signature at poster scale (600 px) crossing the headline's first line, brush
+  over type; a running line on a hairline along the film's foot.
+- **Projects.** "Projects." as a masthead fitted to the content column.
+- **Statements.** Two-line headlines set solid (0.9) and larger.
+- **Awards.** The label is set in the reading serif inside the wreath, readable at every size; no repeated caption.

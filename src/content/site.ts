@@ -23,6 +23,8 @@ export const nav = {
 export const hero = {
   logo: { label: 'Adam Wilson' },   // D-042: the user's brush signature (src/assets/signature.svg, BRAND-SIG-01)
   headline: ['Designing what', 'comes next.'],
+  // D-044 running line in the film's frame. TEMPORARY wording, taken from the body copy below; Adam to confirm.
+  running: ['Adam Wilson', 'Products / Brands / Teams'] as string[] | null,
   // Rich paragraph, same treatment as Information's copy: **emphasis** runs render in the primary text colour.
   body: '**I design products, brands and the teams that make them.** From the first sketch to the thing people use every day — and the habits that keep the work good as it grows.',
   video: {
@@ -69,7 +71,7 @@ export const logoStrip = {
 };
 
 /** 03 Information. TEMPORARY copy and composition (three crafted objects; subject matter TBD by Adam). */
-export type Award = { mark: string[]; sub: string; title: string; note: string };
+export type Award = { mark: string[]; noteLines: string[]; title: string; note: string };
 export const information = {
   headline: 'Made with care. Built to last.',
   // Rich paragraph: **emphasis** runs render in the primary text colour.
@@ -77,9 +79,9 @@ export const information = {
   // D-042: three award call-outs beside the paragraph (user-supplied). Rendered as imperfect embossed stamps; the
   // award names are set as type, no third-party logos are used.
   awards: [
-    { mark: ['Emmy'], sub: 'Award', title: 'Emmy Award', note: 'Digital Innovation' },
-    { mark: ['Google', 'Play'], sub: 'Award', title: 'Google Play Award', note: 'Social Impact' },
-    { mark: ['Cannes', 'Lions'], sub: 'Titanium', title: 'Cannes Lions', note: 'Titanium Grand Prix' },
+    { mark: ['Emmy', 'Award'], noteLines: ['Digital', 'Innovation'], title: 'Emmy Award', note: 'Digital Innovation' },
+    { mark: ['Google', 'Play'], noteLines: ['Social', 'Impact'], title: 'Google Play Award', note: 'Social Impact' },
+    { mark: ['Cannes', 'Lions'], noteLines: ['Titanium', 'Grand Prix'], title: 'Cannes Lions', note: 'Titanium Grand Prix' },
   ] as Award[],
   video: {
     label: 'three objects animation',

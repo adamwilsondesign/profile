@@ -4,17 +4,19 @@ States (MASTER-SPEC §17): Not started → Reference verified → Specification 
 Visual QA passed → Interaction QA passed → Approved. Interaction status and temporary-asset status are tracked
 separately.
 
-_Last updated: 2026-12-10 (Stage 25)._
+_Last updated: 2026-12-10 (Stage 26)._
 
-**Current gate: editorial art-direction approval** (Stages 24–25, D-042 + D-043). An editorial layer replaces the Apple voice:
+**Current gate: editorial art-direction approval** (Stages 24–26, D-042 to D-044). An editorial layer replaces the Apple voice:
 - Type is Inter Tight display, a Newsreader reading serif and Courier Prime metadata.
 - Brand orange #df5e27 is the accent.
 - The user's brush signature is the logo (white over the hero film, charcoal in the nav).
 - Each section opens with a folio line.
 - Information now has a 50:50 paragraph and three debossed award stamps (D-043: pressed in, not raised).
-- D-043 pushes personality and imperfection: inked display type with rough edges, hand-drawn orange marks, handwritten
-  folio notes, grain and a print grade on all photography, flat printed controls instead of frosted glass. The hero
-  headline now fades at the film edge, like the logo. The bleed-through is 25% lighter.
+- D-043's ink filter and hand marks were rejected and removed. D-044 rebuilds the character through composition: the
+  signature at poster scale crossing the centred hero headline, a running line in the film's frame, the Projects
+  masthead fitted to the column, two-line statements set solid, and award labels in the serif inside the wreath.
+  Kept from D-043: the hero headline fades at the film edge like the logo, the bleed-through is 25% lighter, film
+  grain on photography, and flat controls.
 
 The layout, paper background and interactions are unchanged. Speaking was removed.
 
@@ -106,3 +108,4 @@ Reference verification: complete for all seven referenced sections (see REFERENC
 | 2026-12-09 | Stage 23 — Square corners site-wide, static 18-mark logo grid, charcoal buttons, inverted Side Quests controls, light Projects "+", Speaking + Contact form + footer (D-041) | Regression re-run; **square-corner + new-sections approval gate** |
 | 2026-12-09 | Stage 24 — Editorial art-direction layer (Inter Tight / Newsreader / Courier Prime, brand orange, signature logo, folios, Information awards as embossed stamps; Speaking removed; D-042) | Regression re-run; **editorial art-direction approval gate** |
 | 2026-12-10 | Stage 25 — Imperfection pass (D-043): debossed award stamps, hero headline fades at the film edge with the logo, bleed-through at 75%, ink filter on display type (820, −0.055em), orange hand marks + hot type, handwritten folio notes (Reenie Beanie), media grain + print grade, flat controls, printed nav rule | Regression re-run; **editorial art-direction approval gate** |
+| 2026-12-10 | Stage 26 — Composition pass (D-044): D-043 type filter + hand marks removed; signature at poster scale crossing the hero headline, running line in the film frame, Projects masthead fitted to the column, solid-set statements, serif award labels inside the wreaths (captions removed) | Regression re-run; **editorial art-direction approval gate** |

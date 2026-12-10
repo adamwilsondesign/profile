@@ -6,7 +6,7 @@ import { createInlineVideo, ICON } from '../../lib/inline-video';
 const rich = (t: string) => t.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 
 /**
- * D-042 · Award stamp: a laurel wreath with the award name set in the middle, drawn as an imperfect embossed stamp.
+ * D-042 · Award stamp: a laurel wreath with the award name set in the middle, drawn as an imperfect debossed stamp.
  * Geometry is generated (seeded, so each stamp is slightly different but stable between visits); the filter warps the
  * edges, knocks speckles out of the ink and lights the relief from the top left. Decorative: the caption carries the text.
  */
@@ -38,8 +38,11 @@ function stamp(a: Award, i: number) {
   // Knot and ribbon tails under the wreath.
   parts.push(`<path d="M${cx - 8} ${cy + R - 2}L${cx + 8} ${cy + R + 6}M${cx + 8} ${cy + R - 2}L${cx - 8} ${cy + R + 6}" fill="none" stroke="currentColor" stroke-width="2"/>`);
   const leaves = parts;
-  const lines = a.mark.length;
-  const name = a.mark.map((m, n) => `<text x="${cx}" y="${cy - 2 - (lines - 1) * 7.5 + n * 15}" class="award__mark">${m.toUpperCase()}</text>`).join('');
+  // D-044: the label is set in the reading serif, large and clean, and is the only label: name, then category in
+  // italic. It is pressed in by its own clean deboss (no warp or pinholes), so it reads at every size.
+  const nn = a.mark.length, nl = a.noteLines.length, H = nn * 17 + 5 + nl * 12, top = cy - H / 2 - 1;
+  const label = a.mark.map((m, k) => `<text x="${cx}" y="${f(top + 13.5 + k * 17)}" class="award__mark">${m}</text>`).join('')
+    + a.noteLines.map((m, j) => `<text x="${cx}" y="${f(top + nn * 17 + 5 + 9.5 + j * 12)}" class="award__sub">${m}</text>`).join('');
   const tilt = ((r() - .5) * 5).toFixed(1);
   return `<svg class="award__stamp" viewBox="0 0 160 132" aria-hidden="true" style="--tilt:${tilt}deg">
     <defs><filter id="stamp-${i}" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
@@ -62,12 +65,16 @@ function stamp(a: Award, i: number) {
       <feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.6 -.35" result="poolA"/>
       <feComposite in="ink" in2="poolA" operator="in" result="pooled"/>
       <feMerge><feMergeNode in="ink"/><feMergeNode in="pooled"/><feMergeNode in="shade"/><feMergeNode in="lip"/></feMerge>
+    </filter>
+    <filter id="stamp-t-${i}" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB">
+      <feOffset in="SourceAlpha" dx=".6" dy=".7" result="d"/><feComposite in="SourceAlpha" in2="d" operator="out" result="w"/>
+      <feFlood flood-color="#1d1a16" flood-opacity=".5"/><feComposite in2="w" operator="in" result="shade"/>
+      <feOffset in="SourceAlpha" dx="-.5" dy="-.5" result="u"/><feComposite in="SourceAlpha" in2="u" operator="out" result="w2"/>
+      <feFlood flood-color="#fffdf7" flood-opacity=".7"/><feComposite in2="w2" operator="in" result="lip"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/><feMergeNode in="lip"/></feMerge>
     </filter></defs>
-    <g filter="url(#stamp-${i})" fill="currentColor">
-      ${leaves.join('')}
-      ${name}
-      <text x="${cx}" y="${cy + 2 + (lines - 1) * 7.5 + 13}" class="award__sub">${a.sub.toUpperCase()}</text>
-    </g></svg>`;
+    <g filter="url(#stamp-${i})" fill="currentColor">${leaves.join('')}</g>
+    <g filter="url(#stamp-t-${i})" class="award__label">${label}</g></svg>`;
 }
 
 export function mountInformation(root: HTMLElement) {
@@ -86,8 +93,7 @@ export function mountInformation(root: HTMLElement) {
     <div class="information__split">
       <p class="information__copy reveal">${rich(content.paragraph)}</p>
       <ul class="awards reveal" role="list" aria-label="Awards">
-        ${content.awards.map((a, i) => `<li class="award">${stamp(a, i)}
-          <p class="award__caption"><span class="award__title">${a.title}</span><span class="award__note">${a.note}</span></p></li>`).join('')}
+        ${content.awards.map((a, i) => `<li class="award">${stamp(a, i)}<span class="visually-hidden">${a.title}, ${a.note}</span></li>`).join('')}
       </ul>
     </div>`;
   root.append(el);

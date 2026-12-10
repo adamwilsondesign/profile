@@ -4,8 +4,13 @@
 > into the nav in brand charcoal (104 / 92 px). Headline in Inter Tight 760 with an orange full stop.
 >
 > **Amended by D-043:** the headline fades out (0.2 s; back in 0.3 s) when its top crosses the film's top edge, the
-> same line and rule as the logo hand-off, so it never scrolls on over the paper strip under the nav. Headline weight
-> 820, −0.055em, with the ink filter. Grain and a print grade over the film.
+> same line and rule as the logo hand-off, so it never scrolls on over the paper strip under the nav. Grain and a
+> print grade over the film.
+>
+> **Amended by D-044:** the signature is set at poster scale (min(600px, 46vw); 420 tablet; 300 phone) and crosses
+> the headline's first line (headline margin −54 / −38 / −20 px, brush above type). Headline 800, −0.05em,
+> 120/108 (84/76, 40/37). Lockup top 0.29 × media height (0.16 phones). A typewriter running line sits on a hairline
+> 26 px above the film's foot (`hero.running`, TEMPORARY wording from the body copy).
 
 Status: **Specification ready** · Reference: Apple Vision Pro "Entertainment" (`references/hero/DOSSIER.md`)
 
